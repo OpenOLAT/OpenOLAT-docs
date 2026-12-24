@@ -21,18 +21,28 @@ Spezialität / Hinweis | GoToMeeting (GoToTraining) ist eine kommerzielle Softwa
 
 ## Konfiguration im Kurseditor {: #editor_config}
 
-Kein spezifischer Tab
+Im Kurseditor fügen Sie den Kursbaustein ein und publizieren den Kurs. Die Schulungen erstellen Sie danach direkt im Kurs.
 
 ## Konfiguration in der Kursansicht {: #closed_editor_config}
 
-Im Kurs bei geschlossenem Kurseditor erstellen Sie im Bereich "Konfiguration" ein neues Meeting:<br>
-`Kurs > Kursbaustein "GoToMeeting" > Konfiguration > Neue Schulung erstellen`
+Damit Sie sich mit den Teilnehmenden online treffen, erstellen Sie als Kursbesitzer:in eine Schulung, so heisst in OpenOlat ein Termin mit GoToMeeting. Öffnen Sie dazu bei geschlossenem Kurseditor den Kursbaustein. Über seiner Ansicht stehen zwei Schaltflächen nebeneinander, die Segmente "Schulungen" und "Konfiguration":<br>
+`Kurs > Kursbaustein "GoToMeeting" > Segment "Konfiguration" > Button "Neue Schulung erstellen"`
 
-![Pflichtfelder Organizers, Name, Schulung starten und End, dazu Beschreibung und Button "Ich habe ein GoToMeeting Konto"](assets/goto_meeting_erstellen.png){ class="shadow lightbox" title="Dialog Neue Schulung erstellen" }
+Im Dialog legen Sie fest, unter welchem Konto und wann die Schulung stattfindet:
 
-!!! info "Zugang zum Meeting-Raum"
+* **Organizers**: Das GoToMeeting-Konto, unter dem die Schulung läuft. Zur Wahl stehen die Konten, die Systemadministrator:innen hinterlegt haben, und Ihr eigenes. Überschneiden sich zwei Schulungen, wählen Sie für jede ein anderes Konto.
+* **Ich habe ein GoToMeeting Konto**: Mit diesem Button hinterlegen Sie Ihr eigenes Konto mit Anmeldename und Passwort. Unter "Kennzeichnung" geben Sie ihm den Namen, den es im Feld "Organizers" trägt.
+* **Name** und **Beschreibung**: Beides sehen Teilnehmende, wenn sie die Schulung öffnen.
+* **Schulung starten** und **Ende**: In diesen beiden Datumsfeldern legen Sie Beginn und Ende der Schulung fest.
 
-    Im Bereich "Schulungen" erhält man Zugang zum Meeting-Raum.
+Bis auf die Beschreibung sind alle Felder Pflichtfelder. Mit "OK" erstellen Sie die Schulung. Das Beispiel zeigt den Dialog, bevor ein Konto ausgewählt ist:
+
+![Ausgefülltes Beispiel mit Name, Beschreibung, Beginn und Ende der Schulung, darüber das noch leere Pflichtfeld Organizers und der Button "Ich habe ein GoToMeeting Konto"](assets/course_element_gotomeeting_config_v1_de.png){ class="shadow lightbox" title="Dialog Neue Schulung erstellen · 2026.12.24" }
+
+Die Schulung steht danach im Segment "Schulungen". Betreuer:innen und Teilnehmende sehen diese Liste direkt, wenn sie den Kursbaustein öffnen. "Auswählen" öffnet die Schulung:
+
+* **Besitzer:innen und Betreuer:innen** starten sie mit dem Button "Schulung starten", frühestens 60 Minuten vor dem Beginn.
+* **Teilnehmende** melden sich bis zum Beginn mit "Anmelden" an. Ab dem Beginn betreten sie den Meeting-Raum mit "Join", auch ohne vorherige Anmeldung.
 
 ## Weiterführende Informationen {: #further_information}
 

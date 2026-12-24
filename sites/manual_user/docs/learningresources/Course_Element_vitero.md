@@ -21,19 +21,25 @@ In the virtual meeting room, participants communicate via text chat, audio and v
 
 ## Configuration in the course editor
 
-![In the meeting administration the buttons Create meeting and Team room utilisation are highlighted, which you use to find a free slot and create a meeting](assets/course_element_vitero_configuration_v1_en.png){ class="shadow lightbox" title="Configuration tab in the course editor · 2026.11.03" }
+So that participants can meet online from the course, you create meetings as course owner. Each meeting has a team room, the online room of vitero. You open the meeting administration for this in the course editor or in the course itself:<br>
+`Course > Administration > Course editor > Course element "vitero" > Tab "Configuration"`<br>
+`Course > Course element "vitero" > Segment "Meeting administration"`
 
-You create your vitero meetings in the course editor in the tab "Configuration" or in the course view. With "Team room utilisation", you first see how busy the available team rooms are and thus find a free slot. Then click on "Create meeting".
+The meeting administration lists the meetings of the course element. With "Team room utilisation", you see which meetings are already booked in the team rooms today and tomorrow, with start, end and room size. With "Create meeting", you create a new meeting.
+
+![In the meeting administration the buttons Create meeting and Team room utilisation are highlighted, above them the meeting list, still empty](assets/course_element_vitero_config_v1_en.png){ class="shadow lightbox" title="Configuration tab in the course editor · 2026.12.24" }
 
 ## Create meeting {: #configuration-in-the-course-run-closed-editor}
 
+Under "Title", enter the name of the meeting. Under "Start" and "End", enter the start and end date of the meeting and select the "Room size". Under "Start buffer (minutes)", you define how many minutes before the start the room opens. Under "End buffer (minutes)", you define how many minutes after the end vitero closes the meeting definitively.
+
+With the option "User can sign in themselves", all participants with access to the course element can enter themselves, as long as places are available. If you want to enter the participants yourself as owner, leave the option switched off.
+
+With the option "Inspire" client you define that participants enter the team room with "Inspire", a program from vitero. The option appears as soon as it is switched on in the system administration under `Administration > External tools > vitero`.
+
+With "OK" you create the meeting. The dialog carries the title "Edit" for a new meeting too:
+
 ![Fields of a new meeting, above them the notice that the details can no longer be modified after saving](assets/course_element_vitero_create_meeting_v1_en.png){ class="shadow lightbox" title="Edit dialog in the course element vitero · 2026.11.03" }
-
-Under "Title", enter the name of the meeting. Under "Start" and "End", enter the start and end date of the meeting and select the "Room size". Under "Start buffer (minutes)", you define how many minutes before the start the room can be entered. Under "End buffer (minutes)", you define how many minutes after the end vitero closes the meeting definitively.
-
-With the option "Inspire" client you define that the meeting takes place in the vitero client "Inspire". The option only appears if it is switched on in the system administration under `Administration > External tools > vitero`.
-
-With the option "User can sign in themselves", all participants with access to the course element enter themselves in the meeting, as long as places are available. If the option is switched off, only owners of the course enter participants in the meetings.
 
 !!! info "Important"
 

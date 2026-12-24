@@ -12,6 +12,10 @@ Verwendungszweck | Integration der Webkonferenz-Software Adobe Connect
 Bewertbar | nein
 Spezialität / Hinweis | Adobe Connect ist eine kommerzielle Software. Um den Kursbaustein zu nutzen, ist eine separate Lizenz und ein Serverhosting erforderlich.
 
+Für eine Vorlesung, eine Sprechstunde oder ein anderes Treffen mit Adobe Connect öffnen Teilnehmende den Kursbaustein im Kurs. Dort sehen sie die Liste der Meetings und öffnen eines davon mit "Auswählen":
+
+![Teilnehmende sehen in der Liste "Zukünftige Meetings" Name, Beginn- und Enddatum und öffnen ein Meeting mit "Auswählen"](assets/course_element_adobe_connect_view_v1_de.png){ class="shadow lightbox" title="Kursbaustein Adobe Connect in der Kursansicht · 2026.12.24" }
+
 
 
 ## Tool Spezifisches
@@ -24,23 +28,37 @@ Im Connect Raum stehen diverse Elemente (Pods) zur Verfügung, die miteinander k
 
 ## Konfiguration im Kurseditor
 
-Hier steht der Tab "Konfiguration" für weitere Einstellungen zur Verfügung:<br>
+Bevor Sie Meetings anlegen, bestimmen Sie als Kursbesitzer:in, wie Teilnehmende den Raum eines Meetings ("virtuelles Klassenzimmer") betreten: jederzeit oder nur zum Termin, selbstständig oder erst, wenn eine Moderator:in da ist. Moderator:innen sind die Besitzer:innen und Betreuer:innen des Kurses. Sie finden die Einstellungen im Tab "Konfiguration":<br>
 `Kurs > Administration > Kurseditor > Kursbaustein "Adobe Connect" > Tab "Konfiguration"`
+
+Beim Feld "Zugang" stehen drei Kontrollkästchen zur Wahl:
+
+* **Virtuelles Klassenzimmer soll nur zu bestimmten Terminen betreten werden können**: Der Raum öffnet für Teilnehmende zum Beginn des Meetings. Mit der Vorlaufzeit, die Sie beim Anlegen des Meetings eintragen, öffnet er früher. Lassen Sie das Kästchen leer, wenn Teilnehmende den Raum schon beliebig lange vor dem Termin betreten sollen.
+* **Moderator muss im Raum online sein, um Zutritt für Teilnehmer:innen zu bestätigen**: Eine Moderator:in bestätigt im Raum den Zutritt. Dieses Kästchen ist standardmässig angekreuzt. Lassen Sie es leer, wenn alle direkt eintreten sollen, die den Link zum Raum in Adobe Connect haben. Die Einstellung wirkt auf Meetings, die Sie danach anlegen.
+* **Nur Moderatoren dürfen diesen Raum eröffnen**: Der Raum öffnet für Teilnehmende, sobald eine Moderator:in im Kurs auf "Meeting starten" geklickt hat.
+
+Übernehmen Sie Ihre Auswahl mit "Speichern". Im Kurs gilt sie, sobald Sie den Kurs publizieren.
+
+![Drei Häkchen beim Feld "Zugang": Zutritt nur zum Termin, Bestätigung durch eine Moderation, Eröffnung nur durch sie](assets/course_element_adobe_connect_config_v1_de.png){ class="shadow lightbox" title="Tab Konfiguration im Kurseditor · 2026.12.24" }
 
 ## Konfiguration in der Kursansicht {: #konfiguration-im-kursrun-geschlossener-editor}
 
 Nachdem Sie den Kursbaustein hinzugefügt haben, erstellen Sie als Kursbesitzer:in im Kurs bei geschlossenem Kurseditor ein Meeting. Öffnen Sie dazu den Kursbaustein: Über seiner Ansicht stehen zwei Schaltflächen nebeneinander, die Segmente "Meetings" und "Konfiguration". Das aktive Segment ist hervorgehoben, ein Klick auf das andere wechselt die Ansicht darunter. Klicken Sie im Segment "Konfiguration" auf den Button "Meeting hinzufügen":<br>
 `Kurs > Kursbaustein "Adobe Connect" > Segment "Konfiguration" > Button "Meeting hinzufügen"`
 
-Anschliessend erscheint der folgende Dialog:
+Im Dialog benennen Sie das Meeting und legen fest, wann es zur Verfügung steht:
+
+* **Name** und **Beschreibung**: Der Name steht in der Liste im Segment "Meetings". Die Beschreibung ist sichtbar, sobald jemand das Meeting auswählt.
+* **Beginndatum** und **Enddatum**: Beide sind Pflicht, wenn das Meeting einen Termin hat.
+* **Vorlaufzeit (Min.)** und **Nachlaufzeit (Min.)**: Ist der Zugang im Kurseditor auf bestimmte Termine beschränkt, betreten Teilnehmende den Raum um die Vorlaufzeit früher. Bei Bedarf ergänzen Sie eine Nachlaufzeit.
+* **Typ**: Mit "Dauernd" steht das Meeting ohne Termin zur Verfügung. Alle dauernden Meetings eines Kursbausteins teilen sich denselben Raum.
+* **Vorlage**: Bietet Ihr Adobe-Connect-Server Vorlagen für Räume an, wählen Sie eine davon oder "Keine Vorlage".
+
+Mit "OK" legen Sie das Meeting an.
 
 ![Felder Name, Beschreibung, Vorlage, Typ "Dauernd", Beginn- und Enddatum mit Vorlauf- und Nachlaufzeit](assets/connect_meeting_hinzufuegen.jpg){ class="shadow lightbox" title="Dialog Meeting hinzufügen" }
 
-Das Meeting erscheint unter dem eingetragenen Namen im Segment "Meetings". Die Beschreibung ist sichtbar, sobald jemand das Meeting auswählt.
-
-Bietet Ihr Adobe-Connect-Server Vorlagen für Räume an, wählen Sie eine davon oder "Keine Vorlage". Legen Sie auch fest, ob das Meeting dauernd oder nur zu einem bestimmten Termin zur Verfügung steht. Damit Teilnehmende einem Meeting mit Termin schon vor dem Beginn beitreten können, tragen Sie eine Vorlaufzeit in Minuten ein. Bei Bedarf ergänzen Sie eine Nachlaufzeit.
-
-Den Zugang zum Kursbaustein regeln Sie wie bei allen anderen Kursbausteinen im Kurseditor über die Tabs "Sichtbarkeit" und "Zugang".
+Den Zugang zum Kursbaustein regeln Sie wie bei allen anderen Kursbausteinen im Kurseditor: im herkömmlichen Kurs über die Tabs "Sichtbarkeit" und "Zugang", im Lernpfadkurs über den Tab "Lernpfad".
 
 Ein Kursbaustein "Adobe Connect" kann mehrere unterschiedlich konfigurierte Meetings enthalten. Ob alle Meetings in denselben oder in verschiedene Adobe Connect Räume führen, legen Systemadministrator:innen fest: `Administration > Externe Werkzeuge > Adobe Connect`.
 

@@ -21,18 +21,28 @@ Specialty / Note | GoToMeeting (GoToTraining) is commercial software. To use the
 
 ## Configuration in the course editor {: #editor_config}
 
-No specific tab
+In the course editor, you add the course element and publish the course. You create the trainings afterwards directly in the course.
 
 ## Configuration in the course view {: #closed_editor_config}
 
-In the course with the course editor closed, you create a new meeting in the "Configuration" area:<br>
-`Course > Course element "GoToMeeting" > Configuration > Add new training`
+To meet the participants online, you create a training as course owner; this is what OpenOlat calls a meeting with GoToMeeting. To do this, open the course element with the course editor closed. Two buttons appear side by side above its view, the segments "Trainings" and "Configuration":<br>
+`Course > Course element "GoToMeeting" > Segment "Configuration" > Button "Add new training"`
 
-![Required fields Organizers, Name, Start training and End, plus Description and the "I have an account" button](assets/Gotomeeting_EN.png){ class="shadow lightbox" title="Add new training dialog" }
+In the dialog, you define under which account and when the training takes place:
 
-!!! info "Access to the meeting room"
+* **Organizers**: The GoToMeeting account under which the training runs. You can choose from the accounts that system administrators have stored and your own. If two trainings overlap, select a different account for each.
+* **I have an account**: With this button, you store your own account with username and password. Under "Label", you give it the name that it carries in the field "Organizers".
+* **Name** and **Description**: Participants see both when they open the training.
+* **Start training** and **End**: In these two date fields, you define the start and end of the training.
 
-    In the "Trainings" area you get access to the meeting room.
+All fields except the description are mandatory. With "OK" you create the training. The example shows the dialog before an account is selected:
+
+![Completed example with name, description, start and end of the training, above them the still empty required field Organizers and the "I have an account" button](assets/course_element_gotomeeting_config_v1_en.png){ class="shadow lightbox" title="Add new training dialog · 2026.12.24" }
+
+The training then appears in the segment "Trainings". Coaches and participants see this list directly when they open the course element. "Select" opens the training:
+
+* **Owners and coaches** start it with the button "Start training", at the earliest 60 minutes before the start.
+* **Participants** register with "Register" until the start. From the start, they enter the meeting room with "Join", even without prior registration.
 
 ## Further information {: #further_information}
 

@@ -1,9 +1,5 @@
 # Kursbaustein "Microsoft Teams" {: #microsoft_teams}
 
-!!! info "Kontakt"
-
-    Für den Kursbaustein braucht Ihre Organisation eine Lizenz für Microsoft Teams, und die System-Administration muss das Modul "Microsoft Teams" einschalten. Für die Aktivierung wenden Sie sich an Ihre Organisation.
-
 ## Steckbrief
 
 Name | Microsoft Teams
@@ -13,10 +9,14 @@ Verfügbar seit | Release 15.4
 Funktionsgruppe | [Kommunikation und Kollaboration](Course_Elements/Communication_and_Collaboration/index.de.md)
 Verwendungszweck | Integration der Webkonferenz-Software Microsoft Teams
 Bewertbar | nein
-Spezialität / Hinweis | Microsoft Teams ist eine kommerzielle Software. Um den Kursbaustein zu nutzen, ist eine separate Lizenz und ein Serverhosting erforderlich.
+Spezialität / Hinweis | Microsoft Teams ist eine kommerzielle Software. Ihre Organisation braucht dafür eine Lizenz, und Systemadministrator:innen schalten das Modul "Microsoft Teams" ein.
 
 
 :octicons-device-camera-video-24: **Video-Einführung**: [Microsoft Teams](<https://www.youtube.com/embed/eyHOaF-ujuE>){:target="_blank"}
+
+Für ein Online-Treffen mit Microsoft Teams öffnen Teilnehmende den Kursbaustein im Kurs. Dort sehen sie die Liste der Online-Termine und öffnen einen davon mit "Auswählen":
+
+![Teilnehmende sehen in der Liste "Aktuelle und zukünftige Online-Termine" Name, Beginn und Ende und öffnen einen Online-Termin mit "Auswählen"](assets/course_element_microsoft_teams_view_v1_de.png){ class="shadow lightbox" title="Kursbaustein Microsoft Teams in der Kursansicht · 2026.12.24" }
 
 ## Funktionen der Software  {: #software_functions}
 
@@ -72,13 +72,17 @@ Jede Variante legt eigenständige Online-Termine an, bei wiederkehrenden Termine
 
     Die Karten "Teilnehmer:innen können den Termin eröffnen" erscheinen nur, wenn Ihre Organisation in der Serverkonfiguration ein Microsoft-Konto für das Eröffnen durch Teilnehmende hinterlegt hat. Für eine Änderung wenden Sie sich an Ihre Organisation.
 
-  *  **Name**: Bezeichnung des Online-Termins. Pflichtfeld.
+Beim einzelnen Online-Termin genügen vier Angaben: Name, Beginn, Ende und wer moderiert. Mit den übrigen Feldern passen Sie den Online-Termin an, etwa für externe Personen oder für eine Aufzeichnung. "Speichern" legt den Online-Termin im Kurs an. Das Beispiel enthält zusätzlich eine Beschreibung, einen Zugang für externe Personen sowie Vorlauf- und Nachlaufzeit:
+
+![Ausgefülltes Beispiel für einen Online-Termin mit Beginn, Ende, Vorlauf- und Nachlaufzeit, die Terminaufzeichnung ist aus, als Moderator:in gilt die Rolle Betreuer:in / Besitzer:in](assets/course_element_microsoft_teams_config_v1_de.png){ class="shadow lightbox" title="Dialog Online-Termin hinzufügen · 2026.12.24" }
+
+  *  **Name**: Unter diesem Namen steht der Online-Termin in der Liste. Pflichtfeld.
   *  **Erstellt durch**: Der Name der Person, die den Online-Termin anlegt, wird automatisch angezeigt.
-  *  **Beschreibung**: Beschreibung des Online-Termins. Sie erscheint in der Detailansicht des Online-Termins, bevor Teilnehmende dem Online-Termin beitreten.
-  *  **Hauptmoderator:in**: Hier tragen Sie den Namen einer Person ein. Vorbelegt ist der Name der Person, die den Online-Termin anlegt. Der Eintrag vergibt keine Rolle in Microsoft Teams. Wer Presenter wird, bestimmt das Feld "Moderator:in".
-  *  **Gäste**: Das Kontrollkästchen "erlauben" lässt nicht angemeldete Personen am Online-Termin teilnehmen. Diese Option ist nur sichtbar, wenn der Kurs öffentlich zugänglich und der Gastzugang aktiviert ist.
-  *  **Zugang externe Benutzer:innen**: Ein Kennzeichen, ein eindeutiges Wort ohne Sonderzeichen. OpenOlat erzeugt daraus einen Link, den Sie mit externen Personen teilen, z. B. per E-Mail. Besitzer:innen und Betreuer:innen finden ihn auf der Seite des Online-Termins unter "Link für externe Benutzer:innen", bis der Online-Termin beendet ist. Mit den Schaltflächen daneben kopieren Sie den Link ("In Zwischenablage kopieren") oder zeigen ihn als QR-Code ("QR-Code anzeigen"), den Sie mit "PNG herunterladen" als Bild speichern, etwa für eine Folie. So öffnen externe Personen den Online-Termin direkt am Telefon. Mehr dazu unter [Links kopieren und als QR-Code weitergeben](../basic_concepts/Navigation.de.md#url_field). [:octicons-tag-16:{ title="ab Release 21.1.2 (OO-9982)" }](https://track.frentix.com/issue/OO-9982) Bleibt das Feld leer, ist der Zugang über den Link deaktiviert.
-  *  **Raumbuchungen anzeigen**: Öffnet einen Kalender, in dem Sie belegte Zeiten prüfen.
+  *  **Beschreibung**: Teilnehmende lesen sie in der Detailansicht, bevor sie dem Online-Termin beitreten.
+  *  **Hauptmoderator:in**: Hier tragen Sie den Namen einer Person ein. Vorbelegt ist der Name der Person, die den Online-Termin anlegt. Die Rolle Presenter in Microsoft Teams vergeben Sie mit dem Feld "Moderator:in" (siehe [Rollen in MS Teams](#teams_roles)).
+  *  **Gäste**: Das Kontrollkästchen "erlauben" lässt nicht angemeldete Personen am Online-Termin teilnehmen. Diese Option erscheint, sobald der Kurs öffentlich zugänglich und der Gastzugang aktiviert ist.
+  *  **Zugang externe Benutzer:innen**: Hier öffnen Sie den Online-Termin für Personen ohne OpenOlat-Konto. Tragen Sie ein frei wählbares Kennzeichen ein, ein Wort ohne Sonderzeichen, das noch kein anderer Online-Termin trägt. OpenOlat erzeugt daraus einen Link, den Sie mit externen Personen teilen, z. B. per E-Mail. Besitzer:innen und Betreuer:innen finden ihn auf der Seite des Online-Termins unter "Link für externe Benutzer:innen", bis der Online-Termin beendet ist. Dort zeigen Sie ihn auch als QR-Code, siehe [Links kopieren und als QR-Code weitergeben](../basic_concepts/Navigation.de.md#url_field). [:octicons-tag-16:{ title="ab Release 21.1.2 (OO-9982)" }](https://track.frentix.com/issue/OO-9982)
+  *  **Raumbuchungen anzeigen**: Öffnet einen Kalender mit den Online-Terminen der Instanz, in dem Sie belegte Zeiten prüfen.
   *  **Terminaufzeichnung**: Schaltet die Aufzeichnung für diesen Online-Termin ein oder aus. Der Schalter erscheint nur, wenn die System-Administration die Funktion eingeschaltet hat. Was die Einstellung bewirkt und welche Felder dazukommen, steht im Abschnitt [Terminaufzeichnung](#meeting_recording).
   *  **Teilnehmer:innen können den Termin eröffnen** :octicons-tag-16:{ title="ab Release 15.4.1 (OO-5250)" }: Bestimmt, ob Teilnehmende den Online-Termin starten dürfen, ohne dass eine Betreuer:in anwesend ist. Zur Wahl stehen zwei Karten. "Nicht erlaubt" ist vorausgewählt. Mit "Erlaubt" starten auch Teilnehmende. Empfohlen ist "Erlaubt" nur für Treffen ohne Betreuer:in, zum Beispiel einer Lerngruppe; ist eine Betreuer:in vorgesehen, bleibt es bei "Nicht erlaubt" und sie startet selbst. Teilnehmende müssen zum Starten in OpenOlat über "Microsoft Azure AD" mit einem Microsoft-Konto der Organisation angemeldet sein. Schritt für Schritt beschreibt das die Anleitung [Wie starten Teilnehmende einen Online-Termin mit Microsoft Teams?](../../manual_how-to/teams_participants_open/teams_participants_open.de.md) Vier Punkte sind dabei wichtig:
       * **Moderator:in**: Das Feld muss auf "Organisation" oder "Alle" stehen. Beim Anlegen oder Bearbeiten eines einzelnen Online-Termins bietet es mit "Erlaubt" nur diese beiden an. War "Rolle Betreuer:in / Besitzer:in" gewählt, wechselt die Auswahl auf "Alle".
@@ -86,6 +90,10 @@ Jede Variante legt eigenständige Online-Termine an, bei wiederkehrenden Termine
       * **Terminaufzeichnung:** Ist sie eingeschaltet, steht die Auswahl fest auf "Nicht erlaubt". Schalten Sie die Terminaufzeichnung aus, wählen Sie "Erlaubt" danach neu.
       * **Wiederkehrende Online-Termine:** Auch mit "Erlaubt" muss eine Besitzer:in oder Betreuer:in täglich oder wöchentlich wiederkehrende Online-Termine starten. Versucht es eine Teilnehmer:in, erscheint die Fehlermeldung "Organizer fehlt". Sollen Teilnehmende starten, legen Sie einzelne Online-Termine oder eine permanente Reservierung an.
   *  **Moderator:in**: Bestimmt, wer in MS Teams die Rolle Presenter erhält (siehe [Rollen in MS Teams](#teams_roles)). Pflichtfeld.
+
+!!! info "Kontakt"
+
+    Die Karten "Teilnehmer:innen können den Termin eröffnen" erscheinen, sobald Ihre Organisation in der Serverkonfiguration ein Microsoft-Konto dafür hinterlegt hat. Für eine Änderung wenden Sie sich an Ihre Organisation.
 
 #### Moderator-Optionen im Detail {: #moderator_options}
 
@@ -150,7 +158,7 @@ Besitzer:innen und Betreuer:innen sehen zusätzlich die Spalte "Veröffentlichen
 
 Der Link "Veröffentlichen" in der Zeile einer Aufzeichnung öffnet das Fenster "Veröffentlichen für:" mit denselben vier Rollen wie im Online-Termin. Angekreuzt sind die Rollen, für die die Aufzeichnung bereits veröffentlicht ist. Der Button "Veröffentlichen" ("Publizieren") übernimmt die Auswahl. So geben Sie eine Aufzeichnung nachträglich frei oder ziehen die Freigabe zurück.
 
-![Vier Rollen zum Publizieren, angekreuzt nur Besitzer:innen / Betreuer:innen, darunter der Button Publizieren](assets/course_element_microsoft_teams_recording_publish_v1_de.png){ class="shadow lightbox" title="Fenster Publizieren für in der Liste Aufzeichnungen · 2026.10.05" }
+![Vier Rollen zum Publizieren, angekreuzt nur Besitzer:innen / Betreuer:innen, darunter der Button Publizieren](assets/course_element_microsoft_teams_recording_publish_v1_de.png){ class="shadow lightbox" title="Fenster Veröffentlichen für in der Liste Aufzeichnungen · 2026.10.05" }
 
 Das Menü "Weitere Aktionen" einer Aufzeichnung bietet drei Aktionen:
 

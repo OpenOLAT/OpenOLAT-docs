@@ -1,9 +1,5 @@
 # Course Element "Microsoft Teams" {: #microsoft_teams}
 
-!!! info "Contact"
-
-    For the course element, your organisation needs a license for Microsoft Teams, and the system administration must switch on the module "Microsoft Teams". To have it activated, contact your organisation.
-
 ## Profile
 
 Name | Microsoft Teams
@@ -13,10 +9,14 @@ Available since | Release 15.4
 Functional group | [Communication and collaboration](Course_Elements/Communication_and_Collaboration/index.md)
 Purpose | Integration of the Microsoft Teams web conferencing software 
 Assessable | no
-Specialty / Note | Microsoft Teams is commercial software. To use the course element, a separate license and server hosting is required.
+Specialty / Note | Microsoft Teams is commercial software. Your organisation needs a licence for it, and system administrators switch on the module "Microsoft Teams".
 
 
 :octicons-device-camera-video-24: **Video Introduction (German)**: [Microsoft Teams](<https://www.youtube.com/embed/eyHOaF-ujuE>){:target="_blank"}
+
+For an online meeting with Microsoft Teams, participants open the course element in the course. There they see the list of online meetings and open one of them with "Select":
+
+![In the list of current and upcoming online meetings, participants see the name, start and end and open an online meeting with "Select"](assets/course_element_microsoft_teams_view_v1_en.png){ class="shadow lightbox" title="Course element Microsoft Teams in the course view · 2026.12.24" }
 
 ## Software functions {: #software_functions}
 
@@ -73,13 +73,17 @@ Each variant creates separate online meetings, for recurring meetings one per da
 
     The cards "Participants can open the meeting" only appear if your organisation has stored a Microsoft account in the server configuration for opening by participants. For a change, contact your organisation.
 
-  *  **Name**: Name of the online meeting. Mandatory field.
+A single online meeting needs only four details: name, start, end and who presents. With the other fields, you adapt the online meeting, for example for external persons or for a recording. "Save" creates the online meeting in the course. The example also contains a description, access for external persons, and prep and follow-up times:
+
+![Completed example of an online meeting with start, end, prep time and follow-up time, meeting recording is off and only coaches and owners are presenters](assets/course_element_microsoft_teams_config_v1_en.png){ class="shadow lightbox" title="Add online meeting dialog · 2026.12.24" }
+
+  *  **Name**: The online meeting appears in the list under this name. Mandatory field.
   *  **Creator**: The name of the person who creates the online meeting is displayed automatically.
-  *  **Description**: Description of the online meeting. It appears in the detail view of the online meeting before participants join the online meeting.
-  *  **Main presenter**: Here you enter the name of a person. The name of the person who creates the online meeting is pre-filled. The entry does not assign a role in Microsoft Teams. Who becomes Presenter is determined by the field "Presenters".
-  *  **Guests**: The checkbox "allowed" lets persons who are not logged in take part in the online meeting. This option is only visible if the course is publicly accessible and guest access is enabled.
-  *  **Access external users**: A reference, a unique word without special characters. OpenOlat generates a link from it that you share with external persons, e.g. by e-mail. Owners and coaches find it on the page of the online meeting under "Link for external users" until the online meeting has ended. With the buttons next to it, you copy the link ("Copy to clipboard") or show it as a QR code ("Show QR code"), which you save as an image with "Download PNG", for example for a slide. External persons then open the online meeting directly on their phone. More on this under [Copy links and pass them on as a QR code](../basic_concepts/Navigation.md#url_field). [:octicons-tag-16:{ title="from Release 21.1.2 (OO-9982)" }](https://track.frentix.com/issue/OO-9982) If the field is left empty, access via the link is deactivated.
-  *  **Show room bookings**: Opens a calendar in which you check booked times.
+  *  **Description**: Participants read it in the detail view before they join the online meeting.
+  *  **Main presenter**: Here you enter the name of a person. The name of the person who creates the online meeting is pre-filled. You assign the Presenter role in Microsoft Teams with the field "Presenters" (see [Roles in MS Teams](#teams_roles)).
+  *  **Guests**: The checkbox "allowed" lets persons who are not logged in take part in the online meeting. This option appears as soon as the course is publicly accessible and guest access is enabled.
+  *  **Access external users**: Here you open the online meeting to persons without an OpenOlat account. Enter a freely chosen reference, a word without special characters that no other online meeting carries yet. OpenOlat generates a link from it that you share with external persons, e.g. by e-mail. Owners and coaches find it on the page of the online meeting under "Link for external users" until the online meeting has ended. There you can also show it as a QR code, see [Copy links and pass them on as a QR code](../basic_concepts/Navigation.md#url_field). [:octicons-tag-16:{ title="from Release 21.1.2 (OO-9982)" }](https://track.frentix.com/issue/OO-9982)
+  *  **Show room bookings**: Opens a calendar with the online meetings of the instance, in which you check booked times.
   *  **Meeting recording**: Switches the recording on or off for this online meeting. The switch only appears if the system administration has switched the function on. What the setting does and which fields are added is described in the section [Meeting recording](#meeting_recording).
   *  **Participants can open the meeting** :octicons-tag-16:{ title="from Release 15.4.1 (OO-5250)" }: Determines whether participants may start the online meeting without a coach being present. Two cards are available. "Not allowed" is preselected. With "Allowed", participants can start too. "Allowed" is recommended only for meetings without a coach, for example of a study group; if a coach is planned, keep "Not allowed" and the coach starts the online meeting. To start, participants must be logged in to OpenOlat via "Microsoft Azure AD" with a Microsoft account of the organisation. The guide [How do participants start an online meeting with Microsoft Teams?](../../manual_how-to/teams_participants_open/teams_participants_open.md) describes this step by step. Four points are important here:
       * **Presenters:** The field must be set to "Organisation" or "Everyone". When you create or edit a single online meeting, it only offers these two with "Allowed". If "Role coach / owner" was selected, the selection switches to "Everyone".
@@ -87,6 +91,10 @@ Each variant creates separate online meetings, for recurring meetings one per da
       * **Meeting recording:** If it is switched on, the selection is fixed to "Not allowed". If you switch meeting recording off, select "Allowed" again afterwards.
       * **Recurring online meetings:** Even with "Allowed", an owner or coach must start daily or weekly recurring online meetings. If a participant tries to, the error message "Organizer is missing" appears. If participants are to start, create individual online meetings or a permanent meeting room.
   *  **Presenters**: Determines who receives the Presenter role in MS Teams (see [Roles in MS Teams](#teams_roles)). Mandatory field.
+
+!!! info "Contact"
+
+    The cards "Participants can open the meeting" appear as soon as your organisation has stored a Microsoft account for this in the server configuration. For a change, contact your organisation.
 
 #### Presenters options in detail {: #moderator_options}
 

@@ -21,19 +21,25 @@ Im virtuellen Sitzungsraum kommunizieren die Teilnehmenden über Textchat, Audio
 
 ## Konfiguration im Kurseditor
 
-![In der Terminverwaltung sind die Schaltflächen Termin anlegen und Auslastung Teamräume hervorgehoben, mit denen Sie einen freien Termin finden und anlegen](assets/course_element_vitero_configuration_v1_de.png){ class="shadow lightbox" title="Tab Konfiguration im Kurseditor · 2026.11.03" }
+Damit sich Teilnehmende aus dem Kurs online treffen, legen Sie als Kursbesitzer:in Termine an. Zu jedem Termin gehört ein Teamraum, der Online-Raum von vitero. Die Terminverwaltung dafür öffnen Sie im Kurseditor oder im Kurs selbst:<br>
+`Kurs > Administration > Kurseditor > Kursbaustein "vitero" > Tab "Konfiguration"`<br>
+`Kurs > Kursbaustein "vitero" > Segment "Terminverwaltung"`
 
-Ihre vitero Termine legen Sie im Kurseditor im Tab "Konfiguration" oder in der Kursansicht an. Mit "Auslastung Teamräume" sehen Sie zuerst, wie stark die verfügbaren Teamräume belegt sind, und finden so einen freien Termin. Klicken Sie dann auf "Termin anlegen".
+Die Terminverwaltung listet die Termine des Kursbausteins auf. Mit "Auslastung Teamräume" sehen Sie, welche Termine heute und morgen in den Teamräumen schon gebucht sind, mit Beginn, Ende und Raumgrösse. Mit "Termin anlegen" erstellen Sie einen neuen Termin.
+
+![In der Terminverwaltung sind die Schaltflächen Termin anlegen und Auslastung Teamräume hervorgehoben, darüber die noch leere Terminliste](assets/course_element_vitero_config_v1_de.png){ class="shadow lightbox" title="Tab Konfiguration im Kurseditor · 2026.12.24" }
 
 ## Termin anlegen {: #konfiguration-im-kursrun-geschlossener-editor}
 
+Tragen Sie unter "Titel" den Namen des Termins ein. Geben Sie unter "Beginn" und "Ende" das Start- und Enddatum des Termins ein und wählen Sie die "Raumgrösse". Unter "Zeitpuffer vor Terminbeginn" legen Sie fest, wie viele Minuten vor Beginn der Raum öffnet. Unter "Zeitpuffer nach Terminende" legen Sie fest, wie viele Minuten nach dem Ende vitero den Termin endgültig schliesst.
+
+Mit der Option "Einschreibung durch Benutzer:innen" können sich alle Teilnehmenden mit Zugriff auf den Kursbaustein selbst eintragen, solange Plätze frei sind. Möchten Sie die Teilnehmenden als Besitzer:in selbst eintragen, lassen Sie die Option ausgeschaltet.
+
+Mit der Option "Inspire" Client legen Sie fest, dass Teilnehmende den Teamraum mit "Inspire" betreten, einem Programm von vitero. Die Option erscheint, sobald sie in der System-Administration unter `Administration > Externe Werkzeuge > vitero` eingeschaltet ist.
+
+Mit "OK" legen Sie den Termin an. Der Dialog trägt auch bei einem neuen Termin den Titel "Bearbeiten":
+
 ![Felder eines neuen Termins, darüber der Hinweis, dass sich die Angaben nach dem Speichern nicht mehr verändern lassen](assets/course_element_vitero_create_meeting_v1_de.png){ class="shadow lightbox" title="Dialog Bearbeiten im Kursbaustein vitero · 2026.11.03" }
-
-Tragen Sie unter "Title" den Namen des Termins ein. Geben Sie unter "Beginn" und "Ende" das Start- und Enddatum des Termins ein und wählen Sie die "Raumgrösse". Unter "Zeitpuffer vor Terminbeginn" legen Sie fest, wie viele Minuten vor Beginn sich der Raum betreten lässt. Unter "Zeitpuffer nach Terminende" legen Sie fest, wie viele Minuten nach dem Ende vitero den Termin endgültig schliesst.
-
-Mit der Option "Inspire" Client legen Sie fest, dass der Termin im vitero Client "Inspire" stattfindet. Die Option erscheint nur, wenn sie in der System-Administration unter `Administration > Externe Werkzeuge > vitero` eingeschaltet ist.
-
-Mit der Option "Einschreibung durch Benutzer:innen" tragen sich alle Teilnehmenden mit Zugriff auf den Kursbaustein selbst in den Termin ein, solange freie Plätze vorhanden sind. Ist die Option ausgeschaltet, tragen nur Besitzer:innen des Kurses Teilnehmende in die Termine ein.
 
 !!! info "Wichtig"
 
