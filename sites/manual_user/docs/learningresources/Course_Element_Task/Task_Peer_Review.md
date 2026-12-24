@@ -169,7 +169,7 @@ OpenOlat also assigns peer reviewers automatically, according to the set rules, 
 
 Course owners or coaches trigger the automatic assignment in the segment "Workflow", in the step "Peer review", with the button "Trigger review assignment".
 
-![The block Configuration states number of reviews and review form; the button "Trigger review assignment" starts the allocation](../assets/course_element_task_peer-review_assign_reviewer_automatically_v1_en.png){ class="shadow lightbox" title="Course element Task, step Peer review in the segment Workflow · 2026.11.03" }
+![The block Configuration states number of reviews and review form; the button "Trigger review assignment" starts the allocation](../assets/course_element_task_peer-review_assign_reviewer_automatically_v2_en.png){ class="shadow lightbox" title="Course element Task, step Peer review in the segment Workflow · 2026.12.24" }
 
 !!! info "Important"
 
