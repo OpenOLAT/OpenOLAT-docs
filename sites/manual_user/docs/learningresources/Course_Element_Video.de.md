@@ -17,6 +17,8 @@ Jeder Kursbaustein zeigt genau ein Video. Je nach Konfiguration kommentieren und
 
 Wie Sie das Video in der Lernressource mit einem Startbild (Poster), Kapiteln oder Quizfragen ergänzen, beschreibt die Seite [Lernressource: Video](Learning_resource_Video.de.md).
 
+![Teilnehmende spielen das Video direkt im Kurs ab, bewerten es mit Sternen und schreiben einen Kommentar dazu](assets/course_element_video_view_v1_de.png){ class="shadow lightbox" title="Kursbaustein Video aus Sicht der Teilnehmenden · 2026.12.24" }
+
 ## Neues Video zuordnen [:octicons-tag-16:{ title="ab Release 10.5 (OO-725)" }](https://track.frentix.com/issue/OO-725){:target="_blank"}
 
 Fügen Sie Ihrem Kurs im Kurseditor den Kursbaustein "Video" hinzu. Den Kurseditor öffnen Sie unter:<br>
@@ -40,7 +42,7 @@ Ist ein Video ausgewählt, zeigt der Tab "Lerninhalt" seinen Titel und die Zahl 
 
 Mit "Ersetzen" wählen Sie ein anderes Video aus. Über den Pfeil daneben importieren Sie eines mit "Import" oder binden eines mit "Per URL einbinden" ein. Bevor OpenOlat das bisherige Video austauscht, bestätigen Sie den Wechsel im Dialog "Video auswechseln".
 
-Unter "Videoelemente anzeigen" wählen Sie, welche Elemente der Lernressource das Video im Kurs zeigt: "Anmerkungen", "Segmente", "Kommentare" und "Quiz".
+Unter "Videoelemente anzeigen" wählen Sie, welche Elemente der Lernressource das Video im Kurs zeigt: "Anmerkungen", "Segmente", "Kommentare" und "Quiz". Mit "Kommentare" sind hier die Kommentare gemeint, die Sie im Videoeditor an einer Stelle des Videos einfügen. Bei einem neuen Kursbaustein sind "Anmerkungen" und "Quiz" ausgewählt.
 
 Im Abschnitt "Optionen" legen Sie fest, wie Teilnehmende das Video nutzen:
 
@@ -49,6 +51,10 @@ Im Abschnitt "Optionen" legen Sie fest, wie Teilnehmende das Video nutzen:
 * "Vorspulen bei erster Betrachtung einschränken": Teilnehmende spulen nur bis zu der Stelle vor, die sie schon angeschaut haben.
 * "Videotitel anzeigen": Der Titel der Lernressource erscheint unter dem Video.
 * "Beschreibung anzeigen": Unter dem Video erscheint "Nichts", die "Beschreibung aus Infoseite" der Lernressource oder eine "Eigene Beschreibung", die Sie hier eingeben.
+
+Zum Schluss übernehmen Sie Ihre Auswahl mit "Speichern".
+
+![Mit diesen Einstellungen dürfen die Teilnehmenden das Video kommentieren, bewerten und frei vorspulen](assets/course_element_video_config_v1_de.png){ class="shadow lightbox" title="Kurseditor, Video, Tab Lerninhalt mit gewähltem Video · 2026.12.24" }
 
 Haben Teilnehmende das Video in einer [Videoaufgabe](Course_Element_Video_Task.de.md) bereits bearbeitet, zeigt der Tab den Hinweis "Die Lernressource wird bereits für die Auswertung verwendet. Die Bearbeitung ist begrenzt." Im Videoeditor bearbeiten Sie die Segmente dann nur noch eingeschränkt.
 

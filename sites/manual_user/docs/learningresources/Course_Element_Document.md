@@ -14,15 +14,19 @@ Specialty / Note | For Office documents, appropriate licenses are required for e
 
 With the course element "Document" you embed a file in the course, for example a PDF file, an image or an Office document. Participants see the content directly in the course. As an owner of the course, you set up the course element in the course editor: `Course > Administration > Course editor`.
 
+![Participants read a PDF directly in the course and load it onto their device with "Download" if needed](assets/course_element_document_view_v1_en.png){ class="shadow lightbox" title="Course element Document as seen by participants · 2026.12.24" }
+
+The course element "Document" shows exactly one file. You provide several files for download with the [course element "Folder"](Course_Element_Folder.md). Texts, images and videos that you put together directly in OpenOlat belong in the [course element "Page"](Course_Element_Page.md).
+
 ### For which file types is the course element intended? [:octicons-tag-16:{ title="from Release 15.3 (OO-4801)" }](https://track.frentix.com/issue/OO-4801){:target="_blank"}
 
-The course element is suited for PDF files and for images in JPG or PNG format. You can embed Office documents (Word, Excel, PowerPoint) and draw.io diagrams [:octicons-tag-16:{ title="from Release 18.1 (OO-7090)" }](https://track.frentix.com/issue/OO-7090){:target="_blank"} if system administrators have activated the corresponding editors in the system administration: Office documents under `Administration > External tools > Document editors`, draw.io diagrams under `Administration > External tools > draw.io`. The settings are described on the pages [Document editors](../../manual_admin/administration/External_Tools_Document_Editors.md) and [draw.io](../../manual_admin/administration/External_Tools_draw_io.md) in the administration manual.
+The course element is suited for PDF files and for images in JPG or PNG format. You can embed Office documents (Word, Excel, PowerPoint) and draw.io diagrams [:octicons-tag-16:{ title="from Release 18.1 (OO-7090)" }](https://track.frentix.com/issue/OO-7090){:target="_blank"} as soon as the corresponding editors are activated. System administrators do this, see [Document editors](../../manual_admin/administration/External_Tools_Document_Editors.md) and [draw.io](../../manual_admin/administration/External_Tools_draw_io.md) in the administration manual.
 
-OpenOlat displays PDF files in an integrated PDF viewer (pdf.js) [:octicons-tag-16:{ title="from Release 18.1 (OO-6996)" }](https://track.frentix.com/issue/OO-6996){:target="_blank"}. It loads large PDF files progressively if the file supports this. The PDF viewer is read-only: editing requires a separate editor.
+OpenOlat displays PDF files in an integrated PDF viewer (pdf.js) [:octicons-tag-16:{ title="from Release 18.1 (OO-6996)" }](https://track.frentix.com/issue/OO-6996){:target="_blank"}. It loads large PDF files progressively if the file supports this. In the PDF viewer, participants highlight text, add notes and draw, each person for themselves. The file in the course remains the original. Anyone who may download the document saves a copy with their own annotations via the save icon in the toolbar of the PDF viewer.
 
 !!! info "Important"
 
-    For video files there is the [course element "Video"](../learningresources/Course_Element_Video.md), for HTML files the [course element "HTML page"](../learningresources/Course_Element_HTML_Page.md). If you upload such a file in the course element "Document" or select it from the storage folder, OpenOlat does not embed it and points you to the matching course element with a message. If a [content domain](../basic_concepts/Content_Domain.md) (separate address for content) is set up in the server configuration, OpenOlat delivers the file in the course element "HTML page" through it. Scripts in the file therefore have no access to the OpenOlat session, that is the login of the person who opens the page. [:octicons-tag-16:{ title="from Release 21.0 (OO-7612)" }](https://track.frentix.com/issue/OO-7612){:target="_blank"}
+    For video files there is the [course element "Video"](../learningresources/Course_Element_Video.md), for HTML files the [course element "HTML page"](../learningresources/Course_Element_HTML_Page.md). If you upload such a file in the course element "Document" or select it from the storage folder, OpenOlat does not embed it and points you to the matching course element with a message.
 
 ### How do files get into the course element?
 
@@ -71,15 +75,21 @@ If you open a document, an image or a video for viewing, OpenOlat displays it in
 
 ### Make changes
 
-You can later edit an embedded document, change its metadata or replace it completely. In the "Document" tab, the button "Edit" opens a menu for this. Which entries it shows depends on the file type.
+You can later edit an embedded document, change its metadata or replace it completely. In the "Document" tab, the button "Edit" opens a menu for this. Which entries it shows depends on the file type and the storage location:
 
-![Menu Edit with Edit metadata, Edit document, Select other document and Save to learning resource repository](assets/Dokument_bearbeiten.png){ class="lightbox" title="Detail view of a document" }
+* **Edit metadata**: for files in the storage folder of the course. In the field "Modified by", the dialog "Metadata" also shows who last edited the document.
+* **Edit document**: for file types for which a document editor is available, for example Word.
+* **Select other document**: for every document.
+* **Save to learning resource repository**: for files in the storage folder, for example PDF files. OpenOlat creates a learning resource from the file, which you can also use in other courses. The course element then shows the learning resource.
+* **Copy to course storage folder**: for documents from the learning resource repository. The course element then shows the copy in the storage folder.
+
+![For a PDF file in the storage folder, you use the menu "Edit" to change the metadata, select another document or save the file as a learning resource](assets/course_element_document_config_v1_en.png){ class="shadow lightbox" title="Course editor, document, tab Document · 2026.12.24" }
 
 ### Remove a document
 
 A document cannot be deleted in the course element, only replaced. You select another document in the course editor in the "Document" tab: `Edit > Select other document`. If the course should no longer show any document, delete the whole course element in `Course > Administration > Course editor` and publish the course, see [Deleting, Moving and Copying Course Elements](Deleting_Moving_and_Copying_Course_Elements.md).
 
-The file itself is kept. Where it is stored is shown by the "Storage location" below the document in the "Document" tab:
+When you replace the document or delete the course element, the file itself is kept. If you also want to delete the file, first read the "Storage location" below the document in the "Document" tab:
 
 * **Storage folder**: Uploaded files, newly created files and files selected from the storage folder are stored here. You delete the file in `Course > Administration > Files > Storage folder`, see [Storage folder](Storage_folder.md).
 * **Learning resource repository**: The file is a learning resource of its own. You delete it like any learning resource, see [Delete (a course or learning resource)](Course_Delete.md).
@@ -91,11 +101,12 @@ The file itself is kept. Where it is stored is shown by the "Storage location" b
 
 ### Configure permissions
 
-Once a document is linked to the course element, you define in the "Document" tab, section "User rights", which roles may edit and download the document. To do so, you tick each role in the rows "Edit" and "Download". The roles available are owners, coaches, participants and guests. Without a change, only owners may edit the document, and all roles may download it. The row "Edit" only appears if a document editor is available for the document.
+You define who may download and edit the document in the "Document" tab in the section "User rights". The section appears as soon as a document is embedded. You set a check mark for each role, the available roles are "Owner", "Coaches", "Participant" and "Guest":
 
-After the download, the field "Modified by" in the dialog "Metadata" shows who last edited the document. You open the dialog in the "Document" tab: `Edit > Edit metadata`.
+* **Download**: By default, all roles may do this.
+* **Edit**: The row appears if a document editor is available for the document, for example for Word. By default, the owners may do this.
 
-With these permissions you implement various scenarios, including collaborative ones.
+If only a certain group is to edit the document or a right is to apply only for a certain time, switch on "Show advanced configuration" for this right. With "Add roles", "Add users" and "Add groups" you define who receives the right. "Add groups" appears as soon as the course has a group. In the table, you limit the right with "Start date" and "End date" and use "Delete" to remove every role that is to lose it. The page [Configure a blog in the course element](Blog_Configuration.md#moderator) contains an image of the table. If you switch the advanced configuration off again, OpenOlat deletes the persons, groups and dates after a confirmation prompt.
 
 !!! info "Important"
 
@@ -104,20 +115,21 @@ With these permissions you implement various scenarios, including collaborative 
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Audio >](Audio/index.md)<br>
 [Knowledge transfer >](Course_Elements/Knowledge_Transfer/index.md)<br>
+[Course Element "Folder" >](Course_Element_Folder.md)<br>
+[Course Element "Page" >](Course_Element_Page.md)<br>
 [External tools: Document editors >](../../manual_admin/administration/External_Tools_Document_Editors.md)<br>
 [External tools: draw.io >](../../manual_admin/administration/External_Tools_draw_io.md)<br>
 [Course Element "Video" >](../learningresources/Course_Element_Video.md)<br>
 [Course Element "HTML page" >](../learningresources/Course_Element_HTML_Page.md)<br>
-[Content domain >](../basic_concepts/Content_Domain.md)<br>
+[Audio >](Audio/index.md)<br>
 [Deleting, Moving and Copying Course Elements >](Deleting_Moving_and_Copying_Course_Elements.md)<br>
 [Storage folder >](Storage_folder.md)<br>
-[Delete (a course or learning resource) >](Course_Delete.md)
+[Delete (a course or learning resource) >](Course_Delete.md)<br>
+[Configure a blog in the course element >](Blog_Configuration.md)
 
 **Further reading**<br>
 [Course elements at a glance >](Course_Elements/index.md)<br>
-[Course Element "Folder" >](Course_Element_Folder.md)<br>
 [Office documents and other files >](Learning_resource_Files.md)
 
 [To the top of the page ^](#document)

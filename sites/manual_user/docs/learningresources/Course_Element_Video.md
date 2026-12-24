@@ -17,6 +17,8 @@ Each course element shows exactly one video. Depending on the configuration, par
 
 How you add a start image (poster), chapters or quiz questions to the video in the learning resource is described on the page [Learning resource: Video](Learning_resource_Video.md).
 
+![Participants play the video directly in the course, rate it with stars and write a comment on it](assets/course_element_video_view_v1_en.png){ class="shadow lightbox" title="Course element Video as seen by participants · 2026.12.24" }
+
 ## Assign new video [:octicons-tag-16:{ title="from Release 10.5 (OO-725)" }](https://track.frentix.com/issue/OO-725){:target="_blank"}
 
 Add the course element "Video" to your course in the course editor. You open the course editor under:<br>
@@ -40,7 +42,7 @@ Once a video is selected, the "Learning content" tab shows its title and the num
 
 With "Replace" you select a different video. Via the arrow next to it, you import one with "Import" or embed one with "Embed via URL". Before OpenOlat replaces the previous video, you confirm the change in the dialog "Replace video".
 
-Under "Display video elements" you choose which elements of the learning resource the video shows in the course: "Annotations", "Segments", "Comments" and "Quiz".
+Under "Display video elements" you choose which elements of the learning resource the video shows in the course: "Annotations", "Segments", "Comments" and "Quiz". "Comments" here means the comments you add at a point in the video in the video editor. For a new course element, "Annotations" and "Quiz" are selected.
 
 In the section "Options" you define how participants use the video:
 
@@ -49,6 +51,10 @@ In the section "Options" you define how participants use the video:
 * "Restrict fast forwarding on first watch": Participants fast forward only up to the point they have already watched.
 * "Show video title": The title of the learning resource appears below the video.
 * "Show video description": Below the video, OpenOlat shows "None", the "Description from info page" of the learning resource, or a "Custom description" that you enter here.
+
+Finally, you apply your selection with "Save".
+
+![With these settings, participants may comment on the video, rate it and fast forward freely](assets/course_element_video_config_v1_en.png){ class="shadow lightbox" title="Course editor, video, tab Learning content with selected video · 2026.12.24" }
 
 If participants have already worked on the video in a [video task](Course_Element_Video_Task.md), the tab shows the note "The learning resource is already used for the assessment. Editing is limited." In the video editor, you then edit the segments only to a limited extent.
 
@@ -63,7 +69,7 @@ A video that you embed with the course element "Video" enables, in contrast to a
   * playback with subtitles
   * playback in different resolutions (especially relevant for mobile devices, or without Wifi access)
   * Comments
-  * Assessments
+  * Ratings
   * a start image as desired
   * Combination with specific completion criteria in [Learning path courses](Learning_path_course/index.md)
 
