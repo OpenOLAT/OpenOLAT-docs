@@ -90,7 +90,9 @@ At the end of each row, the "More actions" icon opens a menu with "Show assignme
 Check the "Correction" setting of the course element Test in the course:<br>
 `Course > Administration > Course editor > Select course element Test > Tab "Test configuration" > Section "Correction"`
 
-Select "Manual by correctors". With this option, OpenOlat creates a grading assignment after each completed test, and the correction runs through these assignments. If another option is selected, the course editor points this out with a warning.
+![There are three options under Correction, for anonymous correction select the bottom one, Manual by correctors](../../manual_user/learningresources/assets/course_element_test_correction_v2_en.png){ class="shadow lightbox" title="Section Correction in the Test configuration tab · 2026.10.02" }
+
+Select the bottom option "Manual by correctors". With this option, OpenOlat creates a grading assignment after each completed test, and the correction runs through these assignments. If another option is selected, the course editor points this out with a warning.
 
 ### Step 8: Follow the state of the grading assignments {: #step-8}
 

@@ -146,12 +146,15 @@ Which setting fills which segment in the Coaching site is described in the secti
 ## Automatic and manual assessment {: #automatic-manually}
 
 Most question types can be graded automatically (e.g., single-choice, multiple-choice).
-If the rating is generated automatically, you can accept the automatic rating or override it manually with your own rating.
+You accept the automatic assessment or override it with your own.
 
 In addition, there are question types that must be graded manually because they cannot be evaluated automatically (e.g., the free-text input field).
 
-Whether corrections and grading should be done automatically or manually is determined by the course owners in the course editor at the course element Test:<br>
-`Course > Administration > Course editor > Course element Test > Tab "Test configuration" > Section "Correction"`<br>
+A test is corrected automatically, by course coaches and owners, or by correctors. The course owners make this choice at the course element Test:<br>
+`Course > Administration > Course editor > Course element Test > Tab "Test configuration" > Section "Correction"`
+
+![Under Correction, you select whether OpenOlat, the course coaches and owners or correctors assess the test](../../manual_user/learningresources/assets/course_element_test_correction_v2_en.png){ class="shadow lightbox" title="Section Correction in the Test configuration tab · 2026.10.02" }
+
 What the three variants do is described on the page [Set up a test](../../manual_user/learningresources/Course_Element_Test/Test_Setup.md#section_correction).
 
 [To the top of the page ^](#assessing_tests)

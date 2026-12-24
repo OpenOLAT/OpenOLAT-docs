@@ -90,7 +90,9 @@ Am Ende jeder Zeile öffnet das Symbol "Weitere Aktionen" ein Menü mit "Zuweisu
 Prüfen Sie im Kurs die Einstellung "Korrektur" am Kursbaustein Test:<br>
 `Kurs > Administration > Kurseditor > Kursbaustein Test wählen > Tab "Test-Konfiguration" > Abschnitt "Korrektur"`
 
-Wählen Sie "Manuell durch Korrektor:innen". Mit dieser Option erstellt OpenOlat nach jedem abgeschlossenen Test einen Korrekturauftrag, und die Korrektur läuft über diese Aufträge. Steht eine andere Option, weist der Kurseditor mit einem Hinweis darauf hin.
+![Unter Korrektur stehen drei Optionen, für die anonyme Korrektur wählen Sie die unterste, Manuell durch Korrektor:innen](../../manual_user/learningresources/assets/course_element_test_correction_v1_de.png){ class="shadow lightbox" title="Abschnitt Korrektur im Tab Test-Konfiguration · 2026.10.01" }
+
+Wählen Sie die unterste Option "Manuell durch Korrektor:innen". Mit dieser Option erstellt OpenOlat nach jedem abgeschlossenen Test einen Korrekturauftrag, und die Korrektur läuft über diese Aufträge. Steht eine andere Option, weist der Kurseditor mit einem Hinweis darauf hin.
 
 ### Schritt 8: Stand der Korrekturaufträge verfolgen {: #schritt-8}
 

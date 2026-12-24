@@ -147,12 +147,15 @@ Welche Einstellung welches Segment im Bereich Coaching füllt, steht im Abschnit
 ## Automatische und manuelle Bewertung {: #automatic-manually}
 
 Die meisten Fragetypen können automatisch bewertet werden (z.B. Single Choice, Multiple Choice).
-Wird automatisch bewertet, können Sie die automatische Bewertung so übernehmen oder sie manuell mit einer eigenen (manuellen Bewertung) übersteuern.
+Sie übernehmen die automatische Bewertung oder übersteuern sie mit einer eigenen.
 
 Daneben gibt es Fragetypen, die zwingend manuell bewertet werden müssen, weil sie nicht automatisch auswertbar sind (z.B. das Freitext-Eingabefeld).
 
-Ob automatisch oder grundsätzlich alles manuell korrigiert und bewertet werden soll, legen die Besitzer:innen des Kurses im Kurseditor am Kursbaustein Test fest:<br>
-`Kurs > Administration > Kurseditor > Kursbaustein Test > Tab "Test-Konfiguration" > Abschnitt "Korrektur"`<br>
+Ein Test wird automatisch, durch Kursbetreuer:innen und -besitzer:innen oder durch Korrektor:innen korrigiert. Die Wahl treffen die Besitzer:innen des Kurses am Kursbaustein Test:<br>
+`Kurs > Administration > Kurseditor > Kursbaustein Test > Tab "Test-Konfiguration" > Abschnitt "Korrektur"`
+
+![Unter Korrektur wählen Sie, ob OpenOlat, die Kursbetreuer:innen und -besitzer:innen oder Korrektor:innen den Test bewerten](../../manual_user/learningresources/assets/course_element_test_correction_v1_de.png){ class="shadow lightbox" title="Abschnitt Korrektur im Tab Test-Konfiguration · 2026.10.01" }
+
 Was die drei Varianten bewirken, steht auf der Seite [Test einrichten](../../manual_user/learningresources/Course_Element_Test/Test_Setup.de.md#section_correction).
 
 [Zum Seitenanfang ^](#assessing_tests)
