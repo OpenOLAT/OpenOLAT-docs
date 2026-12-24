@@ -167,6 +167,7 @@ Hier stehen alle Anleitungen nach Rolle geordnet, auch die aus den Karten oben. 
 - [Wie und wo kann ich eine Massenbewertung vornehmen?](bulk_assessment/bulk_assessment.de.md)
 - [Wie können Betreuer:innen über den Lernfortschritt der Kursteilnehmer:innen informiert werden?](progress_information/progress_information.de.md)
 - [Wie protokolliere ich eine mündliche Prüfung in OpenOlat?](oral_exam/oral_exam.de.md)
+- [Wie starten Teilnehmende einen Online-Termin mit Microsoft Teams?](teams_participants_open/teams_participants_open.de.md)
 - [Wie richte ich zweckmässig Gruppen ein?](purpose_of_groups/purpose_of_groups.de.md)
 - [Wie mache ich Erfolge und Leistungen sichtbar?](achievements/achievements.de.md)
 

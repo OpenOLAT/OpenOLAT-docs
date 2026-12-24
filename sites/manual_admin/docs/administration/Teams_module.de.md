@@ -22,6 +22,8 @@ Microsoft Teams nutzt dieselbe App bei Microsoft wie die Anmeldung mit dem Micro
 
 Damit Personen Online-Termine eröffnen können, melden sie sich in OpenOlat mit ihrem Microsoft-Konto der Organisation an (Anmeldung über "Microsoft Azure AD"). OpenOlat erstellt die Online-Termine über die Programmierschnittstelle von Microsoft (Microsoft Graph API) im Namen der angemeldeten Person. Wer sich anders anmeldet, etwa mit OpenOlat-Benutzername und Passwort, sieht beim Online-Termin den Hinweis, dass das Eröffnen die Anmeldung mit dem Microsoft-Konto braucht.
 
+Sollen auch Teilnehmende Online-Termine starten, zum Beispiel eine Lerngruppe ohne Betreuer:in, braucht OpenOlat zusätzlich ein Microsoft-Konto aus dem Mandanten Ihrer Organisation. Es ist die Voraussetzung dafür, dass Teilnehmende Online-Termine eröffnen können. Hinterlegt wird die ID, die das Konto bei Microsoft hat (Object ID). Lassen Sie sie von der Person eintragen, die Ihre Serverkonfiguration verwaltet, denn das Konto lässt sich nur dort hinterlegen. Ohne diese Angabe fehlt in den Online-Terminen die Einstellung "Teilnehmer:innen können den Termin eröffnen", und es starten nur Personen, die Online-Termine verwalten dürfen, in Kursen also Besitzer:innen und Betreuer:innen. Was sie einstellen und was für Teilnehmende gilt, beschreibt die Anleitung [Wie starten Teilnehmende einen Online-Termin mit Microsoft Teams?](../../manual_how-to/teams_participants_open/teams_participants_open.de.md)
+
 Welche Berechtigungen OpenOlat bei dieser Anmeldung von Microsoft verlangt, hängt vom Modul und von der Terminaufzeichnung ab:
 
 - **Immer:** die Grundberechtigungen jeder Anmeldung, also Profil, E-Mail-Adresse und Lesen des eigenen Kontos.
@@ -144,6 +146,7 @@ Im Tab "Kalender" sehen Sie, wann viele Online-Termine gleichzeitig stattfinden,
 **Auf dieser Seite erwähnt**<br>
 [Kursbaustein "Microsoft Teams" >](../../manual_user/learningresources/Course_Element_Microsoft_Teams.de.md)<br>
 [Cloud-Login >](Login_Cloud_Login.de.md)<br>
+[Wie starten Teilnehmende einen Online-Termin mit Microsoft Teams? >](../../manual_how-to/teams_participants_open/teams_participants_open.de.md)<br>
 [Microsoft: Berechtigungsreferenz für Microsoft Graph >](https://learn.microsoft.com/de-de/graph/permissions-reference)<br>
 [Modul BigBlueButton >](BigBlueButton_module.de.md)<br>
 [Microsoft: App-Registrierung und API-Berechtigungen >](https://learn.microsoft.com/de-de/entra/identity-platform/quickstart-configure-app-access-web-apis)<br>

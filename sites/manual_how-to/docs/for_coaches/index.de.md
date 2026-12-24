@@ -9,6 +9,7 @@ Den Kurs selbst richten die Besitzer:innen ein. Die mündliche Prüfung und die 
 | [Wie und wo kann ich eine Massenbewertung vornehmen?](../bulk_assessment/bulk_assessment.de.md) | Viele Teilnehmende auf einmal bewerten, zum Beispiel mit Punkten aus einer Excel-Tabelle. |
 | [Wie können Betreuer:innen über den Lernfortschritt der Kursteilnehmer:innen informiert werden?](../progress_information/progress_information.de.md) | Sehen, wie weit Ihre Teilnehmenden sind, und sich per E-Mail darüber informieren lassen. |
 | [Wie protokolliere ich eine mündliche Prüfung in OpenOlat?](../oral_exam/oral_exam.de.md) | Eine mündliche Prüfung mit einem Formular bewerten, online oder auf Papier. |
+| [Wie starten Teilnehmende einen Online-Termin mit Microsoft Teams?](../teams_participants_open/teams_participants_open.de.md) | Eine Lerngruppe trifft sich online, ohne dass eine Betreuer:in den Online-Termin startet. |
 | [Wie richte ich zweckmässig Gruppen ein?](../purpose_of_groups/purpose_of_groups.de.md) | Geeignete Werkzeuge für eine Klasse, ein Projektteam oder eine Prüfungsgruppe finden. |
 | [Wie mache ich Erfolge und Leistungen sichtbar?](../achievements/achievements.de.md) | Überblick gewinnen, womit Sie Teilnehmenden ihre Leistungen zeigen, zum Beispiel mit Punkten, Zertifikaten und Badges (digitalen Abzeichen). |
 

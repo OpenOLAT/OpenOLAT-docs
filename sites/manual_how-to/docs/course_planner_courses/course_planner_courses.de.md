@@ -215,7 +215,8 @@ Ist das Modul "Räume" aktiviert, weisen Sie dem Termin einen oder mehrere Räum
 #### Online Meeting {: #event_online_meeting}
 
 Der Course Planner ermöglicht die Verwaltung und Pflege von Terminen für Online-Meetings bereits in der Planungsphase direkt am Produkt bzw. auf der Durchführung, auch ohne bereits hinterlegte Kursinhalte. Es können Online-Meetings mit BigBlueButton und Teams eingerichtet werden. (Es hängt davon ab, was bei Ihnen in OpenOlat eingerichtet ist.)<br>
-Die hinterlegten Termine werden später bei der Verknüpfung der Durchführung mit einem Kurs auf diesen appliziert und sind dann auch im Kurs verfügbar.
+Die hinterlegten Termine werden später bei der Verknüpfung der Durchführung mit einem Kurs auf diesen appliziert und sind dann auch im Kurs verfügbar.<br>
+Für Termine im Course Planner sind Dozenten vorgesehen. Lassen Sie deshalb bei Microsoft Teams die Einstellung "Teilnehmer:innen können den Termin eröffnen" auf "Nicht erlaubt", damit die Dozenten selbst starten. Den Grund nennt die Anleitung zu Microsoft Teams unter [Entscheiden, ob Teilnehmende starten dürfen](../teams_participants_open/teams_participants_open.de.md#step_2).
 
 #### Fachbereiche {: #event_subjects}
 
@@ -450,7 +451,8 @@ Mehr zur Automatisierung finden Sie im Benutzerhandbuch unter:<br>
 [Kursbausteine im Kurseditor >](../../manual_user/learningresources/General_Configuration_of_Course_Elements.de.md)<br>
 [Course Planner: Reports >](../../manual_user/area_modules/Course_Planner_Reports/index.de.md)<br>
 [Durchführungen: Reports >](../../manual_user/area_modules/Course_Planner_Implementations/Reports.de.md)<br>
-[Durchführungen: Einstellungen - Automatisierung >](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Automation.de.md)
+[Durchführungen: Einstellungen - Automatisierung >](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Automation.de.md)<br>
+[Wie starten Teilnehmende einen Online-Termin mit Microsoft Teams? >](../teams_participants_open/teams_participants_open.de.md)
 
 **Weiterführend**<br>
 [Course Planner: Übersicht >](../../manual_user/area_modules/Course_Planner/index.de.md)

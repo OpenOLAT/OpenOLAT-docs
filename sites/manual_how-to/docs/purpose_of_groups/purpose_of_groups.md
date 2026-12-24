@@ -258,6 +258,10 @@ Administrators and group managers create groups. Authors and users with no addit
 * possibly course element Enrollment
 * ...
 
+!!! tip "Recommendation: Without a coach, the group starts the Teams meeting itself"
+
+    If the group meets in Microsoft Teams without a coach, allow the participants to start. If a coach is present, the coach starts the online meeting. How to set this up is shown in the guide [How do participants start an online meeting with Microsoft Teams?](../teams_participants_open/teams_participants_open.md)
+
 
 ## 12. Exchange of experience
 
@@ -510,6 +514,7 @@ Administrators and group managers create groups. Authors and users with no addit
 [Question types >](../../manual_user/learningresources/Test_question_types/index.md)<br>
 [Groups >](../../manual_user/groups/index.md)<br>
 [Group tools >](../../manual_user/groups/Using_Group_Tools.md)<br>
-[Course Element "Enrollment" >](../../manual_user/learningresources/Course_Element_Enrolment.md)
+[Course Element "Enrollment" >](../../manual_user/learningresources/Course_Element_Enrolment.md)<br>
+[How do participants start an online meeting with Microsoft Teams? >](../teams_participants_open/teams_participants_open.md)
 
 [To the top of the page ^](#purpose_of_groups)

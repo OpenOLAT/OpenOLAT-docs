@@ -22,6 +22,8 @@ Microsoft Teams uses the same app at Microsoft as the login with the Microsoft a
 
 So that persons can open online meetings, they log in to OpenOlat with the Microsoft account of their organisation (login via "Microsoft Azure AD"). OpenOlat creates the online meetings via the programming interface of Microsoft (Microsoft Graph API) on behalf of the logged-in person. Anyone who logs in another way, for example with OpenOlat username and password, sees a notice at the online meeting that opening it requires the login with the Microsoft account.
 
+If participants are to start online meetings too, for example a study group without a coach, OpenOlat additionally needs a Microsoft account from the tenant of your organisation. It is the prerequisite for participants to be able to open online meetings. The ID that the account has at Microsoft (Object ID) is stored. Have it entered by the person who manages your server configuration, because the account can only be stored there. Without this entry, the setting "Participants can open the meeting" is missing in the online meetings, and only persons who may manage online meetings start them, in courses therefore owners and coaches. What they set and what applies to participants is described in the guide [How do participants start an online meeting with Microsoft Teams?](../../manual_how-to/teams_participants_open/teams_participants_open.md)
+
 Which permissions OpenOlat requests from Microsoft at this login depends on the module and on meeting recording:
 
 - **Always:** the basic permissions of every login, that is profile, e-mail address and reading the own account.
@@ -144,6 +146,7 @@ With "Month", "Week", "Day" and "Year" you switch the view, "Year" lists the onl
 **Mentioned on this page**<br>
 [Course Element "Microsoft Teams" >](../../manual_user/learningresources/Course_Element_Microsoft_Teams.md)<br>
 [Cloud login >](Login_Cloud_Login.md)<br>
+[How do participants start an online meeting with Microsoft Teams? >](../../manual_how-to/teams_participants_open/teams_participants_open.md)<br>
 [Microsoft: Microsoft Graph permissions reference >](https://learn.microsoft.com/en-us/graph/permissions-reference)<br>
 [BigBlueButton module >](BigBlueButton_module.md)<br>
 [Microsoft: App registration and API permissions >](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-configure-app-access-web-apis)<br>

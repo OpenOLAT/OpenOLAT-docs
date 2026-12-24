@@ -256,6 +256,10 @@ Gruppen erstellen Administrator:innen und Gruppenverwalter:innen. Autor:innen un
 * evtl. Kursbaustein Einschreibung
 * ...
 
+!!! tip "Empfehlung: Ohne Betreuer:in startet die Gruppe den Teams-Termin selbst"
+
+    Trifft sich die Gruppe ohne Betreuer:in in Microsoft Teams, erlauben Sie den Teilnehmenden das Starten. Ist eine Betreuer:in dabei, startet sie selbst. Wie Sie das einstellen, zeigt die Anleitung [Wie starten Teilnehmende einen Online-Termin mit Microsoft Teams?](../teams_participants_open/teams_participants_open.de.md)
+
 
 ## 12. Erfahrungsaustausch
 
@@ -507,6 +511,7 @@ Gruppen erstellen Administrator:innen und Gruppenverwalter:innen. Autor:innen un
 [Fragetypen >](../../manual_user/learningresources/Test_question_types/index.de.md)<br>
 [Gruppen >](../../manual_user/groups/index.de.md)<br>
 [Gruppenwerkzeuge >](../../manual_user/groups/Using_Group_Tools.de.md)<br>
-[Kursbaustein "Einschreibung" >](../../manual_user/learningresources/Course_Element_Enrolment.de.md)
+[Kursbaustein "Einschreibung" >](../../manual_user/learningresources/Course_Element_Enrolment.de.md)<br>
+[Wie starten Teilnehmende einen Online-Termin mit Microsoft Teams? >](../teams_participants_open/teams_participants_open.de.md)
 
 [Zum Seitenanfang ^](#purpose_of_groups)

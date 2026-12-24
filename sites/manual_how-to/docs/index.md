@@ -167,6 +167,7 @@ Here you find all guides sorted by role, including those from the cards above. E
 - [How and where can I do a bulk assessment?](bulk_assessment/bulk_assessment.md)
 - [How can coaches be informed about the learning progress of course participants?](progress_information/progress_information.md)
 - [How do I record an oral exam in OpenOlat?](oral_exam/oral_exam.md)
+- [How do participants start an online meeting with Microsoft Teams?](teams_participants_open/teams_participants_open.md)
 - [How do I set up groups to suit their purpose?](purpose_of_groups/purpose_of_groups.md)
 - [How do I make successes and achievements visible?](achievements/achievements.md)
 

@@ -214,7 +214,8 @@ If the "Rooms" module is enabled, you assign one or more rooms to the event. The
 #### Online meeting {: #event_online_meeting}
 
 The Course Planner allows you to manage and maintain events for online meetings directly in the planning phase, on the product or on the implementation, even without any course content having been stored yet. Online meetings can be set up with BigBlueButton and Teams. (This depends on what is set up in OpenOlat for you.)<br>
-The stored events are later applied to the course when linking the implementation to a course and are then also available in the course.
+The stored events are later applied to the course when linking the implementation to a course and are then also available in the course.<br>
+Teachers are planned for events in the Course Planner. For Microsoft Teams, therefore leave the setting "Participants can open the meeting" on "Not allowed" so that the teachers start the online meeting themselves. The guide to Microsoft Teams gives the reason under [Decide whether participants may start](../teams_participants_open/teams_participants_open.md#step_2).
 
 #### Subjects {: #event_subjects}
 
@@ -449,7 +450,8 @@ You can find more about the automation in the user manual under:<br>
 [Course elements in the Course editor >](../../manual_user/learningresources/General_Configuration_of_Course_Elements.md)<br>
 [Course Planner: Reports >](../../manual_user/area_modules/Course_Planner_Reports/index.md)<br>
 [Implementations: Reports >](../../manual_user/area_modules/Course_Planner_Implementations/Reports.md)<br>
-[Implementations: Settings - Automation >](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Automation.md)
+[Implementations: Settings - Automation >](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Automation.md)<br>
+[How do participants start an online meeting with Microsoft Teams? >](../teams_participants_open/teams_participants_open.md)
 
 **Further reading**<br>
 [Course Planner: Overview >](../../manual_user/area_modules/Course_Planner/index.md)
