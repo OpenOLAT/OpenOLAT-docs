@@ -176,7 +176,7 @@ Master coaches have the role master coach in the Course Planner. They look after
 
     In the course, owners control who is assigned to an event as a teacher: [Manage teachers](../../manual_user/learningresources/Events_and_absences.md#manage_teachers). Coaches see their own events; the setting "Default display in course" in the global configuration defines whether the events of the other teachers can be displayed in addition.
 
-![Three permission blocks for teachers, master coaches and participants, all granted system-wide.](assets/modules_events_and_absences_tab_permissions_v1_en.png){ class="shadow lightbox" title="Segment Permissions on the page Events and absences" }
+![Three permission blocks for teachers, master coaches and participants, all granted system-wide.](assets/modules_events_and_absences_tab_permissions_v2_en.png){ class="shadow lightbox" title="Segment Permissions on the page Events and absences · 2026.12.24" }
 
 ### Teachers / master coaches permissions
 

@@ -106,9 +106,9 @@ The External ID is the key under which the system your organisation structure co
 
 For organisations that system administrators created themselves, the identifier and name can be changed at any time. The two fields are only locked, and therefore greyed out, if an external system manages the organisation. Via the [REST API](REST_API.md), such a system can also set the customer number of an organisation and lock the field in doing so.
 
-On its first start, OpenOlat creates the default organisation with the name "OpenOLAT" and the identifier "default-org". OpenOlat recognizes it by this identifier, so its "Identifier" field is always locked. System administrators can change the name in the segment "Metadata" at any time, for example to the name of their own organisation. Courses, learning resources and roles keep their assignment. The default organisation permanently stays in its place in the tree structure. The image shows it with the changed name "OpenOlat".
+On its first start, OpenOlat creates the default organisation with the name "OpenOLAT" and the identifier "default-org". OpenOlat recognizes it by this identifier, so its "Identifier" field is always locked. System administrators can change the name in the segment "Metadata" at any time, for example to the name of their own organisation. Courses, learning resources and roles keep their assignment. The default organisation permanently stays in its place in the tree structure. The image shows it with this name and this identifier.
 
-![Marked field Identifier with the greyed-out value default-org, below it the field Name with the value OpenOlat](assets/organisations_edit_tab_metadata_v1_en.png){ class="shadow lightbox" title="Segment Metadata of the default organisation · 2026.10.02" }
+![Marked field Identifier with the greyed-out value default-org, below it the fields Name, Organisation type, Location, Customer number and Description](assets/organisations_edit_tab_metadata_v2_en.png){ class="shadow lightbox" title="Segment Metadata of the default organisation · 2026.12.24" }
 
 !!! note "Note"
 

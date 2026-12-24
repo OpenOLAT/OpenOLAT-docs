@@ -13,7 +13,7 @@ Die Seite REST-API steht Systemadministrator:innen zur Verfügung. Über der Ans
 * **"Konfiguration"**: die REST-API ein- und ausschalten, den Zugriff festlegen und die Links zur Dokumentation öffnen, dazu die Abschnitte "Limite für Anfragen (Rate Limiting)", "Audit-Log" und "Managed Objekte".
 * **"Audit-Log"**: die protokollierten Aufrufe der REST-API auswerten, siehe [Audit-Log](#audit-log).
 
-![Seite REST-API mit den Segmenten Konfiguration und Audit-Log, im Segment Konfiguration der Schalter REST-API-Zugang, der die REST-API ein- und ausschaltet](assets/admin_core_config_rest_api_v2_de.png){ class="shadow lightbox" title="Segment Konfiguration der Seite REST-API · 2026.10.20" }
+![Seite REST-API mit den Segmenten Konfiguration und Audit-Log, im Segment Konfiguration der Schalter REST-API-Zugang, der die REST-API ein- und ausschaltet](assets/admin_core_config_rest_api_v3_de.png){ class="shadow lightbox" title="Segment Konfiguration der Seite REST-API · 2026.12.24" }
 
 [Zum Seitenanfang ^](#REST-API)
 

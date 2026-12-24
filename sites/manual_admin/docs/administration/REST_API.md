@@ -13,7 +13,7 @@ The REST API page is available to system administrators. Two buttons appear side
 * **"Configuration"**: switch the REST API on and off, define the access and open the links to the documentation, plus the sections "Request limit (rate limiting)", "Audit log" and "Managed objects".
 * **"Audit log"**: evaluate the recorded calls of the REST API, see [Audit log](#audit-log).
 
-![REST API page with the segments Configuration and Audit log, in the segment Configuration the Access REST API switch that turns the REST API on and off](assets/admin_core_config_rest_api_v2_en.png){ class="shadow lightbox" title="Segment Configuration of the REST API page · 2026.10.20" }
+![REST API page with the segments Configuration and Audit log, in the segment Configuration the Access REST API switch that turns the REST API on and off](assets/admin_core_config_rest_api_v3_en.png){ class="shadow lightbox" title="Segment Configuration of the REST API page · 2026.12.24" }
 
 [To the top of the page ^](#REST-API)
 

@@ -109,9 +109,9 @@ Die Externe ID ist die Kennung, unter der das System, aus dem Ihre Organisations
 
 Bei Organisationen, die Systemadministrator:innen selbst erstellt haben, lassen sich Bezeichnung und Name jederzeit ändern. Gesperrt und damit ausgegraut sind die beiden Felder nur, wenn ein externes System die Organisation verwaltet. Ein solches System kann über die [REST-API](REST_API.de.md) auch die Debitorennummer einer Organisation setzen und das Feld dabei sperren.
 
-Die Standardorganisation legt OpenOlat beim ersten Start mit dem Namen "OpenOLAT" und der Bezeichnung "default-org" an. An dieser Bezeichnung erkennt OpenOlat sie, deshalb ist das Feld "Bezeichnung" bei ihr immer gesperrt. Den Namen können Systemadministrator:innen jederzeit im Segment "Metadaten" ändern, etwa in den Namen der eigenen Organisation. Kurse, Lernressourcen und Rollen behalten dabei ihre Zuordnung. Die Standardorganisation bleibt dauerhaft an ihrem Platz in der Baumstruktur. Das Bild zeigt sie mit dem geänderten Namen "OpenOlat".
+Die Standardorganisation legt OpenOlat beim ersten Start mit dem Namen "OpenOLAT" und der Bezeichnung "default-org" an. An dieser Bezeichnung erkennt OpenOlat sie, deshalb ist das Feld "Bezeichnung" bei ihr immer gesperrt. Den Namen können Systemadministrator:innen jederzeit im Segment "Metadaten" ändern, etwa in den Namen der eigenen Organisation. Kurse, Lernressourcen und Rollen behalten dabei ihre Zuordnung. Die Standardorganisation bleibt dauerhaft an ihrem Platz in der Baumstruktur. Das Bild zeigt sie mit diesem Namen und dieser Bezeichnung.
 
-![Markiertes Feld Bezeichnung mit dem ausgegrauten Wert default-org, darunter das Feld Name mit dem Wert OpenOlat](assets/organisations_edit_tab_metadata_v2_de.png){ class="shadow lightbox" title="Segment Metadaten der Standardorganisation · 2026.10.02" }
+![Markiertes Feld Bezeichnung mit dem ausgegrauten Wert default-org, darunter die Felder Name, Organisationstyp, Standort, Debitorennummer und Beschreibung](assets/organisations_edit_tab_metadata_v3_de.png){ class="shadow lightbox" title="Segment Metadaten der Standardorganisation · 2026.12.24" }
 
 !!! note "Hinweis"
 
@@ -165,7 +165,7 @@ Bildungsprodukte ordnen Sie einer Organisation im Course Planner in der jeweilig
 Sie finden das Segment in der System-Administration unter:<br>
 `Administration > Module > Organisationen > Segment "Organisationsstruktur" > "Name der Organisation" > Segment "Linienvorgesetzte"`
 
-![Liste der Rechte für Linienvorgesetzte von Kurse und CPL-Produkte anzeigen bis "Passwort zurücksetzen" Aktion anzeigen, alle noch aus, eingerückte Rechte gesperrt](assets/organisations_edit_tab_line_management_v2_de.png){ class="shadow lightbox" title="Segment Linienvorgesetzte einer Organisation · 2026.10.26" }
+![Liste der Rechte für Linienvorgesetzte von Kurse und CPL-Produkte anzeigen bis "Passwort zurücksetzen" Aktion anzeigen, alle noch aus, eingerückte Rechte gesperrt](assets/organisations_edit_tab_line_management_v3_de.png){ class="shadow lightbox" title="Segment Linienvorgesetzte einer Organisation · 2026.12.24" }
 
 Linienvorgesetzte sehen im Coaching den Lernfortschritt ihrer Mitarbeitenden. Welche Angaben und Aktionen ihnen dabei offenstehen, legen Sie in diesem Segment mit den Rechten fest. Die Rechte gelten für eine Organisation auf oberster Ebene der Baumstruktur und für alle ihre Unterorganisationen. Das Segment zeigt OpenOlat deshalb nur bei Organisationen auf oberster Ebene.
 

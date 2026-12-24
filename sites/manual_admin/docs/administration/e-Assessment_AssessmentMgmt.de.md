@@ -24,7 +24,7 @@ Als Systemadministrator:in können Sie sich einen Überblick über alle in Ihrer
 
 Die Suche filtert nach "ID", "Name", "Beginn Datum" und "End Datum". Die Tabelle zeigt je Prüfungsmodus die Spalten "Status", "Kurs", "Titel", "Beginn", "Ende", "Vorlauf", "Nachlauf" und "Für".
 
-![Suchfelder ID, Name, Beginn Datum und End Datum, darunter die Tabelle aller angelegten Prüfungsmodi](assets/e-assessment_mgmt_tab_modes_v1_de.png){ class="shadow lightbox" title="Segment Prüfungsmodus in der System-Administration" }
+![Suchfelder ID, Name, Beginn Datum und End Datum, darunter die Tabelle aller angelegten Prüfungsmodi](assets/e-assessment_mgmt_tab_modes_v2_de.png){ class="shadow lightbox" title="Segment Prüfungsmodus in der System-Administration · 2026.12.24" }
 
 [Zum Seitenanfang ^](#assessment_mgmt)
 
@@ -35,7 +35,7 @@ Die Suche filtert nach "ID", "Name", "Beginn Datum" und "End Datum". Die Tabelle
 
 Verwalten Sie Safe-Exam-Browser-Konfigurationsvorlagen, die auf Prüfungsmodi angewendet werden können.
 
-![Buttons Vorlage erstellen und SEB-Datei importieren sowie die Vorlagenliste](assets/e-assessment_mgmt_tab_seb_v2_de.png){ class="shadow lightbox" title="Segment Safe-Exam-Browser-Konfiguration in der System-Administration · 2026.10.07" }
+![Buttons Vorlage erstellen und SEB-Datei importieren sowie die Vorlagenliste](assets/e-assessment_mgmt_tab_seb_v3_de.png){ class="shadow lightbox" title="Segment Safe-Exam-Browser-Konfiguration in der System-Administration · 2026.12.24" }
 
 ### Die Vorlagenliste {: #die-vorlagenliste-im-tab-safe-exam-browser-konfiguration }
 
@@ -109,7 +109,7 @@ In diesem Segment können Sie systemweit eine minimale Version des Safe Exam Bro
 
 Aktivieren Sie dazu **"Mindest SEB Version erzwingen"**. Anschliessend legen Sie die geforderte Version je Betriebssystem getrennt fest, zum Beispiel 3.10.1:
 
-![Schalter eingeschaltet, darunter die Felder Minimal Version Windows, Mac und iOS mit je einer Versionsnummer](assets/e-assessment_mgmt_tab_version_on_v1_de.png){ class="shadow lightbox" title="Segment Safe-Exam-Browser-Versionen, Mindestversion erzwungen" }
+![Schalter eingeschaltet, darunter die Felder Minimal Version Windows, Mac und iOS mit je einer Versionsnummer](assets/e-assessment_mgmt_tab_version_on_v2_de.png){ class="shadow lightbox" title="Segment Safe-Exam-Browser-Versionen, Mindestversion erzwungen · 2026.12.24" }
 
 Der Hinweis an die Teilnehmenden nennt die Mindestversion, die Sie hier für ihr Betriebssystem eintragen. Erkennt OpenOlat das Betriebssystem nicht, nennt er die höchste der drei Versionen. Was die Teilnehmenden dann tun, steht unter [Hinweise zum Safe Exam Browser](../../manual_user/learningresources/Assessment_mode.de.md#seb_dialogs).
 

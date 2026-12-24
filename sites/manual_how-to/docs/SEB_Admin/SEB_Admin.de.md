@@ -73,7 +73,7 @@ Laden Sie den Browser auf der [Website des Herstellers (ETH Zürich)](http://www
 Der Safe Exam Browser wird immer im Rahmen eines Prüfungsmodus verwendet. Deshalb ist die Aktivierung des Prüfungsmodus Voraussetzung. Sie nehmen diese in der System-Administration vor unter:<br>
 `Administration > e-Assessment > Prüfungsverwaltung > Segment "Prüfungsverwaltung Konfiguration"`
 
-![Schalter "Prüfungsmodus einschalten" eingeschaltet im Segment Prüfungsverwaltung Konfiguration](assets/SEB_Admin_step2_v1_de.png){ class="shadow lightbox" title="Prüfungsverwaltung in der System-Administration" }
+![Schalter "Prüfungsmodus einschalten" eingeschaltet im Segment Prüfungsverwaltung Konfiguration](assets/SEB_Admin_step2_v2_de.png){ class="shadow lightbox" title="Prüfungsverwaltung in der System-Administration · 2026.12.24" }
 
 [Zum Seitenanfang ^](#SEB_admin)
 
@@ -89,7 +89,7 @@ Es kann pro Betriebssystem eine eigene Mindestversion festgelegt werden.
 Die Einstellung nehmen Sie in der System-Administration vor unter:<br>
 `Administration > e-Assessment > Prüfungsverwaltung > Segment "Safe-Exam-Browser-Versionen"`
 
-![Schalter "Mindest SEB Version erzwingen" eingeschaltet, mit den Mindestversionen für Windows, Mac und iOS](assets/SEB_Admin_step3_v1_de.png){ class="shadow lightbox" title="Segment Safe-Exam-Browser-Versionen" }
+![Schalter "Mindest SEB Version erzwingen" eingeschaltet, mit den Mindestversionen für Windows, Mac und iOS](assets/SEB_Admin_step3_v2_de.png){ class="shadow lightbox" title="Segment Safe-Exam-Browser-Versionen · 2026.12.24" }
 
 
 !!! note "Hinweis"
@@ -131,7 +131,7 @@ Sollen Konfigurationsvorlagen verwendet werden (Abklärung Schritt 5), können n
 - durch Erstellen einer Vorlage direkt in OpenOlat
 - durch Import einer .seb-Datei
 
-![Buttons "Vorlage erstellen" und "SEB-Datei importieren" markiert](assets/SEB_Admin_step6_create_import_v1_de.png){ class="shadow lightbox" title="Segment Safe-Exam-Browser-Konfiguration" }
+![Buttons "Vorlage erstellen" und "SEB-Datei importieren" markiert](assets/SEB_Admin_step6_create_import_v2_de.png){ class="shadow lightbox" title="Segment Safe-Exam-Browser-Konfiguration · 2026.12.24" }
 
 #### Variante 1:
 
@@ -149,7 +149,7 @@ Alle erstellten oder importierten Konfigurationsvorlagen werden im Segment "Safe
 
 !!! info "Spalten der Vorlagenliste"
 
-    ![Vorlagenliste mit den Spalten Name, Typ, Status, Standard und #Verwendungen](assets/SEB_Admin_step6_list_v1_de.png){ class="shadow lightbox" title="Segment Safe-Exam-Browser-Konfiguration" }
+    ![Vorlagenliste mit den Spalten Name, Typ, Status, Standard und #Verwendungen](assets/SEB_Admin_step6_list_v2_de.png){ class="shadow lightbox" title="Segment Safe-Exam-Browser-Konfiguration · 2026.12.24" }
 
     **Spalte Typ**<br>
     Sie sehen in dieser Spalte, wie die Vorlage entstanden ist:<br>

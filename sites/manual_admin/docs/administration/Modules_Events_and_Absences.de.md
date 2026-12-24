@@ -176,7 +176,7 @@ Klassenlehrpersonen haben im Course Planner die Rolle Klassenlehrer:in. Sie betr
 
     Im Kurs steuern Besitzende, wer einem Termin als Dozent:in zugewiesen ist: [Dozent:innen verwalten](../../manual_user/learningresources/Events_and_absences.de.md#manage_teachers). Betreuende sehen ihre eigenen Termine; die Einstellung "Anzeige in Kursen" in der Globalen Konfiguration legt fest, ob zusätzlich die Termine der anderen Dozierenden angezeigt werden können.
 
-![Drei Rechteblöcke für Dozierende, Klassenlehrpersonen und Teilnehmende, alle systemweit vergeben.](assets/modules_events_and_absences_tab_permissions_v1_de.png){ class="shadow lightbox" title="Segment Berechtigungen auf der Seite Termine und Absenzen" }
+![Drei Rechteblöcke für Dozierende, Klassenlehrpersonen und Teilnehmende, alle systemweit vergeben.](assets/modules_events_and_absences_tab_permissions_v2_de.png){ class="shadow lightbox" title="Segment Berechtigungen auf der Seite Termine und Absenzen · 2026.12.24" }
 
 ### Dozent:innen / Klassenlehrer:innen Berechtigungen
 

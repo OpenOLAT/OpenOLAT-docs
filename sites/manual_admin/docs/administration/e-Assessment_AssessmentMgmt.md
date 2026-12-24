@@ -33,7 +33,7 @@ The search filters by "ID", "Name", "Start date" and "End date". For each assess
 
 Manage Safe Exam Browser configuration templates that can be applied to assessment modes.
 
-![Buttons Create template and Import SEB-File as well as the template list](assets/e-assessment_mgmt_tab_seb_v1_en.png){ class="shadow lightbox" title="Segment Safe Exam Browser configuration in the system administration" }
+![Buttons Create template and Import SEB-File as well as the template list](assets/e-assessment_mgmt_tab_seb_v2_en.png){ class="shadow lightbox" title="Segment Safe Exam Browser configuration in the system administration · 2026.12.24" }
 
 ### Template list {: #template-list-in-the-safe-exam-browser-configuration-tab }
 
