@@ -36,8 +36,8 @@
 <text x="518" y="292" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#5F6E23">WO</text>
 <rect x="518" y="304" width="345" height="24" rx="4" fill="#EDEDED"/>
 <text x="524" y="321" font-family="'Roboto Mono', Menlo, Consolas, monospace" font-size="15" fill="#36464E">Administration &gt; Core-Konfiguration &gt;</text>
-<rect x="518" y="332" width="309" height="24" rx="4" fill="#EDEDED"/>
-<text x="524" y="349" font-family="'Roboto Mono', Menlo, Consolas, monospace" font-size="15" fill="#36464E">Dateien und Ordner &gt; Tab "Quotas"</text>
+<rect x="518" y="332" width="345" height="24" rx="4" fill="#EDEDED"/>
+<text x="524" y="349" font-family="'Roboto Mono', Menlo, Consolas, monospace" font-size="15" fill="#36464E">Dateien und Ordner &gt; Segment "Quotas"</text>
 <rect x="518" y="360" width="201" height="24" rx="4" fill="#EDEDED"/>
 <text x="524" y="377" font-family="'Roboto Mono', Menlo, Consolas, monospace" font-size="15" fill="#36464E">::DEFAULT::POWERUSERS</text>
 <text x="518" y="405" font-family="'Roboto', sans-serif" font-size="17" fill="#2D2926">für Autor:innen, Lernressourcenverwalter:innen</text>
@@ -47,7 +47,7 @@
 <text x="518" y="479" font-family="'Roboto', sans-serif" font-size="17" fill="#2D2926">für alle übrigen Personen</text>
 <rect x="500" y="511" width="420" height="81" rx="8" fill="#FFFFFF" stroke="#5F6E23" stroke-width="2.5"/>
 <text x="518" y="545" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#5F6E23">WER DARF DAS</text>
-<text x="518" y="574" font-family="'Roboto', sans-serif" font-size="17" fill="#2D2926">Nur Administrator:innen</text>
+<text x="518" y="574" font-family="'Roboto', sans-serif" font-size="17" fill="#2D2926">Nur Systemadministrator:innen</text>
 <rect x="500" y="606" width="420" height="150" rx="8" fill="#EEF3DA" stroke="#5F6E23" stroke-width="2.5"/>
 <text x="518" y="640" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#5F6E23">AUSWIRKUNG</text>
 <text x="518" y="669" font-family="'Roboto', sans-serif" font-size="17" font-weight="700" fill="#2D2926">Media Center und persönliche Dateien</text>

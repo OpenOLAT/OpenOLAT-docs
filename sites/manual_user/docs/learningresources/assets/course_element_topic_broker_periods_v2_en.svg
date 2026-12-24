@@ -3,7 +3,7 @@
   <desc id="d">Four phases of the topic broker with their status: Not started until the begin of the selection period, Selection in progress until its end, Final enrollment pending until the enrollments are fixed, then Enrollment done. In the third phase the algorithm assigns the topics according to the priorities. With Automatically OpenOlat triggers the start, with Manually course owners trigger it and adopt the result.</desc>
   <rect x="0" y="0" width="940" height="532" fill="#FFFFFF"/>
   <text x="30" y="40" font-family="'Roboto', sans-serif" font-size="20" font-weight="700" fill="#342C24">Phases of the topic broker</text>
-  <text x="30" y="64" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">The status appears in the tab "Participants" to the right of the title, in the same colours as here.</text>
+  <text x="30" y="64" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">The status appears in the segment "Participants" to the right of the title, in the same colours as here.</text>
 
   <!-- milestones -->
   <g font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926" text-anchor="middle">
@@ -71,5 +71,5 @@
   <!-- footer -->
   <rect x="30" y="452" width="880" height="64" rx="10" fill="rgba(18, 99, 101, 0.12)"/>
   <text x="50" y="478" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Course owners define the selection period and the type of enrollment in the tab "Configuration".</text>
-  <text x="50" y="500" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">You use the button "Export data" in the tab "Topics" in every phase.</text>
+  <text x="50" y="500" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">You use the button "Export data" in the segment "Topics" in every phase.</text>
 </svg>

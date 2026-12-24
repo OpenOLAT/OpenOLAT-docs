@@ -22,13 +22,13 @@ Wenn Sie eine neue Sektion oder einen weiteren Test-Part hinzufügen möchten, w
 
 ## Test-Ebene
 
-Auf Ebene des Tests legen Sie den Titel fest, der in der Navigation erscheint, und die Einstellungen in den Tabs "Test Konfiguration", "Feedback" und "Expert".
+Auf Ebene des Tests legen Sie den Titel fest, der in der Navigation erscheint, und die Einstellungen in den Tabs "Test-Konfiguration", "Feedback" und "Expert".
 
-### Tab Test Konfiguration
+### Tab Test-Konfiguration
 
-Im Tab "Test Konfiguration" legen Sie fest, wie viele Punkte der Test vergibt, ob er bestanden werden kann und wie viel Zeit Teilnehmende haben.
+Im Tab "Test-Konfiguration" legen Sie fest, wie viele Punkte der Test vergibt, ob er bestanden werden kann und wie viel Zeit Teilnehmende haben.
 
-![Bestanden / Nicht bestanden ausgegeben mit Punkteschwelle und Zeitbeschränkung](assets/test_editor_tab_test_configuration_v1_de.png){ class="shadow lightbox" title="Tab Test Konfiguration im Testeditor" }
+![Bestanden / Nicht bestanden ausgegeben mit Punkteschwelle und Zeitbeschränkung](assets/test_editor_tab_test_configuration_v1_de.png){ class="shadow lightbox" title="Tab Test-Konfiguration im Testeditor" }
 
 * **Maximal erreichbare Punktzahl:** OpenOlat berechnet diese Punktzahl automatisch aus den Punkten der einzelnen Fragen im Test.
 * **Bestanden / Nicht bestanden ausgegeben:** Aktivieren Sie das Feld, wenn für den Test ein "bestanden" bzw. "nicht bestanden" angezeigt werden soll.
@@ -102,7 +102,7 @@ Die Einstellungen eines Test-Parts steuern auch, was Teilnehmende beim Beenden e
 
     Erlaubt ein Test-Part mit "Navigation" "Linear" das Überspringen von Fragen, stehen "Nächste Frage" und "Test Part beenden" nebeneinander. "Nächste Frage" ohne Antwort lässt die Frage unbeantwortet, und Teilnehmende erreichen sie in diesem Test-Part nicht mehr. Auf der letzten Frage beendet "Nächste Frage" den Test-Part ohne Rückfrage. Weisen Sie Ihre Teilnehmenden vor dem Test darauf hin.
 
-Eine Zeitbeschränkung gibt es nur für den ganzen Test (Tab "Test Konfiguration"), nicht je Test-Part.
+Eine Zeitbeschränkung gibt es nur für den ganzen Test (Tab "Test-Konfiguration"), nicht je Test-Part.
 
 !!! info "Wichtig"
 

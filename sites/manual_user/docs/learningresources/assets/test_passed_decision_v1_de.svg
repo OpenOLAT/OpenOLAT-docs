@@ -24,7 +24,7 @@
   <text x="50" y="476" font-family="'Roboto', sans-serif" font-size="15" font-weight="400" fill="#2D2926">Oder «Manuell durch Betreuer:in»:</text>
   <text x="50" y="498" font-family="'Roboto', sans-serif" font-size="15" font-weight="400" fill="#2D2926">Die betreuende Person entscheidet.</text>
   <text x="50" y="534" font-family="'Roboto', sans-serif" font-size="14" font-weight="400" fill="#5A5A5A">Wo: in der Lernressource Test,</text>
-  <text x="50" y="556" font-family="'Roboto', sans-serif" font-size="14" font-weight="400" fill="#5A5A5A">Tab «Test Konfiguration»</text>
+  <text x="50" y="556" font-family="'Roboto', sans-serif" font-size="14" font-weight="400" fill="#5A5A5A">Tab «Test-Konfiguration»</text>
 
   <rect x="520" y="214" width="450" height="360" rx="8" fill="#FFFFFF" stroke="#5F6E23" stroke-width="2"/>
   <rect x="520" y="214" width="450" height="48" rx="8" fill="#5F6E23"/>

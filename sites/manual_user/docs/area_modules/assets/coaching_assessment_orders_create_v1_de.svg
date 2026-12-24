@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" width="900" height="700" role="img" aria-label="Bewertungsaufträge erstellen: vier Einstellungen führen zu den vier Tabs unter Coaching Bewertungsaufträge, dazu zwei weitere Wege über das Bewertungsformular und die Zuweisung">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" width="900" height="700" role="img" aria-label="Bewertungsaufträge erstellen: vier Einstellungen führen zu den vier Segmenten unter Coaching Bewertungsaufträge, dazu zwei weitere Wege über das Bewertungsformular und die Zuweisung">
   <rect x="0" y="0" width="900" height="700" fill="#F3F4EF"/>
   <text x="30" y="42" font-family="'Roboto', sans-serif" font-size="21" font-weight="700" fill="#135E5F">Bewertungsaufträge erstellen</text>
   <text x="30" y="66" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Besitzer:innen des Kurses und des Tests erstellen den Bewertungsauftrag mit ihren Einstellungen.</text>
   <text x="30" y="83" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Sobald eine teilnehmende Person ihre Arbeit abschliesst, legt OpenOlat den Auftrag an.</text>
-  <text x="30" y="100" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Betreuende und Korrektor:innen bearbeiten ihn im passenden Tab.</text>
+  <text x="30" y="100" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Betreuende und Korrektor:innen bearbeiten ihn im passenden Segment.</text>
 
   <text x="30" y="122" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#135E5F">Was Besitzer:innen einstellen</text>
-  <text x="560" y="122" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#135E5F">In welchem Tab der Auftrag steht</text>
+  <text x="560" y="122" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#135E5F">In welchem Segment der Auftrag steht</text>
 
   <g font-family="'Roboto', sans-serif">
     <rect x="30" y="136" width="440" height="76" rx="6" fill="#FFFFFF" stroke="#A6A6A6"/>
@@ -21,7 +21,7 @@
     <rect x="30" y="224" width="440" height="76" rx="6" fill="#FFFFFF" stroke="#A6A6A6"/>
     <text x="44" y="248" font-size="13" font-weight="700" fill="#2D2926">Einstufung/Noten manuell zuweisen</text>
     <text x="44" y="269" font-size="12" fill="#2D2926">Kursbaustein, Tab «Bewertung»: «Bewertung mit Einstufung/Noten»</text>
-    <text x="44" y="287" font-size="12" fill="#2D2926">einschalten, Zuweisung auf «Manuell».</text>
+    <text x="44" y="287" font-size="12" fill="#2D2926">einschalten, Zuweisung auf «Manuell durch Betreuer:in».</text>
     <path d="M470 262 L556 262" stroke="#209D9E" stroke-width="2" marker-end="url(#a)"/>
     <rect x="560" y="224" width="310" height="76" rx="6" fill="#209D9E"/>
     <text x="574" y="256" font-size="14" font-weight="700" fill="#FFFFFF">Offene Einstufungen/Noten</text>
@@ -38,7 +38,7 @@
 
     <rect x="30" y="400" width="440" height="90" rx="6" fill="#FFFFFF" stroke="#F2AF40" stroke-width="2"/>
     <text x="44" y="424" font-size="13" font-weight="700" fill="#2D2926">Korrektur-Workflow und Korrektor:innen</text>
-    <text x="44" y="445" font-size="12" fill="#2D2926">Test-Lernressource: Workflow einschalten, Personen im Tab</text>
+    <text x="44" y="445" font-size="12" fill="#2D2926">Test-Lernressource: Workflow einschalten, Personen im Segment</text>
     <text x="44" y="463" font-size="12" fill="#2D2926">«Korrektor:innen» eintragen, dann im Kursbaustein «Manuell</text>
     <text x="44" y="481" font-size="12" fill="#2D2926">durch Korrektor:innen» wählen.</text>
     <path d="M470 445 L556 445" stroke="#135E5F" stroke-width="2" marker-end="url(#b)"/>
@@ -63,7 +63,7 @@
   </g>
 
   <text x="30" y="666" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Bei «Automatisch» wertet OpenOlat den Test selbst aus und gibt das Resultat sofort frei.</text>
-  <text x="30" y="686" font-family="'Roboto', sans-serif" font-size="11" fill="#A6A6A6">Grundbedingung für die drei oberen Tabs: bewertbarer Kursbaustein auf manueller Bewertung, Person ist Betreuer:in oder Besitzer:in.</text>
+  <text x="30" y="686" font-family="'Roboto', sans-serif" font-size="11" fill="#A6A6A6">Grundbedingung für die drei oberen Segmente: bewertbarer Kursbaustein auf manueller Bewertung, Person ist Betreuer:in oder Besitzer:in.</text>
 
   <defs>
     <marker id="a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 z" fill="#209D9E"/></marker>

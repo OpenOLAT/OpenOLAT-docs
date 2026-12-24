@@ -40,7 +40,7 @@
 
   <!-- Karte Test -->
   <rect x="280" y="80" width="380" height="100" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
-  <text x="296" y="104" font-family="'Roboto', sans-serif" font-size="13.5" font-weight="700" fill="#126365">Tab «Test Konfiguration», Tab «Feedback»</text>
+  <text x="296" y="104" font-family="'Roboto', sans-serif" font-size="13.5" font-weight="700" fill="#126365">Tab «Test-Konfiguration», Tab «Feedback»</text>
   <text x="296" y="126" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Zeitbeschränkung (nur für den ganzen Test)</text>
   <text x="296" y="146" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Punkteschwelle für Bestanden, Feedback</text>
   <text x="296" y="168" font-family="'Roboto', sans-serif" font-size="13" font-style="italic" fill="#0F5456">Tab «Expert»: nur bei einem einzigen Test-Part</text>

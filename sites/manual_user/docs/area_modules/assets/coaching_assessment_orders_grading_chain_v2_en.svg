@@ -16,12 +16,12 @@
     <text x="256" y="141" font-size="12" fill="#2D2926">Learning resource Test,</text>
     <text x="256" y="158" font-size="12" fill="#2D2926">Administration &gt;</text>
     <text x="256" y="175" font-size="12" fill="#2D2926">Correction workflow,</text>
-    <text x="256" y="192" font-size="12" fill="#2D2926">tab «Configuration»:</text>
+    <text x="256" y="192" font-size="12" fill="#2D2926">segment «Configuration»:</text>
     <text x="256" y="209" font-size="12" fill="#2D2926">switch on workflow.</text>
 
     <rect x="424" y="96" width="164" height="124" rx="6" fill="#FFFFFF" stroke="#A6A6A6"/>
     <text x="438" y="120" font-size="12" font-weight="700" fill="#135E5F">3. Test owner</text>
-    <text x="438" y="141" font-size="12" fill="#2D2926">Tab «Correctors»:</text>
+    <text x="438" y="141" font-size="12" fill="#2D2926">Segment «Correctors»:</text>
     <text x="438" y="158" font-size="12" fill="#2D2926">enter the people,</text>
     <text x="438" y="175" font-size="12" fill="#2D2926">regardless of</text>
     <text x="438" y="192" font-size="12" fill="#2D2926">their role.</text>
@@ -31,7 +31,7 @@
     <text x="620" y="141" font-size="12" fill="#2D2926">Course element Test,</text>
     <text x="620" y="158" font-size="12" fill="#2D2926">section Correction:</text>
     <text x="620" y="175" font-size="12" fill="#2D2926">choose «Manual by</text>
-    <text x="620" y="192" font-size="12" fill="#2D2926">graders».</text>
+    <text x="620" y="192" font-size="12" fill="#2D2926">correctors».</text>
 
     <rect x="788" y="96" width="112" height="124" rx="6" fill="#209D9E"/>
     <text x="802" y="120" font-size="12" font-weight="700" fill="#FFFFFF">5. Submission</text>

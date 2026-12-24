@@ -16,15 +16,16 @@
     <text x="256" y="141" font-size="12" fill="#2D2926">Lernressource Test,</text>
     <text x="256" y="158" font-size="12" fill="#2D2926">Administration &gt;</text>
     <text x="256" y="175" font-size="12" fill="#2D2926">Korrektur-Workflow,</text>
-    <text x="256" y="192" font-size="12" fill="#2D2926">Tab «Konfiguration»:</text>
+    <text x="256" y="192" font-size="12" fill="#2D2926">Segment «Konfiguration»:</text>
     <text x="256" y="209" font-size="12" fill="#2D2926">Workflow einschalten.</text>
 
     <rect x="424" y="96" width="164" height="124" rx="6" fill="#FFFFFF" stroke="#A6A6A6"/>
     <text x="438" y="120" font-size="12" font-weight="700" fill="#135E5F">3. Besitzer:in Test</text>
-    <text x="438" y="141" font-size="12" fill="#2D2926">Tab «Korrektor:innen»:</text>
-    <text x="438" y="158" font-size="12" fill="#2D2926">Korrektor:innen</text>
-    <text x="438" y="175" font-size="12" fill="#2D2926">eintragen, unab-</text>
-    <text x="438" y="192" font-size="12" fill="#2D2926">hängig von der Rolle.</text>
+    <text x="438" y="141" font-size="12" fill="#2D2926">Segment</text>
+    <text x="438" y="158" font-size="12" fill="#2D2926">«Korrektor:innen»:</text>
+    <text x="438" y="175" font-size="12" fill="#2D2926">Korrektor:innen</text>
+    <text x="438" y="192" font-size="12" fill="#2D2926">eintragen, unab-</text>
+    <text x="438" y="209" font-size="12" fill="#2D2926">hängig von der Rolle.</text>
 
     <rect x="606" y="96" width="164" height="124" rx="6" fill="#FFFFFF" stroke="#F2AF40" stroke-width="2"/>
     <text x="620" y="120" font-size="12" font-weight="700" fill="#135E5F">4. Kursbesitzer:in</text>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="940" height="460" viewBox="0 0 940 460" role="img" aria-labelledby="t d">
   <title id="t">Reports des Course Planners über die REST-API: wer, mit welchen Daten</title>
-  <desc id="d">Ein Konto eines externen Systems aus der Liste des Tabs Reports über REST erhält die Daten aller Produkte und Zertifikatsprogramme des gesamten Systems, nur lesend und nur die Reports des Course Planners. Es meldet sich nur mit einem API-Schlüssel an der REST-API an, den Systemadministrator:innen erzeugen. Personen mit Reportrechten, also Administrator:in, Kursplaner:in, Produktbesitzer:in und Principal, starten die Reports mit ihren eigenen Rechten und ohne Eintrag in der Liste und erhalten die Daten, die sie in OpenOlat sehen. Ein Konto kommt in die Liste, wenn es sich nur mit einem API-Schlüssel anmeldet und als einzige Rolle Benutzer:in hat. Entfernen löscht seine Reports über die REST-API.</desc>
+  <desc id="d">Ein Konto eines externen Systems aus der Liste des Segments Reports über REST erhält die Daten aller Produkte und Zertifikatsprogramme des gesamten Systems, nur lesend und nur die Reports des Course Planners. Es meldet sich nur mit einem API-Schlüssel an der REST-API an, den Systemadministrator:innen erzeugen. Personen mit Reportrechten, also Administrator:in, Kursplaner:in, Produktbesitzer:in und Principal, starten die Reports mit ihren eigenen Rechten und ohne Eintrag in der Liste und erhalten die Daten, die sie in OpenOlat sehen. Ein Konto kommt in die Liste, wenn es sich nur mit einem API-Schlüssel anmeldet und als einzige Rolle Benutzer:in hat. Entfernen löscht seine Reports über die REST-API.</desc>
   <defs>
     <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M0,0 L10,5 L0,10 z" fill="#0F5456"/>
@@ -12,7 +12,7 @@
   <!-- actors -->
   <rect x="20" y="70" width="250" height="80" rx="8" fill="#126365"/>
   <text x="32" y="96" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Konto eines externen Systems</text>
-  <text x="32" y="116" font-family="'Roboto', sans-serif" font-size="12" fill="#FFFFFF">in der Liste des Tabs</text>
+  <text x="32" y="116" font-family="'Roboto', sans-serif" font-size="12" fill="#FFFFFF">in der Liste des Segments</text>
   <text x="32" y="134" font-family="'Roboto', sans-serif" font-size="12" fill="#FFFFFF">"Reports über REST"</text>
 
   <rect x="20" y="190" width="250" height="100" rx="8" fill="rgba(18, 99, 101, 0.12)" stroke="#126365" stroke-width="1.5"/>

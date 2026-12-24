@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" width="900" height="700" role="img" aria-label="Creating assessment orders: four settings lead to the four tabs under Coaching Assessment orders, plus two further ways via the assessment form and the assignment">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" width="900" height="700" role="img" aria-label="Creating assessment orders: four settings lead to the four segments under Coaching Assessment orders, plus two further ways via the assessment form and the assignment">
   <rect x="0" y="0" width="900" height="700" fill="#F3F4EF"/>
   <text x="30" y="42" font-family="'Roboto', sans-serif" font-size="21" font-weight="700" fill="#135E5F">Creating assessment orders</text>
   <text x="30" y="66" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Owners of the course and of the test create the assessment order with their settings.</text>
   <text x="30" y="83" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">As soon as a participant completes their work, OpenOlat creates the order.</text>
-  <text x="30" y="100" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Coaches and correctors work on it in the matching tab.</text>
+  <text x="30" y="100" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Coaches and correctors work on it in the matching segment.</text>
 
   <text x="30" y="122" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#135E5F">What owners set</text>
-  <text x="560" y="122" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#135E5F">Which tab the order is in</text>
+  <text x="560" y="122" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#135E5F">Which segment the order is in</text>
 
   <g font-family="'Roboto', sans-serif">
     <rect x="30" y="136" width="440" height="76" rx="6" fill="#FFFFFF" stroke="#A6A6A6"/>
@@ -39,7 +39,7 @@
     <rect x="30" y="400" width="440" height="90" rx="6" fill="#FFFFFF" stroke="#F2AF40" stroke-width="2"/>
     <text x="44" y="424" font-size="13" font-weight="700" fill="#2D2926">Correction workflow and correctors</text>
     <text x="44" y="445" font-size="12" fill="#2D2926">Test learning resource: switch on the workflow, enter people in</text>
-    <text x="44" y="463" font-size="12" fill="#2D2926">the tab «Correctors», then choose «Manual by graders» at the</text>
+    <text x="44" y="463" font-size="12" fill="#2D2926">the segment «Correctors», then choose «Manual by correctors» at the</text>
     <text x="44" y="481" font-size="12" fill="#2D2926">course element.</text>
     <path d="M470 445 L556 445" stroke="#135E5F" stroke-width="2" marker-end="url(#b)"/>
     <rect x="560" y="400" width="310" height="90" rx="6" fill="#135E5F"/>
@@ -63,7 +63,7 @@
   </g>
 
   <text x="30" y="666" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">With «Automatic», OpenOlat evaluates the test itself and releases the result immediately.</text>
-  <text x="30" y="686" font-family="'Roboto', sans-serif" font-size="11" fill="#A6A6A6">Basic condition for the three upper tabs: assessable course element set to manual assessment, person is coach or owner.</text>
+  <text x="30" y="686" font-family="'Roboto', sans-serif" font-size="11" fill="#A6A6A6">Basic condition for the three upper segments: assessable course element set to manual assessment, person is coach or owner.</text>
 
   <defs>
     <marker id="a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 z" fill="#209D9E"/></marker>

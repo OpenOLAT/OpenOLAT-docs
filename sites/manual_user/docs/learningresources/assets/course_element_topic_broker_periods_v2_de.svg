@@ -3,7 +3,7 @@
   <desc id="d">Vier Phasen der Themenbörse mit ihrem Status: Nicht gestartet bis zum Beginn des Auswahlzeitraums, Auswahl im Gange bis zu dessen Ende, Definitive Einschreibung ausstehend bis die Einschreibungen feststehen, danach Einschreibung abgeschlossen. In der dritten Phase teilt der Algorithmus die Themen nach den Prioritäten zu. Den Start löst bei Automatisch OpenOlat aus, bei Manuell lösen ihn Kursbesitzer:innen aus und übernehmen das Ergebnis.</desc>
   <rect x="0" y="0" width="940" height="532" fill="#FFFFFF"/>
   <text x="30" y="40" font-family="'Roboto', sans-serif" font-size="20" font-weight="700" fill="#342C24">Phasen der Themenbörse</text>
-  <text x="30" y="64" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Der Status steht im Tab "Teilnehmer:innen" rechts neben dem Titel, in denselben Farben wie hier.</text>
+  <text x="30" y="64" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Der Status steht im Segment "Teilnehmer:innen" rechts neben dem Titel, in denselben Farben wie hier.</text>
 
   <!-- milestones -->
   <g font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926" text-anchor="middle">
@@ -71,5 +71,5 @@
   <!-- footer -->
   <rect x="30" y="452" width="880" height="64" rx="10" fill="rgba(18, 99, 101, 0.12)"/>
   <text x="50" y="478" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Auswahlzeitraum und Art der Einschreibung legen Kursbesitzer:innen im Tab "Konfiguration" fest.</text>
-  <text x="50" y="500" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Den Button "Daten exportieren" im Tab "Themen" nutzen Sie in jeder Phase.</text>
+  <text x="50" y="500" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Den Button "Daten exportieren" im Segment "Themen" nutzen Sie in jeder Phase.</text>
 </svg>
