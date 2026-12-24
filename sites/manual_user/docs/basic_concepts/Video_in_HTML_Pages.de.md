@@ -117,7 +117,7 @@ Auch ein Video von der Plattform [Nanoo.tv](https://portal.nanoo.tv/) binden Sie
 
 ![Typ Nanoo.tv und ein nanoo.tv-Link im Feld Adresse: Diese zwei Angaben genügen, um ein Nanoo.tv-Video einzubinden](assets/video_in_html_pages_nanoo_v1_de.png){ class="shadow lightbox" title="Tab Allgemein im Dialog Video hinzufügen / editieren · 2026.12.23" }
 
-Soll das Video beim Öffnen der Seite von selbst starten, wählen Sie im Tab "Erweitert" die Option "Sofort starten". OpenOlat ruft das Video dann bei Nanoo.tv mit automatischem Start auf. Der Buchstabe hinter `/link/` in der Adresse spielt dafür keine Rolle. Die übrigen Einstellungen "Startposition" und "Wiederholen" wirken bei Nanoo.tv nicht.
+Soll das Video beim Öffnen der Seite von selbst starten, wählen Sie im Tab "Erweitert" die Option "Sofort starten". OpenOlat ruft das Video dann bei Nanoo.tv mit automatischem Start auf. Lassen Sie dafür das Feld "Vorschau" leer: Mit einem Vorschaubild startet das Video erst beim Klick auf die Abspieltaste. Der Buchstabe hinter `/link/` in der Adresse spielt dafür keine Rolle. Die übrigen Einstellungen "Startposition" und "Wiederholen" wirken bei Nanoo.tv nicht.
 
 ### http (pseudo) Streamingserver (nur .FLV)
 

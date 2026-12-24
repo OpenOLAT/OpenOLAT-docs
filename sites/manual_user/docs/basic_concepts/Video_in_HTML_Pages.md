@@ -117,7 +117,7 @@ You also integrate a video from the platform [Nanoo.tv](https://portal.nanoo.tv/
 
 ![Type Nanoo.tv and a nanoo.tv link in the field Address: these two entries are enough to integrate a Nanoo.tv video](assets/video_in_html_pages_nanoo_v1_en.png){ class="shadow lightbox" title="General tab in the dialog Add/edit video · 2026.12.23" }
 
-If the video is to start by itself when the page is opened, select the option "Start immediately" in the tab "Advanced". OpenOlat then calls up the video at Nanoo.tv with automatic start. The letter after `/link/` in the address does not matter for this. The other settings "Start" and "Repeat" have no effect with Nanoo.tv.
+If the video is to start by itself when the page is opened, select the option "Start immediately" in the tab "Advanced". OpenOlat then calls up the video at Nanoo.tv with automatic start. Leave the field "Preview" empty for this: with a preview image, the video only starts when you click the play button. The letter after `/link/` in the address does not matter for this. The other settings "Start" and "Repeat" have no effect with Nanoo.tv.
 
 ### http (pseudo) streaming server (only .FLV)
 
