@@ -244,7 +244,7 @@ Den Eintrag "Alle Daten löschen" finden Kursbesitzer:innen im Segment "Teilnehm
 
 Nach Klick auf den Eintrag erscheint der Dialog "Daten von Videoaufgabe löschen". Er nennt die Anzahl Personen, deren Resultate endgültig gelöscht werden. Sie bestätigen das Kontrollkästchen "Ich verstehe, dass die Daten endgültig gelöscht werden." und klicken auf "Alle Daten löschen". Vor dem Löschen erstellt OpenOlat eine Archivdatei mit den bisherigen Daten.
 
-![Dialog Daten von Videoaufgabe löschen mit der Anzahl betroffener Personen, dem Kontrollkästchen zur Bestätigung und dem Button Alle Daten löschen](assets/course_element_video_task_delete_all_dialog_v1_de.png){ class="shadow lightbox" title="Sicherheitsabfrage vor dem Löschen aller Daten einer Videoaufgabe · 2026.10.07" }
+![Dialog Daten von Videoaufgabe löschen mit der Anzahl betroffener Personen, dem Kontrollkästchen zur Bestätigung und dem Button Alle Daten löschen](assets/course_element_video_task_delete_all_dialog_v2_de.png){ class="shadow lightbox" title="Sicherheitsabfrage vor dem Löschen aller Daten einer Videoaufgabe · 2026.12.24" }
 
 
 ### Ergebnisse für Betreuer:innen in Tests {: #ergebnisse-fur-betreuerinnen-in-tests}

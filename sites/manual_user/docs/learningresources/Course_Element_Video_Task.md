@@ -244,7 +244,7 @@ Course owners find the entry "Delete all data" in the segment "Participants", in
 
 After clicking on the entry, the dialog "Delete data of video task" appears. It names the number of persons whose results are permanently deleted. You confirm the checkbox "I understand that the data will be definitely deleted." and click "Delete all data". Before deleting, OpenOlat creates an archive file with the previous data.
 
-![Dialog Delete data of video task with the number of affected users, the confirmation checkbox and the Delete all data button](assets/course_element_video_task_delete_all_dialog_v1_en.png){ class="shadow lightbox" title="Confirmation prompt before deleting all data of a video task · 2026.10.07" }
+![Dialog Delete data of video task with the number of affected users, the confirmation checkbox and the Delete all data button](assets/course_element_video_task_delete_all_dialog_v2_en.png){ class="shadow lightbox" title="Confirmation prompt before deleting all data of a video task · 2026.12.24" }
 
 
 ### Results for coaches in tests {: #results-for-test-coaches}

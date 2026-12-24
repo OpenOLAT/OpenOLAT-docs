@@ -166,19 +166,19 @@ Via "Reset Topic status to "Vacancies"", you open a topic for selection again, e
 
 ###  Managing participants
 
-As a topic author, you decide who receives your topic if participants are accepted manually. If somebody applies, the topic is set to "Check participants" on the home page of the topic assignment.
+If the option ["Topic authors have to accept participants"](#accept_participants) is switched on in the course editor, you decide as a topic author who receives your topic. If somebody applies, the topic is set to "Check participants" on the home page of the topic assignment.
 
 ![Marked column Topic status: one topic with "Check participants", two topics without applications with "No participants to check"](assets/course_element_topic_assignment_check_participants_v1_en.png){ class="shadow lightbox" title="Home page of the topic assignment · 2026.12.24" }
 
-Click on the title of the topic and open the tab "Administration of users". It is divided into groups: "Responsible for the topic" contains the topic authors, "Participants accepted" the people who have received the topic. With manual acceptance, there is also the group "Candidates" with the applications.
+Click on the title of the topic and open the tab "Administration of users". It is divided into groups: "Responsible for the topic" contains the topic authors, "Participants accepted" the people who have received the topic. If the option is switched on, there is also the group "Candidates" with the applications.
 
 ![Under "Candidates" there are two applications, below them the buttons "Transfer as participant" and "Remove"; the group "Participants accepted" is still empty](assets/course_element_topic_assignment_user_management_v2_en.png){ class="shadow lightbox" title="Topic, tab Administration of users · 2026.12.24" }
 
-Under "Candidates", select the people to whom you assign the topic and click on "Transfer as participant". OpenOlat moves them to the group "Participants accepted". Then select the remaining candidates and click on "Remove". OpenOlat notifies both groups by e-mail if you wish.
+Under "Candidates", select the people to whom you assign the topic and click on "Transfer as participant". OpenOlat moves them to the group "Participants accepted". Then select the remaining candidates and click on "Remove". In both steps, you choose whether OpenOlat notifies the people by e-mail.
 
-You can repeat the procedure until all places are assigned. If you want to end the applications earlier, click on the button "Set topic status to "Filled"" in the tab "Description".
+You can repeat the procedure until all places are assigned. If you want to end the applications earlier, set the topic status to "Filled" with the button in the tab "Description".
 
-You can also enter people without an application: In the group "Participants accepted", you add one person with "Add participant" :o_icon_o_icon_add_member: and several at once with "Import". In the group "Responsible for the topic", you add further topic authors with "Add user" and sign them out again with "Remove".
+You can also enter people yourself: In the group "Participants accepted", you add one person with "Add participant" :o_icon_o_icon_add_member: and several at once with "Import". In the group "Responsible for the topic", you add further topic authors with "Add user" and sign them out again with "Remove".
 
 ### How to upload and return files
 

@@ -85,8 +85,7 @@ Die in den Kursbaustein Dateidiskussion hochgeladenen Dateien werden in einem Pf
 
 ### Wie wird ein Diskussionsthema eröffnet?
 
-Unterhalb der diskutierten Datei steht die "Übersicht der Diskussionsthemen". Mit dem Button "Diskussionsthema eröffnen" beginnen Sie ein neues Thema.
-Es sind mehrere Diskussionsthemen pro Dokument möglich.
+Öffnen Sie im Kursbaustein die Datei. Unterhalb der Datei steht die "Übersicht der Diskussionsthemen". Mit dem Button "Diskussionsthema eröffnen" beginnen Sie ein neues Thema. Zu jeder Datei können Sie mehrere Themen eröffnen.
 
 ![Die Übersicht der Diskussionsthemen zeigt je Thema die Zahl der Beiträge und was neu ist, darüber eröffnen Sie mit dem Button ein weiteres Thema](assets/course_element_file_dialog_topic_overview_v1_de.png){ class="shadow lightbox" title="Übersicht der Diskussionsthemen einer Datei · 2026.12.24" }
 
@@ -108,16 +107,17 @@ Beim Erstellen oder Bearbeiten eines Beitrags können zudem Dateien angehängt w
 
 ### Welche Aufgabe haben Moderator:innen?
 
-Moderator:innen haben gewöhnlich die Aufgaben, 
+Moderator:innen haben gewöhnlich drei Aufgaben:
 
-* die Diskussion in Gang zu setzen (z.B. indem sie eine Datei als Diskussionsgrundlage hochladen),
-* prüfend zu beobachten (inhaltliche Kontrolle und Steuerung),
-* bei Bedarf korrigierend einzugreifen. (Sie können z.B. ein Diskussionsthema mit beleidigenden, unpassenden Beiträgen über das 3-Punkte-Menü mit "Diskussion verbergen" ausblenden. Änderungen von Moderator:innen an einem Forumsbeitrag werden angezeigt.)
+* Sie setzen die Diskussion in Gang, zum Beispiel mit einer Datei als Diskussionsgrundlage.
+* Sie beobachten und steuern die Diskussion inhaltlich.
+* Sie greifen bei Bedarf ein.
 
+Ein Diskussionsthema mit beleidigenden oder unpassenden Beiträgen blenden Sie aus: Öffnen Sie das Diskussionsthema und wählen Sie im 3-Punkte-Menü oberhalb der Beiträge "Diskussion verbergen". Das Menü sehen Sie im Bild unter [Ein Diskussionsthema beenden](#close_topic). Bearbeiten Moderator:innen einen Beitrag, steht die Änderung in der Kopfzeile des Beitrags.
 
 !!! note "Hinweis"
 
-    Diese Aufgabe kann im Tab "Konfiguration" allen Betreuer:innen zugewiesen werden. Auch weitere Einzelpersonen können namentlich genannt und berechtigt werden.
+    Wer moderiert, legen Sie im Kurseditor im Tab "Konfiguration" fest: alle Betreuer:innen oder einzelne Personen (siehe [Wer darf Dateien hochladen, mitdiskutieren und moderieren?](#uploading-files)).
 
 
 ### Beiträge durchsuchen, Darstellung der Diskussion

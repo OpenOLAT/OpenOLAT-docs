@@ -103,14 +103,14 @@ Geben Sie die Anzahl im Pflichtfeld "Auswahl pro Teilnehmer:in" ein und klicken 
 
 ## Auswahl betreuen (Perspektive Kursbetreuer:in) {: #selection_coaching}
 
-### Ansicht Kursbausteine {: #selection_coaching_view_elements}
+### Stand der Auswahl je Person {: #selection_coaching_view_elements}
 
-Als Betreuer:in sehen Sie auf einen Blick, wer noch nicht fertig gewählt hat. Öffnen Sie dazu im Kursmenü den Kursbaustein "Auswahl". Das Segment "Teilnehmer:innen" listet die Teilnehmenden auf. Die Spalte "Ausgewählt" zeigt, wie viele Kursbausteine jede Person gewählt hat. Ein Warndreieck neben der Zahl bedeutet, dass noch Kursbausteine fehlen.
+Als Betreuer:in sehen Sie auf einen Blick, wer noch wählen muss. Öffnen Sie dazu im Kursmenü den Kursbaustein "Auswahl". Das Segment "Teilnehmer:innen" listet die Teilnehmenden auf. Die Spalte "Ausgewählt" zeigt, wie viele Kursbausteine jede Person gewählt hat. Ein Warndreieck neben der Zahl bedeutet, dass die Person weitere Kursbausteine wählen muss.
 
-Welche Kursbausteine eine Person gewählt hat, sehen Sie, wenn Sie ihre Zeile mit dem Plus-Symbol aufklappen. Die Spalte "Durchführung" zeigt den Stand:
+Klappen Sie die Zeile einer Person mit dem Plus-Symbol auf, um ihre Kursbausteine zu sehen. Die Spalte "Durchführung" zeigt den Stand:
 
-* **"Ausgenommen":** Der Kursbaustein gehört zum Angebot und ist noch ungewählt.
-* **"Obligatorisch" oder "Freiwillig":** Die Person hat den Kursbaustein gewählt. Welcher Wert steht, hängt von der Durchführung des Kursbausteins "Auswahl" ab.
+* **"Obligatorisch" oder "Freiwillig":** Die Person hat den Kursbaustein gewählt. Welcher der beiden Werte erscheint, hängt von der Durchführung des Kursbausteins "Auswahl" ab.
+* **"Ausgenommen":** So stehen die übrigen Kursbausteine des Angebots in der Liste.
 
 ![Die Spalte "Ausgewählt" zeigt mit einem Warndreieck, wer noch wählen muss, und in der aufgeklappten Zeile zeigt "Durchführung", welche Kursbausteine gewählt sind](assets/course_element_selection_coach1_v2_de.png){ class="shadow lightbox" title="Kursbaustein Auswahl aus Sicht der Betreuung · 2026.12.24" }
 

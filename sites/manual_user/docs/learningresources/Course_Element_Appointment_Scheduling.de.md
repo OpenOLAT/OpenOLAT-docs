@@ -99,15 +99,15 @@ Erläutern Sie, worum es geht. Teilnehmende sehen den Text über den Terminen.
 
 #### Typ {: #occasion_type}
 
-Wählen Sie "Terminbuchung", wenn sich Teilnehmende für einen oder mehrere feste Termine einschreiben, zum Beispiel für Labortermine. Wählen Sie "Terminfindung", wenn Sie einen gemeinsamen Termin suchen. Typ und Wahlregeln ändern Sie, bis sich die erste Person einträgt.
+Wählen Sie "Terminbuchung", wenn sich Teilnehmende für einen oder mehrere feste Termine einschreiben, zum Beispiel für Labortermine. Wählen Sie "Terminfindung", wenn Sie einen gemeinsamen Termin suchen. Den Typ und die Optionen "Auswahl mehrerer Termine" und "Terminbestätigung durch Organisator" können Sie ändern, bis sich die erste Person einträgt.
 
 #### Konfiguration {: #occasion_configuration}
 
-"Auswahl mehrerer Termine": Teilnehmende wählen mehr als einen Termin.<br>"Teilnehmer:innen für andere Teilnehmer:innen sichtbar": Alle sehen, wer sich eingetragen hat.<br>"Terminbestätigung durch Organisator" (nur bei der Terminbuchung): Ein gewählter Termin gilt erst, wenn Sie ihn [bestätigen](#config_appointment). Bis dahin tragen sich Teilnehmende selbst wieder aus. Ohne diese Option ist jede Wahl sofort verbindlich.
+"Auswahl mehrerer Termine": Teilnehmende wählen mehr als einen Termin.<br>"Teilnehmer:innen für andere Teilnehmer:innen sichtbar": Alle sehen, wer sich eingetragen hat.<br>"Terminbestätigung durch Organisator" (nur bei der Terminbuchung): Ein gewählter Termin gilt erst, wenn Sie ihn [bestätigen](#config_appointment). Bis dahin können sich Teilnehmende selbst wieder austragen. Ist die Option ausgeschaltet, gilt jede Wahl sofort.
 
 #### Organisator:in {: #occasion_organizer}
 
-Wählen Sie, wer den Anlass organisiert. Steht Ihre eigene Rolle zur Auswahl, sind Sie bereits ausgewählt. Teilnehmende sehen den Namen neben dem Titel des Anlasses. Betreuer:innen sehen nur die Anlässe, bei denen sie hier eingetragen sind.
+Wählen Sie, wer den Anlass organisiert. Zur Auswahl stehen die Personen mit den Rollen, die im Kurseditor unter [Organisatoren](#organizers) festgelegt sind. Gehören Sie dazu, sind Sie bereits ausgewählt. Teilnehmende sehen den Namen neben dem Titel des Anlasses. Betreuer:innen sehen nur die Anlässe, bei denen sie hier eingetragen sind.
 
 #### Ort {: #occasion_location}
 
@@ -119,7 +119,7 @@ Bei der Terminbuchung begrenzen Sie die Anzahl Plätze je Termin. Auch dieser We
 
 #### Einschreibefrist {: #enrollment_deadline}
 
-Mit dem Schalter "Einschreibefrist" legen Sie fest, ob eine Frist gilt. Ist der Schalter aktiviert, geben Sie im Zeitfeld an, wie lange vor Beginn des Termins die Einschreibung endet (Format "1d 1h 1m", also z.B. "1d" für einen Tag). Die Einschreibefrist lässt sich auch nachträglich beim Bearbeiten eines bestehenden Termins ein- und ausschalten oder ändern. :octicons-tag-16:{ title="ab Release 20.3.1 (OO-9387)" }
+Mit dem Schalter "Einschreibefrist" legen Sie fest, ob eine Frist gilt. Ist der Schalter aktiviert, geben Sie im Zeitfeld an, wie lange vor Beginn des Termins die Einschreibung endet (Format "1d 1h 1m" für Tage, Stunden und Minuten, z.B. "1d" für einen Tag). Die Einschreibefrist lässt sich auch nachträglich beim Bearbeiten eines bestehenden Termins ein- und ausschalten oder ändern. :octicons-tag-16:{ title="ab Release 20.3.1 (OO-9387)" }
 
 #### Terminart {: #appointment_type}
 
@@ -127,7 +127,7 @@ Die Terminart bestimmt, wie Sie die Termine eingeben. "Dauer" eignet sich für g
 
 #### Termine {: #occasion_appointments}
 
-Bei "Dauer" und "Start/Ende" fügen Sie mit dem Plus-Symbol weitere Termine hinzu und entfernen sie mit dem Minus-Symbol. Bei "Dauer" schlägt OpenOlat für den zweiten Termin denselben Tag und eine spätere Stunde vor, nach einem Termin von 14:00 bis 14:30 Uhr zum Beispiel 15:00 Uhr. Passen Sie die Uhrzeit bei Bedarf an: Für weitere Termine übernimmt OpenOlat Dauer und Abstand der beiden vorherigen. Bei "Start/Ende" übernimmt OpenOlat Datum und Uhrzeiten, und Sie ändern nur das Datum. Bei "Wiederkehrend" geben Sie den ersten Termin mit Uhrzeit, die Wochentage und den letzten Termin an.
+Mit dem Plus-Symbol fügen Sie bei "Dauer" und "Start/Ende" weitere Termine hinzu, mit dem Minus-Symbol entfernen Sie sie.<br>"Dauer": OpenOlat schlägt den zweiten Termin am selben Tag zu einer späteren Stunde vor. Auf einen Termin von 14:00 bis 14:30 Uhr folgt zum Beispiel einer um 15:00 Uhr. Passen Sie die Uhrzeit bei Bedarf an, etwa auf 14:30 Uhr. Ab dem dritten Termin übernimmt OpenOlat die Dauer und den Abstand der beiden Termine davor.<br>"Start/Ende": OpenOlat übernimmt Datum und Uhrzeiten, und Sie ändern nur das Datum.<br>"Wiederkehrend": Sie geben den ersten Termin mit Uhrzeit, die Wochentage und den letzten Termin an.
 
 #### Online Termin {: #online_meeting}
 
@@ -186,13 +186,13 @@ Entfernen Sie die letzte Person aus einem sofort bestätigten Termin oder buchen
 
 ![Übersicht aus Teilnehmendensicht mit zwei Anlässen als Kacheln: Der Link heisst "Termine auswählen", wenn mehrere Termine wählbar sind, sonst "Eintragen"](assets/course_element_appointment_scheduling_participant_overview_v1_de.png){ class="shadow lightbox" title="Kursbaustein Terminplanung aus Teilnehmendensicht · 2026.12.24" }
 
-Gibt es nur einen Anlass und haben Sie noch keinen Termin gewählt, sehen Sie die Termine direkt.
+Gibt es nur einen Anlass, sehen Sie vor Ihrer ersten Wahl direkt die Termine.
 
 Mit "Eintragen" wählen Sie einen Termin. Je nach Konfiguration wählen Sie mehrere Termine oder schreiben einen Kommentar dazu. Ist eine Einschreibefrist gesetzt, steht am Termin, bis wann Sie sich eintragen können.
 
-![Terminauswahl: Der gewählte Termin trägt den Status "Geplant" und den Button "Austragen", freie Termine zeigen "Eintragen" und mit "Eintragen bis" die Einschreibefrist](assets/course_element_appointment_scheduling_participant_selection_v1_de.png){ class="shadow lightbox" title="Terminauswahl aus Teilnehmendensicht · 2026.12.24" }
+Trägt ein gewählter Termin den Status "Geplant", steht die Bestätigung der Organisator:innen aus. Bis zur Bestätigung können Sie sich mit "Austragen" wieder austragen. Einen bestätigten Termin ändern die Organisator:innen für Sie. Gilt Ihre Wahl sofort, fragt OpenOlat vor dem Eintragen nach.
 
-Trägt ein gewählter Termin den Status "Geplant", ist er noch nicht bestätigt, und Sie tragen sich mit "Austragen" wieder aus. Einen bestätigten Termin ändern die Organisator:innen für Sie. Gilt Ihre Wahl sofort, fragt OpenOlat vor dem Eintragen nach.
+![Terminauswahl: Der gewählte Termin trägt den Status "Geplant" und den Button "Austragen", freie Termine zeigen "Eintragen" und mit "Eintragen bis" die Einschreibefrist](assets/course_element_appointment_scheduling_participant_selection_v1_de.png){ class="shadow lightbox" title="Terminauswahl aus Teilnehmendensicht · 2026.12.24" }
 
 Mit den Tabs "Alle", "Zukünftige", "Ausgewählte" und bei der Terminbuchung "Ausgebucht" grenzen Sie die Liste ein. Bei jedem Termin sehen Sie, wer sich eingetragen hat, sofern die Organisator:innen das zulassen. So finden Sie eine Person, mit der Sie einen Termin tauschen möchten. Den Tausch nehmen die Organisator:innen vor.
 

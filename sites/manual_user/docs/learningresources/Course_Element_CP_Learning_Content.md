@@ -23,13 +23,13 @@ You configure the course element in the course editor in the tabs "Learning cont
 
 ## Tab Learning content :octicons-tag-16:{ title="New edition from Release 16.2" } {: #tab_learning_content}
 
-In the "Learning content" tab, you define which CP the course element shows. In OpenOlat, a CP is a learning resource of its own that you can use in several courses. As long as no CP is embedded, the tab shows the note "No CP learning content selected yet" and offers three ways:
+In the "Learning content" tab, you define which CP the course element shows. In OpenOlat, a CP is a learning resource of its own that you can use in several courses. In a new course element, the tab shows the note "No CP learning content selected yet" and offers three ways:
 
 * **Select**: You connect the course element with a CP that already exists as a learning resource.
 * **Create**: You create a new learning resource "CP learning content", which OpenOlat connects with the course element right away. You then add its pages with "Edit learning resource", see [Create CP learning content](CP_Editor.md).
 * **Import**: You upload a CP that exists as a ZIP file with the file "imsmanifest.xml".
 
-With "Select", the dialog "Select CP learning content" opens. It first shows the view "My CP learning content" with all CPs you own. Click the row of a CP and then "Select" to assign the CP to the course element. Which CPs the other views show and what the tip in the dialog means is described under [Selecting a learning resource](General_Configuration_of_Course_Elements.md#select_learning_resource).
+With "Select", the dialog "Select CP learning content" opens. It first shows the view "My CP learning content" with all CPs you own. Click the row of a CP and then "Select" to assign the CP to the course element. The section [Selecting a learning resource](General_Configuration_of_Course_Elements.md#select_learning_resource) explains the other views and the tip in the dialog.
 
 Once a CP is embedded, the tab shows its title. With "Preview" you see the CP with the settings of this course element even before you publish the course.
 
@@ -37,9 +37,9 @@ With the button "Edit learning resource" you open the learning resource "CP lear
 
 With "Replace" you select a different CP. Via the arrow next to it, you create a new one with "Create" or upload one with "Import".
 
-![Embedded CP learning content with the buttons "Preview" and "Replace" and the button "Edit learning resource", below it the switched-on checkbox "Show CP navigation within the course menu"](assets/course_element_cp_learning_content_tab_content1_v4_en.png){ class="shadow lightbox" title="Course editor, CP learning content, tab Learning content · 2026.12.24" }
-
 A content package usually consists of several pages. If the option "Show CP navigation within the course menu" is switched on, OpenOlat shows the structure of these pages directly in the course menu, as in the [image at the beginning of this page](#CP_learning_content). In a new course element, it is switched on.
+
+![Embedded CP learning content with the buttons "Preview" and "Replace" and the button "Edit learning resource", below it the switched-on checkbox "Show CP navigation within the course menu"](assets/course_element_cp_learning_content_tab_content1_v4_en.png){ class="shadow lightbox" title="Course editor, CP learning content, tab Learning content · 2026.12.24" }
 
 If the option is switched off, participants page through the CP pages with the arrows at the top right of the content after opening the course element.
 

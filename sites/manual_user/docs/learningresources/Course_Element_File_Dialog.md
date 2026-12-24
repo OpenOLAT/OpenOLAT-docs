@@ -85,8 +85,7 @@ The files uploaded to the course element "File dialog" are stored in a path with
 
 ### How is a discussion topic opened?
 
-Below the discussed file is the "Overview of topics". With the button "Open new topic", you start a new topic.
-Several discussion topics per document are possible.
+Open the file in the course element. Below the file is the "Overview of topics". With the button "Open new topic", you start a new topic. You can open several topics for each file.
 
 ![The overview of topics shows the number of posts per topic and what is new, with the button above it you open another topic](assets/course_element_file_dialog_topic_overview_v1_en.png){ class="shadow lightbox" title="Overview of topics for a file · 2026.12.24" }
 
@@ -108,16 +107,17 @@ Files can also be attached when creating or editing a post.
 
 ### What is the role of moderators?
 
-Moderators usually have the following tasks:
+Moderators usually have three tasks:
 
-* getting the discussion going (e.g. by uploading a file as the basis for discussion),
-* observing in a controlling manner (monitoring and steering the content),
-* taking corrective action when needed. (For example, you can hide a discussion topic with offensive, inappropriate posts via the 3-dot menu with "Hide discussion". Changes made by moderators to a forum post are displayed.)
+* They get the discussion going, for example with a file as the basis for discussion.
+* They monitor and steer the content of the discussion.
+* They step in when needed.
 
+You hide a discussion topic with offensive or inappropriate posts as follows: Open the discussion topic and select "Hide discussion" in the 3-dot menu above the posts. The menu is shown in the image under [Closing a discussion topic](#close_topic). If moderators edit a post, the change is shown in the header of the post.
 
 !!! note "Note"
 
-    This task can be assigned to all coaches in the "Configuration" tab. Other individual persons can also be named and authorised.
+    You define who moderates in the course editor, in the "Configuration" tab: all coaches or individual people (see [Who may upload files, take part in the discussion and moderate?](#uploading-files)).
 
 
 ### Searching posts, appearance of the discussion

@@ -104,14 +104,14 @@ Enter the number in the mandatory field "Selections per participant" and click o
 
 ## Coaching (Perspective coach) {: #selection_coaching}
 
-### View course elements {: #selection_coaching_view_elements}
+### Selection status per person {: #selection_coaching_view_elements}
 
-As a coach, you see at a glance who has not finished selecting yet. To do so, open the course element "Selection" in the course menu. The segment "Participants" lists the participants. The column "Selected" shows how many course elements each person has selected. A warning triangle next to the number means that course elements are still missing.
+As a coach, you see at a glance who still has to select. To do so, open the course element "Selection" in the course menu. The segment "Participants" lists the participants. The column "Selected" shows how many course elements each person has selected. A warning triangle next to the number means that the person has to select further course elements.
 
-To see which course elements a person has selected, expand their row with the plus symbol. The column "Execution" shows the current state:
+Expand the row of a person with the plus symbol to see their course elements. The column "Execution" shows the current state:
 
-* **"Excluded":** The course element is on offer and has not been selected yet.
-* **"Mandatory" or "Optional":** The person has selected the course element. Which value is shown depends on the execution of the course element "Selection".
+* **"Mandatory" or "Optional":** The person has selected the course element. Which of the two values is shown depends on the execution of the course element "Selection".
+* **"Excluded":** This is how the other course elements on offer appear in the list.
 
 ![With a warning triangle, the column "Selected" shows who still has to select, and in the expanded row, "Execution" shows which course elements are selected](assets/course_element_selection_coach1_v2_en.png){ class="shadow lightbox" title="Course element Selection as seen by coaches · 2026.12.24" }
 

@@ -99,15 +99,15 @@ Explain what it is about. Participants see the text above the appointments.
 
 #### Type {: #occasion_type}
 
-Choose "Appointment booking" if participants enrol for one or more fixed appointments, for example for lab appointments. Choose "Appointment finding" if you are looking for a joint appointment. You can change type and selection rules until the first person enrols.
+Choose "Appointment booking" if participants enrol for one or more fixed appointments, for example for lab appointments. Choose "Appointment finding" if you are looking for a joint appointment. You can change the type and the options "Selection of several appointments" and "Confirmation by organizer" until the first person enrols.
 
 #### Configuration {: #occasion_configuration}
 
-"Selection of several appointments": Participants select more than one appointment.<br>"Participants visible to other participants": Everybody sees who has enrolled.<br>"Confirmation by organizer" (only for the appointment booking): A selected appointment is only valid once you [confirm](#config_appointment) it. Until then, participants deselect it themselves if needed. Without this option, every selection is binding immediately.
+"Selection of several appointments": Participants select more than one appointment.<br>"Participants visible to other participants": Everybody sees who has enrolled.<br>"Confirmation by organizer" (only for the appointment booking): A selected appointment is only valid once you [confirm](#config_appointment) it. Until then, participants can deselect it themselves. If the option is switched off, every selection applies immediately.
 
 #### Organizer {: #occasion_organizer}
 
-Choose who organises the occasion. If your own role is available for selection, you are already selected. Participants see the name next to the title of the occasion. Coaches only see the occasions in which they are entered here.
+Choose who organises the occasion. You can choose from the people with the roles that are defined in the course editor under [Organizers](#organizers). If you are one of them, you are already selected. Participants see the name next to the title of the occasion. Coaches only see the occasions in which they are entered here.
 
 #### Location {: #occasion_location}
 
@@ -119,7 +119,7 @@ For the appointment booking, you limit the number of seats per appointment. This
 
 #### Enrollment deadline {: #enrollment_deadline}
 
-Use the "Enrollment deadline" toggle to define whether a deadline applies. When the toggle is enabled, use the time field to specify how long before the start of the appointment enrolment ends (format "1d 1h 1m", e.g. "1d" for one day). The enrolment deadline can also be toggled on or off and changed later when editing an existing appointment. :octicons-tag-16:{ title="from Release 20.3.1 (OO-9387)" }
+Use the "Enrollment deadline" toggle to define whether a deadline applies. When the toggle is enabled, use the time field to specify how long before the start of the appointment enrolment ends (format "1d 1h 1m" for days, hours and minutes, e.g. "1d" for one day). The enrolment deadline can also be toggled on or off and changed later when editing an existing appointment. :octicons-tag-16:{ title="from Release 20.3.1 (OO-9387)" }
 
 #### Type of appointment {: #appointment_type}
 
@@ -127,7 +127,7 @@ The type of appointment determines how you enter the appointments. "Duration" is
 
 #### Appointments {: #occasion_appointments}
 
-For "Duration" and "Start/End", you add further appointments with the plus symbol and remove them with the minus symbol. For "Duration", OpenOlat suggests the same day and a later hour for the second appointment, for example 3:00 PM after an appointment from 2:00 PM to 2:30 PM. Adjust the time if necessary: For further appointments, OpenOlat adopts the duration and the interval of the two previous ones. For "Start/End", OpenOlat adopts date and times, and you only change the date. For "Recurring", you enter the first appointment with its time, the days of the week and the last appointment.
+With the plus symbol, you add further appointments for "Duration" and "Start/End", and with the minus symbol you remove them.<br>"Duration": OpenOlat suggests the second appointment on the same day at a later hour. An appointment from 2:00 PM to 2:30 PM is followed, for example, by one at 3:00 PM. Adjust the time if necessary, for example to 2:30 PM. From the third appointment on, OpenOlat adopts the duration and the interval of the two appointments before it.<br>"Start/End": OpenOlat adopts date and times, and you only change the date.<br>"Recurring": You enter the first appointment with its time, the days of the week and the last appointment.
 
 #### Online meeting {: #online_meeting}
 
@@ -186,13 +186,13 @@ If you open the course element as a participant, you see the occasions for which
 
 ![Overview from the participant view with two occasions as tiles: The link is called "Select appointments" if several appointments can be selected, otherwise "Select"](assets/course_element_appointment_scheduling_participant_overview_v1_en.png){ class="shadow lightbox" title="Course element Appointment scheduling for participants · 2026.12.24" }
 
-If there is only one occasion and you have not selected an appointment yet, you see the appointments directly.
+If there is only one occasion, you see the appointments directly before your first selection.
 
 With "Select", you choose an appointment. Depending on the configuration, you select several appointments or write a comment. If an enrolment deadline is set, the appointment shows until when you can enrol.
 
-![Appointment selection: The selected appointment has the status "Unconfirmed" and the button "Deselect", free appointments show "Select" and the enrollment deadline with "Select until"](assets/course_element_appointment_scheduling_participant_selection_v1_en.png){ class="shadow lightbox" title="Appointment selection for participants · 2026.12.24" }
+If a selected appointment has the status "Unconfirmed", the confirmation by the organizers is pending. Until it is confirmed, you can withdraw with "Deselect". A confirmed appointment is changed for you by the organizers. If your selection applies immediately, OpenOlat asks for confirmation before enrolling you.
 
-If a selected appointment has the status "Unconfirmed", the organizers have not confirmed it yet, and you can withdraw with "Deselect". A confirmed appointment is changed for you by the organizers. If your selection applies immediately, OpenOlat asks for confirmation before enrolling you.
+![Appointment selection: The selected appointment has the status "Unconfirmed" and the button "Deselect", free appointments show "Select" and the enrollment deadline with "Select until"](assets/course_element_appointment_scheduling_participant_selection_v1_en.png){ class="shadow lightbox" title="Appointment selection for participants · 2026.12.24" }
 
 You narrow down the list with the tabs "All", "Future", "Selected" and, for an appointment booking, "Fully booked". For each appointment, you see who has enrolled, provided the organizers allow this. In this way, you find a person with whom you would like to swap an appointment. The organizers carry out the swap.
 

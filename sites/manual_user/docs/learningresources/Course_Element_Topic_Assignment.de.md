@@ -165,19 +165,19 @@ Wählen Sie "Themenstatus auf "Belegt" setzen", wenn keine weiteren Teilnehmende
 
 ### Teilnehmende verwalten
 
-Als themenverantwortliche Person entscheiden Sie bei manueller Annahme, wer Ihr Thema erhält. Bewirbt sich jemand, steht das Thema auf der Startseite der Themenvergabe auf "Teilnehmer:in prüfen".
+Ist im Kurseditor die Option ["Themenverantwortliche müssen Teilnehmer:innen akzeptieren"](#accept_participants) eingeschaltet, entscheiden Sie als themenverantwortliche Person, wer Ihr Thema erhält. Bewirbt sich jemand, steht das Thema auf der Startseite der Themenvergabe auf "Teilnehmer:in prüfen".
 
 ![Markierte Spalte Themenstatus: zwei Themen mit "Teilnehmer:in prüfen", ein Thema ohne Bewerbung mit "Keine Teilnehmer:innen zu prüfen"](assets/course_element_topic_assignment_check_participants_v1_de.png){ class="shadow lightbox" title="Startseite der Themenvergabe · 2026.11.03" }
 
-Klicken Sie auf den Titel des Themas und öffnen Sie den Tab "Verwaltung Benutzer:innen". Er ist in Gruppen gegliedert: In "Zuständig für dieses Thema" stehen die Themenverantwortlichen, in "Akzeptierte Teilnehmer:innen" die Personen, die das Thema erhalten haben. Bei manueller Annahme kommt die Gruppe "Kandidaten" mit den Bewerbungen dazu.
+Klicken Sie auf den Titel des Themas und öffnen Sie den Tab "Verwaltung Benutzer:innen". Er ist in Gruppen gegliedert: In "Zuständig für dieses Thema" stehen die Themenverantwortlichen, in "Akzeptierte Teilnehmer:innen" die Personen, die das Thema erhalten haben. Ist die Option eingeschaltet, kommt die Gruppe "Kandidaten" mit den Bewerbungen dazu.
 
 ![Unter "Kandidaten" stehen zwei Bewerbungen, darunter die Buttons "Als Teilnehmer:in übernehmen" und "Entfernen"; die Gruppe "Akzeptierte Teilnehmer:innen" ist noch leer](assets/course_element_topic_assignment_user_management_v2_de.png){ class="shadow lightbox" title="Thema, Tab Verwaltung Benutzer:innen · 2026.12.24" }
 
-Markieren Sie unter "Kandidaten" die Personen, denen Sie das Thema vergeben, und klicken Sie auf "Als Teilnehmer:in übernehmen". OpenOlat verschiebt sie in die Gruppe "Akzeptierte Teilnehmer:innen". Markieren Sie danach die übrigen Kandidat:innen und klicken Sie auf "Entfernen". Beide Gruppen benachrichtigt OpenOlat auf Ihren Wunsch per E-Mail.
+Markieren Sie unter "Kandidaten" die Personen, denen Sie das Thema vergeben, und klicken Sie auf "Als Teilnehmer:in übernehmen". OpenOlat verschiebt sie in die Gruppe "Akzeptierte Teilnehmer:innen". Markieren Sie danach die übrigen Kandidat:innen und klicken Sie auf "Entfernen". Bei beiden Schritten wählen Sie, ob OpenOlat die Personen per E-Mail benachrichtigt.
 
-Sie können den Vorgang wiederholen, bis alle Plätze vergeben sind. Wollen Sie die Bewerbungen vorher beenden, klicken Sie im Tab "Beschreibung" auf den Button "Themenstatus auf "Belegt" setzen".
+Sie können den Vorgang wiederholen, bis alle Plätze vergeben sind. Wollen Sie die Bewerbungen vorher beenden, setzen Sie den Themenstatus im Tab "Beschreibung" mit dem Button auf "Belegt".
 
-Sie können Personen auch ohne Bewerbung eintragen: In der Gruppe "Akzeptierte Teilnehmer:innen" fügen Sie mit "Teilnehmer:in hinzufügen" :o_icon_o_icon_add_member: eine Person hinzu, mit "Import" mehrere auf einmal. In der Gruppe "Zuständig für dieses Thema" ergänzen Sie mit "Benutzer:in hinzufügen" weitere Themenverantwortliche und tragen sie mit "Entfernen" wieder aus.
+Sie können Personen auch selbst eintragen: In der Gruppe "Akzeptierte Teilnehmer:innen" fügen Sie mit "Teilnehmer:in hinzufügen" :o_icon_o_icon_add_member: eine Person hinzu, mit "Import" mehrere auf einmal. In der Gruppe "Zuständig für dieses Thema" ergänzen Sie mit "Benutzer:in hinzufügen" weitere Themenverantwortliche und tragen sie mit "Entfernen" wieder aus.
 
 ### Dateien herunterladen und zurückgeben
 
