@@ -17,7 +17,7 @@ Mit den Optionen "Als Eingabefeld" und "Als Login-Button" legen Sie fest, wie di
 **Zweck:**<br>
 Wenn das primäre Anmeldeverfahren nicht das OpenOlat-Login ist, dann soll oft das Eingabefeld für das OpenOlat-Login nicht direkt und prominent angezeigt werden. Ein Eingabefeld fordert zur Eingabe auf, und die Benutzer:innen geben sofort ihren (falschen) Anmeldenamen ein, statt die übrigen Anmeldeverfahren zu beachten.<br>
 Mit einer Schaltfläche neben anderen Schaltflächen (andere Anmeldeverfahren) fällt die Entscheidung für ein bestimmtes Anmeldeverfahren überlegter.<br>
-![Eingabefeld für den Anmeldenamen im Vergleich zur Schaltfläche anstelle des Eingabefeldes](assets/login_password_and_authentication_login_v1_de.png){ class="shadow lightbox" title="Login-Seite von OpenOlat" }
+![Login-Seite mit Eingabefeld, daneben dieselbe Seite mit dem Button Mit OpenOlat Konto anmelden](assets/login_password_and_authentication_login_v2_de.png){ class="shadow lightbox" title="Login-Seite von OpenOlat · 2026.12.24" }
 
 ### One Time Code [:octicons-tag-16:{ title="ab Release 21.0 (OO-9509)" }](https://track.frentix.com/issue/OO-9509) {: #one_time_code}
 
