@@ -236,7 +236,13 @@ Here you insert the topics as rows of an Excel spreadsheet. In Excel, copy the r
 
 Identifier *, Title *, Description, Min. *, Max. *, Begin, End, Group restriction, followed by one column for each custom field with the input type "Text", in the order of the fields in the "Custom fields" tab. In the images above, this is the column "ECTS points".
 
-If the course element already contains a topic with the same identifier, OpenOlat updates this topic with the imported data. For this, use exactly the same upper and lower case as in the existing identifier. Each identifier may appear only once in the import. Use letters and digits, such as "SEM01", because the identifier also serves as the folder name for the files of the topic. Enter "Begin" and "End" as a date, for example 15.03.2027. The column "Group restriction" takes the numbers of groups of this course, several of them separated by commas. You find the number of a group in its administration in the tab "Description" under "Details" in the field "Id". If the import contains all existing topics, OpenOlat adopts the order of the rows as the order of the topics.
+You fill in these columns as follows:
+
+* **Identifier:** Use letters and digits, such as "SEM01", because the identifier also serves as the folder name for the files of the topic. Each identifier may appear only once in the import.
+* **Begin, End:** Enter a date, for example 15.03.2027.
+* **Group restriction:** Enter the numbers of groups of this course. Separate several numbers with a comma, without a space after it: `123456,123457`. You find the number of a group in its administration in the tab "Description" under "Details" in the field "Id".
+
+If the course element already contains a topic with the same identifier, OpenOlat updates this topic with the imported data. For this, use exactly the same upper and lower case as in the existing identifier. If the import contains all existing topics, OpenOlat adopts the order of the rows as the order of the topics.
 
 With "Begin" and "End", the import takes over the period of a topic. A new topic from the import has the type "With fixed period". If "Begin" and "End" are left empty, the option "Anytime" applies. You enter the type and the dates of a topic only in the dialog of the topic, see [Schedule of a topic](#topic_broker_execution). An existing topic with specific dates keeps its dates. The "Overview" step points this out: "Begin and end are not imported because the topic has specific dates."
 

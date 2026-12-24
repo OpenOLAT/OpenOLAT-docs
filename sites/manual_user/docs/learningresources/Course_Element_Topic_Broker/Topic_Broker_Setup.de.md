@@ -236,7 +236,13 @@ Hier fügen Sie die Themen als Zeilen einer Excel-Tabelle ein. Kopieren Sie in E
 
 Kennzeichen *, Titel *, Beschreibung, Min. *, Max. *, Beginn, Ende, Gruppeneinschränkung, danach je eine Spalte für jedes benutzerdefinierte Feld vom Eingabetyp "Text", in der Reihenfolge der Felder im Tab "Benutzerdefinierte Felder". In den Bildern oben ist das die Spalte "ECTS-Punkte".
 
-Gibt es im Kursbaustein schon ein Thema mit demselben Kennzeichen, aktualisiert OpenOlat dieses Thema mit den importierten Angaben. Übernehmen Sie dafür die Gross- und Kleinschreibung des bestehenden Kennzeichens genau. Jedes Kennzeichen darf im Import nur einmal vorkommen. Verwenden Sie Buchstaben und Ziffern, etwa "SEM01", denn das Kennzeichen dient auch als Ordnername für die Dateien des Themas. "Beginn" und "Ende" tragen Sie als Datum ein, zum Beispiel 15.03.2027. In die Spalte "Gruppeneinschränkung" gehören die Nummern von Gruppen dieses Kurses, mehrere mit Komma getrennt. Die Nummer einer Gruppe steht in deren Administration im Tab "Beschreibung" unter "Details" im Feld "Id". Enthält der Import alle bestehenden Themen, übernimmt OpenOlat die Reihenfolge der Zeilen als Reihenfolge der Themen.
+Diese Spalten füllen Sie so aus:
+
+* **Kennzeichen:** Verwenden Sie Buchstaben und Ziffern, etwa "SEM01", denn das Kennzeichen dient auch als Ordnername für die Dateien des Themas. Jedes Kennzeichen darf im Import nur einmal vorkommen.
+* **Beginn, Ende:** Tragen Sie ein Datum ein, zum Beispiel 15.03.2027.
+* **Gruppeneinschränkung:** Tragen Sie die Nummern von Gruppen dieses Kurses ein. Mehrere Nummern trennen Sie mit einem Komma, ohne Leerzeichen danach: `123456,123457`. Die Nummer einer Gruppe steht in deren Administration im Tab "Beschreibung" unter "Details" im Feld "Id".
+
+Gibt es im Kursbaustein schon ein Thema mit demselben Kennzeichen, aktualisiert OpenOlat dieses Thema mit den importierten Angaben. Übernehmen Sie dafür die Gross- und Kleinschreibung des bestehenden Kennzeichens genau. Enthält der Import alle bestehenden Themen, übernimmt OpenOlat die Reihenfolge der Zeilen als Reihenfolge der Themen.
 
 Mit "Beginn" und "Ende" übernimmt der Import den Zeitraum eines Themas. Ein neues Thema aus dem Import hat den Typ "Mit Zeitraum". Bleiben "Beginn" und "Ende" leer, gilt die Option "Jederzeit". Typ und Termine eines Themas erfassen Sie ausschliesslich im Dialog des Themas, siehe [Durchführung eines Themas](#topic_broker_execution). Ein bestehendes Thema mit Einzelterminen behält seine Termine. Der Schritt "Übersicht" weist darauf hin: "Beginn und Ende werden nicht übernommen, weil das Thema Einzeltermine hat."
 
