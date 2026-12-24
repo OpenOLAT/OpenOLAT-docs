@@ -220,7 +220,7 @@ Im Menü mit drei Punkten in der Zeile einer teilnehmenden Person stehen Betreue
 
 Die Daten aller Teilnehmer:innen löschen Kursbesitzer:innen mit dem Eintrag "Alle Daten löschen", siehe unten.
 
-![Menü mit drei Punkten in der Zeile einer teilnehmenden Person geöffnet mit den Einträgen Details anzeigen / bewerten, Bewertung abschliessen, Freigeben und Anzahl Versuche zurücksetzen](assets/course_element_video_task_row_menu_v1_de.png){ class="shadow lightbox" title="Segment Teilnehmer:innen der Betreuer:innen-Ansicht · 2026.10.07" }
+![Menü mit drei Punkten in der Zeile einer teilnehmenden Person geöffnet mit den Einträgen Details anzeigen / bewerten, Bewertung wieder eröffnen, Freigeben und Anzahl Versuche zurücksetzen](assets/course_element_video_task_row_menu_v2_de.png){ class="shadow lightbox" title="Segment Teilnehmer:innen der Betreuer:innen-Ansicht · 2026.12.24" }
 
 
 ### Button "Alle Versuche abspielen"
@@ -233,14 +233,14 @@ Klicken Sie dazu auf den Button "Alle Versuche abspielen".
 
 In der Timeline des Videos erscheinen richtige Antworten als grüne Striche, falsche Antworten als rote Striche. So erkennen Betreuer:innen zum Beispiel Wissenslücken, die viele Teilnehmer:innen teilen, oder eine Aufgabenstellung, die angepasst werden sollte.
 
-![Timeline mit grünen Strichen für korrekte und roten Strichen für falsche Antworten aller Teilnehmenden](assets/course_element_video_task_play_all_timeline_v1_de.png){ class="shadow lightbox" title="Ansicht Alle Versuche abspielen einer Videoaufgabe · 2026.11.02" }
+![Timeline mit grünen Strichen für korrekte und roten Strichen für falsche Antworten aller Teilnehmenden](assets/course_element_video_task_play_all_timeline_v2_de.png){ class="shadow lightbox" title="Ansicht Alle Versuche abspielen einer Videoaufgabe · 2026.12.24" }
 
 
 ### "Alle Daten löschen"
 
 Den Eintrag "Alle Daten löschen" finden Kursbesitzer:innen im Segment "Teilnehmer:innen", im Menü mit drei Punkten neben den Buttons. Betreuer:innen sehen ihn, wenn sie im Kurs das Recht "Bewertungs-Werkzeug" haben.
 
-![Menü mit drei Punkten neben dem Button Alle Versuche abspielen geöffnet, Eintrag Alle Daten löschen markiert](assets/course_element_video_task_delete_all_menu_v1_de.png){ class="shadow lightbox" title="Segment Teilnehmer:innen der Betreuer:innen-Ansicht einer Videoaufgabe · 2026.10.07" }
+![Menü mit drei Punkten neben dem Button Alle Versuche abspielen geöffnet, Eintrag Alle Daten löschen markiert](assets/course_element_video_task_delete_all_menu_v2_de.png){ class="shadow lightbox" title="Segment Teilnehmer:innen der Betreuer:innen-Ansicht einer Videoaufgabe · 2026.12.24" }
 
 Nach Klick auf den Eintrag erscheint der Dialog "Daten von Videoaufgabe löschen". Er nennt die Anzahl Personen, deren Resultate endgültig gelöscht werden. Sie bestätigen das Kontrollkästchen "Ich verstehe, dass die Daten endgültig gelöscht werden." und klicken auf "Alle Daten löschen". Vor dem Löschen erstellt OpenOlat eine Archivdatei mit den bisherigen Daten.
 

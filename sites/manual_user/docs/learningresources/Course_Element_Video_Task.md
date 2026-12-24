@@ -220,7 +220,7 @@ In the menu with three dots in the row of a participant, coaches find these entr
 
 Course owners delete the data of all participants with the entry "Delete all data", see below.
 
-![Menu with three dots in the row of a participant opened with the entries Show details / assess, Finalize assessment, Release and Reset number of attempts](assets/course_element_video_task_row_menu_v1_en.png){ class="shadow lightbox" title="Segment Participants of the coach view · 2026.10.07" }
+![Menu with three dots in the row of a participant opened with the entries Show details / assess, Reopen assessment, Release and Reset number of attempts](assets/course_element_video_task_row_menu_v2_en.png){ class="shadow lightbox" title="Segment Participants of the coach view · 2026.12.24" }
 
 
 ### "Play all attempts" button
@@ -233,14 +233,14 @@ To do this, click the button "Play all attempts".
 
 In the timeline of the video, correct answers appear as green lines, wrong answers as red lines. In this way coaches recognise, for example, knowledge gaps that many participants share, or a task that should be adapted.
 
-![Timeline with green lines for correct and red lines for wrong answers of all participants](assets/course_element_video_task_play_all_timeline_v1_en.png){ class="shadow lightbox" title="Play all attempts view of a video task · 2026.11.02" }
+![Timeline with green lines for correct and red lines for wrong answers of all participants](assets/course_element_video_task_play_all_timeline_v2_en.png){ class="shadow lightbox" title="Play all attempts view of a video task · 2026.12.24" }
 
 
 ### "Delete all data"
 
 Course owners find the entry "Delete all data" in the segment "Participants", in the menu with three dots next to the buttons. Coaches see it if they have the right "Assessment tool" in the course.
 
-![Menu with three dots next to the Play all attempts button opened, entry Delete all data marked](assets/course_element_video_task_delete_all_menu_v1_en.png){ class="shadow lightbox" title="Segment Participants of the coach view of a video task · 2026.10.07" }
+![Menu with three dots next to the Play all attempts button opened, entry Delete all data marked](assets/course_element_video_task_delete_all_menu_v2_en.png){ class="shadow lightbox" title="Segment Participants of the coach view of a video task · 2026.12.24" }
 
 After clicking on the entry, the dialog "Delete data of video task" appears. It names the number of persons whose results are permanently deleted. You confirm the checkbox "I understand that the data will be definitely deleted." and click "Delete all data". Before deleting, OpenOlat creates an archive file with the previous data.
 
