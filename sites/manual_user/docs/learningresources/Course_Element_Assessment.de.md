@@ -15,6 +15,10 @@ Spezialität / Hinweis |
 
 Mit dem Kursbaustein "Bewertung" bewerten Sie Leistungen, die Teilnehmende nicht in OpenOlat abgeben, zum Beispiel ein Referat vor Ort oder eine eigene Website.
 
+Im Kurs sehen Teilnehmende in der Leistungsübersicht ihren Erfolgsstatus und ihre Punkte. Solange die Bewertung aussteht, steht dort zum Beispiel "In Korrektur".
+
+![Die Leistungsübersicht zeigt Teilnehmenden Erfolgsstatus und Punkte, hier vor der Bewertung mit dem Status In Korrektur](assets/course_element_assessment_view_v1_de.png){ class="shadow lightbox" title="Kursbaustein Bewertung aus Sicht der Teilnehmenden · 2026.12.24" }
+
 ## Bewertung im Kurseditor erstellen und einrichten
 
 Besitzer:innen des Kurses konfigurieren den Kursbaustein "Bewertung" im Kurseditor im Tab "Bewertung". Betreuer:innen brauchen dafür im Kurs das Recht "Kurseditor". Im Tab legen Sie fest, ob
@@ -24,11 +28,14 @@ Besitzer:innen des Kurses konfigurieren den Kursbaustein "Bewertung" im Kursedit
   * die Punkte in eine Note umgerechnet werden,
   * Bestanden/nicht bestanden angezeigt wird,
   * ein individueller Kommentar hinzugefügt werden kann,
-  * ein individuelles Dokument hinzugefügt werden kann.
+  * ein individuelles Dokument hinzugefügt werden kann,
+  * in Lernpfadkursen das Ergebnis für die Kurs-Bewertung zählt.
+
+In Lernpfadkursen bestimmen Sie zuoberst im Tab auch, ob Teilnehmende vor der Bewertung den Status "In Korrektur" sehen.
 
 ![Oben die Option "Status "Korrigieren" setzen, wenn Zugriff gewährt", darunter die Legende "Konfiguration Bewertung" mit den Schaltern der Bewertung, zuletzt der Bereich "Bewertungsformular"](assets/course_element_assessment_tab_assessment_v1_de.png){ class="shadow lightbox" title="Tab Bewertung im Kurseditor, Lernpfadkurs · 2026.11.02" }
 
-Die Einstellungen haben Einfluss auf die späteren Bewertungsoptionen und auf die Informationen, die die Teilnehmenden sehen.
+Betreuer:innen füllen beim Bewerten genau die Angaben aus, die Sie hier einschalten. Die einzelnen Einstellungen beschreibt der nächste Abschnitt.
 
 
 ## Tab "Bewertung" konfigurieren {: #tab_assessment}

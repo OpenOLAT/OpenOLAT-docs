@@ -14,9 +14,13 @@ Spezialität / Hinweis | auch als [Gruppenaufgabe](../Course_Element_Grouptask.d
 
 Mit dem Kursbaustein "Aufgabe" organisieren Sie Dateiabgaben und Einsendeaufgaben in Ihrem Kurs. Teilnehmende laden ihre Lösung in den Kurs hoch und erhalten Feedback und eine Bewertung. Auch [Peer-Reviews](../../../manual_how-to/peer_review/peer_review.de.md) sind möglich, ebenso Überarbeitungen und Musterlösungen.
 
+Im Kurs arbeiten Teilnehmende die Schritte der Aufgabe von oben nach unten ab. Schritte, die noch nicht an der Reihe sind, tragen den Vermerk "Nicht verfügbar".
+
+![Teilnehmende arbeiten sich von der Zuweisung der Aufgabe über Abgabe und Rückgabe bis zur Bewertung vor; spätere Schritte sind noch nicht verfügbar](../assets/course_element_task_view_v1_de.png){ class="shadow lightbox" title="Kursbaustein Aufgabe aus Sicht der Teilnehmenden · 2026.12.24" }
+
 !!! note "Hinweis"
 
-    Die Funktionsweise und der Aufbau der Kursbausteine "Aufgabe" und "[Gruppenaufgabe](../Course_Element_Grouptask.de.md)" sind ähnlich.
+    Soll eine Gruppe gemeinsam an einer Aufgabe arbeiten und abgeben, verwenden Sie den Kursbaustein ["Gruppenaufgabe"](../Course_Element_Grouptask.de.md).
 
 
 ## Ablauf in Kürze {: #workflow_overview}

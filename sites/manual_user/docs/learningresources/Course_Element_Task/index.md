@@ -14,9 +14,13 @@ Specialty / Note | also available as [group task](../Course_Element_Grouptask.md
 
 With the course element "Task" you organize file submissions and submission assignments in your course. Participants upload their solution to the course and receive feedback and an assessment. [Peer reviews](../../../manual_how-to/peer_review/peer_review.md) are also possible, as are revisions and sample solutions.
 
+In the course, participants work through the steps of the task from top to bottom. Steps whose turn has not come yet are marked "Not available".
+
+![Participants work their way from the task assignment through submission and return to the grading; later steps are not available yet](../assets/course_element_task_view_v1_en.png){ class="shadow lightbox" title="Course element Task as seen by participants · 2026.12.24" }
+
 !!! note "Note"
 
-    The functionality and structure of the course elements "Task" and "[Group task](../Course_Element_Grouptask.md)" are similar.
+    If a group is to work on a task and submit it together, use the course element ["Group task"](../Course_Element_Grouptask.md).
 
 
 ## Workflow at a glance {: #workflow_overview}

@@ -33,13 +33,15 @@ As long as you have not selected a test, the tab "Test configuration" shows the 
 * **Create**: You create a new learning resource test, which OpenOlat links to the course element right away.
 * **Import**: You import a test that exists as a file.
 
-With "Select", the dialog "Select test" opens. It first shows the view "My tests" with all tests you own. Click the row of a test and then "Select" to assign the test to the course element. Which tests the other views show and what the tip in the dialog means is described under [Selecting a learning resource](../General_Configuration_of_Course_Elements.md#select_learning_resource).
+With "Select", the dialog "Select test" opens. It first shows the view "My tests" with all tests you own. Click the row of a test and then "Select" to assign the test to the course element. The other views of the dialog are described in the section [Selecting a learning resource](../General_Configuration_of_Course_Elements.md#select_learning_resource).
 
-If the course element is already linked to a test, the tab "Test configuration" shows the title of the test and below it details such as "Question types", "Achievable score", "Output success status" and "Runs in this course". With "Preview", you open a preview of the test. With the button "Edit learning resource", you open the test learning resource and edit the test; to a newly created test, you add the questions there. Owners of the test, learning resource managers and administrators see this button.
+If the course element is already linked to a test, the tab "Test configuration" shows the title of the test and below it details such as "Question types", "Achievable score", "Output success status" and "Runs in this course". With "Preview", you open a preview of the test. With the button "Edit learning resource", you open the test learning resource. There you add the questions to a new test or edit existing questions. Owners of the test, learning resource managers and administrators see this button.
 
-With "Replace", you select another test; via the arrow next to it, you import one with "Import". If test results already exist for the test, you receive a message when replacing it, and OpenOlat creates an archive file that you can save. What happens to previous test runs and assessments when you replace a test is described in the section [Replacing tests that have already been edited](Test_Results.md#tab_replace_tests).
+![The linked test with question types, score and cut value; here you open the preview, replace the test or edit its questions](../assets/course_element_test_config_v1_en.png){ class="shadow lightbox" title="Course editor, test, tab Test configuration · 2026.12.24" }
 
-If a test is linked, the tab shows the settings in this order: at the top "Relative dates" and "Set assessment period", below that the legend "Grading configuration", below that "Correction" and finally the legend "Report".
+With "Replace", you select another test. To import a test, click the arrow next to it and then "Import". If participants have already taken the test, OpenOlat points this out when you replace it. You then save the previous results as an archive file. What happens to previous test runs and assessments when you replace a test is described in the section [Replacing tests that have already been edited](Test_Results.md#tab_replace_tests).
+
+Below the details of the test, you set the assessment period, then the grading, the correction and, under "Report", which results the participants see. The following sections describe these settings in the order of the tab.
 
 ### Set assessment period [:octicons-tag-16:{ title="from Release 12.3 (OO-3146)" }](https://track.frentix.com/issue/OO-3146) {: #assessment_period}
 

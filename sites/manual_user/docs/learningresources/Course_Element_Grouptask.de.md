@@ -16,16 +16,33 @@ Spezialität / Hinweis | dem Kursbaustein Aufgabe ähnlich
 
 Mit dem Kursbaustein Gruppenaufgabe bearbeitet eine Gruppe eine Aufgabe gemeinsam und gibt gemeinsam ab. Der Kursbaustein funktioniert grösstenteils wie der Kursbaustein ["Aufgabe"](Course_Element_Task/index.de.md), die Details stehen dort. Die folgenden Abschnitte beschreiben, was bei der Gruppenaufgabe anders ist.
 
+Im Kurs sehen Teilnehmende zuoberst, für welche ihrer Gruppen die Aufgabe gilt, und darunter die Schritte von der Zuweisung bis zur Bewertung. Mit "Gruppe öffnen" wechseln sie in ihre Gruppe und stimmen sich dort ab.
+
+![Die Gruppe sieht zuoberst, für welche Gruppe die Aufgabe gilt; ein Mitglied wählt die Aufgabe für alle aus, danach folgen Abgabe, Rückgabe und Bewertung](assets/course_element_grouptask_view_v1_de.png){ class="shadow lightbox" title="Kursbaustein Gruppenaufgabe aus Sicht der Teilnehmenden · 2026.12.24" }
+
 ## Tab Workflow {: #workflow}
-Im Tab "Workflow" legen Sie fest, wer die Gruppenaufgabe bearbeitet: Mit "Gruppe auswählen" wählen Sie eine oder mehrere Gruppen aus, mit "Lernbereich auswählen" einen oder mehrere Lernbereiche. Nur diese Gruppen sehen und bearbeiten die Aufgabe. Solange keine Gruppe gewählt ist, meldet der Kurseditor "Sie haben noch keine Gruppe gewählt", und der Kursbaustein ist bei geschlossenem Editor nicht sichtbar.
+Im Kurseditor legen Sie im Tab "Workflow" fest, wer die Gruppenaufgabe bearbeitet und aus welchen Schritten sie besteht.
+
+Im Bereich "Aufgabentyp" bestimmen Sie die Gruppen. Mit "Gruppe auswählen" wählen Sie eine oder mehrere Gruppen des Kurses. Mit "Lernbereich auswählen" wählen Sie mehrere Gruppen auf einmal, denn ein [Lernbereich](Learning_Areas.de.md) fasst Gruppen eines Kurses zusammen.
+
+Die Mitglieder der gewählten Gruppen bearbeiten die Aufgabe. Andere Teilnehmende sehen im Kursbaustein den Hinweis "Reserviert für die Teilnehmer:innen der Aufgabe".
+
+Im Bereich "Abschnitte" schalten Sie die Schritte der Aufgabe ein und legen die Fristen fest. Die Einstellungen beschreibt die Seite [Aufgabe einrichten](Course_Element_Task/Task_Setup.de.md#workflow).
+
+![Im Bereich Aufgabentyp wählen Sie die Gruppen oder Lernbereiche, hier ist die Gruppe Team Infoabend gewählt; darunter folgen die Abschnitte des Workflows](assets/course_element_grouptask_config_v1_de.png){ class="shadow lightbox" title="Kurseditor, Gruppenaufgabe, Tab Workflow · 2026.12.24" }
+
+Gibt es im Kurs noch keine Gruppe, heisst der Button "Gruppe erstellen". Gibt es noch keinen Lernbereich, heisst er wie im Bild "Lernbereich erstellen".
+
+Der Kursbaustein erscheint im Kurs, sobald mindestens eine Gruppe oder ein Lernbereich gewählt ist. Vorher meldet der Kurseditor "Sie haben noch keine Gruppe gewählt".
 
 !!! info "Wichtig"
 
-    Bei der Gruppenaufgabe fehlt im Tab "Workflow" im Bereich "Betreuung" die Option "Zuweisung Betreuende/Teilnehmende". Betreuer:innen einer Gruppe betreuen automatisch deren Gruppenaufgabe, Kursbesitzer:innen sehen alle Gruppen der Gruppenaufgabe.
+    Betreuer:innen einer Gruppe betreuen automatisch deren Gruppenaufgabe, Kursbesitzer:innen sehen alle Gruppen der Gruppenaufgabe.
 
-Entfernen Sie einen Bestandteil des Workflows, zum Beispiel die Aufgabenstellung, fehlt er bei allen Gruppen des Kurses. Bereits gewählte Aufgaben sind dann nicht mehr sichtbar. Fügen Sie den Bestandteil wieder ein, sind sie wieder zugänglich. Fügen Sie die Aufgabenstellung erst nachträglich hinzu, muss eine Gruppe, die im Workflow schon weiter ist, keine Aufgabe mehr wählen.
+Änderungen im Tab "Workflow" wirken auf alle Gruppen, auch auf Gruppen, die schon begonnen haben:
 
-Nachträgliche Änderungen am Workflow wirken sich auf alle Gruppen aus, auch wenn diese den Workflow bereits begonnen haben.
+* **Schritt ausschalten**: Schalten Sie zum Beispiel die Aufgabenstellung aus, blendet OpenOlat auch die bereits gewählten Aufgaben aus. Schalten Sie den Schritt wieder ein, sind die gewählten Aufgaben wieder zugänglich.
+* **Aufgabenstellung nachträglich einschalten**: Gruppen, die schon bei einem späteren Schritt sind, arbeiten ohne Aufgabenwahl weiter.
 
 ## Tab Aufgabenstellung {: #tab_task}
 Bei der Gruppenaufgabe wählt jede Gruppe _eine_ Aufgabe. Sobald ein Gruppenmitglied im Schritt "Zuweisung Aufgabenstellung" eine Aufgabe gewählt hat, gilt sie für die ganze Gruppe, unabhängig davon, wer aus der Gruppe gewählt hat.
@@ -64,6 +81,8 @@ Alle Entscheidungen und Abgaben im Workflow gelten für die ganze Gruppe. Stimme
 **Auf dieser Seite erwähnt**<br>
 [Wissensüberprüfung >](Course_Elements/Assessment/index.de.md)<br>
 [Kursbaustein "Aufgabe" >](Course_Element_Task/index.de.md)<br>
+[Lernbereiche >](Learning_Areas.de.md)<br>
+[Aufgabe einrichten >](Course_Element_Task/Task_Setup.de.md)<br>
 [Kursbausteine im Überblick >](Course_Elements/index.de.md)<br>
 [Aufgabe betreuen >](Course_Element_Task/Task_Coaching.de.md)<br>
 [Aufgaben und Gruppenaufgaben bewerten >](Assessing_tasks_and_group_tasks.de.md)

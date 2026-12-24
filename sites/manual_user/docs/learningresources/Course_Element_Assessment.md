@@ -15,6 +15,10 @@ Specialty / Note |
 
 With the course element "Assessment" you assess achievements that participants do not submit in OpenOlat, for example an on-site presentation or a website of their own.
 
+In the course, participants see their success status and their score in the performance summary. As long as the assessment is pending, it shows for example "In review".
+
+![The performance summary shows participants their success status and score, here before the assessment with the status In review](assets/course_element_assessment_view_v1_en.png){ class="shadow lightbox" title="Course element Assessment as seen by participants · 2026.12.24" }
+
 ## Create and set up Assessment in the course editor
 
 The owners of the course configure the course element "Assessment" in the course editor in the tab "Assessment". Coaches need the "Course editor" right in the course for this. In the tab you define whether
@@ -24,13 +28,15 @@ The owners of the course configure the course element "Assessment" in the course
   * the points are converted into a grade,
   * passed/not passed is displayed,
   * an individual comment can be added,
-  * an individual document can be added.
+  * an individual document can be added,
+  * in learning path courses, the result counts for the course assessment.
 
+In learning path courses, you also define at the top of the tab whether participants see the status "In review" before the assessment.
 
 ![At the top the option "Set status "To review" if accessible", below it the legend "Grading configuration" with the assessment switches, last the area "Assessment form"](assets/course_element_assessment_tab_assessment_v1_en.png){ class="shadow lightbox" title="Tab Assessment in the course editor, learning path course · 2026.11.02" }
 
 
-The settings influence the subsequent assessment options and the information the participants see.
+When assessing, coaches fill in exactly the details you switch on here. The individual settings are described in the next section.
 
 ## Tab "Assessment" - Configuration {: #tab_assessment}
 

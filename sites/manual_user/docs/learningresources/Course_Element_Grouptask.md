@@ -16,16 +16,33 @@ Specialty / Note | similar to course element Task
 
 With the course element Group task, a group works on a task together and submits together. The course element works largely the same way as the course element ["Task"](Course_Element_Task/index.md), where you find the details. The following sections describe what is different for the group task.
 
+In the course, participants see at the top which of their groups the task applies to, and below it the steps from the task assignment to the grading. With "Open group" they switch to their group and coordinate there.
+
+![At the top, participants see which group the task applies to; one member selects the task for everyone, then submission, return and grading follow](assets/course_element_grouptask_view_v1_en.png){ class="shadow lightbox" title="Course element Group task as seen by participants · 2026.12.24" }
+
 ## Tab Workflow {: #workflow}
-In the tab "Workflow" you define who works on the group task: with "Select groups" you select one or more groups, with "Select areas" one or more learning areas. Only these groups see and work on the task. As long as no group is selected, the course editor reports "You have not selected a group yet", and the course element is not visible when the editor is closed.
+In the course editor, you define in the tab "Workflow" who works on the group task and which steps it consists of.
+
+In the area "Task type", you determine the groups. With "Select groups" you select one or more groups of the course. With "Select areas" you select several groups at once, because a [learning area](Learning_Areas.md) bundles groups of a course.
+
+The members of the selected groups work on the task. Other participants see the message "Reserved for task members" in the course element.
+
+In the area "Workflow steps", you switch on the steps of the task and set the deadlines. The settings are described on the page [Set up a task](Course_Element_Task/Task_Setup.md#workflow).
+
+![In the area Task type you select the groups or learning areas, here the group Information evening team is selected; the workflow steps follow below](assets/course_element_grouptask_config_v1_en.png){ class="shadow lightbox" title="Course editor, group task, tab Workflow · 2026.12.24" }
+
+If there is no group in the course yet, the button is called "Create group". If there is no learning area yet, it is called "Create learning area", as in the image.
+
+The course element appears in the course as soon as at least one group or one learning area is selected. Before that, the course editor reports "You have not selected a group yet".
 
 !!! info "Important"
 
-    For the group task, the option "Assignment coaches/participants" is missing in the area "Coaching" of the tab "Workflow". Coaches of a group automatically coach its group task, course owners see all groups of the group task.
+    Coaches of a group automatically coach its group task, course owners see all groups of the group task.
 
-If you remove a component of the workflow, for example the task assignment, it is missing for all groups of the course. Tasks already selected are then no longer visible. If you add the component again, they are accessible again. If you add the task assignment only later, a group that is already further along in the workflow does not have to select a task any more.
+Changes in the tab "Workflow" affect all groups, including groups that have already started:
 
-Subsequent changes to the workflow affect all groups, even if they have already started the workflow.
+* **Switch off a step**: If you switch off the task assignment, for example, OpenOlat also hides the tasks already selected. If you switch the step on again, the selected tasks are accessible again.
+* **Switch on the task assignment later**: Groups that are already at a later step continue without selecting a task.
 
 ## Tab Assignment {: #tab_task}
 For the group task, each group selects _one_ task. As soon as a group member has selected a task in the step "Task assignment", it applies to the whole group, regardless of who in the group made the selection.
@@ -64,6 +81,8 @@ All decisions and submissions in the workflow apply to the whole group. Therefor
 **Mentioned on this page**<br>
 [Assessment >](Course_Elements/Assessment/index.md)<br>
 [Course Element "Task" >](Course_Element_Task/index.md)<br>
+[Learning areas >](Learning_Areas.md)<br>
+[Set up a task >](Course_Element_Task/Task_Setup.md)<br>
 [Course elements at a glance >](Course_Elements/index.md)<br>
 [Supervise a task >](Course_Element_Task/Task_Coaching.md)<br>
 [Assessing tasks and group tasks >](Assessing_tasks_and_group_tasks.md)

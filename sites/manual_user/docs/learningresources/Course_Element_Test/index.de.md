@@ -16,7 +16,11 @@ Spezialität / Hinweis |
 
 Mit dem Kursbaustein "Test" binden Sie eine OpenOlat Lernressource "Test" in Ihren Kurs ein. Ein Test dient im Kurs der Leistungsüberprüfung oder als Quiz und umfasst verschiedene [Fragetypen](../Test_question_types/index.de.md).
 
-Je nach Fragetyp kreuzen Teilnehmende eine oder mehrere Antworten an, verschieben Elemente per Drag-and-drop, geben Texte oder Zahlen ein, fügen Dateien hinzu oder erstellen Markierungen und einfache Zeichnungen. Je nach Fragetyp wertet OpenOlat die Antworten automatisch aus, oder Betreuer:innen korrigieren sie manuell.
+Auf der Startseite des Tests sehen Teilnehmende, wie viele Lösungsversuche sie haben und wer ihre Resultate einsehen kann. Mit "Test starten" beginnen sie.
+
+![Vor dem Start sehen Teilnehmende die Anzahl Lösungsversuche und wer ihre Resultate einsehen kann; Test starten öffnet den Test](../assets/course_element_test_view_v1_de.png){ class="shadow lightbox" title="Kursbaustein Test aus Sicht der Teilnehmenden · 2026.12.24" }
+
+Teilnehmende beantworten die Fragen je nach Fragetyp zum Beispiel durch Ankreuzen, Verschieben, Texteingabe oder Hochladen einer Datei. Viele Fragetypen wertet OpenOlat automatisch aus, andere korrigieren Betreuer:innen manuell.
 
 Ein Kurs kann auch mehrere Tests für unterschiedliche Zwecke enthalten. OpenOlat zeichnet die Resultate der Teilnehmenden personalisiert auf.
 
@@ -32,9 +36,7 @@ Die zwei zentralen Tabs, in denen Sie die Einstellungen für Ihren Test festlege
 
 !!! note "Hinweis"
 
-    In OpenOlat gibt es zwei unterschiedliche Kursbausteine für Tests: "Test" und ["Selbsttest"](../Course_Element_Self_Test.de.md). Im Gegensatz zum Test speichert der Selbsttest die Testresultate anonymisiert. Selbsttests eignen sich für Übungszwecke, und Teilnehmende absolvieren sie beliebig oft. Zudem zeigt OpenOlat bei Selbsttests die Ergebnisse nach dem Beenden automatisch an.
-
-    Der Umgang mit Selbsttests ist ansonsten identisch mit der Handhabung der Tests.
+    In OpenOlat gibt es zwei unterschiedliche Kursbausteine für Tests: "Test" und ["Selbsttest"](../Course_Element_Self_Test.de.md). Im Gegensatz zum Test speichert der Selbsttest die Testresultate anonymisiert. Selbsttests eignen sich für Übungszwecke, und Teilnehmende absolvieren sie standardmässig beliebig oft.
 
 
 Weitere Informationen zur Lernressource Test: [Tests erstellen](../Test/index.de.md)
@@ -63,7 +65,7 @@ Merkmal | :o_icon_o_iqtest_icon: Test | :o_icon_o_iqself_icon: Selbsttest
  Herstellung mit | [Testeditor](../Test_editor_QTI_2.1/index.de.md) | [Testeditor](../Test_editor_QTI_2.1/index.de.md)
  Fragetypen QTI 2.1 | Alle [Fragetypen](../Test_question_types/index.de.md) möglich | Alle [Fragetypen](../Test_question_types/index.de.md) möglich, aber nur automatisch auswertbare Fragetypen können auch für Punkte verwendet werden.
  Einbindung mit Kursbaustein | Test| Selbsttest
- Anzahl Aufrufe durch Teilnehmende | konfigurierbar | unlimitiert
+ Anzahl Aufrufe durch Teilnehmende | konfigurierbar | standardmässig unlimitiert, konfigurierbar
  Ergebnisse | erscheinen im [Bewertungswerkzeug](../Assessment_tool_overview/index.de.md) sowie in den [Teststatistiken](../Statistics_Test.de.md) und sind für Betreuer:innen einsehbar | erscheinen _nicht_ im [Bewertungswerkzeug](../Assessment_tool_overview/index.de.md) und in den [Teststatistiken](../Statistics_Test.de.md) und sind nicht personalisiert für Betreuer:innen und Besitzer:innen einsehbar
  Datenarchivierung| ja, personalisiert| ja, anonymisiert. Eine personenbezogene Zuordnung oder Feedbacks sind aber nicht möglich.
 

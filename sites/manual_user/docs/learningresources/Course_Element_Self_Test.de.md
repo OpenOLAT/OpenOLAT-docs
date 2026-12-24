@@ -9,12 +9,35 @@ Icon | :o_icon_o_iqself_icon:
 Verfügbar seit | Release 7.1 oder früher
 Funktionsgruppe | [Wissensüberprüfung](Course_Elements/Assessment/index.de.md)
 Verwendungszweck | Kursbaustein zum Einbinden einer Test-Lernressource in einen Kurs
-Bewertbar | ja
+Bewertbar | nein
 Spezialität / Hinweis |  vorkonfigurierter Kursbaustein "Test"
 
-Mit dem Kursbaustein "Selbsttest" üben Teilnehmende den Stoff des Kurses und prüfen selbst, wo sie stehen. Einen Selbsttest bearbeiten sie so oft, wie sie möchten.
+Mit dem Kursbaustein "Selbsttest" üben Teilnehmende den Stoff des Kurses und prüfen selbst, wo sie stehen. Den Selbsttest wiederholen sie standardmässig beliebig oft.
 
-Der Selbsttest bindet eine Lernressource vom Typ Test ein. Seine Tabs im Kurseditor beschreibt die Seite [Kursbaustein "Test"](Course_Element_Test/index.de.md), ausser dem Tab "HighScore", den der Selbsttest nicht hat. Hat der eingebundene Test eine Punkteschwelle, zeigt der Selbsttest den Erfolgsstatus "Bestanden" oder "Nicht bestanden" in den Resultaten nach der Abgabe und in der Leistungsübersicht des Kursbausteins. Das Bewertungswerkzeug führt den Selbsttest nicht. Exportieren Sie die Resultate über die [Archivierung](Course_Archiving/index.de.md) des Kurses, erscheinen sie anonymisiert.
+Vor dem Start lesen Teilnehmende, dass OpenOlat ihre Eingaben anonym speichert. Mit "Selbsttest starten" beginnen sie.
+
+![Teilnehmende lesen vor dem Start, dass ihre Eingaben anonym gespeichert werden, und beginnen mit Selbsttest starten](assets/course_element_self_test_view_v1_de.png){ class="shadow lightbox" title="Kursbaustein Selbsttest aus Sicht der Teilnehmenden · 2026.12.24" }
+
+## Tab "Selbsttest-Konfiguration" {: #tab_configuration}
+
+Der Selbsttest bindet eine Lernressource vom Typ Test ein. Im Kurseditor wählen Sie im Tab "Selbsttest-Konfiguration" mit "Auswählen" einen bestehenden Test, legen mit "Erstellen" einen neuen an oder laden mit "Import" einen Test aus einer Datei.
+
+Danach zeigt der Tab die Angaben zum Test, zum Beispiel Fragetypen, erreichbare Punkte und die Punkteschwelle, ab der der Test bestanden ist. Mit "Vorschau" sehen Sie den Test an, mit "Lernressource bearbeiten" fügen Sie Fragen hinzu, und mit "Ersetzen" wählen Sie einen anderen Test.
+
+![Der eingebundene Test mit Fragetypen, Punkten und Punkteschwelle; über Ersetzen wählen Sie einen anderen Test](assets/course_element_self_test_config_v1_de.png){ class="shadow lightbox" title="Kurseditor, Selbsttest, Tab Selbsttest-Konfiguration · 2026.12.24" }
+
+Weiter unten im Tab legen Sie unter "Report" fest, was Teilnehmende nach der Abgabe sehen:
+
+* **Direkt nach der Abgabe**: OpenOlat zeigt standardmässig die Resultate an, gesteuert mit "Resultate nach Abgabe des Tests anzeigen".
+* **Später auf der Startseite des Selbsttests**: "Resultate auf Test-Startseite anzeigen" blendet dort die Resultate ein, "Leistungsübersicht auf Test-Startseite anzeigen" eine Zusammenfassung mit Punkten und Status.
+
+Hat der Test eine Punkteschwelle, zeigen Resultate und Leistungsübersicht den Erfolgsstatus "Bestanden" oder "Nicht bestanden".
+
+Die Resultate dienen den Teilnehmenden zur Selbstkontrolle. Betreuer:innen und Kursbesitzer:innen sehen sie nur anonymisiert: Über die [Archivierung](Course_Archiving/index.de.md) des Kurses exportieren Sie die Daten.
+
+Die übrigen Tabs entsprechen denen des Kursbausteins ["Test"](Course_Element_Test/index.de.md) und sind unter [Test einrichten](Course_Element_Test/Test_Setup.de.md) beschrieben. Wie Sie die Lösungsversuche begrenzen, steht dort beim Tab "Optionen". Die Tabs "HighScore", "Erinnerungen" und "Badges" gehören nur zum Kursbaustein "Test".
+
+## Tests erstellen und einsetzen {: #create_and_use_tests}
 
 Wenn Sie noch keinen Test erstellt haben, folgen Sie der Anleitung [Wie gehe ich vor, wenn ich einen Test erstelle?](../../manual_how-to/test_creation_procedure/test_creation_procedure.de.md)
 
@@ -27,6 +50,7 @@ Eine umfangreichere Alternative zum Selbsttest ist der [Kursbaustein "Übung"](C
 **Auf dieser Seite erwähnt**<br>
 [Wissensüberprüfung >](Course_Elements/Assessment/index.de.md)<br>
 [Kursbaustein "Test" >](Course_Element_Test/index.de.md)<br>
+[Test einrichten >](Course_Element_Test/Test_Setup.de.md)<br>
 [Kurs-Administration: Archivierung & Reports >](Course_Archiving/index.de.md)<br>
 [Wie gehe ich vor, wenn ich einen Test erstelle? >](../../manual_how-to/test_creation_procedure/test_creation_procedure.de.md)<br>
 [Test konfigurieren >](../learningresources/Configure_tests.de.md)<br>
