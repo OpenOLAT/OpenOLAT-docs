@@ -202,7 +202,7 @@ Hat die Kursbesitzer:in Anfragen von Teilnehmer:innen zugelassen, erscheint bei 
 
     Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Einstellung "Betreuer:innen-Chat".
 
-Damit Betreuer:innen aus dem Betreuer:innen-Chat eine Videokonferenz starten können, geben Systemadministrator:innen BigBlueButton oder Microsoft Teams für den Betreuer:innen-Chat frei. Eines der beiden Module genügt, es muss eingeschaltet sein. Wählen Sie in der System-Administration unter "Aktivieren für" die Option "Betreuer:innen-Chat":<br>
+Damit Betreuer:innen aus dem Betreuer:innen-Chat eine Videokonferenz starten können, geben Systemadministrator:innen BigBlueButton oder Microsoft Teams für den Betreuer:innen-Chat frei. Eines der beiden Module genügt. Schalten Sie das Modul in der System-Administration zuoberst im Segment "Konfiguration" ein und wählen Sie darunter bei "Aktivieren für" die Option "Betreuer:innen-Chat":<br>
 `Administration > Externe Werkzeuge > BigBlueButton > Segment "Konfiguration"`<br>
 `Administration > Externe Werkzeuge > Microsoft Teams > Segment "Konfiguration"`
 

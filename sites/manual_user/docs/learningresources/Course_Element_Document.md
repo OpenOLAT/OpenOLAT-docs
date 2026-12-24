@@ -32,7 +32,7 @@ OpenOlat displays PDF files in an integrated PDF viewer (pdf.js) [:octicons-tag-
 
 You set up the course element in the course editor in the "Document" tab. A file gets into the course element in three ways: you upload it, you link an existing file, or you create a new one.
 
-![Three ways to add content: upload a file, link it from the storage folder or learning resource repository, or create it new](assets/course_element_document_add_v1_en.png){ class="shadow lightbox" title="Course editor, Document, tab Document · 2026.12.24" }
+![Three ways to add content: upload a file, link it from the storage folder or learning resource repository, or create it new](assets/course_element_document_add_v1_en.png){ class="shadow lightbox" title="Tab Document in the course editor · 2026.12.24" }
 
 
 ### Upload a file {: #upload_file}
@@ -83,7 +83,7 @@ You can later edit an embedded document, change its metadata or replace it compl
 * **Save to learning resource repository**: for files in the storage folder, for example PDF files. OpenOlat creates a learning resource from the file, which you can also use in other courses. The course element then shows the learning resource.
 * **Copy to course storage folder**: for documents from the learning resource repository. The course element then shows the copy in the storage folder.
 
-![For a PDF file in the storage folder, you use the menu "Edit" to change the metadata, select another document or save the file as a learning resource](assets/course_element_document_config_v1_en.png){ class="shadow lightbox" title="Course editor, document, tab Document · 2026.12.24" }
+![For a PDF file in the storage folder, you use the menu "Edit" to change the metadata, select another document or save the file as a learning resource](assets/course_element_document_config_v1_en.png){ class="shadow lightbox" title="Tab Document in the course editor · 2026.12.24" }
 
 ### Remove a document
 

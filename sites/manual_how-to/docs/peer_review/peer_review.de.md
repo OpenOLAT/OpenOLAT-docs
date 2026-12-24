@@ -23,7 +23,7 @@
 
 ## Wie bereite ich ein Peer-Review vor? {: #prepare_peer_review} 
 
-Bei einem Peer-Review sollen Kursteilnehmer:innen gegenseitig abgegebene Aufgabenergebnisse reviewen. Dies kann mit Hilfe eines **Formulars** im Kursbaustein "**Aufgabe**" vorbereitet werden. 
+Bei einem Peer-Review reviewen Kursteilnehmer:innen gegenseitig ihre Aufgabenergebnisse. Als Kursbesitzer:in bereiten Sie es im Kursbaustein "Aufgabe" mit einem Formular vor.
 
 1. Fügen Sie im Kurseditor einen **Kursbaustein "Aufgabe"** in Ihren Kurs ein.
 
@@ -39,20 +39,20 @@ Bei einem Peer-Review sollen Kursteilnehmer:innen gegenseitig abgegebene Aufgabe
 6. Legen Sie im **Tab "Rückgabe und Feedback"** die Regeln fest, nach denen andere Teilnehmer:innen ihr Feedback abgeben. Das Bild zeigt die Einstellungen der Schritte 7 bis 13.
 ![Auswahl des Formulars für das Peer-Review, darunter Review-Form, Zuweisung, Beziehung, Anzahl Reviews, Qualitäts-Feedback und Berechtigungen](../../manual_user/learningresources/assets/course_element_task_fb_v3_de.png){ class="shadow lightbox" title="Tab Rückgabe und Feedback im Kursbaustein Aufgabe · 2026.11.02" }
 
-7. Das Feedback der Reviewer:innen wird jeweils in einem **Formular** gegeben. Als Kursbesitzer:in geben Sie dieses Formular vor. Wählen Sie ein bereits vorhandenes oder erstellen Sie ein neues Formular, mit dem die Kursteilnehmer:innen den Review vornehmen können. Für den Anfang wird ein Formular mit nur einer Rubrik-Frage empfohlen.
+7. Das Feedback der Reviewer:innen wird jeweils in einem **Formular** gegeben. Als Kursbesitzer:in geben Sie dieses Formular vor. Wählen Sie ein bereits vorhandenes oder erstellen Sie ein neues Formular, mit dem die Kursteilnehmer:innen das Review erstellen. Für den Anfang wird ein Formular mit nur einer Rubrik-Frage empfohlen.
 
-8. Beziehung<br>
-Mit dem Kontrollkästchen **"Gegenseitige Beurteilung"** legen Sie fest, dass je zwei Teilnehmer:innen sich gegenseitig reviewen. Es erscheint, wenn unter "Zuweisung" die Option "Dieselbe Aufgabenstellung" gewählt ist.
-
-9. Review-Form<br>
+8. Review-Form<br>
     * **Doppelblind-Review**: alle Namen sind anonym (ausgenommen Betreuende)
     * **Einfachblind-Review**: Der Name der Reviewer:in ist anonym.
     * **Offenes Review**: Alle Namen sind ersichtlich.
 
-10. Zuweisung<br>
+9. Zuweisung<br>
     * **Dieselbe Aufgabenstellung**: Die Reviewer:innen beurteilen Arbeiten zu derselben Aufgabenstellung, die sie selbst bearbeitet haben.
     * **Andere Aufgabenstellung**: Die Reviewer:innen beurteilen Arbeiten zu einer anderen Aufgabenstellung als der eigenen. Alle Arbeiten einer Reviewer:in haben dabei die gleiche Aufgabenstellung.
     * **Zufällige Aufgabe**: Die Reviewer:innen beurteilen zufällig zugewiesene Arbeiten.
+
+10. Beziehung<br>
+Mit dem Kontrollkästchen "Gegenseitige Beurteilung" legen Sie fest, dass je zwei Teilnehmer:innen sich gegenseitig reviewen. Es erscheint, wenn unter "Zuweisung" die Option "Dieselbe Aufgabenstellung" gewählt ist.
 
 11. Anzahl Reviews<br>
 Geben Sie vor, wie viele andere Teilnehmer:innen jede Teilnehmer:in reviewt: 1 bis 5 Reviews, voreingestellt sind 3.
@@ -64,8 +64,9 @@ Auch eine Rückmeldung an die Reviewer:innen kann ermöglicht werden. Ist der Sc
 Aktivieren Sie weiter unten im selben Tab unter **"Auslösung automatische Review-Zuweisung"** die Option "Betreuer:innen", wenn neben den Kursbesitzer:innen auch Betreuer:innen die Reviews zuweisen dürfen.
 
 14. Reviews zuweisen<br>
-Verlassen Sie den Kurseditor. Weisen Sie die Reviews im Kurs mit dem Button "Review-Zuweisung auslösen" zu:<br>
-`Kursbaustein "Aufgabe" > Segment "Workflow" > Schritt "Peer-Review"`
+Speichern Sie die Einstellungen und publizieren Sie den Kurs. Haben die Teilnehmer:innen ihre Lösungen abgegeben, weisen Sie die Reviews im Kurs mit dem Button "Review-Zuweisung auslösen" zu:<br>
+`Kursbaustein "Aufgabe" > Segment "Workflow" > Schritt "Peer-Review"`<br>
+Kommen später weitere Abgaben dazu, klicken Sie erneut auf den Button.
 
 <br>
 
@@ -138,7 +139,7 @@ Wurde das Peer-Review von der Kursbesitzer:in vorbereitet, können Sie als Betre
 
 Über Ihrer Ansicht stehen mehrere Schaltflächen nebeneinander, die Segmente, darunter "Teilnehmer:innen" und "Workflow". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter.
 
-Im Segment "Workflow" erhalten Sie im Schritt "Peer-Review" eine Übersicht über alle getätigten Peer-Reviews Ihrer Kursteilnehmer:innen. Der Bereich "Konfiguration" fasst die Einstellungen zusammen, die aufklappbaren Listen "Vergebene Beurteilungen" und "Erhaltene Beurteilungen" zeigen je Person die Reviews mit ihrem Status.
+Im Segment "Workflow" erhalten Sie im Schritt "Peer-Review" eine Übersicht über die Peer-Reviews Ihrer Kursteilnehmer:innen. Der Bereich "Konfiguration" fasst die Einstellungen zusammen. Die aufklappbare Liste "Vergebene Beurteilungen" zeigt je Person, wen sie beurteilt, die Liste "Erhaltene Beurteilungen", wer sie beurteilt, beide mit dem Status der Beurteilung. Mit dem Button "Review-Zuweisung auslösen" weisen Sie die Reviews zu. Als Betreuer:in sehen Sie ihn, wenn Kursbesitzer:innen Ihnen die Berechtigung dafür gegeben haben, siehe Schritt 13 der [Vorbereitung](#prepare_peer_review). Wie Sie einzelne Reviews von Hand zuweisen und wann ein Review zählt, beschreibt die Seite [Aufgabe mit Peer-Review](../../manual_user/learningresources/Course_Element_Task/Task_Peer_Review.de.md).
 
 ![Schritt Peer-Review mit der Konfiguration aus Anzahl Reviews, Zuweisung und Review-Form, darunter der Button Review-Zuweisung auslösen und die Liste Vergebene Beurteilungen](../../manual_user/learningresources/assets/course_element_task_peer-review_assign_reviewer_automatically_v2_de.png){ class="shadow lightbox" title="Segment Workflow in der Ansicht für Betreuer:innen · 2026.11.03" }
 

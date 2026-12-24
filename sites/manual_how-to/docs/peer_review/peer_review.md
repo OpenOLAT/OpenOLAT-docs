@@ -23,7 +23,7 @@
 
 ## How do I prepare a peer review? {: #prepare_peer_review} 
 
-In a peer review, course participants should review each other's assignment results. This can be prepared with the help of a **form** in the course element "**Task**".
+In a peer review, course participants review each other's assignment results. As the course owner, you prepare it in the course element "Task" with a form.
 
 1. In the course editor, add a **course element "Task"** to your course.
 
@@ -41,18 +41,18 @@ In a peer review, course participants should review each other's assignment resu
 
 7. The feedback from the reviewers is given in a **form**. As the course owner, you provide this form. Choose an existing form or create a new form that course participants can use to complete the review. A form with only one rubric question is recommended to start with.
 
-8. Relationship<br>
-With the **"Mutual review"** checkbox you specify that two participants at a time review each other. It appears if the option "Same task" is selected under "Assignment".
-
-9. Form of the review<br>
+8. Form of the review<br>
     * **Double-blind review**: all names are anonymous (except for coaches)
     * **Single-blind review**: The name of the reviewer is anonymous.
     * **Open review**: All names are visible.
 
-10. Assignment<br>
+9. Assignment<br>
     * **Same task**: The reviewers assess work on the same task that they completed themselves.
     * **Other task**: The reviewers assess work on a task other than their own. All work assigned to one reviewer has the same task.
     * **Random task**: The reviewers assess randomly assigned work.
+
+10. Relationship<br>
+With the "Mutual review" checkbox you specify that two participants at a time review each other. It appears if the option "Same task" is selected under "Assignment".
 
 11. Number of reviews<br>
 Specify how many other participants each participant reviews: 1 to 5 reviews, the default is 3.
@@ -64,8 +64,9 @@ Feedback to the reviewers can also be enabled. If the switch is turned on, choos
 Further down in the same tab, under **"Trigger of automatic review assignment"**, activate the option "Coach" if coaches may also assign the reviews in addition to the course owners.
 
 14. Assign reviews<br>
-Leave the course editor. Assign the reviews in the course with the button "Trigger review assignment":<br>
-`Course element "Task" > Segment "Workflow" > Step "Peer review"`
+Save the settings and publish the course. Once the participants have submitted their solutions, assign the reviews in the course with the button "Trigger review assignment":<br>
+`Course element "Task" > Segment "Workflow" > Step "Peer review"`<br>
+If further submissions arrive later, click the button again.
 
 <br>
 
@@ -138,7 +139,7 @@ If the peer review has been prepared by the course owner, as a coach you can sim
 
 Several buttons appear side by side above your view: the segments, among them "Participants" and "Workflow". The active segment is highlighted, and a click on another one switches the view below.
 
-In the segment "Workflow", the "Peer review" step gives you an overview of all peer reviews completed by your course participants. The "Configuration" area summarizes the settings, the expandable lists "Awarded ratings" and "Received ratings" show the reviews per person with their status.
+In the segment "Workflow", the "Peer review" step gives you an overview of the peer reviews of your course participants. The "Configuration" area summarizes the settings. The expandable list "Awarded ratings" shows whom each person rates, the list "Received ratings" who rates them, both with the status of the rating. With the button "Trigger review assignment", you assign the reviews. As a coach, you see it if course owners have given you the permission for it, see step 13 of the [preparation](#prepare_peer_review). How to assign individual reviews manually and when a review counts is described on the page [Task with peer review](../../manual_user/learningresources/Course_Element_Task/Task_Peer_Review.md).
 
 ![Peer review step with the configuration of number of reviews, assignment and form of the review, below it the button Trigger review assignment and the list Awarded ratings](../../manual_user/learningresources/assets/course_element_task_peer-review_assign_reviewer_automatically_v1_en.png){ class="shadow lightbox" title="Segment Workflow in the view for coaches · 2026.11.03" }
 

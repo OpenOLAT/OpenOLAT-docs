@@ -32,7 +32,7 @@ OpenOlat zeigt PDF-Dateien in einem integrierten PDF-Viewer (pdf.js) an [:octico
 
 Sie richten den Kursbaustein im Kurseditor im Tab "Dokument" ein. Eine Datei kommt auf drei Wegen in den Kursbaustein: Sie laden sie hoch, Sie verknüpfen eine bestehende Datei, oder Sie erstellen eine neue.
 
-![Drei Wege, einen Inhalt hinzuzufügen: Datei hochladen, aus Ablageordner oder Lernressourcenverwaltung verknüpfen, oder neu erstellen](assets/course_element_document_add_v1_de.png){ class="shadow lightbox" title="Kurseditor, Dokument, Tab Dokument · 2026.12.24" }
+![Drei Wege, einen Inhalt hinzuzufügen: Datei hochladen, aus Ablageordner oder Lernressourcenverwaltung verknüpfen, oder neu erstellen](assets/course_element_document_add_v1_de.png){ class="shadow lightbox" title="Tab Dokument im Kurseditor · 2026.12.24" }
 
 
 ### Datei hochladen {: #upload_file}
@@ -83,7 +83,7 @@ Ein eingebundenes Dokument können Sie später bearbeiten, seine Metadaten ände
 * **In Lernressourcenverwaltung speichern**: für Dateien im Ablageordner, zum Beispiel PDF-Dateien. OpenOlat legt daraus eine Lernressource an, die Sie auch in anderen Kursen einsetzen. Der Kursbaustein zeigt danach die Lernressource.
 * **Als Kopie in Kursablageordner speichern**: für Dokumente aus der Lernressourcenverwaltung. Der Kursbaustein zeigt danach die Kopie im Ablageordner.
 
-![Bei einer PDF-Datei im Ablageordner ändern Sie über das Menü "Bearbeiten" die Metadaten, wählen ein anderes Dokument oder speichern die Datei als Lernressource](assets/course_element_document_config_v1_de.png){ class="shadow lightbox" title="Kurseditor, Dokument, Tab Dokument · 2026.12.24" }
+![Bei einer PDF-Datei im Ablageordner ändern Sie über das Menü "Bearbeiten" die Metadaten, wählen ein anderes Dokument oder speichern die Datei als Lernressource](assets/course_element_document_config_v1_de.png){ class="shadow lightbox" title="Tab Dokument im Kurseditor · 2026.12.24" }
 
 ### Dokument entfernen
 
