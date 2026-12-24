@@ -71,13 +71,7 @@ Defines which roles use SharePoint: "System administrator", "Administrator", "Le
 
 Defines which content persons see under "SharePoint". A site (at Microsoft "SharePoint site") contains one or more document libraries. A drive is such a document library. If a site is in the list without a drive, all its document libraries appear. If individual drives of a site are in the list, only these appear. Content appears under "SharePoint" only when the list has at least one entry.<br>
 The list is a table with one row per site or drive. Two columns have the same heading "Site name": the first shows the display name of the site, the second its technical name at Microsoft. "Drive name" shows the name of the document library. If this cell is empty, the whole site with all its document libraries is in the list. The columns "Site ID" and "Drive ID" are hidden by default.<br>
-You add new entries with the button "Add sites or drives". With "Remove" in the row and a confirmation, you take a site or a drive out of the list again.
-
-#### Add sites or drives {: #add_sites_or_drives}
-
-The button "Add sites or drives" opens the dialog "Search sites and drives". Enter a search term, for example the name of the site. The sites found appear as a tree, with their document libraries below each site. Select the sites or document libraries you want and click "Add sites or drives" in the dialog. Entries get into the list only via this dialog.<br>
-A selected site brings all its document libraries, a selected document library only itself. If both a site and individual drives of this site are in the list, only these drives appear.<br>
-The search runs with the Microsoft account you are logged in with. Therefore log in via "Microsoft Azure AD" beforehand: If you are logged in with user name and password, log out and log in again on the login page via "Microsoft Azure AD". Otherwise OpenOlat shows the warning "You need to log in with Microsoft Azure to search through SharePoint's sites and drives." instead of the dialog. If the search fails at Microsoft, OpenOlat reports "SharePoint cannot process the search request."
+You add new entries with the button "Add sites or drives", see [Add sites or drives](#add_sites_or_drives). With "Remove" in the row and a confirmation, you take a site or a drive out of the list again.
 
 #### List of excluded sites and drives {: #excluded_sites}
 
@@ -86,6 +80,18 @@ Hides document libraries of the allowed sites by their name. Enter one name per 
 #### List of excluded labels {: #excluded_labels}
 
 Keeps confidential documents out of OpenOlat. Enter the displayed name of one Microsoft [sensitivity label](https://learn.microsoft.com/en-us/purview/sensitivity-labels) per line, for example "Highly Confidential". In SharePoint and OneDrive, OpenOlat hides files and folders that carry a sensitivity label with this name at Microsoft, provided the label applies protection settings, such as encryption.
+
+### Add sites or drives {: #add_sites_or_drives}
+
+With a search, you select the sites and document libraries ("drives") that persons see under "SharePoint". The search runs with the Microsoft account you are logged in with. Therefore log in via "Microsoft Azure AD" beforehand. If you are logged in with user name and password, log out and log in again on the login page via "Microsoft Azure AD". How this login is linked to your existing account is described under [Cloud login: First login and new accounts](Login_Cloud_Login.md#first_login).
+
+Under `Administration > External tools > Microsoft SharePoint / OneDrive`, click "Add sites or drives" at "List of allowed sites and drives". In the dialog "Search sites and drives", enter a search term, for example the name of the site, and click the magnifying glass. The sites found appear as a tree, with their document libraries below each site. Select the sites or document libraries you want and click "Add sites or drives" in the dialog.
+
+![Search for "Schulung": the site found is selected, its document library below can be selected individually](assets/sharepoint_search_sites_v1_en.png){ class="shadow lightbox" title="Search sites and drives dialog in the system administration · 2026.12.24" }
+
+A selected site brings all its document libraries, a selected document library only itself. If the list contains a site and also individual document libraries of it, only these document libraries appear. Finally, click "Save" in the configuration so that the new entries take effect.
+
+If you are logged in without "Microsoft Azure AD", OpenOlat shows the warning "You need to log in with Microsoft Azure to search through SharePoint's sites and drives." instead of the dialog. If the search fails at Microsoft, OpenOlat reports "SharePoint cannot process the search request." The cause is then in the log file of OpenOlat.
 
 ---
 
