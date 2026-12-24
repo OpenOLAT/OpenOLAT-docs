@@ -16,7 +16,7 @@ For step-by-step instructions on integrating a course into Moodle, see [How do I
 * The LTI share applies only to this specific course and only to the platform you select. All other courses remain blocked for that platform.
 * If you delete the LTI share, the platform can no longer access the course.
 
-You set up the LTI share in the course administration, under: `Course > Administration > Settings > Tab "Share"`, area "LTI 1.3 access configuration". The platform must first be set up as an external platform in the system administration, under `Administration > External tools > LTI > Tab "External platforms"`. Whether you add the LTI share yourself with the button "Add deployment" or request it with the button "Ask for a new deployment" by a message to the support of your OpenOlat instance depends on your role: [Who can add deployments?](../../manual_admin/administration/LTI_Integrations/index.md#deployments)
+You set up the LTI share in the course administration, under: `Course > Administration > Settings > Tab "Share"`, area "LTI 1.3 access configuration". The platform must first be set up as an external platform in the system administration, under `Administration > External tools > LTI > Segment "External platforms"`. Which button you see depends on your role: with "Add deployment", you add the LTI share yourself. With "Ask for a new deployment", you request it by a message to the support of your OpenOlat instance. More on this: [Who can add deployments?](../../manual_admin/administration/LTI_Integrations/index.md#deployments)
 
 [To the top of the page ^](#LTI_share_course)
 
@@ -27,7 +27,7 @@ You set up the LTI share in the course administration, under: `Course > Administ
 
 ### Requirements in system administration {: #conditions_admin}
 
-The LTI share requires the module "LTI 1.3" to be switched on: [Activate LTI](../../manual_admin/administration/LTI_Integrations/index.md#activate_lti). System administrators register the external platform in the system administration of OpenOlat under `Administration > External tools > LTI > Tab "External platforms"`. On the other side, administrator access to the other LMS is required as well. Who may add the LTI share ("deployment") of a course is set in the system administration: [Who can add deployments?](../../manual_admin/administration/LTI_Integrations/index.md#deployments)<br>
+The LTI share requires the module "LTI 1.3" to be switched on: [Activate LTI](../../manual_admin/administration/LTI_Integrations/index.md#activate_lti). System administrators register the external platform in the system administration of OpenOlat under `Administration > External tools > LTI > Segment "External platforms"`. On the other side, administrator access to the other LMS is required as well. Who may add the LTI share ("deployment") of a course is set in the system administration: [Who can add deployments?](../../manual_admin/administration/LTI_Integrations/index.md#deployments)<br>
 Ideally, set up both systems at the same time, because you enter details from one system in the other. The order is shown in the instructions [How do I integrate an OpenOlat course into Moodle?](../../manual_how-to/LTI_integrate_course_into_moodle/LTI_integrate_course_into_moodle.md)
 
 ### Requirements in the LTI share of a course [:octicons-tag-16:{ title="from Release 15.5 (OO-5206)" }](https://track.frentix.com/issue/OO-5206) {: #conditions_share}

@@ -57,8 +57,11 @@ Dieser Schalter steht zur Verfügung, wenn das Modul "Termine und Absenzen" [sys
 Ist die Termin- und Absenzenverwaltung für den aktuellen Kurs eingeschaltet, erscheinen die übrigen Einstellungen dieses Abschnitts. Die Felder "Vorlaufzeit", "Nachlaufzeit" und "Erlaubte IP-Adressen" kommen erst dazu, wenn "Termin kann als Prüfung markiert werden" eingeschaltet ist. Das Feld "Safe Exam Browser Key" erscheint zusätzlich nur bei der Safe-Exam-Browser-Art "Mit manuellen Keys" (siehe [Safe Exam Browser Key](#seb_key)).<br>
 Ausserdem erscheint in der Kurs-Administration das Menü "Termine und Absenzen". Dort erfassen Sie als Kursbesitzer:in Termine und Absenzen, sobald die Konfiguration fertig ist:<br>
 `Kurs > Administration > Termine und Absenzen`<br>
-Schalten Sie die Termin- und Absenzenverwaltung aus, bleiben die erfassten Termine und Absenzen gespeichert. Sie erscheinen aber in keiner Terminliste mehr, weder im Kurs noch im Coaching noch in der [Absenzenverwaltung](../area_modules/Absence_Management.de.md). Das Menü "Termine und Absenzen" in der Kurs-Administration und das Werkzeug "Termine" in der Toolbar fallen weg. Im Course Planner bleiben die Termine an der Durchführung sichtbar. Beim Ausschalten setzt OpenOlat ausserdem "Standardkonfiguration überschreiben" auf "Nein" zurück, die für diesen Kurs eingetragenen Werte gehen verloren. Schalten Sie die Termin- und Absenzenverwaltung wieder ein, gelten zuerst die Vorgaben der System-Administration.<br>
 Welche Bedingungen sonst noch entscheiden, ob ein Termin erscheint, steht unter [Welche Termine (mit Zusatzoptionen) werden angezeigt?](../basic_concepts/Events_and_Absences.de.md#event_conditions)
+
+!!! warning "Achtung"
+
+    Schalten Sie die Termin- und Absenzenverwaltung aus, bleiben die erfassten Termine und Absenzen gespeichert. Sie erscheinen aber in keiner Terminliste mehr, weder im Kurs noch im Coaching noch in der [Absenzenverwaltung](../area_modules/Absence_Management.de.md). Das Menü "Termine und Absenzen" in der Kurs-Administration und das Werkzeug "Termine" in der Toolbar fallen weg. Im Course Planner bleiben die Termine an der Durchführung sichtbar. Beim Ausschalten setzt OpenOlat ausserdem "Standardkonfiguration überschreiben" auf "Nein" zurück, die für diesen Kurs eingetragenen Werte gehen verloren. Schalten Sie die Termin- und Absenzenverwaltung wieder ein, gelten zuerst die Vorgaben der System-Administration.
 
 !!! info "Wann OpenOlat den Schalter selbst setzt"
 
@@ -66,7 +69,7 @@ Welche Bedingungen sonst noch entscheiden, ob ein Termin erscheint, steht unter 
 
     - ein Termin wird mit "Termin hinzufügen" für diesen Kurs erstellt, zum Beispiel im Course Planner,
     - ein Termin dieses Kurses wird im Course Planner im Tab "Termine" eines Produkts bearbeitet und gespeichert,
-    - ein Element im Course Planner erhält diesen Kurs als ersten Kurs, und seine bestehenden Termine werden dabei dem Kurs zugeordnet.
+    - ein Element im Course Planner erhält diesen Kurs als ersten Kurs, und OpenOlat ordnet die bestehenden Termine des Elements dem Kurs zu.
 
     In den folgenden Fällen bleibt der Schalter unverändert:
 
@@ -87,7 +90,7 @@ Welche Bedingungen sonst noch entscheiden, ob ein Termin erscheint, steht unter 
 
 Soll dieser Kurs anders arbeiten als die Vorgabe der System-Administration, setzen Sie "Standardkonfiguration überschreiben" auf "Ja". Die Checkboxen und Eingabefelder darunter werden dann bearbeitbar, und Sie konfigurieren die Termin- und Absenzenverwaltung für diesen Kurs.<br>
 Steht die Option auf "Nein", gilt die Voreinstellung der System-Administration. Die Checkboxen und Eingabefelder darunter bleiben inaktiv und zeigen den voreingestellten Wert. Die voreingestellten Funktionen wirken im Kurs trotzdem.<br>
-Ob Sie das Überschreiben überhaupt einschalten können, legen Systemadministrator:innen in der System-Administration mit der Einstellung "Standardkonfiguration" fest: `Administration > Module > Termine und Absenzen`, Tab "Konfiguration", Abschnitt "Konfiguration auf Kursebene". Bei der Auswahlkarte "Überschreibbar" können Sie diesen Punkt frei wählen. Bei "Schreibgeschützt" bleibt er auf "Nein" und ist ausgegraut, sofern das Überschreiben in diesem Kurs nicht schon vorher eingeschaltet war.
+Ob Sie das Überschreiben überhaupt einschalten können, legen Systemadministrator:innen in der System-Administration mit der Einstellung "Standardkonfiguration" fest: `Administration > Module > Termine und Absenzen > Segment "Konfiguration" > Abschnitt "Konfiguration auf Kursebene"`. Bei der Auswahlkarte "Überschreibbar" können Sie diesen Punkt frei wählen. Bei "Schreibgeschützt" bleibt er auf "Nein" und ist ausgegraut, sofern das Überschreiben in diesem Kurs nicht schon vorher eingeschaltet war.
 
 !!! note "Sie können die Einstellungen in Ihrem Kurs nicht bearbeiten?"
 
@@ -105,14 +108,14 @@ Wollen Sie bei den Terminen festhalten, wer anwesend war, schalten Sie die Anwes
 
 #### Anwesenheitsquote berechnen {: #attendance_rate_calculation }
 
-Die Anwesenheitsquote wird berechnet aus Terminen mit mehreren Einheiten und den Absenzen.<br>
+OpenOlat berechnet die Anwesenheitsquote aus den Einheiten der Termine und den Absenzen.<br>
 **Beispiel:**<br>
 Ein Termin besteht aus 10 Einheiten. An einer der Einheiten war der/die Teilnehmer:in abwesend.<br>
 => Es ergibt sich eine Anwesenheitsquote von 90%.
 
 #### Absenzenquote global in % {: #global_absence_rate }
 
-Über alle Termine des Kurses berechnet OpenOlat für alle Teilnehmer:innen je eine globale Anwesenheitsquote und zeigt sie im persönlichen Menü unter "Absenzen". Die hier eingetragene Absenzenquote ist der Massstab, an dem OpenOlat diese Anwesenheitsquote beurteilt.
+Tragen Sie hier die Anwesenheitsquote ein, die Teilnehmer:innen über alle Termine des Kurses mindestens erreichen sollen, zum Beispiel 80. OpenOlat vergleicht sie mit der Anwesenheitsquote, die es für jede Person berechnet und im persönlichen Menü unter "Absenzen" zeigt.
 
 
 #### Dozentenkalender synchronisieren {: #teacher_calendar_sync }
@@ -128,16 +131,16 @@ Ist die Option gewählt, trägt OpenOlat die Termine, bei denen Absenzen erfasst
 
 Das Hilfe-Symbol neben der Option zeigt den Text "Wenn diese Option aktiviert ist, kann der Termin als 'Prüfung' markiert werden. Ein markierter Termin wird im Prüfungsmodus durchgeführt, optional mit SEB."<br>
 Ist die Option eingeschaltet, steht bei Terminen im 3-Punkte-Menü "Als Prüfung markieren" zur Wahl. Wer einen Termin so markiert, erstellt dazu einen Prüfungsmodus. Ausserdem erscheinen die nachfolgenden Felder "Vorlaufzeit", "Nachlaufzeit", "Erlaubte IP-Adressen" und "Safe Exam Browser Key" mit den kursweiten Vorgabewerten für diese Prüfungsmodi. Die Vorgabewerte werden beim Markieren übernommen; bereits erstellte Prüfungsmodi bleiben bei späteren Änderungen unverändert.<br>
-Die Option erscheint nur, wenn der Prüfungsmodus systemweit eingeschaltet ist. Zum Ändern der Option im Kurs ist "Standardkonfiguration überschreiben" auf "Ja" nötig. Steht das Überschreiben auf "Nein" und ist die Option in der System-Administration eingeschaltet, erscheint dieses Feld angehakt und inaktiv, und "Als Prüfung markieren" arbeitet mit den Vorgabewerten der System-Administration.
+Die Option erscheint nur, wenn der Prüfungsmodus systemweit eingeschaltet ist. Ändern können Sie sie im Kurs, sobald "Standardkonfiguration überschreiben" auf "Ja" steht. Bei "Nein" gilt die Einstellung der System-Administration. Ist die Option dort eingeschaltet, sehen Sie sie angehakt und inaktiv. "Als Prüfung markieren" arbeitet dann mit den Vorgabewerten der System-Administration.
 
 #### Vorlaufzeit {: #lead_time }
 
-Die Vorlaufzeit bezieht sich auf "Termin kann als Prüfung markiert werden".<br>
+Mit der Vorlaufzeit legen Sie fest, wie viele Minuten vor Prüfungsbeginn OpenOlat für die Teilnehmenden gesperrt ist. Sie bezieht sich auf "Termin kann als Prüfung markiert werden".<br>
 Wenn Betreuer:innen oder Besitzer:innen einen Termin "als Prüfung markieren", wird ein Prüfungsmodus mit dieser Vorgabe erstellt. (Alle so erstellten Prüfungsmodi des Kurses haben die gleiche Vorlaufzeit.)
 
 #### Nachlaufzeit {: #followup_time }
 
-Die Nachlaufzeit bezieht sich auf "Termin kann als Prüfung markiert werden".<br>
+Mit der Nachlaufzeit legen Sie fest, wie viele Minuten OpenOlat nach dem Ende der Prüfung noch gesperrt bleibt. Sie bezieht sich auf "Termin kann als Prüfung markiert werden".<br>
 Wenn Betreuer:innen oder Besitzer:innen einen Termin "als Prüfung markieren", wird ein Prüfungsmodus mit dieser Vorgabe erstellt. (Alle so erstellten Prüfungsmodi des Kurses haben die gleiche Nachlaufzeit.)
 
 #### Erlaubte IP-Adressen {: #admissible_ips }
@@ -149,9 +152,9 @@ Die hier erfassten IP-Adressen werden in den Prüfungsmodus übernommen, wenn ei
 
 Dieses Feld ist der kursweite Vorgabewert für die Art "Mit manuellen Keys". Der hinterlegte Key wird übernommen, wenn ein Termin "als Prüfung markiert" wird und im Prüfungsmodus des Termins der Schalter "Safe Exam Browser verwenden" eingeschaltet ist. Dort wird der Key zur Information angezeigt und nicht bearbeitet.<br>
 Das Feld erscheint nur, wenn Systemadministrator:innen bei "Safe Exam Browser - Art der Benutzung" die Art "Mit manuellen Keys" gewählt haben. Diese Art gilt für alle Kurse und lässt sich im Kurs nicht überschreiben. Sie finden die Einstellung in der System-Administration unter:<br>
-`Administration > Module > Termine und Absenzen`, Tab "Konfiguration".<br>
-Bleibt das Feld bei zugelassenem Überschreiben leer, erhalten die Prüfungsmodi dieses Kurses keinen Key; der Key aus der System-Administration wird in diesem Fall nicht verwendet.<br>
-Ist "Aus Vorlage (empfohlen)" aktiv, wird der Safe Exam Browser pro Prüfung über [Konfigurationsvorlagen](../learningresources/Assessment_mode.de.md) konfiguriert und dieses Feld wird nicht angezeigt. Beim Markieren als Prüfung steht im Prüfungsmodus des Termins das Feld "Konfiguration" mit den aktiven Vorlagen zur Verfügung, wobei die Standardvorlage vorausgewählt ist. Ob die Konfigurationsdatei heruntergeladen werden kann, legen in diesem Fall Systemadministrator:innen in der System-Administration mit der Option "Herunterladbare Konfigurationsdatei" fest: `Administration > Module > Termine und Absenzen`, Tab "Konfiguration".<br>
+`Administration > Module > Termine und Absenzen > Segment "Konfiguration"`<br>
+Steht "Standardkonfiguration überschreiben" auf "Ja" und bleibt das Feld leer, erhalten die Prüfungsmodi dieses Kurses keinen Key; der Key aus der System-Administration wird in diesem Fall nicht verwendet.<br>
+Ist "Aus Vorlage (empfohlen)" aktiv, wird der Safe Exam Browser pro Prüfung über [Konfigurationsvorlagen](../learningresources/Assessment_mode.de.md) konfiguriert und dieses Feld wird nicht angezeigt. Beim Markieren als Prüfung steht im Prüfungsmodus des Termins das Feld "Konfiguration" mit den aktiven Vorlagen zur Verfügung, wobei die Standardvorlage vorausgewählt ist. Ob die Konfigurationsdatei heruntergeladen werden kann, legen in diesem Fall Systemadministrator:innen in der System-Administration mit der Option "Herunterladbare Konfigurationsdatei" fest: `Administration > Module > Termine und Absenzen > Segment "Konfiguration"`.<br>
 Prüfungsmodi, die direkt über die [Prüfungsverwaltung](../learningresources/Assessment_mode.de.md) erstellt werden, verwenden diesen kursweiten Key nicht. Dort wird die Art pro Prüfungsmodus im Feld "SEB-Konfiguration" gewählt.
 
 [Zum Seitenanfang ^](#tab_execution)

@@ -14,12 +14,12 @@ Other learning resources with the menu item "Settings" also show the tab under t
 
 You see the "Catalog" tab if both conditions are met:
 
-* **Catalog 1.0 switched on:** In the system administration, the option "Catalog V1" is selected under `Administration > Modules > Catalog > Tab "Settings"`, i.e. catalog 1.0. Which catalog version applies is determined by the system administrators of your OpenOlat instance.
+* **Catalog 1.0 switched on:** In the system administration, the option "Catalog V1" is selected under `Administration > Modules > Catalog > Segment "Settings"`, i.e. catalog 1.0. Which catalog version applies is determined by the system administrators of your OpenOlat instance.
 * **Usage "Standalone":** The learning resource has the usage "Standalone" in the [tab "Share"](Course_Settings_Share/index.md#section_usage).
 
 If the tab is missing, first check the usage in the "Share" tab. If it is "Standalone", your OpenOlat instance works with [catalog 2.0](../area_modules/catalog2.0/index.md) or without a catalog. The section [Offer](Course_Settings_Share/index.md#section_offer) in the "Share" tab shows you which case applies: with catalog 2.0, it shows an overview per catalog.
 
-Like all tabs of the [course settings](Course_Settings/index.md), it is visible to owners of the course, learning resource managers and administrators, and also to persons with the right "Course editor" from the [Members management](Members_management.md#section_rights).
+Like all tabs of the [course settings](Course_Settings/index.md), the tab is visible to owners of the course, learning resource managers and administrators, and also to persons with the right "Course editor" from the [Members management](Members_management.md#section_rights).
 
 [To the top of the page ^](#tab_catalog)
 

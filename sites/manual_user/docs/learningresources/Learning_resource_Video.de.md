@@ -49,7 +49,7 @@ In den Einstellungen legen Sie fest, wie das Video beschrieben, freigegeben und 
 
 ### Tab "Metadaten"
 
-Im Tab "Metadaten" finden Sie allgemeine Angaben zum Video wie Erstelldatum und Dateigrösse. Wie bei anderen Lernressourcen hinterlegen Sie hier ausserdem Angaben zu Autor:innen, Fachbereichen, Hauptsprache, Zeitaufwand und Lizenz.
+Im Tab "Metadaten" finden Sie allgemeine Angaben zum Video wie Erstellungsdatum, Abmessungen und Dateigrösse. Wie bei anderen Lernressourcen hinterlegen Sie hier ausserdem Titel, Kennzeichen, Fachbereiche und Lizenz.
 
 
 !!! note "Hinweis für YouTube-Videos"
@@ -58,15 +58,15 @@ Im Tab "Metadaten" finden Sie allgemeine Angaben zum Video wie Erstelldatum und 
 
 ### Tab "Info"
 
-Im Tab "Info" tragen Sie eine Beschreibung, einen Teaser und ein Kennzeichen ein, die auf der Infoseite des Videos erscheinen. Binden Sie die Lernressource im Kursbaustein "Video" ein, können Sie Titel und Beschreibung zusätzlich direkt beim Video im Kurs einblenden. Wie Sie die Lernressource Video in einen Kurs einbinden, beschreibt die Seite [Kursbaustein "Video"](Course_Element_Video.de.md).
+Im Tab "Info" tragen Sie ein, was auf der Infoseite des Videos erscheint: Teaser (ein kurzer Text), Teaser-Film und Beschreibung sowie Autor:innen, Hauptsprache und Zeitaufwand. Binden Sie die Lernressource im Kursbaustein "Video" ein, können Sie Titel und Beschreibung zusätzlich direkt beim Video im Kurs einblenden. Wie Sie die Lernressource Video in einen Kurs einbinden, beschreibt die Seite [Kursbaustein "Video"](Course_Element_Video.de.md).
 
 Wie Sie die Infoseite einrichten, beschreibt der Abschnitt [Infoseite einrichten](../learningresources/Course_Settings_Info.de.md#configure_info).
 
 !!! tip "Tipp"
 
-    Die Lernressource ist bereits ein Video, ein zusätzlicher Teaser-Film ist deshalb meist überflüssig. Sinnvoll ist er etwa als kurze Zusammenfassung eines längeren Videos. Sichtbar ist der Teaser-Film nur, wenn Sie die Lernressource Video eigenständig anbieten und nicht in einen Kurs einbinden. Mehr dazu im Tab "Freigabe".
+    Die Lernressource ist bereits ein Video, ein zusätzlicher Teaser-Film ist deshalb meist überflüssig. Sinnvoll ist er etwa als kurze Zusammenfassung eines längeren Videos. Sichtbar ist der Teaser-Film, wenn Sie die Lernressource Video eigenständig anbieten. Mehr dazu im Abschnitt [Tab "Freigabe"](#video_share).
 
-### Tab "Freigabe"
+### Tab "Freigabe" {: #video_share}
 
 Im Tab "Freigabe" legen Sie fest, ob die Lernressource Video in einen Kurs eingebunden oder eigenständig verwendet wird. Wählen Sie beim "Verwendungszweck" die Option "Eigenständig", legen Sie zusätzlich fest, wie Personen das Video buchen können. Mehr dazu auf der Seite [Kurseinstellungen - Tab Freigabe](Course_Settings_Share/index.de.md).
 
@@ -154,7 +154,7 @@ CC steht für den amerikanischen Ausdruck "[Closed captions](https://de.wikipedi
 ### Tab "Videoqualitäten" {: #video_quality}
 
 Im Tab "Videoqualitäten" sehen Sie, in welchen Auflösungen das Video vorliegt. Ist die Transkodierung eingeschaltet, erstellt OpenOlat nach dem Hochladen das Video in jeder Auflösung, die dafür ausgewählt ist, das kann eine Weile dauern. Ob transkodiert wird und welche Auflösungen entstehen, legt die System-Administration fest unter:<br>
-`Administration > Module > Video > Tab "Videokonfiguration"`
+`Administration > Module > Video > Segment "Videokonfiguration"`
 
 Die Zeile "Master video" ist die hochgeladene Originaldatei, sie lässt sich hier nicht löschen. Fehlt eine der ausgewählten Auflösungen noch, steht in ihrer Zeile in der Spalte "Aktion" der Link "Transkodieren", der sie erstellt. Mit "Löschen" entfernen Sie eine Auflösung, die Sie nicht brauchen.
 

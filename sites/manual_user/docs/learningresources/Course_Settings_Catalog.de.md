@@ -14,12 +14,12 @@ Auch andere Lernressourcen mit dem Menüpunkt "Einstellungen" zeigen den Tab unt
 
 Den Tab "Katalog" sehen Sie, wenn beide Bedingungen erfüllt sind:
 
-* **Katalog 1.0 eingeschaltet:** In der System-Administration ist unter `Administration > Module > Katalog > Tab "Einstellungen"` die Option "Katalog V1" gewählt, also der Katalog 1.0. Welche Katalogversion gilt, legen die Systemadministrator:innen Ihrer OpenOlat-Instanz fest.
+* **Katalog 1.0 eingeschaltet:** In der System-Administration ist unter `Administration > Module > Katalog > Segment "Einstellungen"` die Option "Katalog V1" gewählt, also der Katalog 1.0. Welche Katalogversion gilt, legen die Systemadministrator:innen Ihrer OpenOlat-Instanz fest.
 * **Verwendungszweck "Eigenständig":** Die Lernressource hat im [Tab "Freigabe"](Course_Settings_Share/index.de.md#section_usage) den Verwendungszweck "Eigenständig".
 
 Fehlt Ihnen der Tab, prüfen Sie zuerst den Verwendungszweck im Tab "Freigabe". Ist er "Eigenständig", arbeitet Ihre OpenOlat-Instanz mit dem [Katalog 2.0](../area_modules/catalog2.0/index.de.md) oder ohne Katalog. Welcher Fall gilt, zeigt Ihnen der Abschnitt [Angebot](Course_Settings_Share/index.de.md#section_offer) im Tab "Freigabe": Im Katalog 2.0 steht dort eine Übersicht je Katalog.
 
-Wie alle Tabs der [Kurseinstellungen](Course_Settings/index.de.md) sehen ihn Besitzer:innen des Kurses, Lernressourcenverwalter:innen und Administrator:innen, ausserdem Personen mit dem Recht "Kurseditor" aus der [Mitgliederverwaltung](Members_management.de.md#section_rights).
+Den Tab sehen, wie alle Tabs der [Kurseinstellungen](Course_Settings/index.de.md), Besitzer:innen des Kurses, Lernressourcenverwalter:innen und Administrator:innen, ausserdem Personen mit dem Recht "Kurseditor" aus der [Mitgliederverwaltung](Members_management.de.md#section_rights).
 
 [Zum Seitenanfang ^](#tab_catalog)
 

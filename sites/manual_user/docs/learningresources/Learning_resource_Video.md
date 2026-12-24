@@ -49,7 +49,7 @@ In the settings, you define how the video is described, shared and displayed. Yo
 
 ### Tab "Metadata"
 
-In the "Metadata" tab, you will find general information about the video, such as the creation date and file size. As with other learning resources, you can also enter information about the authors, departments, primary language, duration and license here.
+In the "Metadata" tab, you will find general information about the video, such as the creation date, dimensions and file size. As with other learning resources, you also enter the title, reference, subjects and license here.
 
 !!! note "Note for YouTube videos"
 
@@ -58,17 +58,17 @@ In the "Metadata" tab, you will find general information about the video, such a
 
 ### Tab "Info"
 
-On the "Info" tab, you enter a description, a teaser and a reference, which appear on the info page of the video. If you embed the learning resource in the "Video" course element, you can also display the title and description directly next to the video in the course. How to embed the Video learning resource in a course is described on the page [Course Element "Video"](Course_Element_Video.md).
+On the "Info" tab, you enter what appears on the info page of the video: teaser (a short text), teaser movie and description as well as authors, main language and expenditure of work. If you embed the learning resource in the "Video" course element, you can also display the title and description directly next to the video in the course. How to embed the Video learning resource in a course is described on the page [Course Element "Video"](Course_Element_Video.md).
 
 How to set up the info page is described in the section [Set up info page](../learningresources/Course_Settings_Info.md#configure_info).
 
 
 !!! tip "Tip"
 
-    The learning resource is already a video, so an additional teaser movie is usually unnecessary. It can be useful, for example, as a short summary of a longer video. The teaser movie is only visible if you offer the Video learning resource as a standalone resource and do not embed it in a course. For more information, see the "Share" tab.
+    The learning resource is already a video, so an additional teaser movie is usually unnecessary. It can be useful, for example, as a short summary of a longer video. The teaser movie is visible if you offer the Video learning resource as a standalone resource. More on this in the section [Tab "Share"](#video_share).
 
 
-### Tab "Share"
+### Tab "Share" {: #video_share}
 
 On the "Share" tab, you specify whether the Video learning resource is embedded in a course or used as a standalone resource. If you select the option "Standalone" under "Usage", you also define how people can book the video. For more information, see the page [Course settings - Tab Share](Course_Settings_Share/index.md).
 
@@ -155,7 +155,7 @@ CC stands for the American term "[Closed captions](https://de.wikipedia.org/wiki
 ### Tab "Video quality" {: #video_quality}
 
 In the "Video quality" tab, you can see the resolutions in which the video is available. If transcoding is switched on, OpenOlat creates the video after the upload in every resolution selected for it, which can take a while. Whether videos are transcoded and which resolutions are created is defined by the system administration under:<br>
-`Administration > Modules > Video > Tab "Video configuration"`
+`Administration > Modules > Video > Segment "Video configuration"`
 
 The row "Master video" is the uploaded original file; it cannot be deleted here. If one of the selected resolutions is still missing, its row shows the link "Transcode" in the "Action" column, which creates it. With "Delete" you remove a resolution you do not need.
 

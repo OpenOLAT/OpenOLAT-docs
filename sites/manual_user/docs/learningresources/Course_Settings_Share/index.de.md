@@ -44,7 +44,12 @@ Bei einem Kurs im Course Planner bleibt im Abschnitt Freigabe deshalb nur die Ad
     - Den Abschnitt Externe OER-Kataloge und Suchmaschinen zeigt OpenOlat, sobald im Modul "SEO / OAI-PMH-Metadaten" die OAI-PMH-Schnittstelle eingeschaltet ist.
     - Die Administrative Freigabe erscheint, sobald das Modul Organisationen aktiviert ist.
     - Den Verwendungszweck "Verwendung im Course Planner" bietet OpenOlat an, sobald das Modul Course Planner aktiviert ist.
-    - Den Abschnitt LTI 1.3 Zugangskonfiguration zeigt OpenOlat, sobald das Modul "LTI 1.3" eingeschaltet ist. Administrator:innen sehen den Abschnitt dann immer. Kursbesitzer:innen sehen ihn, wenn die System-Administration bei "Besitzer:in mit Autorenrecht kann Deployment hinzufügen" die Option "Für alle Kurse aktivieren" gewählt hat: `Administration > Externe Werkzeuge > LTI > Tab "Konfiguration"`. Steht dort "Muss pro Kurs aktiviert werden", schalten Administrator:innen oder Lernressourcenverwalter:innen im Kurs die Option "'LTI 1.3'-Freigabe für Kursbesitzer:innen mit Autorenrecht aktivieren" ein: `Kurs > Administration > Einstellungen > Tab "Optionen"`.
+    - Den Abschnitt LTI 1.3 Zugangskonfiguration zeigt OpenOlat, sobald das Modul "LTI 1.3" eingeschaltet ist. Administrator:innen sehen den Abschnitt dann immer.
+
+    Ob auch Kursbesitzer:innen den Abschnitt LTI 1.3 Zugangskonfiguration sehen, legt die System-Administration bei "Besitzer:in mit Autorenrecht kann Deployment hinzufügen" fest: `Administration > Externe Werkzeuge > LTI > Segment "Konfiguration"`
+
+    - **"Für alle Kurse aktivieren":** Kursbesitzer:innen sehen den Abschnitt.
+    - **"Muss pro Kurs aktiviert werden":** Zuerst schalten Administrator:innen oder Lernressourcenverwalter:innen im Kurs die Option "'LTI 1.3'-Freigabe für Kursbesitzer:innen mit Autorenrecht aktivieren" ein: `Kurs > Administration > Einstellungen > Tab "Optionen"`.
 
 Die Beschreibungen der folgenden Abschnitte gehen vom Verwendungszweck "Eigenständig" aus.
 
@@ -71,14 +76,14 @@ Auch diese Kurse verwaltet der Course Planner, sie haben keine eigenständige Mi
 **Einbindung**<br>
 Diesen Verwendungszweck gibt es nur bei Lernressourcen, die keine Kurse sind, zum Beispiel bei einem Test oder einem Formular. Die Lernressource ist wiederverwendbar und hat keine eigenständige Mitgliederverwaltung: Sie wird an anderer Stelle eingebunden, etwa in einen Kursbaustein, und die Mitglieder kommen von dort. Mehr dazu finden Sie unter [Verwendungszweck einer Lernressource vorsehen](../General_Functions_Concept.de.md#usage).
 
-Durch Klick auf "Ändern" öffnet sich der Dialog "Verwendungszweck ändern". Er zeigt oben unter "Aktueller Verwendungszweck" den aktuellen Verwendungszweck und darunter unter "Verwendungszweck ändern in" die Verwendungszwecke, zu denen Sie wechseln können. Der aktuelle Verwendungszweck steht deshalb nicht in der Auswahl. Das Hilfesymbol neben "Verwendungszweck ändern in" zeigt beim Darüberfahren einen Hilfetext und öffnet beim Klick diesen Abschnitt des Handbuchs.
+Durch Klick auf "Ändern" öffnet sich der Dialog "Verwendungszweck ändern". Oben steht, was heute gilt ("Aktueller Verwendungszweck"). Darunter wählen Sie bei "Verwendungszweck ändern in" den neuen Verwendungszweck.
 
-Ausser bei "Eigenständig" verwaltet ein Kurs seine Mitglieder nicht selbst. Deshalb sperrt OpenOlat einen Wechsel, sobald der Kurs eine Voraussetzung nicht erfüllt. Ein gesperrter Verwendungszweck steht im Dialog, ist aber nicht anwählbar. Die Gründe nennt der Dialog über der Auswahl unter dem Satz "Aufgrund der folgenden Voraussetzungen sind bestimmte Optionen nicht verfügbar:":
+Ausser bei "Eigenständig" verwaltet ein Kurs seine Mitglieder nicht selbst. Deshalb sperrt OpenOlat einen Wechsel, sobald der Kurs eine Voraussetzung nicht erfüllt. Ein gesperrter Verwendungszweck steht im Dialog, ist aber nicht anwählbar. Die Gründe nennt der Dialog über der Auswahl unter dem Satz "Aufgrund der folgenden Voraussetzungen sind bestimmte Optionen nicht verfügbar:". Die Liste nennt fett jede Voraussetzung, wie sie im Dialog steht, und danach, was sie in Ihrem Kurs verletzt:
 
 - **Keine Mitglieder mit Ausnahme der Besitzer:innen:** Der Kurs hat Betreuer:innen oder Teilnehmer:innen. Sperrt den Wechsel zu "Verwendung im Course Planner" und zu "Template".
 - **Keine Gruppen, die auch in anderen Kursen eingebunden sind:** Eine Gruppe des Kurses ist zugleich in einem anderen Kurs eingebunden. Sperrt den Wechsel zu "Verwendung im Course Planner" und zu "Template".
 - **"Zugang für Teilnehmer:innen" muss auf "Privat" gesetzt sein:** Im Abschnitt Freigabe ist "Buchbare und offene Angebote" gewählt. Sperrt den Wechsel zu "Verwendung im Course Planner" und zu "Template".
-- **Keine Verwendung durch Course Planner:** Der Kurs oder das Template ist einer Durchführung zugeordnet. Sperrt jeden Wechsel ausser dem von "Eigenständig" zu "Verwendung im Course Planner". Ein eigenständiger Kurs, der einer Durchführung zugeordnet ist, stammt aus einer älteren Einrichtung.
+- **Keine Verwendung durch Course Planner:** Der Kurs oder das Template ist einer Durchführung zugeordnet. Möglich ist dann nur der Wechsel von "Eigenständig" zu "Verwendung im Course Planner".
 
 ![Über der Auswahl nennt der Dialog, warum ein Wechsel gesperrt ist, hier wegen Betreuer:innen und Teilnehmer:innen im Kurs; beide Verwendungszwecke sind deshalb nicht anwählbar](../assets/course_settings_share_usage2_v3_de.png){ class="shadow lightbox" title="Dialog Verwendungszweck ändern bei einem Kurs mit Mitgliedern · 2026.10.09" }
 
@@ -88,7 +93,7 @@ Hat ein Kurs bereits Mitglieder, ist eine Kopie der einfachste Weg in den Course
 !!! tip "Tipp"
 
     Achten Sie beim Erstellen neuer Kurse darauf, welcher Verwendungszweck voreingestellt ist. Systemadministrator:innen stellen den Verwendungszweck für neue Kurse in der System-Administration ein, im Feld "Verwendungszweck für neue Kurse" unter:<br>
-    `Administration > Module > Course Planner > Tab "Einstellungen"`
+    `Administration > Module > Course Planner > Segment "Einstellungen"`
 
 [Zum Seitenanfang ^](#tab_share)
 
@@ -149,7 +154,7 @@ Admin-Handbuch: [Modul SEO / OAI-PMH-Metadaten >](../../../manual_admin/administ
 
 Im Katalog 2.0 erscheint ein Kurs über seine Angebote. Damit übernimmt dieser Abschnitt die Aufgabe, die im Katalog 1.0 der [Tab "Katalog"](../Course_Settings_Catalog.de.md) hat: Dort tragen Sie den Kurs in Kategorien des Katalogs ein. Soll derselbe Kurs zu verschiedenen Bedingungen buchbar sein, erstellen Sie mehrere Angebote, zum Beispiel kostenlos für eine bestimmte Zielgruppe und kostenpflichtig für andere.
 
-Angebote erstellen Sie, sobald weiter oben im selben Tab im [Abschnitt Freigabe](#section_share_access) bei "Zugang für Teilnehmer:innen" die Option "Buchbare und offene Angebote" gewählt und gespeichert ist. Wechseln Sie dort von "Privat" zu dieser Option und klicken auf "Speichern", öffnet OpenOlat gleich den Dialog "Angebot hinzufügen". Solange "Privat" gewählt ist, zeigt der Abschnitt nur die Überschrift "Angebot", den inaktiven Button "Angebot hinzufügen" und den Hinweis, dass der Zugang auf "privat" gestellt ist.
+Bevor Sie Angebote erstellen, wählen Sie im [Abschnitt Freigabe](#section_share_access) die Option "Buchbare und offene Angebote" und klicken auf "Speichern". Stand der Zugang vorher auf "Privat", öffnet OpenOlat gleich den Dialog "Angebot hinzufügen". Solange "Privat" gewählt ist, zeigt der Abschnitt nur die Überschrift "Angebot", den inaktiven Button "Angebot hinzufügen" und den Hinweis, dass der Zugang auf "privat" gestellt ist.
 
 ![Solange der Zugang für Teilnehmer:innen auf Privat steht, ist der Button Angebot hinzufügen inaktiv, und der Abschnitt nennt den Grund](../assets/course_settings_share_offer_v2_de.png){ class="shadow lightbox" title="Abschnitt Angebot im Tab Freigabe · 2026.10.09" }
 
@@ -160,7 +165,7 @@ Die Übersicht zeigt die Konfiguration je Katalog. Die Zeile "Interner Katalog" 
 
 In der Zeile "Angebot in Fachbereichen" der Übersicht stehen die Fachbereiche aus dem Tab "Metadaten", nach denen der Katalog die Angebote gruppiert und filtert; der Link "Metadaten öffnen" führt dorthin. In der Zeile "Zugang" öffnet der Link "Links" die Adressen des Kurses im internen und externen Katalog.
 
-Arbeitet Ihre OpenOlat-Instanz noch mit dem älteren Katalog 1.0, nennt die Übersicht statt der Fachbereiche unter "Katalog" die Kategorien, in denen der Kurs eingetragen ist. Ist gar kein Katalog eingeschaltet, fehlt die Übersicht. Wie Teilnehmende den Kurs dann buchen, beschreibt [Infoseite: Los geht's](../General_Functions_Infopage/Get_Started.de.md#get_started). Ist die Sortierung nach Priorität eingeschaltet, folgt unter der Übersicht der Abschnitt "Einstellungen" mit der [Katalog-Priorität bei Sortierung](../../area_modules/catalog2.0_sort_offers.de.md#sorting_microsites_define_priority): Die Priorität bestimmt, wie weit vorne das Angebot im Katalog erscheint. Den Web-Katalog (Schalter "Web-Katalog") und die Sortierung nach Priorität schalten Systemadministrator:innen in der System-Administration ein: `Administration > Module > Katalog > Tab "Einstellungen"`.
+Arbeitet Ihre OpenOlat-Instanz noch mit dem älteren Katalog 1.0, nennt die Übersicht statt der Fachbereiche unter "Katalog" die Kategorien, in denen der Kurs eingetragen ist. Ist gar kein Katalog eingeschaltet, fehlt die Übersicht. Wie Teilnehmende den Kurs dann buchen, beschreibt [Infoseite: Los geht's](../General_Functions_Infopage/Get_Started.de.md#get_started). Ist die Sortierung nach Priorität eingeschaltet, folgt unter der Übersicht der Abschnitt "Einstellungen" mit der [Katalog-Priorität bei Sortierung](../../area_modules/catalog2.0_sort_offers.de.md#sorting_microsites_define_priority): Die Priorität bestimmt, wie weit vorne das Angebot im Katalog erscheint. Den Web-Katalog (Schalter "Web-Katalog") und die Sortierung nach Priorität schalten Systemadministrator:innen in der System-Administration ein: `Administration > Module > Katalog > Segment "Einstellungen"`.
 
 **Angebote hinzufügen, editieren und löschen**<br>
 Ein neues Angebot erstellen Sie mit dem Button "Angebot hinzufügen". Er öffnet den Dialog "Angebot hinzufügen", in dem Sie die Angebotsart wählen, etwa "Frei verfügbar" oder "Zugangscode". Über den Pfeil neben dem Button wählen Sie die Angebotsart direkt aus einer Liste, ohne diesen Dialog. In beiden Fällen öffnet sich danach der Dialog der gewählten Angebotsart, in dem Sie das Angebot konfigurieren. Hat der Kurs noch kein Angebot, steht unter dem Button "Noch kein Angebot erstellt", und darunter stehen die Angebotsarten zusätzlich als eigene Buttons bereit. Ein Klick darauf öffnet gleich den Dialog dieser Angebotsart.

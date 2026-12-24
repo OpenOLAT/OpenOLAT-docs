@@ -66,10 +66,10 @@ For more information, see the pages [Course Operation](../Administration/index.m
 
 ### 6. End course [:octicons-tag-16:{ title="from Release 11.2 (OO-2043)" }](https://track.frentix.com/issue/OO-2043) {: #stage6}
 
-Once the course is over, set the status to "Finished" in the course toolbar. After that, everyone opens the course read-only, including owners, coaches and people with an administrative role such as administrator. Changes are no longer possible. Whoever opens the course sees the note "This course is finished and can therefore no longer be edited or updated." below the toolbar. If you need the course again, set the status back in the same menu, for example to "Published".
+Once the course is over, set the status to "Finished" in the course toolbar. After that, owners, coaches and people with an administrative role such as administrator open the course read-only. The course editor is then missing from the "Administration" menu. Whoever opens the course sees the note "This course is finished and can therefore no longer be edited or updated." below the toolbar. If you need the course again, set the status back in the same menu, for example to "Published".
 
-What the participants see depends on the setting "Access for participants in status "Finished"": with "Read-only", they also open the course read-only; with "No access", they no longer open it. By default, "Read-only" applies. System administrators define a different default for all courses in the system administration, in the [module Learning resource](../../../manual_admin/administration/Modules_Learning_Resource.md#tab_accesss): `Administration > Modules > Learning resource > Tab "Access"`<br>
-You change this setting for your course also in the status "Finished", although the course is otherwise only open read-only:<br>
+What the participants see depends on the setting "Access for participants in status "Finished"": with "Read-only", they also open the course read-only; with "No access", they no longer open it. By default, "Read-only" applies. System administrators define a different default for all courses in the system administration, in the [module Learning resource](../../../manual_admin/administration/Modules_Learning_Resource.md#tab_accesss): `Administration > Modules > Learning resource > Segment "Access"`<br>
+You change this setting for your course also in the status "Finished":<br>
 `Course > Administration > Settings > Tab "Options"` [:octicons-tag-16:{ title="from Release 21.0 (OO-9298)" }](https://track.frentix.com/issue/OO-9298)<br>
 Select "Override" there and then "Read-only" or "No access". With "Adopt system default", your course adopts the default for all courses, which OpenOlat shows in brackets after the option.
 
@@ -116,7 +116,7 @@ You are a member of a course as owner, coach or participant. You are entered dir
 When you open a course, OpenOlat chooses your role itself. Your roles as member take precedence over all other roles, by default in the order owner, coach, participant. Anyone who owns or coaches a course therefore sees it in this role when opening it and switches to the participant view if necessary. If you are entered in the course only as participant, OpenOlat opens it in the "Participant" role, even if you also have an administrative role. This way you experience the course as it is intended for you as participant.
 
 System administrators define the order of the three member roles for all courses, in the system administration in the [module Learning resource](../../../manual_admin/administration/Modules_Learning_Resource.md), section "Default role priority":<br>
-`Administration > Modules > Learning resource > Tab "Settings"`
+`Administration > Modules > Learning resource > Segment "Settings"`
 
 Without a membership, you open a course if you have one of the following administrative roles for it. The organisation roles apply to the courses that are assigned to the organisation in which you have the role. Which organisations a course is assigned to is shown in its settings in the "Share" tab under [Administrative access](../Course_Settings_Share/index.md#section_share_admin_access). If you have several of these roles, OpenOlat chooses the first one in this order. This order is fixed, the "Default role priority" only orders the member roles.
 
@@ -132,9 +132,11 @@ The "Role" menu offers the "Participant view" only to owners, coaches and CPL ma
 
 1. If the "Role" menu shows a role that opens read-only, for example "Principal", first switch there to the role "Administrator" or "Learning resource manager". Of your administrative roles, only these two add members. If you have neither of these two roles, ask an owner of the course to enter you.
 2. Enter yourself as owner or coach in the members management with "Add member": `Course > Administration > Members management`<br>
-   "Add member" opens a wizard with several steps. If the course has a [usage](../Course_Settings_Share/index.md#section_usage) other than "Standalone", for example "Use in Course Planner", the wizard only offers the role "Owner".<br>
-   In the last step of the wizard, the "E-mail notification" is switched on, and the mail goes to yourself. If you do not need it, switch it off. If you are entered as coach, participants see you in the course element "Participant list" under "Coach". The course element lists owners under the label "Course administrator" if this is switched on in its configuration.
+   A wizard with several steps opens. If the course has a [usage](../Course_Settings_Share/index.md#section_usage) other than "Standalone", for example "Use in Course Planner", the wizard only offers the role "Owner".<br>
+   In the last step of the wizard, the "E-mail notification" is switched on, and the mail goes to yourself. If you do not need it, switch it off.
 3. Close the course with the cross on the right in the line of the course title and open it again. OpenOlat now shows it in your new member role, and the "Role" menu offers the "Participant view" under "Switch to".
+
+If you are entered as coach, participants see you in the course element "Participant list" under "Coach". The course element lists owners under the label "Course administrator" if this is switched on in its configuration.
 
 If you no longer need the membership, remove yourself again in the members management. Here, too, a notification is preselected; here it is called "Notify member". If you are the only owner, OpenOlat does not allow the removal, because every course needs at least one owner.
 
@@ -147,7 +149,9 @@ If you no longer need the membership, remove yourself again in the members manag
     - You enrol in a group in the course element "Enrollment" and thereby take a place in the group.<br>
     <b>-></b> OpenOlat immediately switches to the "Owner" role, and the note disappears (explanation below). The "Role" menu now shows the role "Participant" instead of the participant view. If you switch to this role, no note appears, because you are now actually a participant of the course.<br>
     - If you call up the course again, nothing changes: OpenOlat opens it in the "Owner" role, and the participant view is missing from the "Role" menu.<br>
-    - The participant view is only available again when you are no longer a member of the group and call up the course again. You leave the group in the course element "Enrollment" with "Delist", provided that the checkbox "Delisting permitted" is selected: <code>Course > Administration > Course editor > Course element "Enrollment" > Tab "Configuration"</code><br>
+    <br>
+    <b>How to get the participant view back:</b> <br>
+    Leave the group and call up the course again. You leave the group in the course element "Enrollment" with "Delist", provided that the checkbox "Delisting permitted" is selected: <code>Course > Administration > Course editor > Course element "Enrollment" > Tab "Configuration"</code><br>
     Otherwise, you remove your membership in the group in the members management of the course: <code>Course > Administration > Members management</code><br>
     If the number of participants of a group is limited and the group is full, further persons enter themselves on its waiting list, provided that the group offers a waiting list. Whether someone then moves up from the waiting list is defined by the group itself, with the options "Waiting list" and "Moving up automatically": <code>Course > Administration > Members management > Groups > "Group name" > Administration > Tab "Description"</code><br>
     In the table of groups, the link "Edit" in the row of the group opens the tab "Description" directly.

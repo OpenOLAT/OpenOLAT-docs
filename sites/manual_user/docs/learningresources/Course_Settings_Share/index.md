@@ -44,7 +44,12 @@ For a course in the Course Planner, only the administrative access therefore rem
     - OpenOlat shows the External OER catalogues and search engines section as soon as the OAI-PMH interface is switched on in the module "SEO / OAI-PMH metadata".
     - The administrative access appears as soon as the Organisations module is activated.
     - OpenOlat offers the usage "Use in Course Planner" as soon as the Course Planner module is activated.
-    - OpenOlat shows the LTI 1.3 access configuration section as soon as the module "LTI 1.3" is switched on. Administrators then always see the section. Course owners see it if the system administration has chosen the option "Activate for all courses" under "Owner with author role can add deployment": `Administration > External tools > LTI > Tab "Configuration"`. If "Must be activated per course" is chosen there, administrators or learning resource managers switch on the option "Activate 'LTI 1.3' release for course owners with author role" in the course: `Course > Administration > Settings > Tab "Options"`.
+    - OpenOlat shows the LTI 1.3 access configuration section as soon as the module "LTI 1.3" is switched on. Administrators then always see the section.
+
+    Whether course owners also see the LTI 1.3 access configuration section is set by the system administration under "Owner with author role can add deployment": `Administration > External tools > LTI > Segment "Configuration"`
+
+    - **"Activate for all courses":** Course owners see the section.
+    - **"Must be activated per course":** First, administrators or learning resource managers switch on the option "Activate 'LTI 1.3' release for course owners with author role" in the course: `Course > Administration > Settings > Tab "Options"`.
 
 The descriptions of the following sections assume the usage "Standalone".
 
@@ -71,14 +76,14 @@ The Course Planner also manages these courses, they have no standalone member ma
 **Embedding**<br>
 This usage exists only for learning resources that are not courses, for example a test or a form. The learning resource is reusable and has no standalone member management: it is embedded elsewhere, for instance in a course element, and the members come from there. More on this under [Provide for the usage of a learning resource](../General_Functions_Concept.md#usage).
 
-Clicking "Change" opens the "Change usage" dialog. It shows the current usage at the top under "Current usage" and below it, under "Change usage to", the usages you can switch to. The current usage is therefore not in the selection. The help icon next to "Change usage to" shows a help text when you hover over it and opens this section of the manual when you click it.
+Clicking "Change" opens the "Change usage" dialog. At the top, you see what applies today ("Current usage"). Below it, under "Change usage to", you select the new usage.
 
-Except for "Standalone", a course does not manage its members itself. OpenOlat therefore blocks a switch as soon as the course does not meet a precondition. A blocked usage appears in the dialog but cannot be selected. The dialog names the reasons above the selection, under the sentence "Due to the following preconditions, certain options are not available:":
+Except for "Standalone", a course does not manage its members itself. OpenOlat therefore blocks a switch as soon as the course does not meet a precondition. A blocked usage appears in the dialog but cannot be selected. The dialog names the reasons above the selection, under the sentence "Due to the following preconditions, certain options are not available:". The list shows each precondition in bold, as worded in the dialog, followed by what violates it in your course:
 
 - **No members except owners:** The course has coaches or participants. Blocks the switch to "Use in Course Planner" and to "Template".
 - **No groups that are also referenced by other courses:** A group of the course is also embedded in another course. Blocks the switch to "Use in Course Planner" and to "Template".
 - **"Access for participants" must be set to "Private":** In the Share section, "Bookable and open offers" is selected. Blocks the switch to "Use in Course Planner" and to "Template".
-- **Not used by the Course Planner:** The course or the template is assigned to an implementation. Blocks every switch except the one from "Standalone" to "Use in Course Planner". A standalone course that is assigned to an implementation comes from an older setup.
+- **Not used by the Course Planner:** The course or the template is assigned to an implementation. Only the switch from "Standalone" to "Use in Course Planner" is then possible.
 
 ![Above the selection the dialog states why a switch is blocked, here because the course has coaches and participants; both usages therefore cannot be selected](../assets/course_settings_share_usage2_v3_en.png){ class="shadow lightbox" title="Change usage dialog for a course with members · 2026.10.09" }
 
@@ -88,7 +93,7 @@ If a course already has members, a copy is the simplest way into the Course Plan
 !!! tip "Tip"
 
     When creating new courses, pay attention to the default usage setting. System administrators set the usage for new courses in the system administration, in the field "Usage for new courses" under:<br>
-    `Administration > Modules > Course Planner > Tab "Settings"`
+    `Administration > Modules > Course Planner > Segment "Settings"`
 
 [To the top of the page ^](#tab_share)
 
@@ -148,7 +153,7 @@ Admin Manual: [Module SEO / OAI-PMH metadata >](../../../manual_admin/administra
 
 In catalog 2.0, a course appears via its offers. This section thus takes over the task that the ["Catalog" tab](../Course_Settings_Catalog.md) has in catalog 1.0: there you add the course to categories of the catalog. If the same course is to be bookable under different conditions, you create several offers, for example free of charge for a specific target group and subject to a fee for others.
 
-You create offers as soon as the option "Bookable and open offers" is selected further up in the same tab, in the [Share section](#section_share_access) under "Access for participants", and saved. If you switch there from "Private" to this option and click "Save", OpenOlat opens the "Add offer" dialog right away. As long as "Private" is selected, the section shows only the heading "Offer", the inactive button "Add offer" and a note that access is set to "private".
+Before you create offers, select the option "Bookable and open offers" in the [Share section](#section_share_access) and click "Save". If access was set to "Private" before, OpenOlat opens the "Add offer" dialog right away. As long as "Private" is selected, the section shows only the heading "Offer", the inactive button "Add offer" and a note that access is set to "private".
 
 ![As long as access for participants is set to Private, the Add offer button is inactive, and the section states the reason](../assets/course_settings_share_offer_v2_en.png){ class="shadow lightbox" title="Offer section in the Share tab · 2026.10.09" }
 
@@ -159,7 +164,7 @@ The overview shows the configuration per catalog. The row "Internal catalog" app
 
 The overview row "Offered in subjects" lists the subjects from the "Metadata" tab, by which the catalog groups and filters the offers; the link "Open metadata" leads there. In the "Access" row, the link "Links" opens the addresses of the course in the internal and external catalog.
 
-If your OpenOlat instance still works with the older catalog 1.0, the overview lists under "Catalog" the categories in which the course is entered, instead of the subjects. If no catalog is switched on at all, the overview is missing. How participants book the course in that case is described in [Info page: Get started](../General_Functions_Infopage/Get_Started.md#get_started). If sorting by priority is switched on, the "Settings" section follows below the overview with the [catalog priority when sorting](../../area_modules/catalog2.0_sort_offers.md#sorting_microsites_define_priority): the priority determines how high up the offer appears in the catalog. System administrators switch on the web catalog (switch "Web catalog") and sorting by priority in the system administration: `Administration > Modules > Catalog > Tab "Settings"`.
+If your OpenOlat instance still works with the older catalog 1.0, the overview lists under "Catalog" the categories in which the course is entered, instead of the subjects. If no catalog is switched on at all, the overview is missing. How participants book the course in that case is described in [Info page: Get started](../General_Functions_Infopage/Get_Started.md#get_started). If sorting by priority is switched on, the "Settings" section follows below the overview with the [catalog priority when sorting](../../area_modules/catalog2.0_sort_offers.md#sorting_microsites_define_priority): the priority determines how high up the offer appears in the catalog. System administrators switch on the web catalog (switch "Web catalog") and sorting by priority in the system administration: `Administration > Modules > Catalog > Segment "Settings"`.
 
 **Add, edit and delete offers**<br>
 You create a new offer with the button "Add offer". It opens the "Add offer" dialog, in which you choose the offer type, for example "Freely available" or "Access code". With the arrow next to the button, you choose the offer type directly from a list, without this dialog. In both cases, the dialog of the chosen offer type opens next, in which you configure the offer. If the course has no offer yet, "No offer created yet" appears below the button, and below it the offer types are also available as separate buttons. A click on one of them opens the dialog of that offer type right away.

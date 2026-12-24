@@ -29,7 +29,7 @@ Neben dem Typ öffnet ein Button das Fenster "Über diesen Kurs" mit technischen
 
 #### Durchführungsformat {: #educational_type}
 
-Mit dem Durchführungsformat ordnen Sie einen Kurs einem Format zu, zum Beispiel Blended Learning oder Selbststudium. Das Format dient der Einordnung, etwa als Filter im Autorenbereich, und ändert nichts am Aufbau des Kurses. Betreuer:innen und Besitzer:innen filtern auch die [Kursliste im Coaching](../area_modules/Coaching_Courses.de.md#courses_filters) nach dem Format und blenden es dort als Spalte ein [:octicons-tag-16:{ title="ab Release 21.0.6 (OO-9879)" }](https://track.frentix.com/issue/OO-9879){:target="_blank"}. Welche Formate zur Wahl stehen, legt die System-Administration unter `Administration > Module > Kurs`, Tab "Durchführungsformate" fest, siehe [Modul Kurs](../../manual_admin/administration/Modules_Course.de.md#implementation_formats). Das Feld gibt es nur bei Kursen.
+Mit dem Durchführungsformat ordnen Sie einen Kurs einem Format zu, zum Beispiel Blended Learning oder Selbststudium. Das Format dient der Einordnung, etwa als Filter im Autorenbereich, und ändert nichts am Aufbau des Kurses. Betreuer:innen und Besitzer:innen filtern auch die [Kursliste im Coaching](../area_modules/Coaching_Courses.de.md#courses_filters) nach dem Format und blenden es dort als Spalte ein [:octicons-tag-16:{ title="ab Release 21.0.6 (OO-9879)" }](https://track.frentix.com/issue/OO-9879){:target="_blank"}. Welche Formate zur Wahl stehen, legt die System-Administration unter `Administration > Module > Kurs > Segment "Durchführungsformate"` fest, siehe [Modul Kurs](../../manual_admin/administration/Modules_Course.de.md#implementation_formats). Das Feld gibt es nur bei Kursen.
 
 #### Fachbereiche {: #taxonomy_levels}
 

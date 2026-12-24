@@ -29,7 +29,7 @@ Next to the type, a button opens the window "About this course" with technical d
 
 #### Implementation format {: #educational_type}
 
-With the implementation format, you assign a course to a format, for example Blended-learning or Self-study. The format serves for classification, for example as a filter in Authoring, and does not change the structure of the course. Coaches and owners also filter the [course list in Coaching](../area_modules/Coaching_Courses.md#courses_filters) by the format and display it there as a column [:octicons-tag-16:{ title="from Release 21.0.6 (OO-9879)" }](https://track.frentix.com/issue/OO-9879){:target="_blank"}. The system administration defines which formats are available under `Administration > Modules > Course`, tab "Implementation formats", see [Module Course](../../manual_admin/administration/Modules_Course.md#implementation_formats). The field only exists for courses.
+With the implementation format, you assign a course to a format, for example Blended-learning or Self-study. The format serves for classification, for example as a filter in Authoring, and does not change the structure of the course. Coaches and owners also filter the [course list in Coaching](../area_modules/Coaching_Courses.md#courses_filters) by the format and display it there as a column [:octicons-tag-16:{ title="from Release 21.0.6 (OO-9879)" }](https://track.frentix.com/issue/OO-9879){:target="_blank"}. The system administration defines which formats are available under `Administration > Modules > Course > Segment "Implementation formats"`, see [Module Course](../../manual_admin/administration/Modules_Course.md#implementation_formats). The field only exists for courses.
 
 #### Subjects {: #taxonomy_levels}
 
