@@ -46,7 +46,7 @@ Der Schalter "Bearbeitungsmodus" rechts über dem Seiteninhalt schaltet die Bear
 
 **Im Kurseditor:**
 
-![Tab Seiteninhalt mit dem Button Seite editieren, darunter der Abschnitt Berechtigungen mit der Option für Betreuer:innen](../../learningresources/assets/course_element_page_tab_page_content_v1_de.png){ class="shadow lightbox" title="Kursbaustein Seite im Kurseditor" }
+![Mit dem Button "Seite editieren" im Tab "Seiteninhalt" öffnen Sie den Content Editor, darunter steht die Berechtigung für Betreuer:innen](../../learningresources/assets/course_element_page_tab_page_content_v2_de.png){ class="shadow lightbox" title="Kurseditor, Seite, Tab Seiteninhalt · 2026.12.24" }
 
 Im Tab "Seiteninhalt" legen Sie unter "Berechtigungen" fest, ob neben den Kursbesitzer:innen auch Betreuer:innen die Seite bei geschlossenem Kurseditor bearbeiten dürfen: Option "Seite editieren" für "Betreuer:innen". Mit "Erweiterte Konfiguration anzeigen" vergeben Sie das Recht zusätzlich an einzelne Rollen, Gruppen oder Benutzer:innen, auf Wunsch mit Beginn und Ende.
 

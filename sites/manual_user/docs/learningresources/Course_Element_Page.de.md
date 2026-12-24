@@ -35,7 +35,7 @@ Spezialität / Hinweis | Den blockbasierten Content Editor gibt es neben dem Kur
 Den Inhalt der Seite bauen Sie im Content Editor auf. Sie öffnen ihn im Kurseditor über den Tab "Seiteninhalt" des Kursbausteins:<br>
 `Kurs > Administration > Kurseditor > Kursbaustein "Seite" > Tab "Seiteninhalt" > Seite editieren`
 
-![Tab Seiteninhalt im Kurseditor mit dem Button Seite editieren, der den Content Editor öffnet, darunter die Berechtigung für Betreuer:innen](assets/course_element_page_tab_page_content_v1_de.png){ class="shadow lightbox" title="Kursbaustein Seite im Kurseditor · 2026.11.10" }
+![Mit dem Button "Seite editieren" im Tab "Seiteninhalt" öffnen Sie den Content Editor, darunter steht die Berechtigung für Betreuer:innen](assets/course_element_page_tab_page_content_v2_de.png){ class="shadow lightbox" title="Kurseditor, Seite, Tab Seiteninhalt · 2026.12.24" }
 
 Mit "Vorschau" im selben Tab prüfen Sie die Seite, bevor Sie den Kurs publizieren.
 

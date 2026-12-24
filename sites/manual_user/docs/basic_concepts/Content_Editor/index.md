@@ -45,7 +45,7 @@ The switch "Edit mode" on the right above the page content turns editing of the 
 
 **In the course editor:**
 
-![Tab Page content in the course editor with the button Edit page, below it the section User rights with the option Coaches, where you decide who else may edit the page](../../learningresources/assets/course_element_page_tab_page_content_v2_en.png){ class="shadow lightbox" title="Course element Page in the course editor · 2026.12.07" }
+![With the button "Edit page" in the tab "Page content" you open the Content Editor, below it is the user right for coaches](../../learningresources/assets/course_element_page_tab_page_content_v3_en.png){ class="shadow lightbox" title="Course editor, page, tab Page content · 2026.12.24" }
 
 In the tab "Page content" you define under "User rights" whether, in addition to course owners, coaches may also edit the page when the course editor is closed: option "Edit page" for "Coaches". With "Show advanced configuration" you additionally grant the right to individual roles, groups or users, optionally with a start and end.
 

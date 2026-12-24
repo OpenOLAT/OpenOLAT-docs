@@ -28,15 +28,15 @@ Die Einstellungen des Kursbausteins legen Besitzer:innen des Kurses im Kursedito
 
 **Tabs in Lernpfadkursen**
 
-![Fünf Tabs stehen zur Verfügung: Titel und Beschreibung, Layout, Lernpfad, Übersicht und HighScore.](assets/Struktur_Tabs_Lernpfad_de.png){ class="shadow lightbox" title="Kursbaustein Struktur im Kurseditor eines Lernpfadkurses" }
+![Am Tab "Lernpfad" erkennen Sie den Lernpfadkurs, daneben stehen "Titel und Beschreibung", "Layout", "Übersicht" und "HighScore"](assets/course_element_structure_tabs_learning_path_v1_de.png){ class="shadow lightbox" title="Kurseditor, Struktur, Tabs im Lernpfadkurs · 2026.12.24" }
 
 **Tabs in herkömmlichen Kursen**
 
-![Sieben Tabs am Strukturbaustein im herkömmlichen Kurs: Titel und Beschreibung, Layout, Sichtbarkeit, Zugang, Übersicht, Punkte, HighScore.](assets/Struktur_Tabs_herkoemmlich_de.png){ class="shadow lightbox" title="Kursbaustein Struktur im Kurseditor eines herkömmlichen Kurses" }
+![An den Tabs "Sichtbarkeit", "Zugang" und "Punkte" erkennen Sie den herkömmlichen Kurs, daneben stehen "Titel und Beschreibung", "Layout", "Übersicht" und "HighScore"](assets/course_element_structure_tabs_conventional_v1_de.png){ class="shadow lightbox" title="Kurseditor, Struktur, Tabs im herkömmlichen Kurs · 2026.12.24" }
 
 Einen weiteren Sonderfall stellt der oberste Eintrag im Kurseditor dar: der Kurshauptknoten. Auch er ist ein Strukturbaustein, obwohl man es ihm nicht ansieht: Er trägt das Symbol des Kurses :o_icon_o_CourseModule_icon: und nicht das Symbol des Strukturbausteins :o_icon_o_st_icon:. Er hat deshalb dieselben Tabs wie jeder andere Strukturbaustein, aber er trägt als einziger den Tab "[Erinnerungen](../learningresources/Course_Reminders.de.md)". Zudem lässt sich der Kurshauptknoten nicht löschen und nicht verschieben.
 
-![Tab "Erinnerungen" nur am Kurshauptknoten vorhanden, hier mit der Erinnerungsliste geöffnet](assets/Struktur_Kurshauptknoten_de.png){ class="shadow lightbox" title="Kurshauptknoten im Kurseditor eines Lernpfadkurses" }
+![Den Tab "Erinnerungen" finden Sie, wenn Sie links im Kursmenü zuoberst den Kurshauptknoten mit dem Kurstitel wählen](assets/course_element_structure_root_node_v1_de.png){ class="shadow lightbox" title="Kurseditor, Kurshauptknoten, Tab Erinnerungen · 2026.12.24" }
 
 Im Kurseditor erscheinen die Tabs des Strukturbausteins in dieser Reihenfolge:
 

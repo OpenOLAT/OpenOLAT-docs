@@ -58,7 +58,7 @@ Im Tab "Seiteninhalt" legen Sie fest, welche HTML-Datei der Kursbaustein zeigt. 
 
 Zeigt der Kursbaustein bereits eine Datei, finden Sie "Erstellen" und "Import" im Menü neben dem Button "Auswählen".
 
-![Buttons Vorschau und Auswählen mit dem Menü Erstellen und Import sowie Button Seite bearbeiten hervorgehoben, darunter die Sicherheitseinstellungen](assets/course_element_html_page_tab_pagecontent_v2_de.png){ class="shadow lightbox" title="Tab Seiteninhalt im Kurseditor · 2026.10.08" }
+!["Erstellen" und "Import" stehen im Menü neben dem Button "Auswählen", mit "Seite bearbeiten" öffnen Sie die verknüpfte HTML-Datei, darunter die Sicherheitseinstellungen](assets/course_element_html_page_tab_pagecontent_v3_de.png){ class="shadow lightbox" title="Kurseditor, HTML-Seite, Tab Seiteninhalt · 2026.12.24" }
 
 
 Die verknüpfte HTML-Datei bearbeiten Sie im HTML-Editor von OpenOlat, der ähnlich wie ein Textverarbeitungsprogramm funktioniert. Mit "Seite bearbeiten" öffnen Sie die Datei im Editor. Mit "Vorschau" zeigt OpenOlat die verknüpfte Seite in einer Vorschau an. Eine Datei, die Sie mit "Erstellen" anlegen, trägt bereits den Namen des Kursbausteins.

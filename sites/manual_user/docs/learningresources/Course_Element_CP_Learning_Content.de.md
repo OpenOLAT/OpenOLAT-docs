@@ -37,15 +37,13 @@ Mit dem Button "Lernressource bearbeiten" öffnen Sie die Lernressource "CP-Lern
 
 Mit "Ersetzen" wählen Sie ein anderes CP aus. Über den Pfeil daneben legen Sie mit "Erstellen" ein neues an oder laden eines mit "Import" hoch.
 
-![Eingebundener CP-Lerninhalt mit den Buttons "Vorschau" und "Ersetzen" und dem Button "Lernressource bearbeiten", darunter die eingeschaltete Checkbox "CP-Navigation im Kursmenü integrieren"](assets/course_element_cp_learning_content_tab_content1_v3_de.png){ class="shadow lightbox" title="Kurseditor, CP-Lerninhalt, Tab Lerninhalt · 2026.12.17" }
+![Eingebundener CP-Lerninhalt mit den Buttons "Vorschau" und "Ersetzen" und dem Button "Lernressource bearbeiten", darunter die eingeschaltete Checkbox "CP-Navigation im Kursmenü integrieren"](assets/course_element_cp_learning_content_tab_content1_v4_de.png){ class="shadow lightbox" title="Kurseditor, CP-Lerninhalt, Tab Lerninhalt · 2026.12.24" }
 
-Ein Content Package besteht meist aus mehreren Seiten. Ist die Option "CP-Navigation im Kursmenü integrieren" eingeschaltet, zeigt OpenOlat die Struktur dieser Seiten direkt im Kursmenü. Bei einem neuen Kursbaustein ist sie eingeschaltet.
-
-![CP-Seiten als eigene Einträge im Kursmenü, weil CP-Navigation integriert ist](assets/course_element_cp_learning_content_tab_content2_v1_de.png){ class="shadow lightbox" title="Kursmenü mit integrierter CP-Navigation" }
+Ein Content Package besteht meist aus mehreren Seiten. Ist die Option "CP-Navigation im Kursmenü integrieren" eingeschaltet, zeigt OpenOlat die Struktur dieser Seiten direkt im Kursmenü, wie im [Bild am Anfang dieser Seite](#CP_learning_content). Bei einem neuen Kursbaustein ist sie eingeschaltet.
 
 Ist die Option ausgeschaltet, blättern Teilnehmer:innen nach dem Öffnen des Kursbausteins mit den Pfeilen rechts oben im Inhalt durch die Seiten des CP.
 
-![Pfeile rechts oben im Inhalt zum Blättern durch die CP-Seiten, die Option CP-Navigation im Kursmenü ist ausgeschaltet](assets/course_element_cp_learning_content_tab_content3_v1_de.png){ class="shadow lightbox" title="Kursbaustein CP-Lerninhalt mit ausgeschalteter CP-Navigation" }
+![Mit den beiden Pfeilen rechts oben im Inhalt blättern Teilnehmende durch die CP-Seiten, das Kursmenü zeigt nur den Kursbaustein](assets/course_element_cp_learning_content_tab_content3_v2_de.png){ class="shadow lightbox" title="Kursbaustein CP-Lerninhalt mit ausgeschalteter CP-Navigation · 2026.12.24" }
 
 [Zum Seitenanfang ^](#CP_learning_content)
 

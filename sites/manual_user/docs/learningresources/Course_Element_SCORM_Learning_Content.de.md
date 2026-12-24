@@ -52,7 +52,7 @@ Als Besitzer:in des Kurses erstellen und bearbeiten Sie den Kursbaustein "SCORM 
 
 Im Tab "Lerninhalt" wählen Sie das SCORM-Paket aus und bestimmen, wie es den Teilnehmenden angezeigt wird und ob seine Resultate in die Bewertung einfliessen. Der Tab gliedert sich in die Bereiche "SCORM", "Einstellungen" und "Konfiguration Bewertung".
 
-![Bereich "SCORM" mit dem eingebundenen Paket, der Angabe "Erreichbare Punkte" und den Buttons "Vorschau" und "Ersetzen", darunter die Bereiche "Einstellungen" und "Konfiguration Bewertung"](assets/course_element_scorm_tab_learning_content_v4_de.png){ class="shadow lightbox" title="Kurseditor, SCORM 1.2, Tab Lerninhalt · 2026.12.17" }
+![Eingebundenes SCORM-Paket mit den Buttons "Vorschau" und "Ersetzen", "Erreichbare Punkte" zeigt den Wert 20 aus dem Bereich "Konfiguration Bewertung", dazwischen der Bereich "Einstellungen"](assets/course_element_scorm_tab_learning_content_v5_de.png){ class="shadow lightbox" title="Kurseditor, SCORM 1.2, Tab Lerninhalt · 2026.12.24" }
 
 #### SCORM {: #scorm }
 

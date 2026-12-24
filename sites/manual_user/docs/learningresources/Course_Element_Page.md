@@ -32,7 +32,7 @@ Specialty / Note | Besides the course element Page, the block-based Content Edit
 You build the content of the page in the Content Editor. You open it in the course editor via the tab "Page content" of the course element:<br>
 `Course > Administration > Course editor > Course element "Page" > Tab "Page content" > Edit page`
 
-![Tab Page content in the course editor with the button Edit page, which opens the Content Editor, below it the section User rights with the option Coaches](assets/course_element_page_tab_page_content_v2_en.png){ class="shadow lightbox" title="Course element Page in the course editor · 2026.12.07" }
+![With the button "Edit page" in the tab "Page content" you open the Content Editor, below it is the user right for coaches](assets/course_element_page_tab_page_content_v3_en.png){ class="shadow lightbox" title="Course editor, page, tab Page content · 2026.12.24" }
 
 With "Preview" in the same tab you check the page before you publish the course.
 

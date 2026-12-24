@@ -53,7 +53,7 @@ As an owner of the course, you create and edit the "SCORM 1.2" course element ju
 
 In the "Learning content" tab, you select the SCORM package and determine how it appears to participants and whether its results count towards the assessment. The tab is divided into the areas "SCORM", "Settings" and "Grading configuration".
 
-![Area "SCORM" with the embedded package, the value "Achievable score" and the buttons "Preview" and "Replace", below it the areas "Settings" and "Grading configuration"](assets/course_element_scorm_tab_learning_content_v4_en.png){ class="shadow lightbox" title="Course editor, SCORM 1.2, tab Learning content · 2026.12.17" }
+![Embedded SCORM package with the buttons "Preview" and "Replace", "Achievable score" shows the value 20 from the area "Grading configuration", in between the area "Settings"](assets/course_element_scorm_tab_learning_content_v5_en.png){ class="shadow lightbox" title="Course editor, SCORM 1.2, tab Learning content · 2026.12.24" }
 
 #### SCORM {: #scorm }
 

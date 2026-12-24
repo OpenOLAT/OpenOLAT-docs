@@ -27,15 +27,15 @@ The owners of the course define the settings of the course element in the course
 
 **Tabs in learning path courses**
 
-![Five tabs are available: Title and description, Layout, Learning path, Overview and HighScore.](assets/structure_tabs_lpc_en.png){ class="shadow lightbox" title="Course element Structure in the course editor of a learning path course" }
+![The tab "Learning path" identifies the learning path course, next to it are "Title and description", "Layout", "Overview" and "HighScore"](assets/course_element_structure_tabs_learning_path_v1_en.png){ class="shadow lightbox" title="Course editor, structure, tabs in the learning path course · 2026.12.24" }
 
 **Tabs in conventional courses**
 
-![Seven tabs on the structure element in the conventional course: Title and description, Layout, Visibility, Access, Overview, Score, HighScore.](assets/structure_tabs_cc_en.png){ class="shadow lightbox" title="Course element Structure in the course editor of a conventional course" }
+![The tabs "Visibility", "Access" and "Score" identify the conventional course, next to them are "Title and description", "Layout", "Overview" and "HighScore"](assets/course_element_structure_tabs_conventional_v1_en.png){ class="shadow lightbox" title="Course editor, structure, tabs in the conventional course · 2026.12.24" }
 
 A further special case is the topmost entry in the course editor: the course root node. It is a structure element as well, even though it does not look like one: It carries the symbol of the course :o_icon_o_CourseModule_icon: and not the symbol of the structure element :o_icon_o_st_icon:. It therefore has the same tabs as any other structure element, but it is the only one that carries the tab "[Reminders](../learningresources/Course_Reminders.md)". In addition, the course root node cannot be deleted or moved.
 
-![Tab "Reminders" only present on the course root node, here open with the list of reminders](assets/Struktur_Kurshauptknoten_en.png){ class="shadow lightbox" title="Course root node in the course editor of a learning path course" }
+![You find the tab "Reminders" when you select the course root node with the course title at the very top of the course menu on the left](assets/course_element_structure_root_node_v1_en.png){ class="shadow lightbox" title="Course editor, course root node, tab Reminders · 2026.12.24" }
 
 In the course editor, the tabs of the structure element appear in this order:
 

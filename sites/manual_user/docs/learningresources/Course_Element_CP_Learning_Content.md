@@ -37,15 +37,13 @@ With the button "Edit learning resource" you open the learning resource "CP lear
 
 With "Replace" you select a different CP. Via the arrow next to it, you create a new one with "Create" or upload one with "Import".
 
-![Embedded CP learning content with the buttons "Preview" and "Replace" and the button "Edit learning resource", below it the switched-on checkbox "Show CP navigation within the course menu"](assets/course_element_cp_learning_content_tab_content1_v3_en.png){ class="shadow lightbox" title="Course editor, CP learning content, tab Learning content · 2026.12.17" }
+![Embedded CP learning content with the buttons "Preview" and "Replace" and the button "Edit learning resource", below it the switched-on checkbox "Show CP navigation within the course menu"](assets/course_element_cp_learning_content_tab_content1_v4_en.png){ class="shadow lightbox" title="Course editor, CP learning content, tab Learning content · 2026.12.24" }
 
-A content package usually consists of several pages. If the option "Show CP navigation within the course menu" is switched on, OpenOlat shows the structure of these pages directly in the course menu. In a new course element, it is switched on.
-
-![CP pages as separate entries in the course menu, because CP navigation is integrated](assets/course_element_cp_learning_content_tab_content2_v1_en.png){ class="shadow lightbox" title="Course menu with integrated CP navigation · 2026.11.09" }
+A content package usually consists of several pages. If the option "Show CP navigation within the course menu" is switched on, OpenOlat shows the structure of these pages directly in the course menu, as in the [image at the beginning of this page](#CP_learning_content). In a new course element, it is switched on.
 
 If the option is switched off, participants page through the CP pages with the arrows at the top right of the content after opening the course element.
 
-![Arrows at the top right of the content for paging through the CP pages, the option CP navigation in the course menu is switched off](assets/course_element_cp_learning_content_tab_content3_v1_en.png){ class="shadow lightbox" title="Course element CP learning content with CP navigation switched off · 2026.11.09" }
+![With the two arrows at the top right of the content, participants page through the CP pages, the course menu only shows the course element](assets/course_element_cp_learning_content_tab_content3_v2_en.png){ class="shadow lightbox" title="Course element CP learning content with CP navigation switched off · 2026.12.24" }
 
 [To the top of the page ^](#CP_learning_content)
 

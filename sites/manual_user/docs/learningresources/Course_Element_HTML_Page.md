@@ -58,7 +58,7 @@ In the tab "Page content" you define which HTML file the course element shows. T
 
 If the course element already shows a file, you find "Create" and "Import" in the menu next to the "Select" button.
 
-![Preview and Select buttons with the Create and Import menu and the Edit page button highlighted, below them the security settings](assets/course_element_html_page_tab_pagecontent_v2_en.png){ class="shadow lightbox" title="Page content tab in the course editor · 2026.10.08" }
+!["Create" and "Import" are in the menu next to the button "Select", with "Edit page" you open the linked HTML file, below are the security settings](assets/course_element_html_page_tab_pagecontent_v3_en.png){ class="shadow lightbox" title="Course editor, HTML page, tab Page content · 2026.12.24" }
 
 You edit the linked HTML file in the HTML editor of OpenOlat, which works similar to a word processing program. With "Edit page" you open the file in the editor. With "Preview", OpenOlat shows the linked page in a preview. A file that you create with "Create" already has the name of the course element.
 
