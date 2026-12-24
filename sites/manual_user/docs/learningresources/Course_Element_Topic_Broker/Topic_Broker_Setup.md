@@ -121,14 +121,16 @@ Course owners add the selectable topics in the course editor in the "Topics" tab
 
 The list of topics shows "Identifier", "Title", "Min." and "Max." among others for each topic. When a topic takes place is shown in the columns "Begin/First date", "End/Last date", "Schedule" with "Anytime", "Fixed period" or "Specific dates", and "Number of dates" (calendar icon in the column header).
 
+![See at a glance when each topic takes place and how many places it has; Add topic creates further ones](../assets/course_element_topic_broker_topics_v2_en.png){ class="shadow lightbox" title="Topics tab in the course editor · 2026.12.23" }
+
 Click the "+" in front of a topic to open its detail view. When it takes place is shown there depending on the [type of schedule](#topic_broker_execution_type):
 
 - **With specific dates**: in the line "Schedule" the number of specific dates with the first and the last date, below it in the table "Dates" each date with "Date", "Time" and, if entered, "Location" and "Description".
 - **With fixed period**: in the line "Execution period", with "Dates within range" also with the number of dates.
 
-OpenOlat enters the period and the dates of a topic in the personal calendar of the participants who have prioritized the topic or are enrolled in it. If you change the title, the schedule or the dates of a topic or delete it, OpenOlat updates these entries, see [Topics in the personal calendar](Topic_Broker_Participants.md#topic_broker_participant_calendar).
+![Check at a glance on which days, at what time and where a topic with specific dates takes place](../assets/course_element_topic_broker_topic_details_v1_en.png){ class="shadow lightbox" title="Detail view of a topic in the Topics tab, course editor · 2026.12.24" }
 
-![See at a glance when each topic takes place and how many places it has; Add topic creates further ones](../assets/course_element_topic_broker_topics_v2_en.png){ class="shadow lightbox" title="Topics tab in the course editor · 2026.12.23" }
+OpenOlat enters the period and the dates of a topic in the personal calendar of the participants who have prioritized the topic or are enrolled in it. If you change the title, the schedule or the dates of a topic or delete it, OpenOlat updates these entries, see [Topics in the personal calendar](Topic_Broker_Participants.md#topic_broker_participant_calendar).
 
 The dialog "Add topic" lists the fields in this order:
 
@@ -137,9 +139,9 @@ The dialog "Add topic" lists the fields in this order:
 - **Restrictions**: With the "Group restriction", only the members of the selected groups see the topic.
 - **Custom fields**: the additional fields from the tab of the same name, one file of up to 10 MB per file field.
 
-In the following example, the section "Custom fields" contains the field "ECTS points" from the "Custom fields" tab.
+In the following example, the list gets a fourth topic: a paper without fixed dates, with the execution period "Anytime". The section "Custom fields" contains the field "ECTS points" from the tab of the same name.
 
-![Dialog with Title, Identifier, Teaser image, With teaser video, Description and Number of participants, below them the sections Schedule, Restrictions and Custom fields](../assets/course_element_topic_broker_add_topic_v3_en.png){ class="shadow lightbox" title="Add topic dialog · 2026.12.16" }
+![Describe a new topic in a single dialog, from the title and the schedule to the additional field ECTS points](../assets/course_element_topic_broker_add_topic_v4_en.png){ class="shadow lightbox" title="Add topic dialog · 2026.12.24" }
 
 [To the top of the page ^](#topic_broker_setup)
 
@@ -223,14 +225,16 @@ In the "Topics" tab, click the small arrow next to the button "Add topic" and se
 
 ![The entry Import topics opens via the small arrow next to the button Add topic](../assets/course_element_topic_broker_topics_import_entry_v1_en.png){ class="shadow lightbox" title="Topics tab in the course editor · 2026.12.23" }
 
-The window "Import topics" opens with the steps "Topics" and "Overview". In the "Topics" step you fill in the section "Topics", the section "Files" or both. With "Next" you get to the "Overview" step. There you see the recognized topics with any messages before you import them with "Finish".
+The window "Import topics" opens with the steps "Topics" and "Overview". In the "Topics" step you fill in the section "Topics", the section "Files" or both. With "Next" you get to the "Overview" step. There you see the recognized topics and, in the column "Import message", any messages before you import them with "Finish".
 
 ![Read the order of the columns for the import, download templates, insert topics and upload files](../assets/course_element_topic_broker_topic_import1_v2_en.png){ class="shadow lightbox" title="Topics step in the Import topics window · 2026.12.23" }
+
+![See before the import what OpenOlat does not import: import message for the topic SEM01 with specific dates](../assets/course_element_topic_broker_topic_import2_v1_en.png){ class="shadow lightbox" title="Overview step in the Import topics window · 2026.12.24" }
 
 **Section "Topics"**<br>
 Here you insert the topics as rows of an Excel spreadsheet. In Excel, copy the rows below the header row and paste them into the text field "Topics". The columns must be in exactly this order, the columns with a star (*) are mandatory:
 
-Identifier *, Title *, Description, Min. *, Max. *, Begin, End, Group restriction, followed by one column for each custom field with the input type "Text", in the order of the fields in the "Custom fields" tab. In the image above, this is the column "ECTS points".
+Identifier *, Title *, Description, Min. *, Max. *, Begin, End, Group restriction, followed by one column for each custom field with the input type "Text", in the order of the fields in the "Custom fields" tab. In the images above, this is the column "ECTS points".
 
 If the course element already contains a topic with the same identifier, OpenOlat updates this topic with the imported data. For this, use exactly the same upper and lower case as in the existing identifier. Each identifier may appear only once in the import. Use letters and digits, such as "SEM01", because the identifier also serves as the folder name for the files of the topic. Enter "Begin" and "End" as a date, for example 15.03.2027. The column "Group restriction" takes the numbers of groups of this course, several of them separated by commas. You find the number of a group in its administration in the tab "Description" under "Details" in the field "Id". If the import contains all existing topics, OpenOlat adopts the order of the rows as the order of the topics.
 

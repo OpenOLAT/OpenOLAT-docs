@@ -134,7 +134,7 @@ Der Bereich zeigt, wie viele Fragen die Übung gemäss Ihren Kriterien verwendet
 
 OpenOlat setzt eine Übungsserie automatisch aus den Fragen der Übung zusammen. Teilnehmende starten sie im Bereich "Übungsserie" mit "Starten".
 
-![Übungsserie und Stand der Challenges, damit Teilnehmende sehen, wie viel Übung noch bleibt](assets/course_element_practice_ueben1_v1_de.png){ class="shadow lightbox" title="Kursbaustein Übung in der Kursansicht, Bereich Übungsserie" }
+![Abgeschlossene Challenges und Fortschritt der aktuellen Challenge, damit Teilnehmende sehen, wie viel Übung noch bleibt](assets/course_element_practice_series_v1_de.png){ class="shadow lightbox" title="Kursbaustein Übung in der Kursansicht, Bereich Übungsserie · 2026.12.24" }
 
 Welche Fragen die Übungsserien enthalten, legen Sie im Kurseditor im Tab "Konfiguration" fest, mit den [Ressourcen](#resources) und den [Kriterien](#criteria). Sie finden den Kurseditor unter `Kurs > Administration > Kurseditor`. Öffnen können ihn Besitzer:innen des Kurses, Lernressourcenverwalter:innen und Administrator:innen sowie Personen mit dem Recht "Kurseditor".
 
