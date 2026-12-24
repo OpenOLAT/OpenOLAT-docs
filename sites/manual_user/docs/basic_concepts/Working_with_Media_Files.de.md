@@ -5,7 +5,7 @@ Bilder, Videos, Dokumente und andere Mediendateien laden Sie in OpenOlat meist d
 
 ## Ordner {: #folders}
 
-In Kursen und Gruppen legen Sie Dateien in Ordnern ab, etwa im Ablageordner eines Kurses oder im Gruppenordner. Eine Datei in einem Ordner tauschen Sie als Ganzes aus: Laden Sie eine Datei mit demselben Namen erneut hoch, bietet OpenOlat an, die vorhandene Datei zu ersetzen oder beide Dateien zu behalten. Hat Ihre Administration die Versionierung eingeschaltet, heisst die Wahl "Überschreiben", und die bisherige Datei bleibt als ältere Version erhalten, siehe [Dateien und Ordner](../../../manual_admin/administration/Files_and_Folders.de.md#files_and_folders_configuration_versions).
+In Kursen und Gruppen legen Sie Dateien in Ordnern ab, etwa im Ablageordner eines Kurses oder im Gruppenordner. Eine Datei in einem Ordner tauschen Sie als Ganzes aus: Laden Sie eine Datei mit demselben Namen erneut hoch, bietet OpenOlat an, die vorhandene Datei zu ersetzen oder beide Dateien zu behalten. Hat Ihre Administration die Versionierung eingeschaltet, heisst die Wahl "Überschreiben", und die bisherige Datei bleibt als ältere Version erhalten, siehe [Dateien und Ordner](../../manual_admin/administration/Files_and_Folders.de.md#files_and_folders_configuration_versions).
 
 **Beispiele:**
 
@@ -41,7 +41,7 @@ Lernressourcen wie Blog, Wiki, Test oder Formular speichern ihre Mediendateien i
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
-[Dateien und Ordner >](../../../manual_admin/administration/Files_and_Folders.de.md)<br>
+[Dateien und Ordner >](../../manual_admin/administration/Files_and_Folders.de.md)<br>
 [Ordnerarten >](Folder_Concept/Folder_Types.de.md)<br>
 [Content Editor >](Content_Editor/index.de.md)<br>
 [Media Center: Konzept >](Media_Center_Concept/index.de.md)<br>
