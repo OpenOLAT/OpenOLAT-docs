@@ -1,22 +1,20 @@
 # MCP server {: #mcp_server}
 
-Anyone who works with an AI client such as Claude Code wants to ask it about their own courses, the events of the week or the open to-dos without copying lists out of OpenOlat. Through the MCP server, the AI client accesses OpenOlat on behalf of a person. MCP stands for Model Context Protocol, an open protocol through which AI clients call functions of other systems. These functions are called tools. The client reads what the person may see in OpenOlat, and in projects and to-dos it changes what the person may change there. The organisation keeps control: profiles define who gets which tools, limits restrict the requests, the audit log records changes and rejected requests, and every token can be revoked.
+Anyone who works with an AI client such as Claude Code wants to ask it about their own courses, the events of the week or the open to-dos without copying lists out of OpenOlat. Through the MCP server, the AI client accesses OpenOlat on behalf of a person. MCP stands for Model Context Protocol, an open protocol through which AI clients call functions of other systems. These functions are called tools. The client reads what the person may see in OpenOlat, and in projects and to-dos it changes what the person may change there. The organisation keeps control: it determines who gets which tools, limits the requests and revokes access if needed.
 
-An AI client logs in to the MCP server with a personal MCP token. Persons create their token themselves in the [settings of the personal menu](../../manual_user/personal_menu/Settings.md#tab_mcp). Which tools the client calls with it is determined by the active profiles that apply to the person. With every call, each tool checks the rights of the person and does only what the person may also do in the user interface. Only registered accounts get access; guests and invited persons work in the web interface. A request fails if the token has been revoked or has expired, if the MCP server is switched off or if no active profile applies to the person. The client gets the tools of a module that is switched off only once the module is switched on.
+An AI client logs in to the MCP server with a personal MCP token, a secret key. Persons create their token themselves in the [settings of the personal menu](../../manual_user/personal_menu/Settings.md#tab_mcp). Which tools the client calls with it is determined by the active profiles that apply to the person. Registered accounts get access. Guests and invited persons work in the web interface. A request fails if the token has been revoked or has expired, if the MCP server is switched off or if no active profile applies to the person. If an account makes too many requests, the server rejects them temporarily, see [Request limit](#configuration_rate_limit). The client gets the tools of a module as soon as the module is switched on.
 
 ![Chain from the AI client with MCP token via the MCP server and matching active profiles to the tools and the rights of the person, below it the three cases in which a request fails](assets/admin_core_config_mcp_access_chain_v1_en.svg){ class="shadow lightbox" title="From the AI client to the rights in OpenOlat · 2026.12.16" }
 
 System administrators set up the MCP server in the system administration, under:<br>
 `Administration > Core configuration > MCP server`
 
-The page has four tabs:
+Four buttons appear side by side at the top of the page: the segments. The active segment is highlighted, and a click on another one switches the view below. You work in these segments:
 
-* "Configuration": switch the MCP server on and define the values for tokens, limits and the audit log, see [Configuration](#configuration).
+* "Configuration": switch on the MCP server, which is off by default, and define the values for tokens, limits and the audit log, see [Configuration](#configuration).
 * "Profiles": define which persons get which tools, see [Profiles](#profiles).
 * "Tokens": view and revoke all MCP tokens of all persons, see [Tokens](#tokens).
 * "Audit log": evaluate the recorded calls of the MCP server, see [Audit log](#audit_log).
-
-By default, the MCP server is switched off.
 
 [To the top of the page ^](#mcp_server)
 
@@ -25,14 +23,14 @@ By default, the MCP server is switched off.
 
 ## Configuration [:octicons-tag-16:{ title="from Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912) {: #configuration}
 
-In the tab "Configuration" you switch the MCP server on and define how long tokens are valid, how many requests an account may make and what the audit log records. As long as the server is switched off, the tab only shows the section "MCP server" with its switch. The sections "Tokens", "Request limit (rate limiting)" and "Audit log" appear after you switch it on. You apply your changes with "Save".
+In the segment "Configuration" you switch the MCP server on and define how long tokens are valid, how many requests an account may make and what the audit log records. The sections "Tokens", "Request limit (rate limiting)" and "Audit log" appear after you switch it on. You apply your changes with "Save".
 
 
 ### Switch on the MCP server {: #configuration_server}
 
-With the switch "MCP server" you make the server reachable for AI clients. When it is switched on, the section shows the "Endpoint URL", the address a client connects to, and in the field "Claude Code" the command that connects Claude Code to OpenOlat. The command contains the placeholder `<token>`, which the person replaces with their personal token.
+With the switch "MCP server" you make the server reachable for AI clients. When it is switched on, the section shows the "Endpoint URL", the address a client connects to, and in the field "Claude Code" the command that connects Claude Code to OpenOlat. The person runs it in the terminal of their device and replaces the placeholder `<token>` with their personal token.
 
-When it is switched off, the server rejects every request, including those with a valid token. The tab "MCP" then disappears from the settings of the persons and from the user management.
+Only when the server is switched on does OpenOlat accept requests and show the segment "MCP" in the settings of the persons and the tab "MCP" in the user management.
 
 
 ### Tokens {: #configuration_tokens}
@@ -42,29 +40,29 @@ The section "Tokens" defines who creates tokens and how long they are valid:
 * "Self-service" with the option "Users may create tokens": persons to whom an active profile applies create their tokens themselves in the settings. Switched on by default. Administrators, user managers and system administrators create tokens independently of this option in the [tab "MCP" of the user management](../usermanagement/Configure_User.md#mcp) and hand them over to the person. There, a token is also created for a person to whom no active profile applies yet. Their client calls tools with it as soon as a profile applies.
 * "Maximum number of tokens per account": by default 5, 0 for no limit. The limit applies to both ways, to the self-service and to the user management.
 * "Token validity (days)": by default 365, 0 for no expiry. OpenOlat rejects expired tokens and deletes them every night.
-* "Session timeout (seconds)": by default 300. After this many seconds without a request, the MCP session of a token ends. The next request starts a new session. You see the running sessions under [Active sessions](System.md#active_sessions_mcp) in the tab "MCP sessions".
+* "Session timeout (seconds)": by default 300. An MCP session is the running connection of a client with its token. After this many seconds without a request, it ends. The next request starts a new session. You see the running sessions under [Active sessions](System.md#active_sessions_mcp) in the segment "MCP sessions".
 
 
 ### Request limit {: #configuration_rate_limit}
 
-The section "Request limit (rate limiting)" protects OpenOlat from clients that make too many requests. With the switch "Request limit" you switch the limitation on; by default, it is switched on. When it is switched on, four values appear:
+The section "Request limit (rate limiting)" protects OpenOlat from clients that make too many requests. The switch "Request limit" is on by default. It shows four values:
 
 * "Requests per minute per account": by default 120. If needed, a profile defines a value of its own for its persons, see [Create and edit a profile](#profile_edit).
 * "Maximum parallel requests per account": by default 2.
 * "Maximum parallel requests per node": by default 32, for all accounts together on one server. If OpenOlat runs in a cluster on several servers, each of these servers is called a node. The value keeps server and database free for the work in the web interface. 0 switches this limitation off.
 * "Requests per minute per IP address (unauthenticated)": by default 30. The value applies to requests without a valid token and to requests with a token whose person has no active profile.
 
-The server rejects a request above the limit with the HTTP status 429 (too many requests). In the header Retry-After, the response tells the client when it can try again. OpenOlat counts the requests per node. In a cluster, the effective limit is therefore the configured value multiplied by the number of nodes.
+The server rejects a request above the limit with the HTTP status 429 (too many requests). In the header Retry-After, the response tells the client when it can try again. OpenOlat counts the requests per node. In a cluster, the effective limit is therefore the configured value multiplied by the number of nodes, that is 240 with 120 requests per minute and two nodes.
 
 
 ### Audit log {: #configuration_audit_log}
 
-The section "Audit log" defines which requests to the MCP server OpenOlat records. With the switch "Audit log" you switch the recording on; by default, it is switched on. When it is switched on, it records every call of a tool that changes data and every rejected or failed request, that is every response with the HTTP status 401, 403, 422, 429 or 5xx. The switch also takes effect when the REST API is switched off. When it is switched on, two options appear:
+The section "Audit log" defines which requests to the MCP server OpenOlat records. With the switch "Audit log" you switch the recording on; by default, it is switched on. When it is switched on, it records every call of a tool that changes data and every rejected or failed request. In addition, two options appear:
 
 * "Record read calls": additionally records the calls of reading tools and the requests with which a client establishes the connection and retrieves the list of its tools, one row per request. Switched off by default. When it is switched on, the audit log grows quickly. Therefore switch the option on only to analyse a client with many requests, and switch it off again afterwards.
 * "Store tool arguments": stores the values that the client passes to a tool. Switched on by default. OpenOlat masks the values of secret fields such as passwords or tokens. With "Maximum size of the arguments (bytes)" you limit the stored amount, by default 16384 bytes.
 
-The section shows after how many days OpenOlat deletes the entries. You define the value on the REST API page with "Retention (days, 0 = unlimited)". The field appears there when "Access REST API" and the audit log of the REST API are switched on. The value applies to the entries of the REST API and of the MCP server. More about it under [REST API: Retention](REST_API.md#audit_log_retention).
+The section shows after how many days OpenOlat deletes the entries. You define the value on the REST API page with "Retention (days, 0 = unlimited)". The field appears there when "Access REST API" and the audit log of the REST API are switched on. The value applies to the entries of the REST API and of the MCP server. Without the REST API, the last saved value applies, by default 365 days. More about it under [REST API: Retention](REST_API.md#audit_log_retention).
 
 [To the top of the page ^](#mcp_server)
 
@@ -73,9 +71,9 @@ The section shows after how many days OpenOlat deletes the entries. You define t
 
 ## Profiles [:octicons-tag-16:{ title="from Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912) {: #profiles}
 
-A profile defines which tools a group of persons gets. A person has MCP access if at least one active profile applies to them. If several active profiles apply, the person gets the tools of all these profiles together. The tools work with the rights of the person: the tool for project notes changes only the notes that the person may also change in the project.
+A profile defines which tools a group of persons gets. A person has MCP access if at least one active profile applies to them. If several active profiles apply, the person gets the tools of all these profiles together. The tools work with the rights of the person.
 
-The tab "Profiles" lists all profiles with the columns "Name", "Identifier", "Type", "Organisations", "Active", "Tools", "Members" with the number of members, "Requests per minute" and "Member list". With "Create profile" you create a new profile. A click on the name or on "Edit" opens an existing profile.
+The segment "Profiles" lists all profiles with the columns "Name", "Identifier", "Type", "Organisations", "Active", "Tools", "Members" with the number of members, "Requests per minute" and "Member list". With "Create profile" you create a new profile. A click on the name or on "Edit" opens an existing profile.
 
 
 ### Role profile and person profile {: #profile_types}
@@ -92,15 +90,15 @@ Both types apply only in the organisations that you select in the profile, and i
 
 The dialog "Create profile" has two sections. The section "General" contains these fields:
 
-* "Identifier": 3 to 64 lowercase letters, digits and hyphens. You define the identifier only when you create the profile.
+* "Identifier": 3 to 64 lowercase letters, digits and hyphens. By the identifier you recognise the profile in the list and under "Check access of a user". You define it only when you create the profile.
 * "Name" and "Description": tell the system administrators and the user management what the profile is for.
 * "Active": only active profiles give tools. A new profile is switched off at first. This way you put it together at your own pace and switch it on when it is ready.
-* "Type": "Role profile" or "Person profile", see above. You define the type only when you create the profile.
+* "Type": "Role profile" or "Person profile", see [Role profile and person profile](#profile_types). You define the type only when you create the profile.
 * "Organisations": the organisations in which the profile applies. The field appears when the module Organisations is switched on. For a new profile, the [default organisation](Modules_Organisations.md#edit_metadata) is preselected. If the module is switched off, a new profile applies in the default organisation.
 * "Roles": only for the role profile, the roles for which the profile applies.
-* "Requests per minute": replaces the default value from the tab "Configuration" for the persons of this profile, from 1 to 100000. If the field remains empty, the default value applies. If several profiles with a value apply to a person, the highest one applies.
+* "Requests per minute": replaces the default value from the segment "Configuration" for the persons of this profile, from 1 to 100000. If the field remains empty, the default value applies. If several profiles with a value apply to a person, the highest one applies.
 
-In the section "Tools" you select the tools of the profile, see the next section. With "Save" you apply the profile.
+In the section "Tools" you select the tools of the profile, see [Select tools](#profile_tools). With "Save" you apply the profile.
 
 
 ### Select tools {: #profile_tools}
@@ -116,7 +114,7 @@ If an update adds new tools, select them in the profile if the persons are to ge
 
 ### Members of a person profile {: #profile_members}
 
-For a person profile, "Edit members" in the column "Member list" opens the list of members. With "Add users" you add persons, with "Remove" you remove a person. If no other active profile applies to the removed person, the MCP server then rejects the requests of their client.
+For a person profile, "Edit members" in the column "Member list" opens the list of members. With "Add users" you add persons, with "Remove" you remove a person. The profile takes effect for members who have the role user in one of its organisations. A removed person keeps MCP access if another active profile applies to them.
 
 Administrators and user managers also add persons of their organisations to a person profile in the [tab "MCP" of the user management](../usermanagement/Configure_User.md#mcp) with the switch "Member".
 
@@ -128,10 +126,10 @@ With "Delete" you remove a profile permanently. In the dialog "Delete profile" y
 
 ### Check the access of a person {: #access_check}
 
-If a person asks why their client does not call a tool, click the button "Check access of a user" in the tab "Profiles". You search for the person and see their MCP access:
+If a person asks why their client does not call a tool, click the button "Check access of a user" in the segment "Profiles". You search for the person and see their MCP access:
 
 * "Matching profiles": the identifiers of the active profiles that apply to the person.
-* "Requests per minute": the value that applies to the person, with a note whether it comes from the tab "Configuration" or from a profile.
+* "Requests per minute": the value that applies to the person, with a note whether it comes from the segment "Configuration" or from a profile.
 * "MCP tokens of this user": the number of their tokens.
 * "Activated tools": the tools of all matching profiles, arranged by tool groups. Tools that change data carry the note "changes data".
 
@@ -155,9 +153,9 @@ At the first start after the installation or after the update to Release 21.2, O
 | Author | Role profile for authors | like Learner, plus the seven reading tools of "Projects" |
 | Project pilot | Person profile for its members | "General" and "Subscriptions" reading, all 13 tools of "Projects" and both tools of "To-dos", reading and modifying |
 
-In the column "Identifier" of the tab "Profiles" and under "Matching profiles" in "Check access of a user", they appear with their identifiers `default-learner`, `default-lecturemanager`, `default-author` and `default-project-pilot`.
+In the column "Identifier" of the segment "Profiles" and under "Matching profiles" in "Check access of a user", they appear with their identifiers `default-learner`, `default-lecturemanager`, `default-author` and `default-project-pilot`.
 
-You edit, activate and delete the default profiles like any other profile. A deleted default profile remains deleted. If you need it again, create it with these settings as a profile of your own.
+You edit, activate and delete the default profiles like any other profile. If you need a deleted default profile again, create it with these settings as a profile of your own.
 
 [To the top of the page ^](#mcp_server)
 
@@ -210,11 +208,15 @@ The tool `todo_query` reads the own to-dos from all areas. With `todo_modify` th
 
 ## Tokens [:octicons-tag-16:{ title="from Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912) {: #tokens}
 
-The tab "Tokens" lists all MCP tokens of all persons with the columns "User", "Username", "Label", "Token ID", "Created", "Expires", "Audited requests" and "Last audited use". The person chose the label when creating the token; it usually names the client and the device. OpenOlat shows the value of the token only once, when it is created.
+The segment "Tokens" lists all MCP tokens of all persons with the columns "User", "Username", "Label", "Token ID", "Created", "Expires", "Audited requests" and "Last audited use". The person chose the label when creating the token; it usually names the client and the device. The token ID identifies the token; the secret value appears only once, when it is created.
 
-"Audited requests" and "Last audited use" count the entries of the audit log. These are the calls of tools that change data as well as the rejected and failed requests, see [Audit log](#configuration_audit_log). Calls of reading tools count only if "Record read calls" is switched on.
+"Audited requests" and "Last audited use" count the entries of the audit log. These are the calls of tools that change data as well as the rejected and failed requests, see [Audit log](#configuration_audit_log). Calls of reading tools count only if "Record read calls" is switched on. A token without audited requests may therefore still be in use.
 
-With "Revoke" you invalidate a token, for example if a device was lost. Within one minute, all nodes reject the token. Tokens can also be revoked by the person themselves in their settings, by administrators and user managers in the user management and by system administrators under [Active sessions](System.md#active_sessions).
+With "Revoke" you invalidate a token, for example if a device was lost. Within one minute, OpenOlat rejects the token on all servers. A token can also be revoked by:
+
+* the person themselves in their settings
+* administrators and user managers in the user management
+* system administrators under [Active sessions](System.md#active_sessions)
 
 [To the top of the page ^](#mcp_server)
 
@@ -223,7 +225,7 @@ With "Revoke" you invalidate a token, for example if a device was lost. Within o
 
 ## Audit log [:octicons-tag-16:{ title="from Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912) {: #audit_log}
 
-The tab "Audit log" shows the recorded requests to the MCP server, with the filter "Channel" set to "MCP". The entries, filters and details are described under [REST API: Audit log](REST_API.md#audit-log). You define what the audit log records in the tab "Configuration", see [Audit log](#configuration_audit_log).
+The REST API and the MCP server share one audit log. The segment "Audit log" shows the requests to the MCP server from it; the filter "Channel" is set to "MCP" for this. The entries, filters and details are described under [REST API: Audit log](REST_API.md#audit-log). You define what the audit log records in the segment "Configuration", see [Audit log](#configuration_audit_log).
 
 [To the top of the page ^](#mcp_server)
 
@@ -232,7 +234,7 @@ The tab "Audit log" shows the recorded requests to the MCP server, with the filt
 
 ## Fair use [:octicons-tag-16:{ title="from Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912) {: #fair_use}
 
-In the tab "MCP" of their settings, persons with MCP access see the note "Fair use". It states that access through an MCP client belongs to the personal account and counts like a login. Automated mass queries, continuous polling in the background and passing a token to other persons or systems are not permitted, and the terms of use of the organisation apply. By creating a token, the person accepts these rules. System administrators refer to this note when an account makes a conspicuously large number of requests.
+In the segment "MCP" of their settings, persons with MCP access see the note "Fair use". It states that access through an MCP client belongs to the personal account and is treated the same as a personal login to OpenOlat. Automated mass queries, continuous polling in the background and passing a token to other persons or systems are prohibited. The terms of use of the organisation apply. By creating a token, the person accepts these rules. If system administrators notice an account with many requests in the segment "Audit log", they refer to this note.
 
 [To the top of the page ^](#mcp_server)
 

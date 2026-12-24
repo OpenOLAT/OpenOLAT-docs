@@ -4,9 +4,9 @@
 
 If OpenOlat is used as a platform in the sense of LTI terminology, OpenOlat displays courses from other LMSs or other applications (tools). The course element "LTI page" serves this purpose in OpenOlat. What platform and tool mean in LTI is explained in the section [Basics](../LTI_Integrations/index.md#basics).
 
-System administrators switch on the module "LTI 1.3" in the system administration under `Administration > External tools > LTI`, tab "Configuration": [Activate LTI](../LTI_Integrations/index.md#activate_lti). They then set up the communication and the secure connection to each tool in the "External tools" tab.
+System administrators switch on the module "LTI 1.3" in the system administration under `Administration > External tools > LTI`, segment "Configuration": [Activate LTI](../LTI_Integrations/index.md#activate_lti). The segments are the four buttons that appear side by side at the top of the page "LTI". System administrators then set up the communication and the secure connection to each tool in the segment "External tools".
 
-![List of external tools with name, tool URL and client ID, the Create a new tool button marked](../assets/LTI_admin_tools_v3_en.png){ class="shadow lightbox" title="Tab External tools of the page LTI in the system administration · 2026.10.07" }
+![List of external tools with name, tool URL and client ID, the Create a new tool button marked](../assets/LTI_admin_tools_v3_en.png){ class="shadow lightbox" title="Segment External tools of the page LTI in the system administration · 2026.10.07" }
 
 **Examples of external tools:**
 
@@ -21,7 +21,7 @@ A separate configuration is created for each external tool. Use the "Create a ne
 
 !!! info "Important"
 
-    If an external tool is used in several OpenOlat courses, it is sufficient to configure the tool once in the system administration. Course owners set up the further configuration per course in the course editor, in the [course element "LTI page"](../../../manual_user/learningresources/Course_Element_LTI_Page.md), tab "Page content". Course owners can also set up a tool for a single course directly in the course element without the system administration, with the "LTI Version" "LTI 1.3".
+    If an external tool is used in several OpenOlat courses, it is sufficient to configure the tool once in the system administration. Course owners set up the further configuration per course in the course editor, in the [course element "LTI page"](../../../manual_user/learningresources/Course_Element_LTI_Page.md), tab "Page content". If the module "LTI 1.3" is switched on, course owners can also set up a tool for a single course directly in the course element. There they choose the value "LTI 1.3" in the field "LTI Version".
 
 ## Configuration {: #config}
 

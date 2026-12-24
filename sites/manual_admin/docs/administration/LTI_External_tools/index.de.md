@@ -4,9 +4,9 @@
 
 Wird OpenOlat im Sinn der LTI-Terminologie als Plattform eingesetzt, stellt OpenOlat Kurse anderer LMS oder andere Applikationen (Tools) dar. Dazu dient in OpenOlat der Kursbaustein "LTI-Seite". Was Plattform und Tool bei LTI bedeuten, erklärt der Abschnitt [Grundlagen](../LTI_Integrations/index.de.md#basics).
 
-Systemadministrator:innen schalten in der System-Administration unter `Administration > Externe Werkzeuge > LTI`, Tab "Konfiguration", das Modul "LTI 1.3" ein: [LTI aktivieren](../LTI_Integrations/index.de.md#activate_lti). Anschliessend richten sie im Tab "Externe Tools" die Kommunikation und die sichere Verbindung zu jedem Tool ein.
+Systemadministrator:innen schalten in der System-Administration unter `Administration > Externe Werkzeuge > LTI`, Segment "Konfiguration", das Modul "LTI 1.3" ein: [LTI aktivieren](../LTI_Integrations/index.de.md#activate_lti). Die Segmente sind die vier Schaltflächen, die oben auf der Seite "LTI" nebeneinander stehen. Anschliessend richten Systemadministrator:innen im Segment "Externe Tools" die Kommunikation und die sichere Verbindung zu jedem Tool ein.
 
-![Liste der externen Tools mit Name, Tool URL und Client-ID, markiert der Button Neues Tool hinzufügen](../assets/LTI_admin_tools_v3_de.png){ class="shadow lightbox" title="Tab Externe Tools der Seite LTI in der System-Administration · 2026.10.07" }
+![Liste der externen Tools mit Name, Tool URL und Client-ID, markiert der Button Neues Tool hinzufügen](../assets/LTI_admin_tools_v3_de.png){ class="shadow lightbox" title="Segment Externe Tools der Seite LTI in der System-Administration · 2026.10.07" }
 
 **Beispiele für externe Tools:**
 
@@ -21,11 +21,12 @@ Für jedes externe Tool wird eine eigene Konfiguration angelegt. Verwenden Sie d
 
 !!! info "Wichtig"
 
-    Wird ein externes Tool in mehreren OpenOlat-Kursen genutzt, genügt es, das Tool in der System-Administration einmal zu konfigurieren. Die weitere Konfiguration pro Kurs legen die Kursbesitzer:innen im Kurseditor fest, im [Kursbaustein "LTI-Seite"](../../../manual_user/learningresources/Course_Element_LTI_Page.de.md), Tab "Seiteninhalt". Ein Tool für einen einzelnen Kurs richten Kursbesitzer:innen auch ohne die System-Administration direkt im Kursbaustein ein, mit der "LTI-Version" "LTI 1.3".
+    Wird ein externes Tool in mehreren OpenOlat-Kursen genutzt, genügt es, das Tool in der System-Administration einmal zu konfigurieren. Die weitere Konfiguration pro Kurs legen die Kursbesitzer:innen im Kurseditor fest, im [Kursbaustein "LTI-Seite"](../../../manual_user/learningresources/Course_Element_LTI_Page.de.md), Tab "Seiteninhalt". Ist das Modul "LTI 1.3" eingeschaltet, richten Kursbesitzer:innen ein Tool für einen einzelnen Kurs auch direkt im Kursbaustein ein. Dort wählen sie im Feld "LTI-Version" den Wert "LTI 1.3".
 
 ## Konfiguration {: #config}
 
 Ein vollständig durchgespieltes Beispiel für die Gegenrichtung, in der OpenOlat als Tool einen Kurs für Moodle bereitstellt, zeigt die Anleitung [Wie binde ich einen OpenOlat-Kurs in Moodle ein?](../../../manual_how-to/LTI_integrate_course_into_moodle/LTI_integrate_course_into_moodle.de.md)
+
 Unter "Neues Tool hinzufügen" erfassen Sie die folgenden Parameter des externen Tools:
 
 | Feld | Bemerkung |

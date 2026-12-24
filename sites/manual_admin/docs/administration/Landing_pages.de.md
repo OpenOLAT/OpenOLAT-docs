@@ -3,7 +3,7 @@
 Nach dem Login öffnet OpenOlat jeder Person eine Startseite. Mit Regeln legen Systemadministrator:innen fest, welche Startseite das für welche Benutzer:innen ist, damit jede Person dort beginnt, wo sie arbeitet. Sie finden die Einstellung in der System-Administration unter:<br>
 `Administration > Core-Konfiguration > Startseite`
 
-Sie grenzen die Benutzer:innen anhand der Rolle, eines Benutzer:innen-Attributs oder beider ein und weisen ihnen dann über die Spalten "Startseite" und "Auswahl" die passende Startseite zu. Sie können so viele Regeln wie nötig erstellen. OpenOlat wendet immer die zuerst zutreffende Regel an. Die Regeln sind voneinander unabhängig und müssen nicht alle zutreffen, nur die Reihenfolge entscheidet.
+Sie grenzen die Benutzer:innen anhand der Rolle, eines Benutzer:innen-Attributs oder beider ein und weisen ihnen dann über die Spalten "Startseite" und "Auswahl" die passende Startseite zu. Sie können so viele Regeln wie nötig erstellen.
 
 !!! info "Wichtig"
 
@@ -13,14 +13,14 @@ Die Spalte "Position" legt fest, in welcher Reihenfolge OpenOlat die Regeln prü
 
 In der Spalte "Rolle" wählen Sie die Rolle, für die eine Regel gilt, zum Beispiel "Kursautor:innen" oder "Poolverwalter:innen". So öffnet sich etwa für alle Kursautor:innen die Seite "Autorenbereich". Wählen Sie keine Rolle ("-"), gilt die Regel für alle registrierten Benutzer:innen, unabhängig von ihrer Rolle.
 
-Kursbesitzer:innen und Kursbetreuer:innen sind Rollen in Lernressourcen wie Kursen, die Rolle Klassenlehrer:innen gehört zum Course Planner. Eine solche Regel trifft auf eine Person zu, sobald sie diese Rolle mindestens einmal hat, zum Beispiel in einem einzigen Kurs. Alle anderen Rollen der Liste sind Rollen, die Benutzer:innen in der Benutzerverwaltung erhalten.
+Kursbesitzer:innen und Kursbetreuer:innen sind Rollen in Lernressourcen wie Kursen, die Rolle Klassenlehrer:innen gehört zum Course Planner. Eine Regel für eine dieser drei Rollen trifft auf eine Person zu, sobald sie die Rolle mindestens einmal hat, zum Beispiel in einem einzigen Kurs. Alle anderen Rollen der Liste sind Rollen, die Benutzer:innen in der Benutzerverwaltung erhalten.
 
-In der Spalte "Benutzer:innen-Attribut" grenzen Sie die Benutzer:innen der Regel weiter ein, also alle Benutzer:innen oder die Benutzer:innen der gewählten Rolle. Den Wert des Attributs tragen Sie in der Spalte "Wert" ein. Beim Attribut "Geschlecht" sind das die Werte "männlich", "weiblich" und "anders", beim Attribut "Land" zum Beispiel "Schweiz" oder "Deutschland", beim Attribut "Studienfach" zum Beispiel "Informatik" oder "Theologie". Welche Attribute und Werte zur Wahl stehen, hängt davon ab, wie Ihre Organisation die Benutzer:innen-Attribute in OpenOlat eingerichtet hat. Attribute umbenennen oder die Liste der verfügbaren Attribute anpassen können Sie in der System-Administration unter:<br>
+In der Spalte "Benutzer:innen-Attribut" grenzen Sie die Regel weiter ein, etwa auf Personen aus einem bestimmten Land. Haben Sie eine Rolle gewählt, müssen Rolle und Attribut zutreffen. Den Wert des Attributs tragen Sie in der Spalte "Wert" ein. Beim Attribut "Geschlecht" sind das die Werte "männlich", "weiblich" und "anders", beim Attribut "Land" zum Beispiel "Schweiz" oder "Deutschland", beim Attribut "Studienfach" zum Beispiel "Informatik" oder "Theologie". Welche Attribute und Werte zur Wahl stehen, hängt davon ab, wie Ihre Organisation die Benutzer:innen-Attribute in OpenOlat eingerichtet hat. Attribute umbenennen oder die Liste der verfügbaren Attribute anpassen können Sie in der System-Administration unter:<br>
 `Administration > Customizing > Benutzer:innen-Attribute`
 
 Welche Seite oder welchen Kurs OpenOlat öffnet, legen Sie in der Spalte "Startseite" fest. Über die Spalte "Auswahl" wählen Sie eine voreingestellte Seite, OpenOlat trägt deren Link dann in die Spalte "Startseite" ein. Zur Auswahl stehen "Meine Kurse im Kursbereich", "Favoriten im Kursbereich", "Katalog im Kursbereich", "Gruppenbereich", "Favoriten im Gruppenbereich", "Meine Abonnements", "Mein e-Portfolio", "Infokurs 1", "Infokurs 2", "Autorenbereich", "Coaching" ("Coaching Tool"), "Course Planner", "Katalog (wenn als eigener Bereich verfügbar)" und "Portal (wenn als eigener Bereich verfügbar)".
 
-Jede andere Seite in OpenOlat tragen Sie als Link in die Spalte "Startseite" ein, z.B. einen Kurs oder einen bestimmten Tab einer Liste. Der Link muss folgendes Format haben:
+Jede andere Seite in OpenOlat tragen Sie als Link in die Spalte "Startseite" ein, z.B. einen Kurs oder einen bestimmten Tab einer Liste. Der Link hat folgendes Format, der Schrägstrich am Anfang ist freigestellt:
 
     /MyCoursesSite/0
 
@@ -34,15 +34,15 @@ Wenn Sie einen Link aus der Adresszeile des Browsers verwenden, kürzen Sie ihn 
 
 !!! warning "Nur den Teil nach /auth/ eintragen"
 
-    Tragen Sie in der Spalte "Startseite" nur den Teil der Adresse nach `/auth/` ein. Mit der ganzen Adresse aus der Adresszeile greift die Regel nicht.
+    Tragen Sie in der Spalte "Startseite" nur den Teil der Adresse nach `/auth/` ein, zum Beispiel `CoachSite/0/Courses/0/owner/0/All/0`.
 
-Der Link zeigt, wohin er führt: Jeder Teil steht für einen Bereich, eine Ansicht oder einen Tab, so wie Sie ihn in der Oberfläche anklicken.
+Der Link zeigt, wohin er führt: Jeder Teil steht für einen Bereich, eine Ansicht oder einen Tab, so wie Sie ihn in der Oberfläche anklicken. Die Zahlen und Angaben wie `owner` übernehmen Sie unverändert.
 
 ![Markierter Link CoachSite/0/Courses/0/owner/0/All/0 in der Adresszeile, hell Coaching, Kurse und Tab Alle: so lesen Sie ab, wohin eine Regel führt](assets/admin_landing_pages_link_v2_de.png){ class="shadow lightbox" title="Seite Kurse im Coaching mit der Adresszeile · 2026.12.10" }
 
 !!! info "Wichtig"
 
-    Die Auswahl "Infokurs 1" und "Infokurs 2" öffnet die beiden Kurse, die Ihre Organisation zusätzlich als eigene Bereiche in die Hauptnavigation aufnehmen kann. Welche Kurse das sind, legen Sie in den Tabs "Infoseite n°1" und "Infoseite n°2" fest, in der System-Administration unter:<br>
+    Die Auswahl "Infokurs 1" und "Infokurs 2" öffnet die beiden Kurse, die Ihre Organisation zusätzlich als eigene Bereiche in die Hauptnavigation aufnehmen kann. Welche Kurse das sind, legen Sie in den Segmenten "Infoseite n°1" und "Infoseite n°2" fest, in der System-Administration unter:<br>
     `Administration > Customizing > Bereiche`
 
 

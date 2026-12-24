@@ -16,13 +16,13 @@ You find the page "LTI" in the system administration under:<br>
 
 ---
 
-## Settings items {: #settings_items}
+## Segments {: #settings_items}
 
-The page "LTI" has four settings items. Each settings item appears as a tab of its own:
+Four buttons appear side by side at the top of the page "LTI": the segments. The active segment is highlighted, and a click on another one switches the view below. The table shows what each segment is for:
 
-| Settings item | Purpose |
+| Segment | Purpose |
 |---|---|
-| Configuration | Switch on LTI 1.3, choose the organisation for new accounts and determine who may add LTI shares ("deployments") for courses and groups. This page describes the tab: [Activate LTI](#activate_lti), [Deployments](#deployments) |
+| Configuration | Switch on LTI 1.3, choose the organisation for new accounts and determine who may add LTI shares ("deployments") for courses and groups. This page describes the segment: [Activate LTI](#activate_lti), [Deployments](#deployments) |
 | External platforms | Register other LMS for which OpenOlat as tool provides courses and groups: [LTI - External Platforms](../LTI_External_platforms.md) |
 | External tools | Register tools that authors choose as a preconfigured tool in the course element "LTI page": [LTI - External tools](../LTI_External_tools/index.md). How authors select a specific content of the tool is described in [LTI - Deep Linking](../LTI_Deeplinking.md). |
 | Role mapping | Determine which LTI roles course owners may assign in the course element "LTI page", and set the default values for new course elements: [LTI - Role mapping](../LTI_Role_Mapping.md) |
@@ -54,49 +54,53 @@ If you want to connect an external tool or another platform to OpenOlat, you see
 
 ## Activate LTI {: #activate_lti}
 
-So that authors can choose the version "LTI 1.3" in the course element "LTI page" and share courses or groups, the module "LTI 1.3" must be switched on. System administrators switch it on in the system administration, under `Administration > External tools > LTI`, tab "Configuration". The checkbox "Enabled" next to the module "LTI 1.3" is at the very top of the tab. Only then can LTI connections be set up.
+So that authors can choose the version "LTI 1.3" in the course element "LTI page" and share courses or groups, the module "LTI 1.3" must be switched on. System administrators switch it on in the system administration, under `Administration > External tools > LTI`, segment "Configuration". The checkbox "Enabled" next to the module "LTI 1.3" is at the very top of this segment.
 
-![Marked menu entry LTI under External tools and marked checkbox Enabled for the module LTI 1.3](../assets/LTI_admin_config_v3_en.png){ class="shadow lightbox" title="Tab Configuration of the page LTI in the system administration · 2026.10.07" }
+![Marked menu entry LTI under External tools and marked checkbox Enabled for the module LTI 1.3](../assets/LTI_admin_config_v3_en.png){ class="shadow lightbox" title="Segment Configuration of the page LTI in the system administration · 2026.10.07" }
 
-Once enabled, the tab shows two further fields and below them the settings for who may add deployments (see [Deployments](#deployments)):
+Once the module is enabled, the segment shows two further fields and below them the settings for who may add deployments (see [Deployments](#deployments)):
 
 | Field | Note |
 |---|---|
 | Platform ISS | The URL with which OpenOlat identifies itself to external systems. Provided by OpenOlat and read-only here, usually the domain of the instance. |
-| Organisation | The organisation to which OpenOlat assigns the user accounts that are newly created on access from an external platform. Without a selection, the default organisation applies. |
+| Organisation | The organisation to which OpenOlat assigns the user accounts that are newly created on access from an external platform. The default organisation is preselected; exactly one organisation must be selected. |
+
+With "Save" you apply the settings.
 
 ## Deployments {: #deployments}
 
 **What is a deployment?**
 
-On the platform side, the deployment of a tool determines the extent to which the platform makes the tool available:
+A deployment is the provision of a tool in a platform. It determines the extent to which the platform makes the tool available. In LTI, context is the place from which the platform launches the tool, usually a course:
 
 * Use in a single course
 * Use in the entire system
 * Use only for the current context
 * Use generally enabled (also for future contexts)
 
-On the tool side, the counterpart is called LTI share: if OpenOlat is the tool, an LTI share releases exactly one course or one group for an external platform. In the user interface it is called deployment, for example in the button "Add deployment".
+In the tool, the counterpart is called LTI share: if OpenOlat is the tool, an LTI share releases exactly one course or one group for an external platform. In the user interface it is called deployment, for example in the button "Add deployment".
 
 **Does one deployment ID apply to several courses?** [:octicons-tag-16:{ title="from Release 21.1 (OO-9092)" }](https://track.frentix.com/issue/OO-9092)
 
-Yes, if OpenOlat is the tool. An external platform often sends the same deployment ID for several courses, namely when it runs the tool as a shared deployment. As a platform, OpenOlat itself uses a shared deployment ID with the option "With shared deployment" and when an "LTI page" course element is copied, see [Global or local deployment](../LTI_External_tools/index.md#deployment_scope). Enter this deployment ID in the LTI share of every course and every group the platform should reach. It only has to be unique per platform and course, or per platform and group. OpenOlat recognizes which course to open from the address the platform sends with the call: [One deployment ID for several courses](../../../manual_user/learningresources/LTI_Share_courses.md#deployment_id_several_courses)
+Yes, if OpenOlat is the tool. An external platform often sends the same deployment ID for several courses, namely when it runs the tool as a shared deployment. Enter the deployment ID of the external platform in the LTI share of every course and every group the platform should reach. It only has to be unique per platform and course, or per platform and group. OpenOlat recognizes which course to open from the address the platform sends with the call: [One deployment ID for several courses](../../../manual_user/learningresources/LTI_Share_courses.md#deployment_id_several_courses)
+
+If OpenOlat itself is the platform, it uses a shared deployment ID with the option "With shared deployment" and when an "LTI page" course element is copied, see [Global or local deployment](../LTI_External_tools/index.md#deployment_scope).
 
 **Who can add deployments?** [:octicons-tag-16:{ title="from Release 17.0 (OO-6300)" }](https://track.frentix.com/issue/OO-6300)
 
-System administrators determine in the system administration in the tab "Configuration" under `Administration > External tools > LTI` who is allowed to add deployments. The setting exists separately for courses and for groups.
+System administrators determine in the system administration in the segment "Configuration" under `Administration > External tools > LTI` who is allowed to add deployments. The setting exists separately for courses and for groups.
 
 **Course**
 
 * "Role can add deployment": Administrators are always allowed to. In addition, learning resource managers can be enabled.
-* "Owner with author role can add deployment": "Activate for all courses" or "Must be activated per course".
+* "Owner with author role can add deployment": "Activate for all courses" or "Must be activated per course". Per course, administrators and learning resource managers activate it under `Course > Administration > Settings > Tab "Options"`.
 
 **Group**
 
 * "Role can add deployment": Administrators are always allowed to. In addition, group managers can be enabled.
-* "Group coach with author role can add deployment": "Activate for all groups" or "Must be activated per group".
+* "Group coach with author role can add deployment": "Activate for all groups" or "Must be activated per group". Per group, administrators and group managers activate it in the administration of the group in the tab "Options".
 
-![Marked areas Course and Group with the roles and permissions that may add a deployment](../assets/LTI_admin_deploy_v3_en.png){ class="shadow lightbox" title="Tab Configuration of the page LTI · 2026.10.07" }
+![Marked areas Course and Group with the roles and permissions that may add a deployment](../assets/LTI_admin_deploy_v3_en.png){ class="shadow lightbox" title="Segment Configuration of the page LTI · 2026.10.07" }
 
 ## Further information {: #further_information}
 

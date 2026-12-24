@@ -47,13 +47,13 @@ If you are looking for a menu item, the overview tells you in one sentence what 
 
 | Menu item | Purpose |
 |---|---|
-| [Security](../Login_Security.md) | Weigh each protection function of the instance against its effect on embedded content and switch it on. |
-| [Password and authentication](../Login_Password_and_Authentication.md) | Select the security level of the login with the OpenOlat password, with or without passkey, determine the rules for passwords and define in the tab "Password change policies" how often users have to change their password. |
+| [Security](../Login_Security.md) | Switch on the protection functions of the instance, for example for files in folders, internet addresses entered and embedded content, and define the permitted media servers. |
+| [Password and authentication](../Login_Password_and_Authentication.md) | Select the security level of the login with the OpenOlat password, with or without passkey, determine the rules for passwords and define in the segment "Password change policies" how often users have to change their password. |
 | [Cloud login](../Login_Cloud_Login.md) | Connect OpenOlat with an identity provider, for example Google, Microsoft Azure Active Directory, Keycloak, Switch edu-ID or your own OAuth 2.0 provider, so that users log in with the account of this service. |
 | [Shibboleth](../Login_Shibboleth.md) | Restrict access via Shibboleth to people with certain attributes and read the direct link for the login via Shibboleth. The entry only appears when Shibboleth is switched on in the server configuration. |
-| [LDAP](../Login_LDAP.md) | Start the synchronization with the directory by hand and remove accounts that are missing from the directory. The entry only appears when LDAP is switched on in the server configuration. |
+| [LDAP](../Login_LDAP.md) | Start the synchronization with the directory by hand and remove accounts that are missing from the LDAP directory. The entry only appears when LDAP is switched on in the server configuration. |
 | [Anonymous and external users](../Guest_and_invitation.md) | Define whether and how far anonymous guests and external users use OpenOlat. |
-| [Self-registration](../Login_Self-Registration.md) | Switch on self-registration so that people create their account themselves, and limit with "Validity period of the login data" how long such an account stays valid. |
+| [Self-registration](../Login_Self-Registration.md) | Switch on self-registration so that people create their account themselves, and limit with "Validity period of the login data" how long the confirmation code of the registration and the invitation link to set login credentials stay valid. |
 | [SMS](#sms) | Set up an SMS service so that users reset a forgotten password with a code by SMS. Described further down on this page. |
 
 [To the top of the page ^](#login)

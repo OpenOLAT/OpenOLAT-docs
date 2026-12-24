@@ -47,13 +47,13 @@ Suchen Sie einen Menüpunkt, sagt Ihnen die Übersicht in einem Satz, wozu er di
 
 | Menüpunkt | Wozu |
 |---|---|
-| [Sicherheit](../Login_Security.de.md) | Jede Schutzfunktion der Instanz gegen ihre Wirkung auf eingebundene Inhalte abwägen und einschalten. |
-| [Passwort und Authentifizierung](../Login_Password_and_Authentication.de.md) | Die Sicherheitsstufe der Anmeldung mit dem OpenOlat-Passwort wählen, mit oder ohne Passkey, die Regeln für Passwörter bestimmen und im Tab "Richtlinie zur Passwortänderung" festlegen, wie oft Benutzer:innen ihr Passwort ändern müssen. |
+| [Sicherheit](../Login_Security.de.md) | Die Schutzfunktionen der Instanz einschalten, etwa für Dateien in Ordnern, eingegebene Internetadressen und eingebundene Inhalte, und die erlaubten Medien-Server festlegen. |
+| [Passwort und Authentifizierung](../Login_Password_and_Authentication.de.md) | Die Sicherheitsstufe der Anmeldung mit dem OpenOlat-Passwort wählen, mit oder ohne Passkey, die Regeln für Passwörter bestimmen und im Segment "Richtlinie zur Passwortänderung" festlegen, wie oft Benutzer:innen ihr Passwort ändern müssen. |
 | [Cloud-Login](../Login_Cloud_Login.de.md) | OpenOlat mit einem Identitätsanbieter verbinden, etwa Google, Microsoft Azure Active Directory, Keycloak, Switch edu-ID oder einem eigenen OAuth 2.0 Provider, damit sich Benutzer:innen mit dem Konto dieses Dienstes anmelden. |
 | [Shibboleth](../Login_Shibboleth.de.md) | Den Zugang über Shibboleth auf Personen mit bestimmten Attributen einschränken und den Direktlink für die Anmeldung über Shibboleth ablesen. Der Eintrag erscheint erst, wenn Shibboleth in der Serverkonfiguration eingeschaltet ist. |
-| [LDAP](../Login_LDAP.de.md) | Die Synchronisation mit dem Verzeichnis von Hand starten und Konten entfernen, die im Verzeichnis fehlen. Der Eintrag erscheint erst, wenn LDAP in der Serverkonfiguration eingeschaltet ist. |
+| [LDAP](../Login_LDAP.de.md) | Die Synchronisation mit dem Verzeichnis von Hand starten und Konten entfernen, die im LDAP-Verzeichnis fehlen. Der Eintrag erscheint erst, wenn LDAP in der Serverkonfiguration eingeschaltet ist. |
 | [Anonyme und externe Benutzer:innen](../Guest_and_invitation.de.md) | Festlegen, ob und wie weit anonyme Gäste und externe Benutzer:innen OpenOlat nutzen. |
-| [Selbstregistration](../Login_Self-Registration.de.md) | Die Selbstregistration einschalten, damit Personen ihr Konto selbst anlegen, und mit "Gültigkeitsdauer der Logindaten" begrenzen, wie lange ein solches Konto gültig bleibt. |
+| [Selbstregistration](../Login_Self-Registration.de.md) | Die Selbstregistration einschalten, damit Personen ihr Konto selbst anlegen, und mit "Gültigkeitsdauer der Logindaten" begrenzen, wie lange der Bestätigungscode der Registrierung und der Einladungslink zum Setzen der Zugangsdaten gültig bleiben. |
 | [SMS](#sms) | Einen SMS-Dienst einrichten, damit Benutzer:innen ein vergessenes Passwort mit einem Code per SMS zurücksetzen. Beschrieben weiter unten auf dieser Seite. |
 
 [Zum Seitenanfang ^](#login)

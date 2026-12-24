@@ -18,24 +18,26 @@ Beim Aufruf des Kursbausteins sendet OpenOlat die LTI-Rollen zusammen mit der De
 ## Einstellungen in der System-Administration {: #administration}
 
 !!! info "frentix-Kund:innen"
-    Die Standardwerte für das Rollen-Mapping sind Teil der Serverkonfiguration und gelten nach einer Änderung erst ab dem nächsten Neustart von OpenOlat. Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Änderung.
+    Das Rollen-Mapping passen Sie im Segment "Rollen-Mapping" selbst an. Nur die Ausgangswerte sind Teil der Serverkonfiguration, der Konfigurationsdatei der Installation, und gelten nach einer Änderung erst ab dem nächsten Neustart von OpenOlat. Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Änderung.
 
-Systemadministrator:innen legen in der System-Administration unter `Administration > Externe Werkzeuge > LTI`, Tab "Rollen-Mapping", die Grenzen und Standardwerte fest:
+Systemadministrator:innen legen in der System-Administration unter `Administration > Externe Werkzeuge > LTI`, Segment "Rollen-Mapping", die Grenzen und Standardwerte fest. Die Segmente sind die vier Schaltflächen, die oben auf der Seite "LTI" nebeneinander stehen. Das Segment "Rollen-Mapping" enthält vier Felder:
 
 | Feld | Bemerkung |
 |---|---|
-| Konfigurierbar durch Kursbesitzer:innen | Die LTI-Rollen, die Kursbesitzer:innen im Kurseditor zuweisen dürfen. Nicht gewählte LTI-Rollen sind im Kurseditor ausgegraut. |
+| Konfigurierbar durch Kursbesitzer:innen | Die LTI-Rollen, die Kursbesitzer:innen im Kurseditor zuweisen dürfen. Die übrigen LTI-Rollen sind im Kurseditor ausgegraut. |
 | Standardeinstellungen für Besitzer:innen | Die LTI-Rollen, die ein neuer Kursbaustein "LTI-Seite" der Kursrolle Besitzer:in vorbelegt. |
 | Standardeinstellungen für Betreuer:innen | Die Vorbelegung für die Kursrolle Betreuer:in. |
 | Standardeinstellungen für Teilnehmer:in | Die Vorbelegung für die Kursrolle Teilnehmer:in. |
 
-Das folgende Bild zeigt eine Instanz mit angepassten Standardeinstellungen, nicht die Standardkonfiguration.
+In der Standardkonfiguration dürfen Kursbesitzer:innen alle LTI-Rollen ausser der LTI-Rolle "Administrator:in" zuweisen. Ein neuer Kursbaustein "LTI-Seite" ist so vorbelegt:
 
-![Konfigurierbar durch Kursbesitzer:innen ohne die LTI-Rolle Administrator:in, darunter die Standardeinstellungen je Kursrolle, im Tab Rollen-Mapping der Seite LTI in der System-Administration](assets/LTI_role_mapping_admin_v1_de.png){ class="shadow lightbox" title="Tab Rollen-Mapping der Seite LTI · 2026.11.06" }
+* Kursrolle Besitzer:in mit "Instruktor", "Administrator:in", "Assistent Lehrperson", "Inhaltsersteller" und "Mentor". Die LTI-Rolle "Administrator:in" ist hier gesetzt, für Kursbesitzer:innen aber gesperrt.
+* Kursrolle Betreuer:in mit "Instruktor", "Assistent Lehrperson" und "Mentor".
+* Kursrolle Teilnehmer:in mit "Lerner".
 
-Die Standardwerte kommen aus der Serverkonfiguration. In der Standardkonfiguration dürfen Kursbesitzer:innen alle LTI-Rollen ausser der LTI-Rolle "Administrator:in" zuweisen. Ein neuer Kursbaustein belegt die Kursrolle Besitzer:in mit "Instruktor", "Administrator:in", "Assistent Lehrperson", "Inhaltsersteller" und "Mentor" vor, die Kursrolle Betreuer:in mit "Instruktor", "Assistent Lehrperson" und "Mentor" und die Kursrolle Teilnehmer:in mit "Lerner".
+Das folgende Bild zeigt eine Instanz mit angepassten Standardeinstellungen: Besitzer:innen ohne "Administrator:in", Teilnehmer:innen zusätzlich mit "Mentor". Mit "Speichern" übernehmen Sie Ihre Auswahl, sie gilt dann vor der Serverkonfiguration.
 
-Was Sie im Tab "Rollen-Mapping" speichern, gilt vor der Serverkonfiguration. Für die Anpassung genügt deshalb der Tab.
+![Konfigurierbar durch Kursbesitzer:innen ohne die LTI-Rolle Administrator:in, darunter die Standardeinstellungen je Kursrolle](assets/LTI_role_mapping_admin_v1_de.png){ class="shadow lightbox" title="Segment Rollen-Mapping der Seite LTI · 2026.11.06" }
 
 ## Weiterführende Informationen {: #further_information}
 

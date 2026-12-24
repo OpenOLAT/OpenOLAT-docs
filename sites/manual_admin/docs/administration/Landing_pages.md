@@ -3,7 +3,7 @@
 After login, OpenOlat opens a landing page for every person. With rules, system administrators define which landing page that is for which users, so that every person starts where they work. You find the setting in the system administration under:<br>
 `Administration > Core configuration > Landing pages`
 
-You narrow down the users by role, by a user attribute or by both, and then assign them the appropriate landing page via the columns "Landing page" and "Selection". You can create as many rules as necessary. OpenOlat always applies the first matching rule. The rules are independent of each other and do not all have to match; only the order decides.
+You narrow down the users by role, by a user attribute or by both, and then assign them the appropriate landing page via the columns "Landing page" and "Selection". You can create as many rules as necessary.
 
 !!! info "Important"
 
@@ -13,14 +13,14 @@ The column "Position" defines the order in which OpenOlat checks the rules: the 
 
 In the column "Role" you choose the role a rule applies to, for example "Course authors" or "Question bank managers". In this way, the page "Authoring environment" opens for all course authors, for example. If you choose no role ("-"), the rule applies to all registered users, independent of their role.
 
-Course owners and Course coaches are roles in learning resources such as courses; the role Master coaches belongs to Course Planner. Such a rule applies to a person as soon as they have this role at least once, for example in a single course. All other roles in the list are roles that users receive in the user management.
+Course owners and Course coaches are roles in learning resources such as courses; the role Master coaches belongs to Course Planner. A rule for one of these three roles applies to a person as soon as they have the role at least once, for example in a single course. All other roles in the list are roles that users receive in the user management.
 
-In the column "User attribute" you narrow down the users of the rule further, that is all users or the users of the chosen role. You enter the value of the attribute in the column "Value". For the attribute "Gender" these are the values "Male", "Female" and "Other", for the attribute "Country" for example "Switzerland" or "Germany", for the attribute "Field of studies" for example "Informatics" or "Theology". Which attributes and values are available depends on how your organisation has set up the user attributes in OpenOlat. You can rename attributes or adjust the list of available attributes in the system administration under:<br>
+In the column "User attribute" you narrow down the rule further, for example to persons from a certain country. If you have chosen a role, both role and attribute must match. You enter the value of the attribute in the column "Value". For the attribute "Gender" these are the values "Male", "Female" and "Other", for the attribute "Country" for example "Switzerland" or "Germany", for the attribute "Field of studies" for example "Informatics" or "Theology". Which attributes and values are available depends on how your organisation has set up the user attributes in OpenOlat. You can rename attributes or adjust the list of available attributes in the system administration under:<br>
 `Administration > Customizing > User Properties`
 
 You define which page or which course OpenOlat opens in the column "Landing page". Via the column "Selection" you choose a preset page, and OpenOlat then enters its link in the column "Landing page". You can choose from "My courses in course area", "Bookmarks in course area", "Catalog in course area", "Group area", "Bookmarks in group area", "My subscriptions", "My e-portfolio", "Info course 1", "Info course 2", "Authoring environment", "Coaching" ("Coaching Tool"), "Course Planner", "Catalog (if available as own area)" and "Portal (if available as own area)".
 
-You enter any other page in OpenOlat as a link in the column "Landing page", e.g. a course or a specific tab of a list. The link must have the following format:
+You enter any other page in OpenOlat as a link in the column "Landing page", e.g. a course or a specific tab of a list. The link has the following format; the slash at the beginning is optional:
 
     /MyCoursesSite/0
 
@@ -34,15 +34,15 @@ If you use a link from the browser address bar, always shorten it according to t
 
 !!! warning "Only enter the part after /auth/"
 
-    In the column "Landing page", only enter the part of the address after `/auth/`. With the full address from the address bar, the rule does not take effect.
+    In the column "Landing page", only enter the part of the address after `/auth/`, for example `CoachSite/0/Courses/0/owner/0/All/0`.
 
-The link shows where it leads: each part stands for an area, a view or a tab, just as you click it in the interface.
+The link shows where it leads: each part stands for an area, a view or a tab, just as you click it in the interface. You keep the numbers and parts such as `owner` unchanged.
 
 ![Marked link CoachSite/0/Courses/0/owner/0/All/0 in the address bar, Coaching, Courses and the tab All stay bright: this is how you read where a rule leads](assets/admin_landing_pages_link_v2_en.png){ class="shadow lightbox" title="Page Courses in Coaching with the address bar · 2026.12.10" }
 
 !!! info "Important"
 
-    The selection "Info course 1" and "Info course 2" opens the two courses that your organisation can add to the main navigation as areas of their own. You define which courses these are in the tabs "Info page n°1" and "Info page n°2", in the system administration under:<br>
+    The selection "Info course 1" and "Info course 2" opens the two courses that your organisation can add to the main navigation as areas of their own. You define which courses these are in the segments "Info page n°1" and "Info page n°2", in the system administration under:<br>
     `Administration > Customizing > Sites`
 
 

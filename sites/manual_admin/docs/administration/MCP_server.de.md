@@ -1,22 +1,20 @@
 # MCP-Server {: #mcp_server}
 
-Wer mit einem KI-Client wie Claude Code arbeitet, möchte ihn nach den eigenen Kursen, den Terminen der Woche oder den offenen To-dos fragen, ohne Listen aus OpenOlat zu kopieren. Über den MCP-Server greift der KI-Client im Namen einer Person auf OpenOlat zu. MCP steht für Model Context Protocol, ein offenes Protokoll, über das KI-Clients Funktionen anderer Systeme aufrufen. Diese Funktionen heissen Tools. Der Client liest, was die Person in OpenOlat sehen darf, und ändert in Projekten und To-dos, was sie dort ändern darf. Die Organisation behält dabei die Kontrolle: Profile legen fest, wer welche Tools erhält, Limiten begrenzen die Anfragen, das Audit-Log protokolliert Änderungen und abgewiesene Anfragen, und jedes Token lässt sich widerrufen.
+Wer mit einem KI-Client wie Claude Code arbeitet, möchte ihn nach den eigenen Kursen, den Terminen der Woche oder den offenen To-dos fragen, ohne Listen aus OpenOlat zu kopieren. Über den MCP-Server greift der KI-Client im Namen einer Person auf OpenOlat zu. MCP steht für Model Context Protocol, ein offenes Protokoll, über das KI-Clients Funktionen anderer Systeme aufrufen. Diese Funktionen heissen Tools. Der Client liest, was die Person in OpenOlat sehen darf, und ändert in Projekten und To-dos, was sie dort ändern darf. Die Organisation behält dabei die Kontrolle: Sie bestimmt, wer welche Tools erhält, begrenzt die Anfragen und widerruft bei Bedarf den Zugang.
 
-Ein KI-Client meldet sich mit einem persönlichen MCP-Token am MCP-Server an. Personen erstellen ihr Token selbst in den [Einstellungen des persönlichen Menüs](../../manual_user/personal_menu/Settings.de.md#tab_mcp). Welche Tools der Client damit aufruft, bestimmen die aktiven Profile, die für die Person gelten. Jedes Tool prüft bei jedem Aufruf die Rechte der Person und tut nur, was sie auch in der Oberfläche darf. Zugang erhalten nur registrierte Konten, Gäste und eingeladene Personen arbeiten über die Weboberfläche. Eine Anfrage scheitert, wenn das Token widerrufen oder abgelaufen ist, wenn der MCP-Server ausgeschaltet ist oder wenn für die Person kein aktives Profil gilt. Die Tools eines ausgeschalteten Moduls erhält der Client erst, wenn das Modul eingeschaltet ist.
+Ein KI-Client meldet sich mit einem persönlichen MCP-Token am MCP-Server an, einem geheimen Schlüssel. Personen erstellen ihr Token selbst in den [Einstellungen des persönlichen Menüs](../../manual_user/personal_menu/Settings.de.md#tab_mcp). Welche Tools der Client damit aufruft, bestimmen die aktiven Profile, die für die Person gelten. Zugang erhalten registrierte Konten. Gäste und eingeladene Personen arbeiten über die Weboberfläche. Eine Anfrage scheitert, wenn das Token widerrufen oder abgelaufen ist, wenn der MCP-Server ausgeschaltet ist oder wenn für die Person kein aktives Profil gilt. Stellt ein Konto zu viele Anfragen, weist der Server sie vorübergehend ab, siehe [Limite für Anfragen](#configuration_rate_limit). Die Tools eines Moduls erhält der Client, sobald das Modul eingeschaltet ist.
 
 ![Kette vom KI-Client mit MCP-Token über MCP-Server und passende aktive Profile zu den Tools und den Rechten der Person, darunter die drei Fälle, in denen eine Anfrage scheitert](assets/admin_core_config_mcp_access_chain_v1_de.svg){ class="shadow lightbox" title="Vom KI-Client zum Recht in OpenOlat · 2026.12.16" }
 
 Systemadministrator:innen richten den MCP-Server in der System-Administration ein, unter:<br>
 `Administration > Core-Konfiguration > MCP-Server`
 
-Die Seite hat vier Tabs:
+Oben auf der Seite stehen vier Schaltflächen nebeneinander, die Segmente. Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter. In diesen Segmenten arbeiten Sie:
 
-* "Konfiguration": den MCP-Server einschalten und die Werte für Tokens, Limiten und das Audit-Log festlegen, siehe [Konfiguration](#configuration).
+* "Konfiguration": den standardmässig ausgeschalteten MCP-Server einschalten und die Werte für Tokens, Limiten und das Audit-Log festlegen, siehe [Konfiguration](#configuration).
 * "Profile": festlegen, welche Personen welche Tools erhalten, siehe [Profile](#profiles).
 * "Tokens": alle MCP-Tokens aller Personen einsehen und widerrufen, siehe [Tokens](#tokens).
 * "Audit-Log": die protokollierten Aufrufe des MCP-Servers auswerten, siehe [Audit-Log](#audit_log).
-
-Standardmässig ist der MCP-Server ausgeschaltet.
 
 [Zum Seitenanfang ^](#mcp_server)
 
@@ -25,14 +23,14 @@ Standardmässig ist der MCP-Server ausgeschaltet.
 
 ## Konfiguration [:octicons-tag-16:{ title="ab Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912) {: #configuration}
 
-Im Tab "Konfiguration" schalten Sie den MCP-Server ein und legen fest, wie lange Tokens gelten, wie viele Anfragen ein Konto stellen darf und was das Audit-Log festhält. Solange der Server ausgeschaltet ist, zeigt der Tab nur den Abschnitt "MCP-Server" mit seinem Schalter. Die Abschnitte "Tokens", "Limite für Anfragen (Rate Limiting)" und "Audit-Log" erscheinen nach dem Einschalten. Ihre Änderungen übernehmen Sie mit "Speichern".
+Im Segment "Konfiguration" schalten Sie den MCP-Server ein und legen fest, wie lange Tokens gelten, wie viele Anfragen ein Konto stellen darf und was das Audit-Log festhält. Die Abschnitte "Tokens", "Limite für Anfragen (Rate Limiting)" und "Audit-Log" erscheinen nach dem Einschalten. Ihre Änderungen übernehmen Sie mit "Speichern".
 
 
 ### MCP-Server einschalten {: #configuration_server}
 
-Mit dem Schalter "MCP-Server" machen Sie den Server für KI-Clients erreichbar. Eingeschaltet zeigt der Abschnitt die "Endpunkt-URL", die Adresse, mit der sich ein Client verbindet, und im Feld "Claude Code" den Befehl, der Claude Code mit OpenOlat verbindet. Im Befehl steht der Platzhalter `<token>`, den die Person durch ihr persönliches Token ersetzt.
+Mit dem Schalter "MCP-Server" machen Sie den Server für KI-Clients erreichbar. Eingeschaltet zeigt der Abschnitt die "Endpunkt-URL", die Adresse, mit der sich ein Client verbindet, und im Feld "Claude Code" den Befehl, der Claude Code mit OpenOlat verbindet. Die Person führt ihn im Terminal ihres Geräts aus und ersetzt dabei den Platzhalter `<token>` durch ihr persönliches Token.
 
-Ausgeschaltet weist der Server jede Anfrage ab, auch die mit einem gültigen Token. Der Tab "MCP" verschwindet dann aus den Einstellungen der Personen und aus der Benutzerverwaltung.
+Nur bei eingeschaltetem Server nimmt OpenOlat Anfragen an und zeigt das Segment "MCP" in den Einstellungen der Personen und den Tab "MCP" in der Benutzerverwaltung.
 
 
 ### Tokens {: #configuration_tokens}
@@ -42,29 +40,29 @@ Der Abschnitt "Tokens" legt fest, wer Tokens erstellt und wie lange sie gelten:
 * "Self-Service" mit der Option "Personen dürfen Tokens erstellen": Personen, für die ein aktives Profil gilt, erstellen ihre Tokens selbst in den Einstellungen. Standardmässig eingeschaltet. Administrator:innen, Benutzerverwalter:innen und Systemadministrator:innen erstellen Tokens unabhängig von dieser Option im [Tab "MCP" der Benutzerverwaltung](../usermanagement/Configure_User.de.md#mcp) und übergeben sie der Person. Dort entsteht ein Token auch für eine Person, für die noch kein aktives Profil gilt. Ihr Client ruft damit Tools auf, sobald ein Profil gilt.
 * "Maximale Anzahl Tokens pro Konto": standardmässig 5, 0 für unbegrenzt. Die Grenze gilt für beide Wege, für den Self-Service und für die Benutzerverwaltung.
 * "Gültigkeit der Tokens (Tage)": standardmässig 365, 0 für unbegrenzt. OpenOlat weist abgelaufene Tokens ab und löscht sie jede Nacht.
-* "Sitzungs-Timeout (Sekunden)": standardmässig 300. Nach so vielen Sekunden ohne Anfrage endet die MCP-Sitzung eines Tokens. Mit der nächsten Anfrage beginnt eine neue Sitzung. Die laufenden Sitzungen sehen Sie unter [Aktive Sitzungen](System.de.md#active_sessions_mcp) im Tab "MCP-Sitzungen".
+* "Sitzungs-Timeout (Sekunden)": standardmässig 300. Eine MCP-Sitzung ist die laufende Verbindung eines Clients mit seinem Token. Nach so vielen Sekunden ohne Anfrage endet sie. Mit der nächsten Anfrage beginnt eine neue Sitzung. Die laufenden Sitzungen sehen Sie unter [Aktive Sitzungen](System.de.md#active_sessions_mcp) im Segment "MCP-Sitzungen".
 
 
 ### Limite für Anfragen {: #configuration_rate_limit}
 
-Der Abschnitt "Limite für Anfragen (Rate Limiting)" schützt OpenOlat vor Clients, die zu viele Anfragen stellen. Mit dem Schalter "Limite für Anfragen" schalten Sie die Begrenzung ein, standardmässig ist sie eingeschaltet. Eingeschaltet erscheinen vier Werte:
+Der Abschnitt "Limite für Anfragen (Rate Limiting)" schützt OpenOlat vor Clients, die zu viele Anfragen stellen. Der Schalter "Limite für Anfragen" ist standardmässig eingeschaltet. Er zeigt vier Werte:
 
 * "Anfragen pro Minute pro Konto": standardmässig 120. Ein Profil legt für seine Personen bei Bedarf einen eigenen Wert fest, siehe [Profil erstellen und bearbeiten](#profile_edit).
 * "Maximale parallele Anfragen pro Konto": standardmässig 2.
 * "Maximale parallele Anfragen pro Knoten": standardmässig 32, für alle Konten zusammen auf einem Server. Läuft OpenOlat im Cluster auf mehreren Servern, heisst jeder dieser Server Knoten. Der Wert hält Server und Datenbank für die Arbeit in der Weboberfläche frei. 0 schaltet diese Begrenzung aus.
 * "Anfragen pro Minute pro IP-Adresse (ohne Authentifizierung)": standardmässig 30. Der Wert gilt für Anfragen ohne gültiges Token und für Anfragen mit einem Token, für dessen Person kein aktives Profil gilt.
 
-Eine Anfrage über der Limite weist der Server mit dem HTTP-Status 429 (zu viele Anfragen) ab. Die Antwort sagt dem Client im Header Retry-After, wann er es wieder versuchen kann. OpenOlat zählt die Anfragen pro Knoten. Im Cluster ist die wirksame Limite deshalb der eingestellte Wert mal die Anzahl Knoten.
+Eine Anfrage über der Limite weist der Server mit dem HTTP-Status 429 (zu viele Anfragen) ab. Die Antwort sagt dem Client im Header Retry-After, wann er es wieder versuchen kann. OpenOlat zählt die Anfragen pro Knoten. Im Cluster ist die wirksame Limite deshalb der eingestellte Wert mal die Anzahl Knoten, bei 120 Anfragen pro Minute und zwei Knoten also 240.
 
 
 ### Audit-Log {: #configuration_audit_log}
 
-Der Abschnitt "Audit-Log" legt fest, welche Anfragen an den MCP-Server OpenOlat protokolliert. Mit dem Schalter "Audit-Log" schalten Sie das Protokoll ein, standardmässig ist es eingeschaltet. Eingeschaltet hält es jeden Aufruf eines Tools fest, das Daten ändert, und jede abgewiesene oder fehlgeschlagene Anfrage, also jede Antwort mit dem HTTP-Status 401, 403, 422, 429 oder 5xx. Der Schalter wirkt auch, wenn die REST-API ausgeschaltet ist. Eingeschaltet erscheinen zwei Optionen:
+Der Abschnitt "Audit-Log" legt fest, welche Anfragen an den MCP-Server OpenOlat protokolliert. Mit dem Schalter "Audit-Log" schalten Sie das Protokoll ein, standardmässig ist es eingeschaltet. Eingeschaltet hält es jeden Aufruf eines Tools fest, das Daten ändert, und jede abgewiesene oder fehlgeschlagene Anfrage. Dazu erscheinen zwei Optionen:
 
 * "Lesende Aufrufe protokollieren": hält zusätzlich die Aufrufe lesender Tools fest und die Anfragen, mit denen ein Client die Verbindung aufbaut und die Liste seiner Tools abruft, eine Zeile pro Anfrage. Standardmässig ausgeschaltet. Eingeschaltet wächst das Audit-Log schnell. Schalten Sie die Option deshalb nur ein, um einen Client mit vielen Anfragen zu untersuchen, und danach wieder aus.
 * "Tool-Argumente speichern": speichert die Werte, die der Client einem Tool übergibt. Standardmässig eingeschaltet. Die Werte geheimer Felder wie Passwörter oder Tokens maskiert OpenOlat. Mit "Maximale Grösse der Argumente (Bytes)" begrenzen Sie die gespeicherte Menge, standardmässig 16384 Bytes.
 
-Der Abschnitt zeigt an, nach wie vielen Tagen OpenOlat die Einträge löscht. Den Wert legen Sie auf der Seite REST-API mit "Aufbewahrung (Tage, 0 = unbegrenzt)" fest. Das Feld erscheint dort, wenn "REST-API-Zugang" und das Audit-Log der REST-API eingeschaltet sind. Der Wert gilt für die Einträge der REST-API und des MCP-Servers. Mehr dazu unter [REST-API: Aufbewahrung](REST_API.de.md#audit_log_retention).
+Der Abschnitt zeigt an, nach wie vielen Tagen OpenOlat die Einträge löscht. Den Wert legen Sie auf der Seite REST-API mit "Aufbewahrung (Tage, 0 = unbegrenzt)" fest. Das Feld erscheint dort, wenn "REST-API-Zugang" und das Audit-Log der REST-API eingeschaltet sind. Der Wert gilt für die Einträge der REST-API und des MCP-Servers. Ohne REST-API gilt der zuletzt gespeicherte Wert, standardmässig 365 Tage. Mehr dazu unter [REST-API: Aufbewahrung](REST_API.de.md#audit_log_retention).
 
 [Zum Seitenanfang ^](#mcp_server)
 
@@ -73,9 +71,9 @@ Der Abschnitt zeigt an, nach wie vielen Tagen OpenOlat die Einträge löscht. De
 
 ## Profile [:octicons-tag-16:{ title="ab Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912) {: #profiles}
 
-Ein Profil legt fest, welche Tools eine Gruppe von Personen erhält. MCP-Zugang hat eine Person, für die mindestens ein aktives Profil gilt. Gelten mehrere aktive Profile, erhält sie die Tools aller dieser Profile zusammen. Die Tools arbeiten mit den Rechten der Person: Das Tool für Projektnotizen ändert nur die Notizen, die sie auch im Projekt ändern darf.
+Ein Profil legt fest, welche Tools eine Gruppe von Personen erhält. MCP-Zugang hat eine Person, für die mindestens ein aktives Profil gilt. Gelten mehrere aktive Profile, erhält sie die Tools aller dieser Profile zusammen. Die Tools arbeiten mit den Rechten der Person.
 
-Der Tab "Profile" listet alle Profile mit den Spalten "Name", "Kennung", "Typ", "Organisationen", "Aktiv", "Tools", "Mitglieder" mit der Anzahl Mitglieder, "Anfragen pro Minute" und "Mitgliederliste". Mit "Profil erstellen" legen Sie ein neues Profil an. Ein Klick auf den Namen oder auf "Bearbeiten" öffnet ein bestehendes Profil.
+Das Segment "Profile" listet alle Profile mit den Spalten "Name", "Kennung", "Typ", "Organisationen", "Aktiv", "Tools", "Mitglieder" mit der Anzahl Mitglieder, "Anfragen pro Minute" und "Mitgliederliste". Mit "Profil erstellen" legen Sie ein neues Profil an. Ein Klick auf den Namen oder auf "Bearbeiten" öffnet ein bestehendes Profil.
 
 
 ### Rollenprofil und Personenprofil {: #profile_types}
@@ -92,15 +90,15 @@ Beide Arten gelten nur in den Organisationen, die Sie im Profil wählen, und in 
 
 Der Dialog "Profil erstellen" hat zwei Abschnitte. Im Abschnitt "Allgemein" stehen diese Angaben:
 
-* "Kennung": 3 bis 64 Kleinbuchstaben, Ziffern und Bindestriche. Die Kennung legen Sie nur beim Erstellen fest.
+* "Kennung": 3 bis 64 Kleinbuchstaben, Ziffern und Bindestriche. An der Kennung erkennen Sie das Profil in der Liste und unter "Zugang einer Person prüfen". Sie legen sie nur beim Erstellen fest.
 * "Name" und "Beschreibung": sagen den Systemadministrator:innen und in der Benutzerverwaltung, wozu das Profil dient.
 * "Aktiv": nur aktive Profile geben Tools. Ein neues Profil ist zuerst ausgeschaltet. So stellen Sie es in Ruhe zusammen und schalten es ein, wenn es fertig ist.
-* "Typ": "Rollenprofil" oder "Personenprofil", siehe oben. Den Typ legen Sie nur beim Erstellen fest.
+* "Typ": "Rollenprofil" oder "Personenprofil", siehe [Rollenprofil und Personenprofil](#profile_types). Den Typ legen Sie nur beim Erstellen fest.
 * "Organisationen": die Organisationen, in denen das Profil gilt. Das Feld erscheint, wenn das Modul Organisationen eingeschaltet ist. Für ein neues Profil ist die [Standardorganisation](Modules_Organisations.de.md#edit_metadata) vorgewählt. Ist das Modul ausgeschaltet, gilt ein neues Profil in der Standardorganisation.
 * "Rollen": nur beim Rollenprofil, die Rollen, für die das Profil gilt.
-* "Anfragen pro Minute": ersetzt für die Personen dieses Profils den Standardwert aus dem Tab "Konfiguration", von 1 bis 100000. Bleibt das Feld leer, gilt der Standardwert. Gelten für eine Person mehrere Profile mit einem Wert, gilt der höchste.
+* "Anfragen pro Minute": ersetzt für die Personen dieses Profils den Standardwert aus dem Segment "Konfiguration", von 1 bis 100000. Bleibt das Feld leer, gilt der Standardwert. Gelten für eine Person mehrere Profile mit einem Wert, gilt der höchste.
 
-Im Abschnitt "Tools" wählen Sie die Tools des Profils, siehe den nächsten Abschnitt. Mit "Speichern" übernehmen Sie das Profil.
+Im Abschnitt "Tools" wählen Sie die Tools des Profils, siehe [Tools wählen](#profile_tools). Mit "Speichern" übernehmen Sie das Profil.
 
 
 ### Tools wählen {: #profile_tools}
@@ -116,7 +114,7 @@ Kommen mit einem Update neue Tools dazu, wählen Sie sie im Profil, wenn die Per
 
 ### Mitglieder eines Personenprofils {: #profile_members}
 
-Bei einem Personenprofil öffnet "Mitglieder bearbeiten" in der Spalte "Mitgliederliste" die Liste der Mitglieder. Mit "Personen hinzufügen" nehmen Sie Personen auf, mit "Entfernen" nehmen Sie eine Person heraus. Gilt für die entfernte Person kein anderes aktives Profil, weist der MCP-Server die Anfragen ihres Clients danach ab.
+Bei einem Personenprofil öffnet "Mitglieder bearbeiten" in der Spalte "Mitgliederliste" die Liste der Mitglieder. Mit "Personen hinzufügen" nehmen Sie Personen auf, mit "Entfernen" nehmen Sie eine Person heraus. Das Profil wirkt für Mitglieder, die in einer seiner Organisationen die Rolle Benutzer:in haben. Eine entfernte Person behält den MCP-Zugang, wenn ein anderes aktives Profil für sie gilt.
 
 Administrator:innen und Benutzerverwalter:innen nehmen Personen ihrer Organisationen auch im [Tab "MCP" der Benutzerverwaltung](../usermanagement/Configure_User.de.md#mcp) mit dem Schalter "Mitglied" in ein Personenprofil auf.
 
@@ -128,10 +126,10 @@ Mit "Löschen" entfernen Sie ein Profil endgültig. Im Dialog "Profil löschen" 
 
 ### Zugang einer Person prüfen {: #access_check}
 
-Fragt eine Person, warum ihr Client ein Tool nicht aufruft, klicken Sie im Tab "Profile" auf den Button "Zugang einer Person prüfen". Sie suchen die Person und sehen ihren MCP-Zugang:
+Fragt eine Person, warum ihr Client ein Tool nicht aufruft, klicken Sie im Segment "Profile" auf den Button "Zugang einer Person prüfen". Sie suchen die Person und sehen ihren MCP-Zugang:
 
 * "Passende Profile": die Kennungen der aktiven Profile, die für die Person gelten.
-* "Anfragen pro Minute": der Wert, der für sie gilt, mit dem Vermerk, ob er aus dem Tab "Konfiguration" oder aus einem Profil stammt.
+* "Anfragen pro Minute": der Wert, der für sie gilt, mit dem Vermerk, ob er aus dem Segment "Konfiguration" oder aus einem Profil stammt.
 * "MCP-Tokens dieser Person": die Anzahl ihrer Tokens.
 * "Aktivierte Tools": die Tools aller passenden Profile, nach Tool-Gruppen geordnet. Tools, die Daten ändern, tragen den Vermerk "ändert Daten".
 
@@ -155,9 +153,9 @@ Beim ersten Start nach der Installation oder nach dem Update auf Release 21.2 le
 | Author | Rollenprofil für Autor:innen | wie Learner, dazu die sieben lesenden Tools von "Projekte" |
 | Project pilot | Personenprofil für seine Mitglieder | "Allgemein" und "Abonnements" lesend, alle 13 Tools von "Projekte" und beide Tools von "To-dos", lesend und ändernd |
 
-In der Spalte "Kennung" des Tabs "Profile" und unter "Passende Profile" in "Zugang einer Person prüfen" erscheinen sie mit ihren Kennungen `default-learner`, `default-lecturemanager`, `default-author` und `default-project-pilot`.
+In der Spalte "Kennung" des Segments "Profile" und unter "Passende Profile" in "Zugang einer Person prüfen" erscheinen sie mit ihren Kennungen `default-learner`, `default-lecturemanager`, `default-author` und `default-project-pilot`.
 
-Sie bearbeiten, aktivieren und löschen die Standardprofile wie jedes andere Profil. Ein gelöschtes Standardprofil bleibt gelöscht. Brauchen Sie es wieder, legen Sie es mit diesen Angaben als eigenes Profil an.
+Sie bearbeiten, aktivieren und löschen die Standardprofile wie jedes andere Profil. Brauchen Sie ein gelöschtes Standardprofil wieder, legen Sie es mit diesen Angaben als eigenes Profil an.
 
 [Zum Seitenanfang ^](#mcp_server)
 
@@ -210,11 +208,15 @@ Das Tool `todo_query` liest die eigenen To-dos aus allen Bereichen. Mit `todo_mo
 
 ## Tokens [:octicons-tag-16:{ title="ab Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912) {: #tokens}
 
-Der Tab "Tokens" listet alle MCP-Tokens aller Personen mit den Spalten "Person", "Anmeldename", "Bezeichnung", "Token-ID", "Erstellt", "Läuft ab", "Protokollierte Anfragen" und "Letzte protokollierte Nutzung". Die Bezeichnung hat die Person beim Erstellen gewählt, sie nennt meist den Client und das Gerät. Den Wert des Tokens zeigt OpenOlat nur einmal beim Erstellen.
+Das Segment "Tokens" listet alle MCP-Tokens aller Personen mit den Spalten "Person", "Anmeldename", "Bezeichnung", "Token-ID", "Erstellt", "Läuft ab", "Protokollierte Anfragen" und "Letzte protokollierte Nutzung". Die Bezeichnung hat die Person beim Erstellen gewählt, sie nennt meist den Client und das Gerät. Die Token-ID bezeichnet das Token, der geheime Wert erscheint nur einmal beim Erstellen.
 
-"Protokollierte Anfragen" und "Letzte protokollierte Nutzung" zählen die Einträge des Audit-Logs. Das sind die Aufrufe von Tools, die Daten ändern, sowie die abgewiesenen und fehlgeschlagenen Anfragen, siehe [Audit-Log](#configuration_audit_log). Aufrufe lesender Tools zählen nur, wenn "Lesende Aufrufe protokollieren" eingeschaltet ist.
+"Protokollierte Anfragen" und "Letzte protokollierte Nutzung" zählen die Einträge des Audit-Logs. Das sind die Aufrufe von Tools, die Daten ändern, sowie die abgewiesenen und fehlgeschlagenen Anfragen, siehe [Audit-Log](#configuration_audit_log). Aufrufe lesender Tools zählen nur, wenn "Lesende Aufrufe protokollieren" eingeschaltet ist. Auch ein Token ohne protokollierte Anfragen kann also in Gebrauch sein.
 
-Mit "Widerrufen" machen Sie ein Token ungültig, etwa wenn ein Gerät verloren ging. Innerhalb einer Minute weisen alle Knoten das Token ab. Tokens widerrufen auch die Person selbst in ihren Einstellungen, Administrator:innen und Benutzerverwalter:innen in der Benutzerverwaltung und Systemadministrator:innen unter [Aktive Sitzungen](System.de.md#active_sessions).
+Mit "Widerrufen" machen Sie ein Token ungültig, etwa wenn ein Gerät verloren ging. Innerhalb einer Minute weist OpenOlat das Token auf allen Servern ab. Ein Token widerrufen ausserdem:
+
+* die Person selbst in ihren Einstellungen
+* Administrator:innen und Benutzerverwalter:innen in der Benutzerverwaltung
+* Systemadministrator:innen unter [Aktive Sitzungen](System.de.md#active_sessions)
 
 [Zum Seitenanfang ^](#mcp_server)
 
@@ -223,7 +225,7 @@ Mit "Widerrufen" machen Sie ein Token ungültig, etwa wenn ein Gerät verloren g
 
 ## Audit-Log [:octicons-tag-16:{ title="ab Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912) {: #audit_log}
 
-Der Tab "Audit-Log" zeigt die protokollierten Anfragen an den MCP-Server, mit dem Filter "Kanal" auf "MCP" gesetzt. Die Einträge, Filter und Details sind unter [REST-API: Audit-Log](REST_API.de.md#audit-log) beschrieben. Was das Audit-Log festhält, legen Sie im Tab "Konfiguration" fest, siehe [Audit-Log](#configuration_audit_log).
+REST-API und MCP-Server teilen sich ein Audit-Log. Das Segment "Audit-Log" zeigt daraus die Anfragen an den MCP-Server, der Filter "Kanal" steht dafür auf "MCP". Die Einträge, Filter und Details sind unter [REST-API: Audit-Log](REST_API.de.md#audit-log) beschrieben. Was das Audit-Log festhält, legen Sie im Segment "Konfiguration" fest, siehe [Audit-Log](#configuration_audit_log).
 
 [Zum Seitenanfang ^](#mcp_server)
 
@@ -232,7 +234,7 @@ Der Tab "Audit-Log" zeigt die protokollierten Anfragen an den MCP-Server, mit de
 
 ## Faire Nutzung [:octicons-tag-16:{ title="ab Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912) {: #fair_use}
 
-Im Tab "MCP" ihrer Einstellungen sehen Personen mit MCP-Zugang den Hinweis "Faire Nutzung". Er sagt, dass der Zugriff über einen MCP-Client zum persönlichen Konto gehört und wie eine Anmeldung zählt. Automatisierte Massenabfragen, dauerndes Abfragen im Hintergrund und die Weitergabe eines Tokens an andere Personen oder Systeme sind nicht erlaubt, und es gelten die Nutzungsbedingungen der Organisation. Mit dem Erstellen eines Tokens akzeptiert die Person diese Regeln. Systemadministrator:innen berufen sich auf diesen Hinweis, wenn ein Konto auffällig viele Anfragen stellt.
+Im Segment "MCP" ihrer Einstellungen sehen Personen mit MCP-Zugang den Hinweis "Faire Nutzung". Er sagt, dass der Zugriff über einen MCP-Client zum persönlichen Konto gehört und gleich gilt wie eine persönliche Anmeldung in OpenOlat. Untersagt sind automatisierte Massenabfragen, dauerndes Abfragen im Hintergrund und die Weitergabe eines Tokens an andere Personen oder Systeme. Es gelten die Nutzungsbedingungen der Organisation. Mit dem Erstellen eines Tokens akzeptiert die Person diese Regeln. Fällt Systemadministrator:innen im Segment "Audit-Log" ein Konto mit vielen Anfragen auf, berufen sie sich auf diesen Hinweis.
 
 [Zum Seitenanfang ^](#mcp_server)
 

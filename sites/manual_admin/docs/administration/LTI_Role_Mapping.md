@@ -18,24 +18,26 @@ When the course element is launched, OpenOlat sends the LTI roles to the tool to
 ## Settings in the system administration {: #administration}
 
 !!! info "frentix customers"
-    The default values for the role mapping are part of the server configuration and apply after a change only from the next restart of OpenOlat. For frentix customers, their customer advisor at frentix takes care of the change.
+    You adjust the role mapping yourself in the segment "Role mapping". Only the initial values are part of the server configuration, the configuration file of the installation, and apply after a change only from the next restart of OpenOlat. For frentix customers, their customer advisor at frentix takes care of the change.
 
-System administrators define the limits and default values in the system administration under `Administration > External tools > LTI`, tab "Role mapping":
+System administrators define the limits and default values in the system administration under `Administration > External tools > LTI`, segment "Role mapping". The segments are the four buttons that appear side by side at the top of the page "LTI". The segment "Role mapping" contains four fields:
 
 | Field | Note |
 |---|---|
-| Configurable by course owner | The LTI roles that course owners may assign in the course editor. LTI roles not selected here are greyed out in the course editor. |
+| Configurable by course owner | The LTI roles that course owners may assign in the course editor. The other LTI roles are greyed out in the course editor. |
 | Default settings for owners | The LTI roles that a new course element "LTI page" preselects for the course role owner. |
 | Default settings for coaches | The preselection for the course role coach. |
 | Default settings for participants | The preselection for the course role participant. |
 
-The following image shows an instance with adjusted default settings, not the standard configuration.
+In the standard configuration, course owners may assign all LTI roles except the LTI role "Administrator". A new course element "LTI page" is preselected as follows:
 
-![Configurable by course owner without the LTI role Administrator, below it the default settings per course role, in the tab Role mapping on the page LTI in the system administration](assets/LTI_role_mapping_admin_v1_en.png){ class="shadow lightbox" title="Tab Role mapping on the page LTI" }
+* Course role owner with "Instructor", "Administrator", "Teaching assistant", "Content developer" and "Mentor". The LTI role "Administrator" is selected here, but locked for course owners.
+* Course role coach with "Instructor", "Teaching assistant" and "Mentor".
+* Course role participant with "Learner".
 
-The default values come from the server configuration. In the standard configuration, course owners may assign all LTI roles except the LTI role "Administrator". A new course element preselects "Instructor", "Administrator", "Teaching assistant", "Content developer" and "Mentor" for the course role owner, "Instructor", "Teaching assistant" and "Mentor" for the course role coach, and "Learner" for the course role participant.
+The following image shows an instance with adjusted default settings: owners without "Administrator", participants additionally with "Mentor". With "Save" you apply your selection, which then takes precedence over the server configuration.
 
-What you save in the tab "Role mapping" takes precedence over the server configuration. The tab is therefore sufficient for the adjustment.
+![Configurable by course owner without the LTI role Administrator, below it the default settings per course role](assets/LTI_role_mapping_admin_v1_en.png){ class="shadow lightbox" title="Segment Role mapping on the page LTI" }
 
 ## Further information {: #further_information}
 

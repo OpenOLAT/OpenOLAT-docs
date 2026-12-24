@@ -3,11 +3,11 @@
 
 ## OpenOlat as "Tool" {: #openolat_tool}
 
-If OpenOlat is used as a "tool" in the sense of the LTI terminology, existing courses in OpenOlat are displayed on another LMS. So that both systems communicate smoothly with each other, you enter information on the receiving platform (consumer) in OpenOlat.
+If OpenOlat is used as a "tool" in the sense of the LTI terminology, existing courses in OpenOlat are displayed on another LMS. So that both systems communicate smoothly with each other, you enter information on this platform in OpenOlat. What platform and tool mean in LTI is explained in the section [Basics](LTI_Integrations/index.md#basics).
 
-System administrators configure the interaction with the other platforms (also "platform" in the sense of LTI terminology) in the system administration under: `Administration > External tools > LTI`, tab "External platforms". OpenOlat is then the "tool" into which the course from the platforms defined here is integrated.
+System administrators configure the interaction with the other platforms (also "platform" in the sense of LTI terminology) in the system administration under: `Administration > External tools > LTI`, segment "External platforms". The segments are the four buttons that appear side by side at the top of the page "LTI". OpenOlat is the "tool" here: the platforms registered here display the courses from OpenOlat.
 
-![List of external platforms with name, platform issuer, client ID and number of deployments, the Add external platform button marked](assets/LTI_admin_platform_v3_en.png){ class="shadow lightbox" title="Tab External platforms of the page LTI in the system administration · 2026.10.07" }
+![List of external platforms with name, platform issuer, client ID and number of deployments, the Add external platform button marked](assets/LTI_admin_platform_v3_en.png){ class="shadow lightbox" title="Segment External platforms of the page LTI in the system administration · 2026.10.07" }
 
 A separate configuration must be set up for each external platform. Use the "Add external platform" button to create the connection to a new platform.
 
@@ -16,7 +16,7 @@ The list shows the name, the platform issuer and the client ID of each platform.
 
 !!! info "Important"
 
-    If several different OpenOlat courses are used from the same external platform, it is sufficient to configure the external platform only once in the system administration. You set up the LTI share per course in its settings: `Course > Administration > Settings > Tab "Share" > Section "LTI 1.3 access configuration"`. The same applies to groups in the "Share" tab of the group. Who may set it up is described under [Who can add deployments?](LTI_Integrations/index.md#deployments) If the platform sends the same deployment ID for several courses, each of these courses gets its own LTI share with this deployment ID. [:octicons-tag-16:{ title="from Release 21.1 (OO-9092)" }](https://track.frentix.com/issue/OO-9092)
+    If several different OpenOlat courses are used from the same external platform, it is sufficient to configure the external platform only once in the system administration. You set up the LTI share per course in its settings: `Course > Administration > Settings > Tab "Share" > Section "LTI 1.3 access configuration"`. The same applies to groups in the "Share" tab of the group. Who may set it up is described under [Who can add deployments?](LTI_Integrations/index.md#deployments). If the platform sends the same deployment ID for several courses, you set up a separate LTI share with this deployment ID for each of these courses. [:octicons-tag-16:{ title="from Release 21.1 (OO-9092)" }](https://track.frentix.com/issue/OO-9092)
 
 
 ## Configuration {: #config}
