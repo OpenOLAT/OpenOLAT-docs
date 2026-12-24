@@ -16,7 +16,7 @@ a) `Projekte > Segment "Meine Projekte" > Projekt wählen > Schnellzugriff > Pul
 
 b) `Projekte > Segment "Meine Projekte" > Projekt wählen > Abschnitt "To-dos" > Plus-Symbol`
 
-![Plus-Symbol rechts in der Titelzeile des Abschnitts To-dos im Cockpit](assets/projekte_todo_neu_plus_v1_de.png){ class="shadow lightbox" title="Abschnitt To-dos im Cockpit" }
+![Gerahmtes Plus-Symbol rechts in der Titelzeile des Abschnitts To-dos im Cockpit](assets/project_todos_create_plus_v1_de.png){ class="shadow lightbox" title="Abschnitt To-dos im Cockpit · 2026.12.24" }
 
 <br>
 

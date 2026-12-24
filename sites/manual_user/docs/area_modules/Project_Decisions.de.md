@@ -13,7 +13,7 @@ a) `Projekte > Segment "Meine Projekte" > Projekt wählen > Abschnitt "Schnellzu
 
 b) `Projekte > Segment "Meine Projekte" > Projekt wählen > Abschnitt "Entscheide" > Plus-Symbol`
 
-![Plus-Symbol rechts in der Titelzeile des Abschnitts Entscheide im Cockpit, darunter der Button Entscheid erstellen im leeren Abschnitt](assets/projekte_entscheid_neu_plus_v1_de.png){ class="shadow lightbox" title="Abschnitt Entscheide im Cockpit" }
+![Gerahmtes Plus-Symbol rechts in der Titelzeile des Abschnitts Entscheide im Cockpit](assets/project_decisions_create_plus_v1_de.png){ class="shadow lightbox" title="Abschnitt Entscheide im Cockpit · 2026.12.24" }
 
 <br>
 

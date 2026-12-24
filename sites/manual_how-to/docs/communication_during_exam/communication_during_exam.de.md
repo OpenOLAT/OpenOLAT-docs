@@ -202,11 +202,11 @@ Hat die Kursbesitzer:in Anfragen von Teilnehmer:innen zugelassen, erscheint bei 
 
     Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Einstellung "Betreuer:innen-Chat".
 
-Damit Betreuer:innen aus dem Betreuer:innen-Chat eine Videokonferenz starten können, geben Systemadministrator:innen BigBlueButton oder Microsoft Teams für den Betreuer:innen-Chat frei. Eines der beiden Module genügt, es muss eingeschaltet sein. Wählen Sie in der System-Administration unter "Aktivieren für" die Option "Betreuer:innen-Chat" (im Bild noch "Chat-Prüfung"):<br>
+Damit Betreuer:innen aus dem Betreuer:innen-Chat eine Videokonferenz starten können, geben Systemadministrator:innen BigBlueButton oder Microsoft Teams für den Betreuer:innen-Chat frei. Eines der beiden Module genügt, es muss eingeschaltet sein. Wählen Sie in der System-Administration unter "Aktivieren für" die Option "Betreuer:innen-Chat":<br>
 `Administration > Externe Werkzeuge > BigBlueButton > Segment "Konfiguration"`<br>
 `Administration > Externe Werkzeuge > Microsoft Teams > Segment "Konfiguration"`
 
-![Option Chat-Prüfung unter Aktivieren für markiert, links im Menü Externe Werkzeuge der Eintrag BigBlueButton](assets/communication_during_exam_admin1_v1_de.png){ class="shadow lightbox" title="Segment Konfiguration im Modul BigBlueButton" }
+![Gerahmte Option Betreuer:innen-Chat unter Aktivieren für, links im Menü der Eintrag BigBlueButton unter Externe Werkzeuge](assets/communication_during_exam_admin1_v2_de.png){ class="shadow lightbox" title="Segment Konfiguration im Modul BigBlueButton · 2026.12.24" }
 
 Die übrigen Einstellungen der beiden Module beschreiben die Seiten [Modul BigBlueButton](../../manual_admin/administration/BigBlueButton_module.de.md#tab_config) und [Modul Microsoft Teams](../../manual_admin/administration/Teams_module.de.md#activate_for).
 

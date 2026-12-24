@@ -202,11 +202,11 @@ If the course owner has allowed requests from participants, a speech bubble icon
 
     For frentix customers, their customer advisor at frentix takes care of the setting "Supervisor chat".
 
-So that coaches can start a video conference from the Supervisor chat, system administrators enable BigBlueButton or Microsoft Teams for the Supervisor chat. One of the two modules is sufficient, it must be switched on. In the system administration, select the option "Supervisor chat" under "Activate for" (in the German image still "Chat-Prüfung"):<br>
+So that coaches can start a video conference from the Supervisor chat, system administrators enable BigBlueButton or Microsoft Teams for the Supervisor chat. One of the two modules is sufficient, it must be switched on. In the system administration, select the option "Supervisor chat" under "Activate for":<br>
 `Administration > External tools > BigBlueButton > Segment "Configuration"`<br>
 `Administration > External tools > Microsoft Teams > Segment "Configuration"`
 
-![Option Chat-Prüfung under Aktivieren für marked, on the left in the menu External tools the entry BigBlueButton](assets/communication_during_exam_admin1_v1_de.png){ class="shadow lightbox" title="Segment Configuration in the module BigBlueButton" }
+![Framed option Supervisor chat under Activate for, on the left in the menu the entry BigBlueButton under External tools](assets/communication_during_exam_admin1_v2_en.png){ class="shadow lightbox" title="Segment Configuration in the module BigBlueButton · 2026.12.24" }
 
 The other settings of the two modules are described on the pages [BigBlueButton module](../../manual_admin/administration/BigBlueButton_module.md#tab_config) and [Microsoft Teams module](../../manual_admin/administration/Teams_module.md#activate_for).
 

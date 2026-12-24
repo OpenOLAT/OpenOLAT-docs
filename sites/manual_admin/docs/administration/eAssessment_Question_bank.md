@@ -55,11 +55,11 @@ In the segment "Info page", you use "Create info page" to create a page that use
 
 In the segment "Review process", you define when a question counts as reviewed and who sees reviewed questions. The settings take effect when the switch "Review process" in the segment "Question bank" is switched on.
 
-![Decision method Lower limit, two ratings per question, lower limit of four stars and visibility of final questions for managers](assets/Review process - administration EN.png){ class="shadow lightbox" title="Segment Review process in the system administration" }
+![Decision method Lower limit, two ratings per question, lower limit of four stars and visibility of final questions for managers and teachers](assets/eassessment_question_bank_review_process_v1_en.png){ class="shadow lightbox" title="Segment Review process in the system administration · 2026.12.24" }
 
   * Decision method: The decision method "Lower limit" is available for selection. It sets a question to the status "Final" if the minimum number of ratings is reached and all ratings are equal to or higher than the lower limit. If a rating is below the lower limit, it immediately sets the question to the status "Revision", even if the minimum number of ratings has not yet been reached.
   * Number of ratings per question: This many people must rate a question positively, i.e. with at least as many stars as the lower limit, for the question to change to the status "Final".
-  * Lower limit for positive decision: Every rating must have at least this number of stars. If someone awards fewer stars, the question changes directly to the status "Revision".
+  * Lower limit for positive decision (the stars below "Number of ratings per question"): Every rating must have at least this number of stars. If someone awards fewer stars, the question changes directly to the status "Revision".
   * Visibility of final questions: Defines who sees the entry "Final" in the question bank and thus the questions in the status "Final". With "Manager", these are only persons with the competence "Manage" in the corresponding subject. With "Manager, Teacher", these are all persons with the competence "Teach" or "Manage" in the corresponding subject.
 
 ## Subjects {: #tab-subjects}

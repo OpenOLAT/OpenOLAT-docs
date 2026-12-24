@@ -21,7 +21,7 @@ Benutzer:innen finden die Projekte **in der Hauptnavigation**.
 
 Im Bereich "Projekte" stehen bis zu drei Schaltflächen nebeneinander, die Segmente "Meine Projekte", "Projektvorlagen" und "Administration". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter.
 
-![Eintrag Projekte im aufgeklappten Menü Mehr der Hauptnavigation, darunter der Bereich Projekte mit dem aktiven Segment Meine Projekte](../assets/projekte_hauptmenue_v1_de.png){ class="shadow lightbox" title="Bereich Projekte in der Hauptnavigation" }
+![Eintrag Projekte im aufgeklappten Menü Mehr der Hauptnavigation, dahinter die Segmente Meine Projekte, Projektvorlagen und Administration](../assets/projects_overview_main_menu_v1_de.png){ class="shadow lightbox" title="Bereich Projekte in der Hauptnavigation · 2026.12.24" }
 
 Welche Segmente Sie sehen, hängt von Ihrer Rolle ab: "Projektvorlagen" sehen alle, die Projekte erstellen dürfen, "Administration" sehen Administrator:innen und Projektverwalter:innen. Sehen Sie keine Segmente, zeigt der Bereich direkt Ihre eigenen Projekte.
 

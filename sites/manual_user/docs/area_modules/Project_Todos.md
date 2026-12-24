@@ -16,7 +16,7 @@ a) `Projects > Segment "My projects" > Select project > Quick start > Pulldown n
 
 b) `Projects > Segment "My projects" > Select project > Section "To-dos" > Plus icon`
 
-![Plus icon on the right in the title bar of the section To-dos in the cockpit](assets/projekte_todo_neu_plus_v1_de.png){ class="shadow lightbox" title="Section To-dos in the cockpit" }
+![Framed plus icon on the right in the title bar of the section To-dos in the cockpit](assets/project_todos_create_plus_v1_en.png){ class="shadow lightbox" title="Section To-dos in the cockpit · 2026.12.24" }
 
 <br>
 

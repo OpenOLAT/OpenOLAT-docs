@@ -31,13 +31,13 @@ In a peer review, course participants should review each other's assignment resu
 
 3. One step in the workflow of the course element "Task" is the **step "Feedback"**. Activate this step for the task.
 
-4. Under **Types**, select the option **"With peer review"**.
+4. Under **Type**, select the option **"With peer review"**.
 
 5. Specify the **peer review time period** in which the peer review must be carried out.
-![Feedback switch turned on, With peer review selected as type, below it date and time for the peer review time period](assets/course_element_task_workflow_activate_fb_v1_de.png){ class="shadow lightbox" title="Workflow tab in the course element Task" }
+![Feedback switch turned on, With peer review selected as type, below it date and time for the peer review time period](../../manual_user/learningresources/assets/course_element_task_workflow_activate_fb_v2_en.png){ class="shadow lightbox" title="Workflow tab in the course element Task · 2026.11.02" }
 
-6. In the **"Revisions and feedback" tab**, define the rules by which other participants submit their feedback. The image shows the settings of steps 7 to 12.
-![Selected form for the peer review, below it relationship, form of the review, assignment, number of reviews and quality feedback](assets/course_element_task_fb_v1_de.png){ class="shadow lightbox" title="Revisions and feedback tab in the course element Task" }
+6. In the **"Revisions and feedback" tab**, define the rules by which other participants submit their feedback. The image shows the settings of steps 7 to 13.
+![Selection of the form for the peer review, below it form of the review, assignment, relationship, number of reviews, quality feedback and rights](../../manual_user/learningresources/assets/course_element_task_fb_v3_en.png){ class="shadow lightbox" title="Revisions and feedback tab in the course element Task · 2026.11.02" }
 
 7. The feedback from the reviewers is given in a **form**. As the course owner, you provide this form. Choose an existing form or create a new form that course participants can use to complete the review. A form with only one rubric question is recommended to start with.
 
@@ -140,11 +140,11 @@ Several buttons appear side by side above your view: the segments, among them "P
 
 In the segment "Workflow", the "Peer review" step gives you an overview of all peer reviews completed by your course participants. The "Configuration" area summarizes the settings, the expandable lists "Awarded ratings" and "Received ratings" show the reviews per person with their status.
 
-![Peer review step with the configuration of number of reviews, assignment and form of the review, below it the expandable lists of ratings](assets/peer_review_coach_workflow_v1_de.png){ class="shadow lightbox" title="Segment Workflow in the view for coaches" }
+![Peer review step with the configuration of number of reviews, assignment and form of the review, below it the button Trigger review assignment and the list Awarded ratings](../../manual_user/learningresources/assets/course_element_task_peer-review_assign_reviewer_automatically_v1_en.png){ class="shadow lightbox" title="Segment Workflow in the view for coaches · 2026.11.03" }
 
-![Per author, the reviewers with rating, mean value, sum and status of the rating](assets/peer_review_coach_workflow_received_v1_de.png){ class="shadow lightbox" title="List Received ratings" }
+![Per person, the awarded reviews with rating, mean value, sum and status of the rating](assets/peer_review_coach_workflow_given_v2_en.png){ class="shadow lightbox" title="List Awarded ratings in the Peer review step · 2026.12.24" }
 
-![Per person, the awarded reviews with rating, mean value, sum and status of the rating](assets/peer_review_coach_workflow_given_v1_de.png){ class="shadow lightbox" title="List Awarded ratings" }
+![Per author, the reviewers with rating, mean value, sum and status of the rating](assets/peer_review_coach_workflow_received_v2_en.png){ class="shadow lightbox" title="List Received ratings in the Peer review step · 2026.12.24" }
 
 
 <br>

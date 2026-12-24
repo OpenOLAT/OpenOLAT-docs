@@ -13,7 +13,7 @@ a) `Projects > Segment "My projects" > Select project > Section "Quick start" > 
 
 b) `Projects > Segment "My projects" > Select project > Section "Decisions" > Plus icon`
 
-![Plus icon on the right in the title bar of the section Decisions in the cockpit, below it the button Create decision in the empty section](assets/projekte_entscheid_neu_plus_v1_de.png){ class="shadow lightbox" title="Section Decisions in the cockpit" }
+![Framed plus icon on the right in the title bar of the section Decisions in the cockpit](assets/project_decisions_create_plus_v1_en.png){ class="shadow lightbox" title="Section Decisions in the cockpit · 2026.12.24" }
 
 <br>
 

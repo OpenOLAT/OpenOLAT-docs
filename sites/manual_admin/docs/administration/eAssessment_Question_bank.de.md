@@ -55,11 +55,11 @@ Im Segment "Infoseite" erstellen Sie mit "Infoseite erstellen" eine Seite, die B
 
 Im Segment "Beurteilungsprozess" legen Sie fest, wann eine Frage als geprüft gilt und wer geprüfte Fragen sieht. Die Einstellungen wirken, wenn der Schalter "Beurteilungsprozess" im Segment "Fragenpool" eingeschaltet ist.
 
-![Beurteilungsmethode Untergrenze, zwei Beurteilungen pro Frage, Untergrenze von vier Sternen und Sichtbarkeit finaler Fragen für Verwalter](assets/admin_fp_beurteilungsprozess.png){ class="shadow lightbox" title="Segment Beurteilungsprozess in der System-Administration" }
+![Beurteilungsmethode Untergrenze, zwei Beurteilungen pro Frage, Untergrenze von vier Sternen und Sichtbarkeit finaler Fragen für Verwalter:in und Dozent:in](assets/eassessment_question_bank_review_process_v1_de.png){ class="shadow lightbox" title="Segment Beurteilungsprozess in der System-Administration · 2026.12.24" }
 
   * Beurteilungsmethode: Zur Auswahl steht die Beurteilungsmethode "Untergrenze". Sie setzt eine Frage auf den Status "Final", wenn die minimale Anzahl der Bewertungen erreicht ist und alle Bewertungen höher oder gleich hoch sind wie die Untergrenze. Liegt eine Bewertung unterhalb der Untergrenze, setzt sie die Frage sofort auf den Status "Revision", auch wenn die minimale Anzahl Bewertungen noch nicht erreicht ist.
   * Anzahl Beurteilungen pro Frage: So viele Personen müssen eine Frage positiv beurteilen, also mit mindestens so vielen Sternen wie die Untergrenze, damit die Frage in den Status "Final" wechselt.
-  * Untergrenze für positive Beurteilung: So viele Sterne muss jede Beurteilung mindestens haben. Vergibt jemand weniger Sterne, wechselt die Frage direkt in den Status "Revision".
+  * Untergrenze für positive Beurteilung (die Sterne unter "Anzahl Beurteilungen pro Frage"): So viele Sterne muss jede Beurteilung mindestens haben. Vergibt jemand weniger Sterne, wechselt die Frage direkt in den Status "Revision".
   * Sichtbarkeit von finalen Fragen: Legt fest, wer im Fragenpool den Eintrag "Final" und damit die Fragen im Status "Final" sieht. Mit "Verwalter:in" sind es nur Personen mit der Kompetenz "Verwalten" im entsprechenden Fachbereich. Mit "Verwalter:in, Dozent:in" sind es alle Personen mit der Kompetenz "Unterrichten" ("Dozieren") oder "Verwalten" im entsprechenden Fachbereich.
 
 ## Fachbereiche {: #tab-fachbereiche}

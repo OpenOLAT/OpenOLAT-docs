@@ -34,10 +34,10 @@ Bei einem Peer-Review sollen Kursteilnehmer:innen gegenseitig abgegebene Aufgabe
 4. Wählen Sie unter **Art** die Option **"Mit Peer-Review"**. 
 
 5. Bestimmen Sie den **Peer-Review-Zeitraum**, in dem das Peer-Review durchgeführt werden muss.
-![Schalter Feedback eingeschaltet, als Art Mit Peer-Review gewählt, darunter Datum und Uhrzeit für den Peer-Review-Zeitraum](assets/course_element_task_workflow_activate_fb_v1_de.png){ class="shadow lightbox" title="Tab Workflow im Kursbaustein Aufgabe" }
+![Schalter Feedback eingeschaltet, als Art Mit Peer-Review gewählt, darunter Datum und Uhrzeit für den Peer-Review-Zeitraum](../../manual_user/learningresources/assets/course_element_task_workflow_activate_fb_v2_de.png){ class="shadow lightbox" title="Tab Workflow im Kursbaustein Aufgabe · 2026.11.02" }
 
-6. Legen Sie im **Tab "Rückgabe und Feedback"** die Regeln fest, nach denen andere Teilnehmer:innen ihr Feedback abgeben. Das Bild zeigt die Einstellungen der Schritte 7 bis 12.
-![Gewähltes Formular für das Peer-Review, darunter Beziehung, Review-Form, Zuweisung, Anzahl Reviews und Qualitäts-Feedback](assets/course_element_task_fb_v1_de.png){ class="shadow lightbox" title="Tab Rückgabe und Feedback im Kursbaustein Aufgabe" }
+6. Legen Sie im **Tab "Rückgabe und Feedback"** die Regeln fest, nach denen andere Teilnehmer:innen ihr Feedback abgeben. Das Bild zeigt die Einstellungen der Schritte 7 bis 13.
+![Auswahl des Formulars für das Peer-Review, darunter Review-Form, Zuweisung, Beziehung, Anzahl Reviews, Qualitäts-Feedback und Berechtigungen](../../manual_user/learningresources/assets/course_element_task_fb_v3_de.png){ class="shadow lightbox" title="Tab Rückgabe und Feedback im Kursbaustein Aufgabe · 2026.11.02" }
 
 7. Das Feedback der Reviewer:innen wird jeweils in einem **Formular** gegeben. Als Kursbesitzer:in geben Sie dieses Formular vor. Wählen Sie ein bereits vorhandenes oder erstellen Sie ein neues Formular, mit dem die Kursteilnehmer:innen den Review vornehmen können. Für den Anfang wird ein Formular mit nur einer Rubrik-Frage empfohlen.
 
@@ -140,11 +140,11 @@ Wurde das Peer-Review von der Kursbesitzer:in vorbereitet, können Sie als Betre
 
 Im Segment "Workflow" erhalten Sie im Schritt "Peer-Review" eine Übersicht über alle getätigten Peer-Reviews Ihrer Kursteilnehmer:innen. Der Bereich "Konfiguration" fasst die Einstellungen zusammen, die aufklappbaren Listen "Vergebene Beurteilungen" und "Erhaltene Beurteilungen" zeigen je Person die Reviews mit ihrem Status.
 
-![Schritt Peer-Review mit der Konfiguration aus Anzahl Reviews, Zuweisung und Review-Form, darunter die aufklappbaren Listen der Beurteilungen](assets/peer_review_coach_workflow_v1_de.png){ class="shadow lightbox" title="Segment Workflow in der Ansicht für Betreuer:innen" }
+![Schritt Peer-Review mit der Konfiguration aus Anzahl Reviews, Zuweisung und Review-Form, darunter der Button Review-Zuweisung auslösen und die Liste Vergebene Beurteilungen](../../manual_user/learningresources/assets/course_element_task_peer-review_assign_reviewer_automatically_v2_de.png){ class="shadow lightbox" title="Segment Workflow in der Ansicht für Betreuer:innen · 2026.11.03" }
 
-![Je Verfasser:in die Reviewer:innen mit Beurteilung, Mittelwert, Summe und Status der Beurteilung](assets/peer_review_coach_workflow_received_v1_de.png){ class="shadow lightbox" title="Liste Erhaltene Beurteilungen" }
+![Je Person die vergebenen Reviews mit Beurteilung, Mittelwert, Summe und Status der Beurteilung](assets/peer_review_coach_workflow_given_v2_de.png){ class="shadow lightbox" title="Liste Vergebene Beurteilungen im Schritt Peer-Review · 2026.12.24" }
 
-![Je Person die vergebenen Reviews mit Beurteilung, Mittelwert, Summe und Status der Beurteilung](assets/peer_review_coach_workflow_given_v1_de.png){ class="shadow lightbox" title="Liste Vergebene Beurteilungen" }
+![Je Verfasser:in die Reviewer:innen mit Beurteilung, Mittelwert, Summe und Status der Beurteilung](assets/peer_review_coach_workflow_received_v2_de.png){ class="shadow lightbox" title="Liste Erhaltene Beurteilungen im Schritt Peer-Review · 2026.12.24" }
 
 
 <br>

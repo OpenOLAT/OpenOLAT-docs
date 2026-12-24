@@ -21,7 +21,7 @@ Users can find the projects **in the main navigation**.
 
 The "Projects" area shows up to three buttons side by side, the segments "My projects", "Project templates" and "Administration". The active segment is highlighted, and a click on another one changes the view below.
 
-![Entry Projects in the expanded More menu of the main navigation, below it the Projects area with the active segment My projects](../assets/projekte_hauptmenue_v1_de.png){ class="shadow lightbox" title="Projects area in the main navigation" }
+![Entry Projects in the expanded More menu of the main navigation, behind it the segments My projects, Project templates and Administration](../assets/projects_overview_main_menu_v1_en.png){ class="shadow lightbox" title="Projects area in the main navigation · 2026.12.24" }
 
 Which segments you see depends on your role: "Project templates" is shown to everyone who may create projects, "Administration" to administrators and project managers. If you see no segments, the area shows your own projects directly.
 

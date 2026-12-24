@@ -93,7 +93,7 @@ Eine Vorlage, die nicht auf einem bestehenden Projekt aufbaut, legen Sie im Segm
 
 Im Dialog "Leere Vorlage erstellen" gilt für die Sichtbarkeit dieselbe Regel wie beim Speichern eines Projekts als Vorlage. Das Feld "Administrative Freigabe" ist unter [Projekt bearbeiten](#edit_project) beschrieben.
 
-![Auswahl Sichtbarkeit mit den Optionen Nur für mich und Für alle Mitglieder der Organisation, darunter das Pflichtfeld Vorlagen-Organisationen](assets/projekte_admin_vorlage_sichtbarkeit_v1_de.png){ class="shadow lightbox" title="Dialog Leere Vorlage erstellen" }
+![Auswahl Sichtbarkeit mit den Optionen Nur für mich und Für alle Mitglieder der Organisation, darunter das Pflichtfeld Vorlagen-Organisationen für den Kreis der Berechtigten](assets/project_admin_template_visibility_v2_de.png){ class="shadow lightbox" title="Dialog Leere Vorlage erstellen · 2026.12.24" }
 
 
 ## Projekt abschliessen {: #close_project}

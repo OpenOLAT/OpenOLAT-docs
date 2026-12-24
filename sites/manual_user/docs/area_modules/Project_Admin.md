@@ -135,7 +135,7 @@ Only people with one of these roles can delete a project:
 
 Administrators and project managers keep track of the projects of their organisations in the area "Projects" and clear up dormant projects. For this they have a segment of their own: `Projects > Segment "Administration"`.
 
-![Framed segment Administration and the framed filters No recent activity, To delete, Closed and Deleted above the project list, with which you find dormant projects](assets/project_admin_admin_tab_filters_v1_en.png){ class="shadow lightbox" title="Segment Administration in the Projects area · 2026.11.10" }
+![Highlighted segment Administration and the framed filters No recent activity, To delete, Closed and Deleted above the project list, with which you find dormant projects](assets/project_admin_admin_tab_filters_v2_en.png){ class="shadow lightbox" title="Segment Administration in the Projects area · 2026.12.24" }
 
 Above the project list, besides "All" and "Active", four filters narrow down the list. "No recent activity" and "To delete" exist only in this segment. Every action in the project counts as activity, including opening the project or a file. The column "Last activity" shows the date.
 
