@@ -87,7 +87,7 @@ First, you create an appointment booking or an appointment finding with "Create 
 
 Open the course element in the course and click on "Create occasion". In the dialog, you define what it is about, how participants select and which appointments are available.
 
-![Fields for title, description, type, configuration, organizer, location, participant limit, enrollment deadline, type of appointment and online appointment](assets/Terminplanung_Anlass_erstellen_20.jpg){ class="shadow lightbox" title="Create occasion dialog in the course view" }
+![Dialog with all details of an occasion: For "Duration", you add appointments with the plus symbol; with the enrollment deadline enabled, you enter the time before the start of the appointment](assets/course_element_appointment_scheduling_create_occasion_v1_en.png){ class="shadow lightbox" title="Create occasion dialog · 2026.12.24" }
 
 #### Title {: #occasion_title}
 
@@ -127,7 +127,7 @@ The type of appointment determines how you enter the appointments. "Duration" is
 
 #### Appointments {: #occasion_appointments}
 
-For "Duration" and "Start/End", you add further appointments with the plus symbol and remove them with the minus symbol. For "Duration", OpenOlat suggests the same day for the next appointment and adjusts the time to the duration. For "Start/End", OpenOlat adopts date and times, and you only change the date. For "Recurring", you enter the first appointment with its time, the days of the week and the last appointment.
+For "Duration" and "Start/End", you add further appointments with the plus symbol and remove them with the minus symbol. For "Duration", OpenOlat suggests the same day and a later hour for the second appointment, for example 3:00 PM after an appointment from 2:00 PM to 2:30 PM. Adjust the time if necessary: For further appointments, OpenOlat adopts the duration and the interval of the two previous ones. For "Start/End", OpenOlat adopts date and times, and you only change the date. For "Recurring", you enter the first appointment with its time, the days of the week and the last appointment.
 
 #### Online meeting {: #online_meeting}
 
@@ -142,7 +142,7 @@ If the appointment takes place online, choose "BigBlueButton" or "Teams" and con
 
 You edit, duplicate or delete an existing occasion via the cogwheel at the top right of the occasion. With "Participation restrictions", you restrict the occasion to certain groups or individual people. With "Export participants", you download the list of the enrolled people.
 
-![Cogwheel menu of an occasion with the actions "Edit occasion", "Participation restrictions", "Export participants", "Duplicate occasion" and "Delete"](assets/Anlasse_bearbeiten_20.jpg){ class="shadow lightbox" title="Course element Appointment scheduling in the course view" }
+![Cogwheel menu of an occasion with "Edit occasion", "Participation restrictions", "Export participants", "Duplicate occasion" and "Delete"; "Show appointments" opens the appointment list](assets/course_element_appointment_scheduling_manage_occasion_v1_en.png){ class="shadow lightbox" title="Course element Appointment scheduling in the course view · 2026.12.24" }
 
 [To the top of the page ^](#appointment_scheduling)
 
@@ -154,7 +154,7 @@ You create the first appointments together with the occasion (see [Configure occ
 
 You add further appointments later: Open the occasion with "Show appointments" and click on "Add appointment". There, too, you choose between three types of appointment. The button is visible to course owners and to coaches who organise the occasion and have the right "Edit occasion".
 
-![Expanded "Add appointment" button in the appointment overview of an occasion: The options are appointments with start/duration, appointments with start/end and recurring appointments](assets/course_element_appointment_scheduling_create_appointment_v1_de.png){ class="shadow lightbox" title="Appointment overview of an occasion" }
+![Expanded "Add appointment" button above the appointment list of an occasion: The options are appointments with start/duration, appointments with start/end and recurring appointments](assets/course_element_appointment_scheduling_create_appointment_v2_en.png){ class="shadow lightbox" title="Appointment list of an occasion · 2026.12.24" }
 
 [To the top of the page ^](#appointment_scheduling)
 
@@ -165,8 +165,6 @@ You add further appointments later: Open the occasion with "Show appointments" a
 
 If you want to see who has enrolled or change an appointment, open the occasion with the link "Show appointments".
 
-![Occasion tile "Terminbuchung" with "Show appointments" link and info box about the number of appointments](assets/Terminplanung_Termine_anzeigen_20.jpg){ class="shadow lightbox" title="Course element Appointment scheduling in the course view" }
-
 In the appointment list, the actions are in the three-dot menu of the appointment: You edit or delete the appointment, add participants and remove them. When removing, you choose whether to delete the person or rebook them to another appointment.
 
 You see the button "Confirm" in two cases:
@@ -174,7 +172,7 @@ You see the button "Confirm" in two cases:
 * **Appointment booking with "Confirmation by organizer":** You confirm each appointment individually as soon as somebody has enrolled.
 * **Appointment finding:** You confirm the appointment at which the meeting takes place and choose who takes part. This completes the selection. With "Reopen", you revoke the confirmation.
 
-![Appointment list of an appointment finding: For each appointment, the "Confirm" button and the three-dot menu with "Edit appointment", "Add user" and "Delete" are available](assets/Termine_bearbeiten_20.jpg){ class="shadow lightbox" title="Appointment list of an appointment finding" }
+![Appointment list of an appointment finding: Each appointment shows the enrolled people and the "Confirm" button; in the three-dot menu, you edit or delete the appointment and add or remove people](assets/course_element_appointment_scheduling_manage_appointments_v1_en.png){ class="shadow lightbox" title="Appointment list of an appointment finding · 2026.12.24" }
 
 If you remove or rebook the last person of an immediately confirmed appointment, OpenOlat sets the appointment back to "Unconfirmed". :octicons-tag-16:{ title="from Release 19.0.7 (OO-8100)" }
 
@@ -184,15 +182,15 @@ If you remove or rebook the last person of an immediately confirmed appointment,
 
 ## Participant view [:octicons-tag-16:{ title="from Release 20.1 (OO-8715)" }](https://track.frentix.com/issue/OO-8715){:target="_blank"} {: #participant}
 
-If you open the course element as a participant, you see the occasions for which you can select appointments. If there are several occasions, an overview appears first. With "Select appointments", you open the appointments of an occasion.
+If you open the course element as a participant, you see the occasions for which you can select appointments. If there are several occasions, an overview appears first. With "Select appointments" or "Select", you open the appointments of an occasion.
 
-![Overview page of the course element from the participant view: The occasions "Terminbuchung" and "Terminfindung" appear as tiles with the "Select appointments" link and the number of free appointments](assets/Terminplanung_TN.png){ class="shadow lightbox" title="Course element Appointment scheduling for participants" }
+![Overview from the participant view with two occasions as tiles: The link is called "Select appointments" if several appointments can be selected, otherwise "Select"](assets/course_element_appointment_scheduling_participant_overview_v1_en.png){ class="shadow lightbox" title="Course element Appointment scheduling for participants · 2026.12.24" }
 
 If there is only one occasion and you have not selected an appointment yet, you see the appointments directly.
 
 With "Select", you choose an appointment. Depending on the configuration, you select several appointments or write a comment. If an enrolment deadline is set, the appointment shows until when you can enrol.
 
-![Appointment selection from the participant view: each appointment shows free seats and "Select" or "Deselect"; with a deadline set, "Select until" is shown](assets/Terminplanung_TN_wahl_20.png){ class="shadow lightbox" title="Appointment selection in the course view" }
+![Appointment selection: The selected appointment has the status "Unconfirmed" and the button "Deselect", free appointments show "Select" and the enrollment deadline with "Select until"](assets/course_element_appointment_scheduling_participant_selection_v1_en.png){ class="shadow lightbox" title="Appointment selection for participants · 2026.12.24" }
 
 If a selected appointment has the status "Unconfirmed", the organizers have not confirmed it yet, and you can withdraw with "Deselect". A confirmed appointment is changed for you by the organizers. If your selection applies immediately, OpenOlat asks for confirmation before enrolling you.
 

@@ -87,7 +87,7 @@ Zuerst erstellen Sie mit "Anlass erstellen" eine Terminbuchung oder eine Terminf
 
 Öffnen Sie im Kurs den Kursbaustein und klicken Sie auf "Anlass erstellen". Im Dialog legen Sie fest, worum es geht, wie Teilnehmende wählen und welche Termine zur Wahl stehen.
 
-![Felder für Titel, Beschreibung, Typ, Konfiguration, Organisator:in, Ort, Teilnehmerbegrenzung, Einschreibefrist, Terminart und Online-Termin](assets/Terminplanung_Anlass_erstellen_20.jpg){ class="shadow lightbox" title="Dialog Anlass erstellen in der Kursansicht" }
+![Dialog mit allen Angaben zu einem Anlass: Bei der Terminart "Dauer" ergänzen Sie mit dem Plus-Symbol Termine, bei aktivierter Einschreibefrist geben Sie die Zeit vor Beginn des Termins ein](assets/course_element_appointment_scheduling_create_occasion_v1_de.png){ class="shadow lightbox" title="Dialog Anlass erstellen · 2026.12.24" }
 
 #### Titel {: #occasion_title}
 
@@ -127,7 +127,7 @@ Die Terminart bestimmt, wie Sie die Termine eingeben. "Dauer" eignet sich für g
 
 #### Termine {: #occasion_appointments}
 
-Bei "Dauer" und "Start/Ende" fügen Sie mit dem Plus-Symbol weitere Termine hinzu und entfernen sie mit dem Minus-Symbol. Bei "Dauer" schlägt OpenOlat für den nächsten Termin denselben Tag vor und passt die Uhrzeit der Dauer an. Bei "Start/Ende" übernimmt OpenOlat Datum und Uhrzeiten, und Sie ändern nur das Datum. Bei "Wiederkehrend" geben Sie den ersten Termin mit Uhrzeit, die Wochentage und den letzten Termin an.
+Bei "Dauer" und "Start/Ende" fügen Sie mit dem Plus-Symbol weitere Termine hinzu und entfernen sie mit dem Minus-Symbol. Bei "Dauer" schlägt OpenOlat für den zweiten Termin denselben Tag und eine spätere Stunde vor, nach einem Termin von 14:00 bis 14:30 Uhr zum Beispiel 15:00 Uhr. Passen Sie die Uhrzeit bei Bedarf an: Für weitere Termine übernimmt OpenOlat Dauer und Abstand der beiden vorherigen. Bei "Start/Ende" übernimmt OpenOlat Datum und Uhrzeiten, und Sie ändern nur das Datum. Bei "Wiederkehrend" geben Sie den ersten Termin mit Uhrzeit, die Wochentage und den letzten Termin an.
 
 #### Online Termin {: #online_meeting}
 
@@ -142,7 +142,7 @@ Findet der Termin online statt, wählen Sie "BigBlueButton" oder "Teams" und kon
 
 Einen bestehenden Anlass bearbeiten, duplizieren oder löschen Sie über das Zahnrad oben rechts am Anlass. Mit "Teilnehmer:innenkreis" schränken Sie den Anlass auf bestimmte Gruppen oder einzelne Personen ein. Mit "Teilnehmer:innen exportieren" laden Sie die Liste der eingetragenen Personen herunter.
 
-![Zahnrad-Menü eines Anlasses mit den Aktionen "Anlass bearbeiten", "Teilnehmer:innenkreis", "Teilnehmer:innen exportieren", "Anlass duplizieren" und "Löschen"](assets/Anlasse_bearbeiten_20.jpg){ class="shadow lightbox" title="Kursbaustein Terminplanung in der Kursansicht" }
+![Zahnrad-Menü eines Anlasses mit "Anlass bearbeiten", "Teilnehmer:innenkreis", "Teilnehmer:innen exportieren", "Anlass duplizieren" und "Löschen"; "Termine anzeigen" öffnet die Terminliste](assets/course_element_appointment_scheduling_manage_occasion_v1_de.png){ class="shadow lightbox" title="Kursbaustein Terminplanung in der Kursansicht · 2026.12.24" }
 
 [Zum Seitenanfang ^](#appointment_scheduling)
 
@@ -154,7 +154,7 @@ Die ersten Termine legen Sie gleich mit dem Anlass an (siehe [Anlass konfigurier
 
 Weitere Termine ergänzen Sie später: Öffnen Sie den Anlass mit "Termine anzeigen" und klicken Sie auf "Termin hinzufügen". Auch dort wählen Sie zwischen drei Terminarten. Den Button sehen Kursbesitzer:innen sowie Betreuer:innen, die den Anlass organisieren und das Recht "Anlass bearbeiten" haben.
 
-![Aufgeklappter Button "Termin hinzufügen" in der Terminübersicht eines Anlasses: Zur Wahl stehen Termine mit Start/Dauer, Termine mit Start/Ende und wiederkehrende Termine](assets/course_element_appointment_scheduling_create_appointment_v1_de.png){ class="shadow lightbox" title="Terminübersicht eines Anlasses" }
+![Aufgeklappter Button "Termin hinzufügen" über der Terminliste eines Anlasses: Zur Wahl stehen Termine mit Start/Dauer, Termine mit Start/Ende und wiederkehrende Termine](assets/course_element_appointment_scheduling_create_appointment_v2_de.png){ class="shadow lightbox" title="Terminliste eines Anlasses · 2026.12.24" }
 
 [Zum Seitenanfang ^](#appointment_scheduling)
 
@@ -165,8 +165,6 @@ Weitere Termine ergänzen Sie später: Öffnen Sie den Anlass mit "Termine anzei
 
 Wollen Sie sehen, wer sich eingetragen hat, oder einen Termin ändern, öffnen Sie den Anlass mit dem Link "Termine anzeigen".
 
-![Anlass-Kachel "Terminbuchung" mit Link "Termine anzeigen" und Hinweisbox zur Anzahl Termine](assets/Terminplanung_Termine_anzeigen_20.jpg){ class="shadow lightbox" title="Kursbaustein Terminplanung in der Kursansicht" }
-
 In der Terminliste stehen die Aktionen im Drei-Punkte-Menü des Termins: Sie bearbeiten oder löschen den Termin, fügen Teilnehmende hinzu und entfernen sie. Beim Entfernen wählen Sie, ob Sie die Person löschen oder auf einen anderen Termin umbuchen.
 
 Den Button "Bestätigen" sehen Sie in zwei Fällen:
@@ -174,7 +172,7 @@ Den Button "Bestätigen" sehen Sie in zwei Fällen:
 * **Terminbuchung mit "Terminbestätigung durch Organisator":** Sie bestätigen jeden Termin einzeln, sobald sich jemand eingetragen hat.
 * **Terminfindung:** Sie bestätigen den Termin, an dem das Treffen stattfindet, und wählen dabei, wer teilnimmt. Damit ist die Wahl abgeschlossen. Mit "Wieder öffnen" heben Sie die Bestätigung auf.
 
-![Terminliste einer Terminfindung: Je Termin stehen der Button "Bestätigen" und das Drei-Punkte-Menü mit "Termin bearbeiten", "Benutzer:in hinzufügen" und "Löschen" zur Verfügung](assets/Termine_bearbeiten_20.jpg){ class="shadow lightbox" title="Terminliste einer Terminfindung" }
+![Terminliste einer Terminfindung: Jeder Termin zeigt die Eingetragenen und "Bestätigen"; im Drei-Punkte-Menü bearbeiten oder löschen Sie den Termin, fügen Personen hinzu oder entfernen sie](assets/course_element_appointment_scheduling_manage_appointments_v1_de.png){ class="shadow lightbox" title="Terminliste einer Terminfindung · 2026.12.24" }
 
 Entfernen Sie die letzte Person aus einem sofort bestätigten Termin oder buchen Sie sie um, setzt OpenOlat den Termin zurück auf "Geplant". :octicons-tag-16:{ title="ab Release 19.0.7 (OO-8100)" }
 
@@ -184,15 +182,15 @@ Entfernen Sie die letzte Person aus einem sofort bestätigten Termin oder buchen
 
 ## Teilnehmenden-Perspektive [:octicons-tag-16:{ title="ab Release 20.1 (OO-8715)" }](https://track.frentix.com/issue/OO-8715){:target="_blank"} {: #participant}
 
-Öffnen Sie als Teilnehmer:in den Kursbaustein, sehen Sie die Anlässe, für die Sie Termine wählen können. Bei mehreren Anlässen erscheint zuerst eine Übersicht. Mit "Termine auswählen" öffnen Sie die Termine eines Anlasses.
+Öffnen Sie als Teilnehmer:in den Kursbaustein, sehen Sie die Anlässe, für die Sie Termine wählen können. Bei mehreren Anlässen erscheint zuerst eine Übersicht. Mit "Termine auswählen" oder "Eintragen" öffnen Sie die Termine eines Anlasses.
 
-![Übersichtsseite des Kursbausteins aus Teilnehmendensicht: Die Anlässe "Terminbuchung" und "Terminfindung" erscheinen als Kacheln mit dem Link "Termine auswählen" und der Anzahl freier Termine](assets/Terminplanung_TN.png){ class="shadow lightbox" title="Kursbaustein Terminplanung aus Teilnehmendensicht" }
+![Übersicht aus Teilnehmendensicht mit zwei Anlässen als Kacheln: Der Link heisst "Termine auswählen", wenn mehrere Termine wählbar sind, sonst "Eintragen"](assets/course_element_appointment_scheduling_participant_overview_v1_de.png){ class="shadow lightbox" title="Kursbaustein Terminplanung aus Teilnehmendensicht · 2026.12.24" }
 
 Gibt es nur einen Anlass und haben Sie noch keinen Termin gewählt, sehen Sie die Termine direkt.
 
 Mit "Eintragen" wählen Sie einen Termin. Je nach Konfiguration wählen Sie mehrere Termine oder schreiben einen Kommentar dazu. Ist eine Einschreibefrist gesetzt, steht am Termin, bis wann Sie sich eintragen können.
 
-![Terminauswahl aus Teilnehmendensicht: Jeder Termin zeigt die freien Plätze und den Button "Eintragen" oder "Austragen"; bei gesetzter Einschreibefrist steht das Enddatum "Eintragen bis" am Termin](assets/Terminplanung_TN_wahl_20.png){ class="shadow lightbox" title="Terminauswahl in der Kursansicht" }
+![Terminauswahl: Der gewählte Termin trägt den Status "Geplant" und den Button "Austragen", freie Termine zeigen "Eintragen" und mit "Eintragen bis" die Einschreibefrist](assets/course_element_appointment_scheduling_participant_selection_v1_de.png){ class="shadow lightbox" title="Terminauswahl aus Teilnehmendensicht · 2026.12.24" }
 
 Trägt ein gewählter Termin den Status "Geplant", ist er noch nicht bestätigt, und Sie tragen sich mit "Austragen" wieder aus. Einen bestätigten Termin ändern die Organisator:innen für Sie. Gilt Ihre Wahl sofort, fragt OpenOlat vor dem Eintragen nach.
 
