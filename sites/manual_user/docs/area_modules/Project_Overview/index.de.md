@@ -19,11 +19,15 @@ Benutzer:innen finden die Projekte **in der Hauptnavigation**.
 
     Der Menü-Eintrag kann auch an einer anderen Stelle stehen. Wenn viele Einträge in der Hauptnavigation angezeigt werden, kann es auch sein, dass "Projekte" unter "Mehr" ganz rechts enthalten ist.
 
-![Eintrag Projekte im aufgeklappten Menü Mehr der Hauptnavigation, darunter der Bereich Projekte mit dem Tab Meine Projekte](../assets/projekte_hauptmenue_v1_de.png){ class="shadow lightbox" title="Bereich Projekte in der Hauptnavigation" }
+Im Bereich "Projekte" stehen bis zu drei Schaltflächen nebeneinander, die Segmente "Meine Projekte", "Projektvorlagen" und "Administration". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter.
+
+![Eintrag Projekte im aufgeklappten Menü Mehr der Hauptnavigation, darunter der Bereich Projekte mit dem aktiven Segment Meine Projekte](../assets/projekte_hauptmenue_v1_de.png){ class="shadow lightbox" title="Bereich Projekte in der Hauptnavigation" }
+
+Welche Segmente Sie sehen, hängt von Ihrer Rolle ab: "Projektvorlagen" sehen alle, die Projekte erstellen dürfen, "Administration" sehen Administrator:innen und Projektverwalter:innen. Sehen Sie keine Segmente, zeigt der Bereich direkt Ihre eigenen Projekte.
 
 !!! info "Wichtig"
 
-    Ist ein Projekt gelöscht, kann es nicht mehr bearbeitet werden. Es liegt aber weiterhin unter `Projekte > Tab "Meine Projekte" > Tab "Gelöschte"`. Von hier aus besteht noch lesender Zugriff. Auch der Report kann heruntergeladen oder das Projekt reaktiviert werden.
+    Ein gelöschtes Projekt finden Sie unter `Projekte > Segment "Meine Projekte" > Tab "Gelöschte"`. Als Mitglied können Sie es dort lesen und den [Projektreport](../Project_Report.de.md) herunterladen. Projektbesitzer:innen und Projektverwalter:innen können das Projekt reaktivieren.
 
 
 [Zum Seitenanfang ^](#overviews)
@@ -69,6 +73,18 @@ Nach dem Aufruf eines Projektes werden Ihnen im Cockpit die Hauptfunktionen ange
 ## Aktivierung des Moduls "Projekte"
 
 Damit die Projekte in der Hauptnavigation verfügbar sind, müssen Systemadministrator:innen das Modul in der System-Administration aktiviert haben. Weitere Informationen dazu finden Sie [hier](../../../manual_admin/administration/Modules_Projects.de.md).
+
+[Zum Seitenanfang ^](#overviews)
+
+---
+
+
+## Weiterführende Informationen {: #further_information}
+
+[Projekte - Cockpit >](../Project_Cockpit.de.md)<br>
+[Projekte: Mitgliederverwaltung >](../Project_Member_Management.de.md)<br>
+[Projekte - Administration >](../Project_Admin.de.md)<br>
+[Modul Projekte >](../../../manual_admin/administration/Modules_Projects.de.md)
 
 [Zum Seitenanfang ^](#overviews)
 

@@ -19,11 +19,15 @@ Users can find the projects **in the main navigation**.
 
     The menu entry can also be in a different location. If many entries are displayed in the main navigation, "Projects" may also be included under "More" on the far right.
 
-![Entry Projects in the expanded More menu of the main navigation, below it the Projects area with the tab My projects](../assets/projekte_hauptmenue_v1_de.png){ class="shadow lightbox" title="Projects area in the main navigation" }
+The "Projects" area shows up to three buttons side by side, the segments "My projects", "Project templates" and "Administration". The active segment is highlighted, and a click on another one changes the view below.
+
+![Entry Projects in the expanded More menu of the main navigation, below it the Projects area with the active segment My projects](../assets/projekte_hauptmenue_v1_de.png){ class="shadow lightbox" title="Projects area in the main navigation" }
+
+Which segments you see depends on your role: "Project templates" is shown to everyone who may create projects, "Administration" to administrators and project managers. If you see no segments, the area shows your own projects directly.
 
 !!! info "Important"
 
-    If a project is deleted, it can no longer be edited. However, it is still available under `Projects > Tab "My projects" > Tab "Deleted"`. You still have read access from there. You can also download the report or reopen the project.
+    You find a deleted project under `Projects > Segment "My projects" > Tab "Deleted"`. As a member, you can read it there and download the [project report](../Project_Report.md). Project owners and project managers can reopen the project.
 
 
 [To the top of the page ^](#overviews)
@@ -69,6 +73,18 @@ After opening a project, the main functions are displayed in the cockpit:
 ## Activation of the module "Projects"
 
 For the projects to be available in the main navigation, system administrators must have activated the module in the system administration. Further information can be found [here](../../../manual_admin/administration/Modules_Projects.md).
+
+[To the top of the page ^](#overviews)
+
+---
+
+
+## Further information {: #further_information}
+
+[Projects - Cockpit >](../Project_Cockpit.md)<br>
+[Projects: Member Management >](../Project_Member_Management.md)<br>
+[Projects - Administration >](../Project_Admin.md)<br>
+[Module Projects >](../../../manual_admin/administration/Modules_Projects.md)
 
 [To the top of the page ^](#overviews)
 

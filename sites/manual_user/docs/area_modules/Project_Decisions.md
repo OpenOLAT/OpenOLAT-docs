@@ -5,36 +5,36 @@ Decisions taken must be comprehensible and therefore documented. OpenOlat provid
 
 ## Create decisions
 
-To create a new decision within a project, you have the following options:
+To create a new decision within a project, you have the following options in the cockpit, the start page of the project:
 
-a) `Projects > Tab "My projects" > Select project > Section "Quick start" > Pulldown next to "Create note" > "Create decision"`
+a) `Projects > Segment "My projects" > Select project > Section "Quick start" > Pulldown next to "Create note" > "Create decision"`
 
-![Entry Create decision in the expanded pulldown next to the button Create note in the Quick start of the cockpit](assets/projekte_entscheid_erstellen_pulldown_v1_de.png){ class="shadow lightbox" }
+![Entry Create decision in the expanded pulldown next to the button Create note in the Quick start of the cockpit](assets/projekte_entscheid_erstellen_pulldown_v1_de.png){ class="shadow lightbox" title="Quick start in the cockpit" }
 
-b) `Projects > Tab "My projects" > Select project > Section "Decisions" > Plus icon`
+b) `Projects > Segment "My projects" > Select project > Section "Decisions" > Plus icon`
 
-![Plus icon on the right in the title bar of the section Decisions in the cockpit, below it the button Create decision in the empty section](assets/projekte_entscheid_neu_plus_v1_de.png){ class="shadow lightbox" }
+![Plus icon on the right in the title bar of the section Decisions in the cockpit, below it the button Create decision in the empty section](assets/projekte_entscheid_neu_plus_v1_de.png){ class="shadow lightbox" title="Section Decisions in the cockpit" }
 
 <br>
 
-c) `Projects > Tab "My projects" > Select project > Quick start button "Decisions" > Button "Create decision"`
+c) `Projects > Segment "My projects" > Select project > Quick start button "Decisions" > Button "Create decision"`
 
-![Quick start button Decisions in the button bar of the Quick start in the cockpit](assets/projekte_entscheide_neu_schnellzugriff_v1_de.png){ class="shadow lightbox" }
+![Quick start button Decisions in the button bar of the Quick start in the cockpit](assets/projekte_entscheide_neu_schnellzugriff_v1_de.png){ class="shadow lightbox" title="Quick start in the cockpit" }
 
-![Button Create decision at the top right of the list of decisions and in the middle of the still empty list](assets/projekte_entscheid_neu_button_v1_de.png){ class="shadow lightbox" }
+![Button Create decision at the top right of the list of decisions and in the middle of the still empty list](assets/projekte_entscheid_neu_button_v1_de.png){ class="shadow lightbox" title="List of decisions of a project" }
 
 
 ## Show list of decisions
 
-Once you have selected your project, you can access the decisions of the respective projects from the start screen (cockpit) in various ways.
+Once you have selected your project, there are three ways to open the list of decisions from the cockpit:
 
-a) `Projects > Tab "My projects" > Select project > Quick start button "Decisions"`<br>
+a) `Projects > Segment "My projects" > Select project > Quick start button "Decisions"`<br>
 or<br>
-b) `Projects > Tab "My projects" > Select project > Title of the section "Decisions"`<br>
+b) `Projects > Segment "My projects" > Select project > Title of the section "Decisions"`<br>
 or<br>
-c) `Projects > Tab "My projects" > Select project > Section "Decisions" > "Show all decisions"`
+c) `Projects > Segment "My projects" > Select project > Section "Decisions" > "Show all decisions"`
 
-![Three marked ways to the list of decisions in the cockpit: Quick start button Decisions, title of the section Decisions and link Show all decisions](assets/projekte_entscheid-liste_anzeigen_v1_de.png){ class="shadow lightbox" }
+![Three marked ways to the list of decisions in the cockpit: Quick start button Decisions, title of the section Decisions and link Show all decisions](assets/projekte_entscheid-liste_anzeigen_v1_de.png){ class="shadow lightbox" title="Cockpit of a project" }
 
 
 ## Edit decisions
@@ -45,7 +45,7 @@ To edit a decision, click in the list of decisions
 or<br>
 **b) on the 3 dots at the end of a line.**
 
-![List of decisions with the marked title of a decision and the 3-dot menu at the end of the line with the entries Edit decision and Delete](assets/projekte_entscheid_bearbeiten_v1_de.png){ class="shadow lightbox" }
+![List of decisions with the marked title of a decision and the 3-dot menu at the end of the line with the entries Edit decision and Delete](assets/projekte_entscheid_bearbeiten_v1_de.png){ class="shadow lightbox" title="List of decisions of a project" }
 
 
 ## Link decisions
@@ -57,15 +57,15 @@ Often, while thinking through a decision, the need arises to create another note
 With the **button "Add link"** you can create these objects and they are then automatically linked to the current decision. The long detour (select a different object type, create a new object, return to the decision and only then create the link) is thus eliminated.
 
 
-![Buttons Link object and Add link in the section Links of the dialog Edit decision, the pulldown Add link offers appointment, to-do, decision, note, document and file](assets/projekte_entscheid_objektlink1_v1_de.png){ class="shadow lightbox" }
+![Buttons Link object and Add link in the section Links of the dialog Edit decision, the pulldown Add link offers appointment, to-do, decision, note, document and file](assets/projekte_entscheid_objektlink1_v1_de.png){ class="shadow lightbox" title="Dialog Edit decision" }
 
 Linked objects can for example be to-dos:
 
-![Dialog Link object with the to-dos of the project to choose from, two to-dos are ticked](assets/projekte_entscheid_objektlink2_v1_de.png){ class="shadow lightbox" }
+![Dialog Link object with the to-dos of the project to choose from, two to-dos are ticked](assets/projekte_entscheid_objektlink2_v1_de.png){ class="shadow lightbox" title="Dialog Link object" }
 
 Links added to a decision can be opened directly.
 
-![Two linked to-dos in the section Links of the dialog Edit decision with the marked icon for opening them directly](assets/projekte_entscheid_objektlink3_v1_de.png){ class="shadow lightbox" }
+![Two linked to-dos in the section Links of the dialog Edit decision with the marked icon for opening them directly](assets/projekte_entscheid_objektlink3_v1_de.png){ class="shadow lightbox" title="Section Links in the dialog Edit decision" }
 
 !!! info "What happens if a linked object is deleted?"
 
@@ -88,7 +88,7 @@ In OpenOlat, as well as speaking about members of a course etc., we also talk ab
     Only those who are already members of the **project** can be added as members of a **decision**. On the selection list of possible new members of a decision, only persons appear who have already been added in the project members management.
 
 
-![Expanded section Member in the dialog Edit decision with the selection list Involved, in which the project members are ticked](assets/projekte_entscheid_bearbeiten_mitglied_v1_de.png){ class="shadow lightbox" }
+![Expanded section Member in the dialog Edit decision with the selection list Involved, in which the project members are ticked](assets/projekte_entscheid_bearbeiten_mitglied_v1_de.png){ class="shadow lightbox" title="Section Member in the dialog Edit decision" }
 
 
 ## Metadata of a decision
@@ -97,7 +97,7 @@ The metadata of a decision includes the date of creation and the date of last mo
 
 The **activity log** with further change data becomes visible and can be expanded for the details as soon as the metadata is expanded.
 
-![Expanded sections Metadata with Created and Last modification as well as Activity log with date, activity, original value, new value and person in the dialog Edit decision](assets/projekt_entscheid_metadaten_v1_de.png){ class="shadow lightbox" }
+![Expanded sections Metadata with Created and Last modification as well as Activity log with date, activity, original value, new value and person in the dialog Edit decision](assets/projekt_entscheid_metadaten_v1_de.png){ class="shadow lightbox" title="Section Metadata in the dialog Edit decision" }
 
 
 
@@ -105,4 +105,13 @@ The **activity log** with further change data becomes visible and can be expande
 
 To delete a decision, click on the 3 dots at the end of a line and then on "Delete". The decision then only appears under the tab "Deleted". It cannot be restored.
 
-![Entry Delete in the 3-dot menu at the end of the line of a decision in the list of decisions](assets/projekte_entscheid_loeschen_v1_de.png){ class="shadow lightbox" }
+![Entry Delete in the 3-dot menu at the end of the line of a decision in the list of decisions](assets/projekte_entscheid_loeschen_v1_de.png){ class="shadow lightbox" title="List of decisions of a project" }
+
+## Further information {: #further_information}
+
+[Projects: Overview >](Project_Overview/index.md)<br>
+[Projects - Cockpit >](Project_Cockpit.md)<br>
+[Projects: To-dos >](Project_Todos.md)<br>
+[Projects: Member Management >](Project_Member_Management.md)
+
+[To the top of the page ^](#projects-decisions)

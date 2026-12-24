@@ -30,9 +30,9 @@ Statt jede Frage selbst zu schreiben, lassen Sie im Fragenpool Fragen mit KI (k�
 
 !!! info "Wichtig"
 
-    Den Button "KI-Fragen" zeigt OpenOlat, wenn in der System-Administration im [KI-Modul](../../manual_admin/administration/External_Tools_AI.de.md) die KI-Funktion "MC-Fragen-Generator" (für Multiple-Choice-Fragen) mit einem KI-Anbieter und einem Sprachmodell konfiguriert ist: `Administration > Externe Werkzeuge > KI-Modul > Tab "KI-Funktionen"`. Freitextfragen mit KI-Korrektur erzeugt der Dialog zusätzlich, wenn dort auch die KI-Funktionen "Essay-Fragen-Generator" und "Essay-Bewertung" konfiguriert sind. Für die Aktivierung wenden Sie sich an Ihre Organisation.
+    Den Button "KI-Fragen" zeigt OpenOlat, wenn in der System-Administration im [KI-Modul](../../manual_admin/administration/External_Tools_AI.de.md) die KI-Funktion "MC-Fragen-Generator" (für Multiple-Choice-Fragen) mit einem KI-Anbieter und einem Sprachmodell konfiguriert ist: `Administration > Externe Werkzeuge > KI-Modul > Segment "KI-Funktionen"`. Freitextfragen mit KI-Korrektur erzeugt der Dialog zusätzlich, wenn dort auch die KI-Funktionen "Essay-Fragen-Generator" und "Essay-Bewertung" konfiguriert sind. Für die Aktivierung wenden Sie sich an Ihre Organisation.
 
-Die KI erzeugt die Fragen aus einem Lerntext (in OpenOlat "Quelltext"): dem Text, den Ihre Lernenden durcharbeiten, etwa ein Skript, ein Kapitel oder ein Merkblatt. Was nicht darin steht, kann die KI nicht abfragen.
+Die KI erzeugt die Fragen aus einem Lerntext (in OpenOlat "Quelltext"): dem Text, den Ihre Lernenden durcharbeiten, etwa ein Skript, ein Kapitel oder ein Merkblatt. Die KI fragt ab, was darin steht.
 
 Den Lerntext geben Sie in einem von zwei Modi vor:
 
@@ -43,7 +43,7 @@ Wie lang der Lerntext sein darf, gibt die System-Administration im [KI-Modul](..
 
 Anschliessend legen Sie fest, wie viele Fragen erzeugt werden: "Multiple-Choice-Fragen" und, sofern die KI-Funktion "Essay-Bewertung" konfiguriert ist, "Essay-Fragen mit KI-Korrektur", also Freitextfragen mit KI-Feedback. Die KI schlägt anhand der Länge des Lerntexts sinnvolle Werte vor, die Sie anpassen können. Mit den Feldern "Bloom-Stufen", "Zielschwierigkeit" und "Lernziele (optional)" steuern Sie, welche Fragen entstehen, wie beim [Import im Content Editor](../basic_concepts/Content_Editor/Editor_Import.de.md#import_ai_quiz); vorausgewählt sind die Bloom-Stufen "Verstehen" und "Anwenden". Mit "Fragen generieren" starten Sie den Vorgang.
 
-Die Generierung läuft im Hintergrund. Sie können den Dialog offen lassen oder schliessen; die neuen Fragen erscheinen unter "Meine Fragen", sobald sie fertig sind. Multiple-Choice-Fragen werden in der Sprache des Lerntexts erstellt [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9355)" }](https://track.frentix.com/issue/OO-9355){:target="_blank"}, Freitextfragen mit KI-Korrektur in der Sprache Ihrer Benutzeroberfläche, wie im Abschnitt [KI-Feedback einer Freitextfrage bearbeiten](#ai_grading) beschrieben. Erzeugte Fragen erhalten einen Status, der sie bis zur fachlichen Prüfung kennzeichnet: "Review", wenn der [Beurteilungsprozess](Question_Bank_Review_Process.de.md) ausgeschaltet ist, und "KI-Draft", wenn er eingeschaltet ist.
+Die Generierung läuft im Hintergrund. Sie können den Dialog offen lassen oder schliessen; die neuen Fragen erscheinen unter "Meine Fragen", sobald sie fertig sind. Multiple-Choice-Fragen werden in der Sprache des Lerntexts erstellt [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9355)" }](https://track.frentix.com/issue/OO-9355){:target="_blank"}. Freitextfragen mit KI-Korrektur entstehen in der Sprache Ihrer Benutzeroberfläche, mehr dazu im Abschnitt [KI-Feedback einer Freitextfrage bearbeiten](#ai_grading). Erzeugte Fragen erhalten einen Status, der sie bis zur fachlichen Prüfung kennzeichnet: "Review", wenn der [Beurteilungsprozess](Question_Bank_Review_Process.de.md) ausgeschaltet ist, und "KI-Draft", wenn er eingeschaltet ist.
 
 Prüfen Sie jede erzeugte Frage auf inhaltliche Korrektheit, bevor Sie sie einsetzen.
 
@@ -51,15 +51,15 @@ Prüfen Sie jede erzeugte Frage auf inhaltliche Korrektheit, bevor Sie sie einse
 
 ## KI-Feedback einer Freitextfrage bearbeiten [:octicons-tag-16:{ title="ab Release 21.0 (OO-9498)" }](https://track.frentix.com/issue/OO-9498){:target="_blank"} {: #ai_grading}
 
-Bei Freitextfragen mit KI-Korrektur legt ein Bewertungs-Kit fest, wie die KI die Antworten im Quiz einer Seite einschätzt. Die KI füllt dieses Bewertungs-Kit bei der Generierung vor, auch das Lernziel und den Quelltext-Auszug; die Lernziele aus dem Dialog "KI-Fragen" lenken dabei, welche Lernziele sie einträgt. Sie können es in der [Detailansicht](Item_Detailed_View.de.md) der Frage im Tab "KI-Feedback" von Hand anpassen. Der Tab erscheint auch bei einer selbst erstellten Freitextfrage. So bauen Sie das Bewertungs-Kit von Anfang an selbst auf.
+Bei Freitextfragen mit KI-Korrektur legt ein Bewertungs-Kit fest, wie die KI die Antworten im Quiz einer Seite einschätzt. Die KI füllt dieses Bewertungs-Kit bei der Generierung vor. Geben Sie im Dialog "KI-Fragen" Lernziele an, richtet sich die KI beim Lernziel der Frage danach. Sie können das Bewertungs-Kit in der [Detailansicht](Item_Detailed_View.de.md) der Frage im Tab "KI-Feedback" von Hand anpassen. Der Tab erscheint auch bei einer selbst erstellten Freitextfrage. So bauen Sie das Bewertungs-Kit von Anfang an selbst auf.
 
 !!! info "Wichtig"
 
-    OpenOlat zeigt den Tab "KI-Feedback", sobald in der System-Administration im [KI-Modul](../../manual_admin/administration/External_Tools_AI.de.md) die KI-Funktion "Essay-Bewertung" aktiviert und mit einem KI-Anbieter und einem Sprachmodell konfiguriert ist: `Administration > Externe Werkzeuge > KI-Modul > Tab "KI-Funktionen"`. Für die Aktivierung wenden Sie sich an Ihre Organisation.
+    OpenOlat zeigt den Tab "KI-Feedback", sobald in der System-Administration im [KI-Modul](../../manual_admin/administration/External_Tools_AI.de.md) die KI-Funktion "Essay-Bewertung" aktiviert und mit einem KI-Anbieter und einem Sprachmodell konfiguriert ist: `Administration > Externe Werkzeuge > KI-Modul > Segment "KI-Funktionen"`. Für die Aktivierung wenden Sie sich an Ihre Organisation.
 
 Erzeugte Freitextfragen und ihr Bewertungs-Kit schreibt die KI in der Sprache Ihrer Benutzeroberfläche. Liegt Ihr Lerntext in einer anderen Sprache vor, stellen Sie vor dem Erzeugen die Sprache in Ihren [persönlichen Einstellungen](../personal_menu/Settings.de.md#language) auf die Sprache des Lerntexts um. Haben Sie die Fragen schon erzeugt, prüfen Sie im Tab "KI-Feedback" das Feld "Sprache (BCP-47)" und passen Sie die Texte des Bewertungs-Kits an, auch den Quelltext-Auszug.
 
-OpenOlat benennt diese Funktion für jede Rolle mit dem Wort, das zu ihrer Aufgabe passt: "Essay-Bewertung" für die Systemadministration, "KI-Feedback" im Tab der Frage für Autor:innen, "KI-Korrektur" im Dialog, in dem Lernende die Prüfung ihrer Antwort erlauben. Beim Erzeugen legen Sie im Feld "Essay-Fragen mit KI-Korrektur" fest, wie viele Freitextfragen entstehen. Welches Ziel wer wo unter welchem Wort erreicht, zeigt die Tabelle im Abschnitt [Was das KI-Feedback leistet](../../manual_how-to/ai_essay/ai_essay.de.md#concept) der Anleitung zum KI-Feedback.
+In der Frage heisst die Funktion "KI-Feedback", in der System-Administration "Essay-Bewertung" und für Lernende "KI-Korrektur". Wo Sie welches Wort antreffen, zeigt die Tabelle im Abschnitt [Was das KI-Feedback leistet](../../manual_how-to/ai_essay/ai_essay.de.md#concept) der Anleitung zum KI-Feedback.
 
 Fünf Angaben sind Pflicht und tragen einen Stern: "Lernziel", "Quelltext-Auszug", "Musterantwort", "Bloom-Stufe" und "Sprache (BCP-47)". Alle übrigen Angaben sind optional, auch die Schlüsselpunkte und die Bewertungskriterien.
 
@@ -67,7 +67,7 @@ Fünf Angaben sind Pflicht und tragen einen Stern: "Lernziel", "Quelltext-Auszug
 * **"Quelltext-Auszug"**: der Abschnitt aus dem Lerntext, auf dem die Frage beruht, etwa ein Absatz aus dem Skript. Die KI nutzt ihn als Referenz, wenn sie eine Antwort beurteilt.
 * **"Musterantwort"**: die erwartete Referenzantwort.
 * **"Korrekturhinweise"**: zusätzliche Vorgaben an die KI.
-* **"Bloom-Stufe"**: die kognitive Stufe der Frage.
+* **"Bloom-Stufe"**: die Denkleistung, die die Frage verlangt, etwa "Verstehen" oder "Anwenden".
 * **"Sprache (BCP-47)"**: die Sprache, in der Lernende antworten sollen, als Sprach-Tag wie `de`, `en` oder `fr`. Tragen Sie den Sprach-Tag ohne Region ein, also `en` statt `en-US`. OpenOlat belegt das leere Feld mit der Sprache Ihrer Benutzeroberfläche vor. Antworten Lernende in einer anderen Sprache, weist das KI-Feedback darauf hin. Das Feedback selbst schreibt die KI in der Sprache, die die lernende Person in ihren [persönlichen Einstellungen](../personal_menu/Settings.de.md#language) gewählt hat.
 * **"Schwierigkeitsgrad (1–5)"**: der Anspruch, den die KI beim Beurteilen anlegt, von 1 (sehr leicht) bis 5 (sehr schwer).
 * **"Schlüsselpunkte"**: was eine gute Antwort enthalten muss, je mit einer Beschreibung, einem Gewicht von 0.0 bis 1.0 und der Markierung "erforderlich".
@@ -82,7 +82,7 @@ Mit dem Button "Feedback testen" geben Sie eine Beispielantwort ein und sehen in
 
 !!! info "Wo Lernende das KI-Feedback erhalten"
 
-    Das Bewertungs-Kit wirkt ausschliesslich im [Quiz-Element einer Seite](../basic_concepts/Content_Editor/Editor_Quiz.de.md#ai_feedback). Fügen Sie die Freitextfrage dort im Menü "Weitere Aktionen" (3-Punkte-Symbol) des Quiz-Elements mit "Fragen aus Pool importieren" ein. In den Kursbausteinen "Test" und "Selbsttest" wird das Bewertungs-Kit nicht ausgeführt. Dort bleibt die Freitextantwort der manuellen Korrektur im Bewertungswerkzeug vorbehalten.
+    Das Bewertungs-Kit wirkt ausschliesslich im [Quiz-Element einer Seite](../basic_concepts/Content_Editor/Editor_Quiz.de.md#ai_feedback). Fügen Sie die Freitextfrage dort im Menü "Weitere Aktionen" (3-Punkte-Symbol) des Quiz-Elements mit "Fragen aus Pool importieren" ein. In den Kursbausteinen "Test" und "Selbsttest" bleibt die Freitextantwort der manuellen Korrektur im Bewertungswerkzeug vorbehalten.
 
 [Zum Seitenanfang ^](#create_questions)
 

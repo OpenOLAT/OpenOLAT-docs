@@ -85,10 +85,10 @@ OpenOlat erkennt anhand der URL automatisch den passenden Ressourcentyp und legt
 Unterstützt werden folgende Ressourcen:
 
 * Videos: MP4, m3u8, YouTube, Vimeo, Panopto
-* Blog oder Podcast
+* Blog oder Podcast (Adresse des Feeds)
 
 Medien von weiteren Plattformen gibt die System-Administration bei Bedarf als Medien-Server frei, unter:<br>
-`Administration > Login > Sicherheit > Tab "Medien-Server"`<br>
+`Administration > Login > Sicherheit > Segment "Medien-Server"`<br>
 Mehr dazu unter [Sicherheit](../../manual_admin/administration/Login_Security.de.md#tab_mediaserver).
 
 Der Dialog enthält folgende Felder:

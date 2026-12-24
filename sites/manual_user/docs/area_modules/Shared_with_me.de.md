@@ -1,27 +1,39 @@
 # An mich freigegeben
 
-![Link Zeige an mich freigegebene Mappen im Öffentlichen Bereich der Portfolio-Übersicht, der Tooltip beschreibt ihn als Liste aller Mappen, die andere Personen an Sie freigegeben haben](assets/portfolio_an_mich_freigegeben1.png){ class="shadow lightbox" }
+Die Mappen, die andere Personen für Sie freigegeben haben, öffnen Sie unter `Persönliches Menü > Portfolio 2.0 > "Zeige an mich freigegebene Mappen"`.
 
-Sie gelangen zu den für Sie freigegebenen Mappen über den Klick auf "Zeige an mich freigegebene Mappen". Es erscheint das folgende Menü mit den drei Tabs "Favoriten", "Einträge / To do" und "Mappen". Auch sehen Sie, welche Einträge bereits eine Bewertung erhalten haben.
+![Link Zeige an mich freigegebene Mappen im Öffentlichen Bereich der Portfolio-Übersicht, der Tooltip beschreibt ihn als Liste aller Mappen, die andere Personen an Sie freigegeben haben](assets/portfolio_an_mich_freigegeben1.png){ class="shadow lightbox" title="Öffentlicher Bereich der Portfolio-Übersicht" }
 
-![Tab Mappen unter An mich freigegeben: Tabelle mit Vorname, Titel, Kurs, Letzte Aktualisierung, Offen, Bereiche, Neu und Bewertung, darüber die Filter Alle anzeigen, Offene Sektionen und Neue anzeigen](assets/An_mich_freigegeben.jpg){ class="shadow lightbox" }
+Dort stehen drei Schaltflächen nebeneinander, die Segmente "Favoriten", "Einträge / To do" und "Mappen". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter. Im Segment "Mappen" sehen Sie in der Spalte "Bewertung" auch, welche Mappen bereits bewertet sind.
 
-## Tab Mappen
+![Aktives Segment Mappen: Tabelle mit Vorname, Titel, Kurs, Letzte Aktualisierung, Offen, Bereiche, Neu und Bewertung, darüber die Filter Alle anzeigen, Offene Sektionen und Neue anzeigen](assets/An_mich_freigegeben.jpg){ class="shadow lightbox" title="Seite An mich freigegeben im Portfolio 2.0" }
 
-Unter "**Mappen**" werden alle Mappen angezeigt, die für Sie freigegeben wurden. Über das Zahnradsymbol können Sie die für Sie relevanten Spalten auswählen. So lassen sich beispielsweise Informationen darüber einblenden, ob die Mappen in einem bestimmten Kurs verwendet werden, wie der Bearbeitungsstatus lautet oder wann die letzte Änderung erfolgt ist. Mit der Funktion "Entfernen" können Sie Ihren Zugang zu einer Mappe aufheben, ohne dass die Mappe selbst gelöscht wird.
+## Mappen {: #tab-mappen}
 
-Die ganze Mappe einer Person öffnen Sie mit einem Klick auf ihren Titel: `Persönliches Menü > Portfolio 2.0 > Zeige an mich freigegebene Mappen > Tab "Mappen"`. Der Tab "Einträge / To do" führt dagegen jeweils zu einem einzelnen Eintrag. In der geöffneten Mappe sehen Sie alle Bereiche, die die Person für Sie freigegeben hat. Bereiche ohne Freigabe fehlen, und von Einträgen im Status "Entwurf" sehen Sie nur den Titel. Fehlt Ihnen ein Teil, bitten Sie die Person, die Freigabe zu erweitern.
+Das Segment "Mappen" zeigt alle Mappen, die für Sie freigegeben sind. Eine Mappe enthält Bereiche, ein Bereich enthält Einträge.
 
-Die Spaltenansicht ermöglicht es Ihnen, schnell zu erkennen, ob und wo Handlungsbedarf besteht. In einigen Fällen können Sie zudem direkt zur entsprechenden Stelle navigieren (Direktlink).
+Die ganze Mappe einer Person öffnen Sie mit einem Klick auf ihren Titel. Sie sehen darin alle Bereiche, die die Person für Sie freigegeben hat, und von Einträgen im Status "Entwurf" den Titel. Fehlt Ihnen ein Teil, bitten Sie die Person, die Freigabe zu erweitern.
 
-Über die Filter "Alle anzeigen", "Offene Sektionen" und "Neue anzeigen" grenzen Sie die Liste ein, zum Beispiel gezielt auf Mappen mit noch offenen Bereichen.
+Wo Handlungsbedarf besteht, erkennen Sie an zwei Spalten: "Offen" nennt die Zahl der Bereiche, die noch nicht abgeschlossen sind, "Neu" die Zahl der Einträge, die seit Ihrem letzten Besuch publiziert wurden. Mit einem Klick auf eine Nummer in der Spalte "Bereiche" öffnen Sie direkt diesen Bereich.
 
-## Tab Einträge / To do
+Über die Filter "Alle anzeigen", "Offene Sektionen" (Mappen mit offenen Bereichen) und "Neue anzeigen" grenzen Sie die Liste ein.
 
-Im Tab "**Einträge / To do**" werden die freigegebenen Einträge der Mappen angezeigt und können nach dem Status "Entwurf", "In Überarbeitung", "publiziert" gefiltert werden. Publizierte oder sich in Überarbeitung befindende Einträge sind verlinkt und können direkt angeklickt werden.
+Über das Zahnradsymbol blenden Sie weitere Spalten ein, etwa die Zahl der Einträge im Status "Entwurf", "In Überarbeitung" oder "abgeschlossen". Dort blenden Sie auch die Spalte "Entfernen" ein, mit der Sie Ihren Zugang zu einer Mappe aufheben. Für einen neuen Zugang gibt die Besitzer:in die Mappe erneut für Sie frei.
 
-## Tab Favoriten
+## Einträge / To do {: #tab-eintrage-to-do}
 
-Im Tab "**Favoriten**" werden die Einträge angezeigt, die Sie zuvor als Favorit markiert haben. Die Markierung für die Favoriten erfolgt direkt im konkreten Eintrag bzw. der Aufgabe über das Flag-Symbol rechts oben.
+Im Segment "Einträge / To do" werden die freigegebenen Einträge der Mappen angezeigt und können nach dem Status "Entwurf", "In Überarbeitung", "publiziert" gefiltert werden. Einträge im Status "publiziert" oder "In Überarbeitung" öffnen Sie mit einem Klick auf den Titel.
+
+## Favoriten {: #tab-favoriten}
+
+Im Segment "Favoriten" werden die Einträge angezeigt, die Sie zuvor als Favorit markiert haben. Einen Eintrag markieren Sie, indem Sie ihn öffnen und auf das Flag-Symbol rechts oben klicken.
 
 Die Favoriten können auch entsprechend ihres Status "Entwurf", "In Überarbeitung", "publiziert" und "abgeschlossen" gefiltert werden.
+
+## Weiterführende Informationen {: #further_information}
+
+[Persönliche Werkzeuge: Portfolio 2.0 >](../personal_menu/Portfolio/index.de.md)<br>
+[Meine Mappen >](My_portfolio_binders.de.md)<br>
+[Von mir freigegeben >](Shared_by_me.de.md)
+
+[Zum Seitenanfang ^](#an-mich-freigegeben)

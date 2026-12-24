@@ -15,17 +15,17 @@ In addition to creating notes in the "Quick start" section, notes can also be cr
 
 You find all notes of a project in the "Notes" area. There are three ways to open it:
 
-a) `Projects > Tab "My projects" > Select project > Quick start button "Notes"`<br>
+a) `Projects > Segment "My projects" > Select project > Quick start button "Notes"`<br>
 or<br>
-b) `Projects > Tab "My projects" > Select project > Title of the section "Notes"`<br>
+b) `Projects > Segment "My projects" > Select project > Title of the section "Notes"`<br>
 or<br>
-c) `Projects > Tab "My projects" > Select project > Section "Notes" > "Show all notes"`
+c) `Projects > Segment "My projects" > Select project > Section "Notes" > "Show all notes"`
 
-At first you see the notes as cards. You change the display with the two buttons at the top right: "List view" shows cards, "Table view" shows a table. The names appear when you point to the buttons with the mouse.
+At first you see the notes as cards. You change the display with the two buttons at the top right. The button for the cards is called "List view", the button for the table "Table view". The names appear when you point to the buttons with the mouse.
 
 ![Marked toggle buttons for cards and table, below them the notes as cards](assets/projekte_notizen_kartenansicht_v1_de.png){ class="shadow lightbox" title="Notes as cards in the Notes area" }
 
-On the card you read the beginning of the note as plain text. Markdown characters, such as `**` for bold text, are removed there. A [table](#tables) also appears on the card as text: each table row is on its own line, and the cells are separated by a middle dot (·). You see the table itself as soon as you open the note.
+On the card you read the beginning of the note as plain text, without Markdown characters such as `**` for bold text. A [table](#tables) also appears on the card as text: each table row is on its own line, and the cells are separated by a middle dot (·). You see the table itself as soon as you open the note.
 
 In the table view, you find more options in the 3-dot menu ("More actions") at the end of each row. On a card, the same menu is at the top right.
 

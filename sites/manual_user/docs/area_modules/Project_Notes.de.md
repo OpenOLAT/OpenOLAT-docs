@@ -15,17 +15,17 @@ Neben dem Erstellen im Abschnitt "Schnellzugriff" können Notizen auch im Bereic
 
 Alle Notizen eines Projekts finden Sie im Bereich "Notizen". Sie öffnen ihn auf drei Wegen:
 
-a) `Projekte > Tab "Meine Projekte" > Projekt wählen > Schnellzugriff-Button "Notizen"`<br>
+a) `Projekte > Segment "Meine Projekte" > Projekt wählen > Schnellzugriff-Button "Notizen"`<br>
 oder<br>
-b) `Projekte > Tab "Meine Projekte" > Projekt wählen > Titel des Abschnitts "Notizen"`<br>
+b) `Projekte > Segment "Meine Projekte" > Projekt wählen > Titel des Abschnitts "Notizen"`<br>
 oder<br>
-c) `Projekte > Tab "Meine Projekte" > Projekt wählen > Abschnitt "Notizen" > "Alle Notizen anzeigen"`
+c) `Projekte > Segment "Meine Projekte" > Projekt wählen > Abschnitt "Notizen" > "Alle Notizen anzeigen"`
 
-Zuerst sehen Sie die Notizen als Karten. Die Darstellung wechseln Sie mit den beiden Buttons rechts oben: "Listenansicht" zeigt Karten, "Tabellenansicht" zeigt eine Tabelle. Die Namen erscheinen, wenn Sie mit der Maus auf die Buttons zeigen.
+Zuerst sehen Sie die Notizen als Karten. Die Darstellung wechseln Sie mit den beiden Buttons rechts oben. Der Button für die Karten heisst "Listenansicht", der Button für die Tabelle "Tabellenansicht". Die Namen erscheinen, wenn Sie mit der Maus auf die Buttons zeigen.
 
 ![Markierte Umschalt-Buttons für Karten und Tabelle, darunter die Notizen als Karten](assets/projekte_notizen_kartenansicht_v1_de.png){ class="shadow lightbox" title="Notizen als Karten im Bereich Notizen" }
 
-Auf der Karte lesen Sie den Anfang des Notiztexts als einfachen Text. Markdown-Zeichen, etwa `**` für fetten Text, sind dort entfernt. Auch eine [Tabelle](#tables) erscheint auf der Karte als Text: Jede Tabellenzeile steht auf einer eigenen Zeile, die Zellen sind durch einen Mittelpunkt (·) getrennt. Die Tabelle selbst sehen Sie, sobald Sie die Notiz öffnen.
+Auf der Karte lesen Sie den Anfang des Notiztexts als einfachen Text, ohne Markdown-Zeichen wie `**` für fetten Text. Auch eine [Tabelle](#tables) erscheint auf der Karte als Text: Jede Tabellenzeile steht auf einer eigenen Zeile, die Zellen sind durch einen Mittelpunkt (·) getrennt. Die Tabelle selbst sehen Sie, sobald Sie die Notiz öffnen.
 
 In der Tabellenansicht finden Sie im 3-Punkte-Menü ("Weitere Aktionen") am Ende jeder Zeile weitere Optionen. Auf einer Karte steht dasselbe Menü rechts oben.
 

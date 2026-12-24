@@ -1,27 +1,39 @@
 # Shared with me
 
-![Link Go to shared items in the Opened sections area of the portfolio overview, the tooltip describes it as a list of all items people shared with you](assets/portfolio_shared.png){ class="shadow lightbox" }
+You open the binders other people have shared with you under `Personal menu > Portfolio 2.0 > "Go to shared items"`.
 
-You can access the binders shared with you by clicking on "Go to shared items". The following menu appears with the three tabs "Favorites", "Entries / To do" and "Binders". You can also see which entries have already received a grading.
+![Link Go to shared items in the Opened sections area of the portfolio overview, the tooltip describes it as a list of all items people shared with you](assets/portfolio_shared.png){ class="shadow lightbox" title="Opened sections in the portfolio overview" }
 
-![Tab Binders under Shared with me: table with First name, Title, Course, Last update, Open, Sections, New, Draft and Grading, above it the filters Show all, Open sections and Show new](assets/An_mich_freigegeben_en.jpg){ class="shadow lightbox" }
+There you find three buttons side by side, the segments "Favorites", "Entries / To do" and "Binders". The active segment is highlighted, and a click on another one changes the view below. In the segment "Binders" the column "Grading" also shows which binders have already been graded.
 
-## Tab Binders
+![Active segment Binders: table with First name, Title, Course, Last update, Open, Sections, New, Draft and Grading, above it the filters Show all, Open sections and Show new](assets/An_mich_freigegeben_en.jpg){ class="shadow lightbox" title="Page Shared with me in Portfolio 2.0" }
 
-Under "**Binders**", all binders that have been shared with you are displayed. You can use the gear icon to select the columns that are relevant to you. For example, you can display information on whether the binders are used in a specific course, what the editing status is or when the last change was made. You can use the "Remove" function to remove your access to a binder without deleting the binder itself.
+## Binders {: #tab-binders}
 
-To open the whole binder of a person, click on its title: `Personal menu > Portfolio 2.0 > Go to shared items > Tab "Binders"`. The "Entries / To do" tab, in contrast, always leads to a single entry. In the opened binder you see all sections the person has shared with you. Sections without a share are missing, and of entries with the status "Draft" you only see the title. If a part is missing, ask the person to extend the share.
+The segment "Binders" shows all binders that are shared with you. A binder contains sections, a section contains entries.
 
-The column view allows you to quickly identify whether and where action is required. In some cases, you can also navigate directly to the relevant location (direct link).
+To open the whole binder of a person, click on its title. In it you see all sections the person has shared with you, and the title of entries with the status "Draft". If a part is missing, ask the person to extend the share.
 
-Use the filters "Show all", "Open sections" and "Show new" to narrow down the list, for example specifically to binders with sections still open.
+Two columns show you where action is required: "Open" gives the number of sections that are not yet closed, "New" the number of entries published since your last visit. Click on a number in the column "Sections" to open that section directly.
 
-## Tab Entries / To do
+Use the filters "Show all", "Open sections" and "Show new" to narrow down the list.
 
-In the "**Entries / To do**" tab, the shared entries of the binders are displayed and can be filtered according to the status "Draft", "In revision", "published". Published entries or entries under revision are linked and can be clicked on directly.
+Use the gear icon to show further columns, for example the number of entries with the status "Draft", "In revision" or "closed". There you also show the column "Remove", with which you give up your access to a binder. For new access, the owner shares the binder with you again.
 
-## Tab Favorites
+## Entries / To do {: #tab-entries-to-do}
 
-In the "**Favorites**" tab, the entries that you have previously marked as favorites are displayed. Favorites are marked directly in the specific entry or task using the flag symbol at the top right.
+In the segment "Entries / To do", the shared entries of the binders are displayed and can be filtered according to the status "Draft", "In revision", "published". You open entries with the status "published" or "In revision" by clicking on their title.
+
+## Favorites {: #tab-favorites}
+
+In the segment "Favorites", the entries that you have previously marked as favorites are displayed. To mark an entry, open it and click on the flag symbol at the top right.
 
 The favorites can also be filtered according to their status "Draft", "In revision", "published" and "closed".
+
+## Further information {: #further_information}
+
+[User tools: Portfolio 2.0 >](../personal_menu/Portfolio/index.md)<br>
+[My binders >](My_portfolio_binders.md)<br>
+[Shared by me >](Shared_by_me.md)
+
+[To the top of the page ^](#shared-with-me)

@@ -1,16 +1,18 @@
 # Projekte: Mitgliederverwaltung {: #member_management}
 
-Die Projektmitglieder werden in der Regel durch den/die Projektbesitzer:in zu Projektmitgliedern gemacht. (In der Regel liegt die Projektleitung bei der Person, die das neue Projekt anlegt.)
+Projektbesitzer:innen, Projektleiter:innen und das Projektbüro nehmen Mitglieder in ein Projekt auf und verwalten sie. Wer ein Projekt für sich anlegt, ist automatisch Projektbesitzer:in.
 
-Sie öffnen die Mitgliederverwaltung im Projekt über das 3-Punkte-Menü rechts oben: `Projekte > Tab "Meine Projekte" > Projekt wählen > 3-Punkte-Menü > "Mitgliederverwaltung"`.
+Sie öffnen die Mitgliederverwaltung im Projekt über das 3-Punkte-Menü rechts oben: `Projekte > Segment "Meine Projekte" > Projekt wählen > 3-Punkte-Menü > "Mitgliederverwaltung"`.
 
-![Weg zur Mitgliederverwaltung: Tab Meine Projekte, das geöffnete Projekt und im 3-Punkte-Menü rechts oben der Eintrag Mitgliederverwaltung](assets/project_member_management_open_v1_de.png){ class="shadow lightbox" title="3-Punkte-Menü eines Projekts im Tab Meine Projekte · 2026.12.18" }
+![Weg zur Mitgliederverwaltung: Segment Meine Projekte, das geöffnete Projekt und im 3-Punkte-Menü rechts oben der Eintrag Mitgliederverwaltung](assets/project_member_management_open_v1_de.png){ class="shadow lightbox" title="3-Punkte-Menü eines Projekts im Segment Meine Projekte · 2026.12.18" }
+
+Die Mitgliederverwaltung zeigt alle Mitglieder mit ihrer Rolle. Weitere Personen nehmen Sie mit dem Button "Mitglieder hinzufügen" auf.
 
 ![Mitgliederliste eines Projekts mit der Rolle jedes Mitglieds und dem Button Mitglieder hinzufügen, mit dem Sie weitere Personen aufnehmen](assets/project_member_management_members_v1_de.png){ class="shadow lightbox" title="Seite Mitgliederverwaltung eines Projekts · 2026.12.18" }
 
 !!! info "Wichtig"
 
-    Den Tab "Administration" im Bereich Projekte sehen nur Administrator:innen und Projektverwalter:innen. Projektbesitzer:innen sehen ihn nicht.
+    Das Segment "Administration" im Bereich Projekte sehen Administrator:innen und Projektverwalter:innen.
 
 [Zum Seitenanfang ^](#member_management)
 
@@ -45,8 +47,8 @@ Sollen auch Personen im Projekt mitarbeiten, die nicht in OpenOlat als Benutzer:
 |**Sponsor:in / Auftraggeber:in**          | nur lesen           | nur lesen | :material-cancel: | :material-cancel: |
 |**Lenkungsausschuss**         | nur lesen          | nur lesen | :material-cancel:| :material-cancel: |
 | Rollen, die über mehrere Projekte hinweg agieren können:                                                                                                   |
-|**Projektverwalter:in**                                        | anlegen, bearbeiten, abschliessen, löschen, Tab "Administration" im Bereich Projekte      | sieht keine Inhalte | anlegen, bearbeiten, löschen, kann Leitungsrolle vergeben | anlegen, bearbeiten, löschen  |
-|**Administrator:in**                                         | anlegen, bearbeiten, abschliessen, löschen, Tab "Administration" im Bereich Projekte      | hat nur Einblick in ein Projekt, wenn auch Mitglied*       | anlegen, bearbeiten, löschen, kann Leitungsrolle vergeben | anlegen, bearbeiten, löschen  |
+|**Projektverwalter:in**                                        | anlegen, bearbeiten, abschliessen, löschen, Segment "Administration" im Bereich Projekte      | sieht keine Inhalte | anlegen, bearbeiten, löschen, kann Leitungsrolle vergeben | anlegen, bearbeiten, löschen  |
+|**Administrator:in**                                         | anlegen, bearbeiten, abschliessen, löschen, Segment "Administration" im Bereich Projekte      | hat nur Einblick in ein Projekt, wenn auch Mitglied*       | anlegen, bearbeiten, löschen, kann Leitungsrolle vergeben | anlegen, bearbeiten, löschen  |
 
 
 *Administrator:innen können sich zwar selbst zum Mitglied machen, aber das ist dann protokolliert. Auf diese Art soll missbräuchlicher Zugriff eingedämmt werden.

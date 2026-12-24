@@ -1,9 +1,21 @@
 # Projects - Project report
 
-The project report summarizes the most important project data. It can be downloaded if required, prepared for the management or meetings, and also archived. You download the report in the project via the 3-dot menu at the top right: `Projects > Tab "My projects" > Select project > 3-dot menu > "Download report"`.
+The project report summarizes the most important project data, for example for the management, for a meeting or for the archive. You download the report in the project via the 3-dot menu at the top right: `Projects > Segment "My projects" > Select project > 3-dot menu > "Download report"`.
 
-The report consists of a **Word document** containing details of the project (title and teaser), the project members and all content such as timeline, appointments, milestones, to-dos, notes of the project and the current state of the whiteboard. In addition, all files and notes are stored separately in a folder. (The video and audio files recorded with the recording function in OpenOlat itself can also be found there.)
+![Entry Download report in the 3-dot menu at the top right of the cockpit of a project](assets/project_report_v1_de.png){ class="shadow lightbox" title="Cockpit of a project" }
 
-The report can be restricted by time range, for example to create weekly or monthly summaries. The content can be sorted either chronologically or by object type.
+In the dialog that opens, you define the scope:
 
-![Entry Download report in the 3-dot menu at the top right of the cockpit of a project](assets/project_report_v1_de.png){ class="shadow lightbox" }
+* **"Time range"**: you restrict the report to a period, for example for a weekly or monthly summary.
+* **"Object types"**: you select which content the report contains: appointments, milestones, to-dos, decisions, notes and files. All are preselected.
+* **"Timeline"**: with "Include timeline" you add the timeline as well.
+
+The report is a Word document. It contains the details of the project, the project members, the current state of the whiteboard and the selected content, arranged by object type. If this includes notes or files, you download a ZIP file: it contains the Word document and one folder each with the files and the notes. The folder with the files also holds the video and audio files you recorded in OpenOlat.
+
+## Further information {: #further_information}
+
+[Projects: Overview >](Project_Overview/index.md)<br>
+[Projects - Cockpit >](Project_Cockpit.md)<br>
+[Projects - Timeline >](Project_Timeline.md)
+
+[To the top of the page ^](#projects-project-report)

@@ -5,36 +5,36 @@ Getroffene Entscheidungen müssen nachvollziehbar sein und deshalb dokumentiert 
 
 ## Entscheide erstellen
 
-Um einen neuen Entscheid innerhalb eines Projektes zu erstellen, haben Sie folgende Möglichkeiten:
+Um einen neuen Entscheid innerhalb eines Projektes zu erstellen, haben Sie im Cockpit, der Startseite des Projekts, folgende Möglichkeiten:
 
-a) `Projekte > Tab "Meine Projekte" > Projekt wählen > Abschnitt "Schnellzugriff" > Pulldown neben "Notiz erstellen" > "Entscheid erstellen"`
+a) `Projekte > Segment "Meine Projekte" > Projekt wählen > Abschnitt "Schnellzugriff" > Pulldown neben "Notiz erstellen" > "Entscheid erstellen"`
 
-![Eintrag Entscheid erstellen im aufgeklappten Pulldown neben dem Button Notiz erstellen im Schnellzugriff des Cockpits](assets/projekte_entscheid_erstellen_pulldown_v1_de.png){ class="shadow lightbox" }
+![Eintrag Entscheid erstellen im aufgeklappten Pulldown neben dem Button Notiz erstellen im Schnellzugriff des Cockpits](assets/projekte_entscheid_erstellen_pulldown_v1_de.png){ class="shadow lightbox" title="Schnellzugriff im Cockpit" }
 
-b) `Projekte > Tab "Meine Projekte" > Projekt wählen > Abschnitt "Entscheide" > Plus-Symbol`
+b) `Projekte > Segment "Meine Projekte" > Projekt wählen > Abschnitt "Entscheide" > Plus-Symbol`
 
-![Plus-Symbol rechts in der Titelzeile des Abschnitts Entscheide im Cockpit, darunter der Button Entscheid erstellen im leeren Abschnitt](assets/projekte_entscheid_neu_plus_v1_de.png){ class="shadow lightbox" }
+![Plus-Symbol rechts in der Titelzeile des Abschnitts Entscheide im Cockpit, darunter der Button Entscheid erstellen im leeren Abschnitt](assets/projekte_entscheid_neu_plus_v1_de.png){ class="shadow lightbox" title="Abschnitt Entscheide im Cockpit" }
 
 <br>
 
-c) `Projekte > Tab "Meine Projekte" > Projekt wählen > Schnellzugriff-Button "Entscheide" > Button "Entscheid erstellen"`
+c) `Projekte > Segment "Meine Projekte" > Projekt wählen > Schnellzugriff-Button "Entscheide" > Button "Entscheid erstellen"`
 
-![Schnellzugriff-Button Entscheide in der Buttonleiste des Schnellzugriffs im Cockpit](assets/projekte_entscheide_neu_schnellzugriff_v1_de.png){ class="shadow lightbox" }
+![Schnellzugriff-Button Entscheide in der Buttonleiste des Schnellzugriffs im Cockpit](assets/projekte_entscheide_neu_schnellzugriff_v1_de.png){ class="shadow lightbox" title="Schnellzugriff im Cockpit" }
 
-![Button Entscheid erstellen rechts oben in der Liste der Entscheide und in der Mitte der noch leeren Liste](assets/projekte_entscheid_neu_button_v1_de.png){ class="shadow lightbox" }
+![Button Entscheid erstellen rechts oben in der Liste der Entscheide und in der Mitte der noch leeren Liste](assets/projekte_entscheid_neu_button_v1_de.png){ class="shadow lightbox" title="Liste der Entscheide eines Projekts" }
 
 
 ## Liste der Entscheide anzeigen
 
-Haben Sie Ihr Projekt gewählt, können Sie vom Startscreen (Cockpit) aus auf verschiedene Arten auf die Entscheide der jeweiligen Projekte zugreifen.
+Haben Sie Ihr Projekt gewählt, öffnen Sie die Liste der Entscheide vom Cockpit aus auf drei Wegen:
 
-a) `Projekte > Tab "Meine Projekte" > Projekt wählen > Schnellzugriff-Button "Entscheide"`<br>
+a) `Projekte > Segment "Meine Projekte" > Projekt wählen > Schnellzugriff-Button "Entscheide"`<br>
 oder<br>
-b) `Projekte > Tab "Meine Projekte" > Projekt wählen > Titel des Abschnitts "Entscheide"`<br>
+b) `Projekte > Segment "Meine Projekte" > Projekt wählen > Titel des Abschnitts "Entscheide"`<br>
 oder<br>
-c) `Projekte > Tab "Meine Projekte" > Projekt wählen > Abschnitt "Entscheide" > "Alle Entscheide anzeigen"`
+c) `Projekte > Segment "Meine Projekte" > Projekt wählen > Abschnitt "Entscheide" > "Alle Entscheide anzeigen"`
 
-![Drei markierte Wege zur Liste der Entscheide im Cockpit: Schnellzugriff-Button Entscheide, Titel des Abschnitts Entscheide und Link Alle Entscheide anzeigen](assets/projekte_entscheid-liste_anzeigen_v1_de.png){ class="shadow lightbox" }
+![Drei markierte Wege zur Liste der Entscheide im Cockpit: Schnellzugriff-Button Entscheide, Titel des Abschnitts Entscheide und Link Alle Entscheide anzeigen](assets/projekte_entscheid-liste_anzeigen_v1_de.png){ class="shadow lightbox" title="Cockpit eines Projekts" }
 
 
 ## Entscheide bearbeiten
@@ -45,7 +45,7 @@ Um einen Entscheid zu bearbeiten, klicken Sie in der Liste der Entscheide
 oder<br>
 **b) auf die 3 Punkte am Ende einer Zeile.**
 
-![Liste der Entscheide mit markiertem Titel eines Entscheids und dem 3-Punkte-Menü am Zeilenende mit den Einträgen Entscheid bearbeiten und Löschen](assets/projekte_entscheid_bearbeiten_v1_de.png){ class="shadow lightbox" }
+![Liste der Entscheide mit markiertem Titel eines Entscheids und dem 3-Punkte-Menü am Zeilenende mit den Einträgen Entscheid bearbeiten und Löschen](assets/projekte_entscheid_bearbeiten_v1_de.png){ class="shadow lightbox" title="Liste der Entscheide eines Projekts" }
 
 
 ## Entscheide verlinken
@@ -57,15 +57,15 @@ Oft taucht während dem Durchdenken eines Entscheids das Bedürfnis auf, noch ei
 Mit dem **Button "Link hinzufügen"** können Sie diese Objekte neu erstellen und sie sind dann automatisch schon mit dem aktuellen Entscheid verlinkt. Der lange Umweg (anderen Objekttyp wählen, Objekt neu erstellen, Rückkehr zum Entscheid und erst dann die Verlinkung vornehmen) entfällt dadurch.
 
 
-![Buttons Objekt verlinken und Link hinzufügen im Abschnitt Links des Dialogs Entscheid bearbeiten, das Pulldown Link hinzufügen bietet Termin, To-do, Entscheid, Notiz, Dokument und Datei](assets/projekte_entscheid_objektlink1_v1_de.png){ class="shadow lightbox" }
+![Buttons Objekt verlinken und Link hinzufügen im Abschnitt Links des Dialogs Entscheid bearbeiten, das Pulldown Link hinzufügen bietet Termin, To-do, Entscheid, Notiz, Dokument und Datei](assets/projekte_entscheid_objektlink1_v1_de.png){ class="shadow lightbox" title="Dialog Entscheid bearbeiten" }
 
 Verlinkte Objekte können z.B. To-dos sein:
 
-![Dialog Objekt verlinken mit den To-dos des Projekts zur Auswahl, zwei To-dos sind angehakt](assets/projekte_entscheid_objektlink2_v1_de.png){ class="shadow lightbox" }
+![Dialog Objekt verlinken mit den To-dos des Projekts zur Auswahl, zwei To-dos sind angehakt](assets/projekte_entscheid_objektlink2_v1_de.png){ class="shadow lightbox" title="Dialog Objekt verlinken" }
 
 Einem Entscheid hinzugefügte Links können direkt aufgerufen werden.
 
-![Zwei verlinkte To-dos im Abschnitt Links des Dialogs Entscheid bearbeiten mit dem markierten Symbol zum direkten Öffnen](assets/projekte_entscheid_objektlink3_v1_de.png){ class="shadow lightbox" }
+![Zwei verlinkte To-dos im Abschnitt Links des Dialogs Entscheid bearbeiten mit dem markierten Symbol zum direkten Öffnen](assets/projekte_entscheid_objektlink3_v1_de.png){ class="shadow lightbox" title="Abschnitt Links im Dialog Entscheid bearbeiten" }
 
 !!! info "Was passiert, wenn ein verlinktes Objekt gelöscht wird?"
 
@@ -88,7 +88,7 @@ In OpenOlat reden wir analog zu Mitgliedern eines Kurses usw. auch von Mitgliede
     Als Mitglied eines **Entscheides** kann nur hinzugefügt werden, wer bereits Mitglied im **Projekt** ist. Auf der Auswahlliste möglicher neuer Mitglieder eines Entscheids erscheinen nur Personen, die bereits in der Projektmitgliederverwaltung eingefügt wurden.
 
 
-![Aufgeklappter Abschnitt Mitglied im Dialog Entscheid bearbeiten mit der Auswahlliste Beteiligte, in der die Projektmitglieder angehakt werden](assets/projekte_entscheid_bearbeiten_mitglied_v1_de.png){ class="shadow lightbox" }
+![Aufgeklappter Abschnitt Mitglied im Dialog Entscheid bearbeiten mit der Auswahlliste Beteiligte, in der die Projektmitglieder angehakt werden](assets/projekte_entscheid_bearbeiten_mitglied_v1_de.png){ class="shadow lightbox" title="Abschnitt Mitglied im Dialog Entscheid bearbeiten" }
 
 
 ## Metadaten eines Entscheids
@@ -97,7 +97,7 @@ Zu den Metadaten eines Entscheids gehören Erstellungs- und letztes Änderungsda
 
 Der **Aktivitätslog** mit weiteren Änderungsdaten wird sichtbar und kann für die Details aufgeklappt werden, sobald die Metadaten aufgeklappt sind.
 
-![Aufgeklappte Abschnitte Metadaten mit Erstellt und Letzte Änderung sowie Aktivitätslog mit Datum, Aktivität, Originalwert, neuem Wert und Person im Dialog Entscheid bearbeiten](assets/projekt_entscheid_metadaten_v1_de.png){ class="shadow lightbox" }
+![Aufgeklappte Abschnitte Metadaten mit Erstellt und Letzte Änderung sowie Aktivitätslog mit Datum, Aktivität, Originalwert, neuem Wert und Person im Dialog Entscheid bearbeiten](assets/projekt_entscheid_metadaten_v1_de.png){ class="shadow lightbox" title="Abschnitt Metadaten im Dialog Entscheid bearbeiten" }
 
 
 
@@ -105,4 +105,13 @@ Der **Aktivitätslog** mit weiteren Änderungsdaten wird sichtbar und kann für 
 
 Zum Löschen eines Entscheides klicken Sie auf die 3 Punkte am Ende einer Zeile und dann auf "Löschen". Der Entscheid erscheint dann nur noch unter dem Tab "Gelöschte". Er kann nicht wiederhergestellt werden.
 
-![Eintrag Löschen im 3-Punkte-Menü am Zeilenende eines Entscheids in der Liste der Entscheide](assets/projekte_entscheid_loeschen_v1_de.png){ class="shadow lightbox" }
+![Eintrag Löschen im 3-Punkte-Menü am Zeilenende eines Entscheids in der Liste der Entscheide](assets/projekte_entscheid_loeschen_v1_de.png){ class="shadow lightbox" title="Liste der Entscheide eines Projekts" }
+
+## Weiterführende Informationen {: #further_information}
+
+[Projekte: Überblick >](Project_Overview/index.de.md)<br>
+[Projekte - Cockpit >](Project_Cockpit.de.md)<br>
+[Projekte: To-dos >](Project_Todos.de.md)<br>
+[Projekte: Mitgliederverwaltung >](Project_Member_Management.de.md)
+
+[Zum Seitenanfang ^](#projekte-entscheide)

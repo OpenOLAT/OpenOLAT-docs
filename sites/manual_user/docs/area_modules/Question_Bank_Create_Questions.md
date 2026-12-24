@@ -30,9 +30,9 @@ Instead of writing every question yourself, you have questions generated in the 
 
 !!! info "Important"
 
-    OpenOlat shows the "AI questions" button if the AI feature "MC Question Generator" (for multiple-choice questions) is configured with an AI provider and a language model in the [AI module](../../manual_admin/administration/External_Tools_AI.md) of the system administration: `Administration > External tools > AI module > Tab "AI features"`. The dialog additionally generates essay questions with AI correction if the AI features "Essay Question Generator" and "Essay Grading" are also configured there. For the activation, contact your organisation.
+    OpenOlat shows the "AI questions" button if the AI feature "MC Question Generator" (for multiple-choice questions) is configured with an AI provider and a language model in the [AI module](../../manual_admin/administration/External_Tools_AI.md) of the system administration: `Administration > External tools > AI module > Segment "AI features"`. The dialog additionally generates essay questions with AI correction if the AI features "Essay Question Generator" and "Essay Grading" are also configured there. For the activation, contact your organisation.
 
-The AI generates the questions from a source text: the text your learners work through, for example a script, a chapter or a fact sheet. The AI cannot ask about anything that is not in it.
+The AI generates the questions from a source text: the text your learners work through, for example a script, a chapter or a fact sheet. The AI asks about what it contains.
 
 You provide the source text in one of two modes:
 
@@ -43,7 +43,7 @@ How long the source text may be is set by the system administration in the [AI m
 
 You then define how many questions are generated: "Multiple-choice questions" and, if the AI feature "Essay Grading" is configured, "Essay questions with AI correction", that is, free-text questions with AI feedback. The AI suggests sensible values based on the length of the source text, which you can adjust. With the fields "Bloom levels", "Target difficulty" and "Learning objectives (optional)" you steer which questions are created, as with the [import in the Content Editor](../basic_concepts/Content_Editor/Editor_Import.md#import_ai_quiz); the Bloom levels "Understand" and "Apply" are preselected. Start the process with "Generate questions".
 
-Generation runs in the background. You can leave the dialog open or close it; the new questions appear under "My questions" once they are ready. Multiple-choice questions are created in the language of the source text [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9355)" }](https://track.frentix.com/issue/OO-9355){:target="_blank"}, essay questions with AI correction in the language of your user interface, as described in the section [Edit the AI feedback of an essay question](#ai_grading). Generated questions receive a status that marks them until they are checked for content: "Review" if the [review process](Question_Bank_Review_Process.md) is switched off, and "AI draft" if it is switched on.
+Generation runs in the background. You can leave the dialog open or close it; the new questions appear under "My questions" once they are ready. Multiple-choice questions are created in the language of the source text [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9355)" }](https://track.frentix.com/issue/OO-9355){:target="_blank"}. Essay questions with AI correction are created in the language of your user interface, more on this in the section [Edit the AI feedback of an essay question](#ai_grading). Generated questions receive a status that marks them until they are checked for content: "Review" if the [review process](Question_Bank_Review_Process.md) is switched off, and "AI draft" if it is switched on.
 
 Check each generated question for correctness of content before you use it.
 
@@ -51,15 +51,15 @@ Check each generated question for correctness of content before you use it.
 
 ## Edit the AI feedback of an essay question [:octicons-tag-16:{ title="from Release 21.0 (OO-9498)" }](https://track.frentix.com/issue/OO-9498){:target="_blank"} {: #ai_grading}
 
-For essay questions with AI correction, a grading kit defines how the AI assesses the answers in the quiz of a page. The AI prefills this grading kit during generation, including the learning objective and the reference excerpt; the learning objectives from the "AI questions" dialog steer which learning objectives it enters. You can adjust it by hand in the [detailed view](Item_Detailed_View.md) of the question in the "AI feedback" tab. The tab also appears on an essay question you created yourself. This lets you build the grading kit from the start.
+For essay questions with AI correction, a grading kit defines how the AI assesses the answers in the quiz of a page. The AI prefills this grading kit during generation. If you enter learning objectives in the "AI questions" dialog, the AI follows them for the learning objective of the question. You can adjust the grading kit by hand in the [detailed view](Item_Detailed_View.md) of the question in the "AI feedback" tab. The tab also appears on an essay question you created yourself. This lets you build the grading kit from the start.
 
 !!! info "Important"
 
-    OpenOlat shows the "AI feedback" tab as soon as the AI feature "Essay Grading" is enabled and configured with an AI provider and a language model in the [AI module](../../manual_admin/administration/External_Tools_AI.md) of the system administration: `Administration > External tools > AI module > Tab "AI features"`. For the activation, contact your organisation.
+    OpenOlat shows the "AI feedback" tab as soon as the AI feature "Essay Grading" is enabled and configured with an AI provider and a language model in the [AI module](../../manual_admin/administration/External_Tools_AI.md) of the system administration: `Administration > External tools > AI module > Segment "AI features"`. For the activation, contact your organisation.
 
 The AI writes generated essay questions and their grading kit in the language of your user interface. If your source text is in a different language, switch the language in your [personal settings](../personal_menu/Settings.md#language) to the language of the source text before generating. If you have already generated the questions, check the "Language (BCP-47)" field in the "AI feedback" tab and adjust the texts of the grading kit, including the reference excerpt.
 
-OpenOlat names this feature for each role with the word that fits its task: "Essay Grading" for the system administration, "AI feedback" in the tab of the question for authors, "AI correction" in the dialog in which learners allow the check of their answer. When generating, you set in the "Essay questions with AI correction" field how many essay questions are created. Which goal who reaches where under which word is shown in the table in the section [What AI feedback does](../../manual_how-to/ai_essay/ai_essay.md#concept) of the instructions on AI feedback.
+In the question, the feature is called "AI feedback", in the system administration "Essay Grading" and for learners "AI correction". Where you come across which word is shown in the table in the section [What AI feedback does](../../manual_how-to/ai_essay/ai_essay.md#concept) of the instructions on AI feedback.
 
 Five entries are mandatory and carry an asterisk: "Learning objective", "Reference excerpt", "Model answer", "Bloom level" and "Language (BCP-47)". All other entries are optional, including the key points and the rubric criteria.
 
@@ -67,7 +67,7 @@ Five entries are mandatory and carry an asterisk: "Learning objective", "Referen
 * **"Reference excerpt"**: the passage from the source text the question is based on, for example a paragraph from the script. The AI uses it as a reference when it assesses an answer.
 * **"Model answer"**: the expected reference answer.
 * **"Grading hints"**: additional instructions for the AI.
-* **"Bloom level"**: the cognitive level of the question.
+* **"Bloom level"**: the thinking the question requires, for example "Understand" or "Apply".
 * **"Language (BCP-47)"**: the language in which learners are to answer, as a language tag such as `de`, `en` or `fr`. Enter the language tag without region, that is `en` instead of `en-US`. OpenOlat prefills the empty field with the language of your user interface. If learners answer in a different language, the AI feedback points this out. The AI writes the feedback itself in the language the learner has selected in their [personal settings](../personal_menu/Settings.md#language).
 * **"Difficulty (1–5)"**: the standard the AI applies when assessing, from 1 (very easy) to 5 (very hard).
 * **"Key points"**: what a good answer must contain, each with a description, a weight from 0.0 to 1.0 and the "required" marker.
@@ -82,7 +82,7 @@ With the "Test feedback" button you enter a sample answer and see in the preview
 
 !!! info "Where learners receive the AI feedback"
 
-    The grading kit only takes effect in the [quiz element of a page](../basic_concepts/Content_Editor/Editor_Quiz.md#ai_feedback). Add the essay question there with "Import questions from pool" in the "More actions" menu (3-dot symbol) of the quiz element. In the course elements "Test" and "Self-test" the grading kit is not executed. There the essay answer remains subject to manual correction in the assessment tool.
+    The grading kit only takes effect in the [quiz element of a page](../basic_concepts/Content_Editor/Editor_Quiz.md#ai_feedback). Add the essay question there with "Import questions from pool" in the "More actions" menu (3-dot symbol) of the quiz element. In the course elements "Test" and "Self-test", the essay answer remains subject to manual correction in the assessment tool.
 
 [To the top of the page ^](#create_questions)
 
