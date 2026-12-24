@@ -73,7 +73,7 @@ If participants register themselves for the exam or for one of several exam date
 2. In the tab "Configuration", under "Learning groups", create one group per exam date with "Create".
 3. For each group, limit the places with "Maximum number of participants", if needed with "Waiting list": `Group > Administration > Description`.
 4. Publish the course. The participants register in the course element with "Enroll".
-5. In the [assessment mode](../../manual_user/learningresources/Assessment_mode.md), in the tab "Access" under "Participants", select the option "Group participants only" and, with "Select groups", the group of the date: `Course > Administration > Assessment management > Tab "Configuration assessment mode"`.
+5. In the [assessment mode](../../manual_user/learningresources/Assessment_mode.md), in the tab "Access" under "Participants", select the option "Group participants only" and, with "Select groups", the group of the date: `Course > Administration > Assessment management > Segment "Configuration assessment mode"`.
 
 If several exam dates take place at the same time, create a separate assessment mode for each group.
 
@@ -86,7 +86,7 @@ If several exam dates take place at the same time, create a separate assessment 
 
 Yes. With these two ways, the test still counts as "unused", and you can edit it without restrictions afterwards:
 
-* **Run through it yourself:** As an owner, open the test learning resource directly, or select the tab "Preview" of the course element "Test" in the course.
+* **Run through it yourself:** As an owner, open the test learning resource directly, or select the segment "Preview" of the course element "Test" in the course.
 * **Have others test it:** Copy the test learning resource in the authoring area and have the selected people test with the copy.
 
 !!! warning "Attention"
@@ -106,11 +106,11 @@ The start and the duration of the exam are determined by the entries in the conf
 
 An assessment mode can be activated and deactivated automatically or manually. This is preset by the authors.
 For an automatic start and end, a corresponding time window must be set up under:<br>
-`Course > Administration > Assessment management > Tab "Configuration assessment mode"`
+`Course > Administration > Assessment management > Segment "Configuration assessment mode"`
 
 If a person is to start the exam by hand, for example the supervisor in the exam room, choose the option "Manual" under "Start / End mode". From the day of the exam, this person starts the exam with the button "Start exam" in the assessment tool or with the button "Start" in the assessment management:<br>
 `Course > Administration > Assessment tool`<br>
-`Course > Administration > Assessment management > Tab "Configuration assessment mode"`<br>
+`Course > Administration > Assessment management > Segment "Configuration assessment mode"`<br>
 After the start, the same place shows the button "Finish exam" or "Finish". After the click, the status of the assessment mode switches to "End".
 
 Coaches only see these buttons with an additional right. Who sees the buttons and which right the supervisor needs is described in the section [Who can start and finish an exam manually](../../manual_user/learningresources/Assessment_mode.md#start_stop_rights).
@@ -126,12 +126,12 @@ When you plan an online exam, you set four time specifications at different plac
 ![Timeline of the exam times: with extra time, the test and the assessment mode end later for one person](assets/exam_preparation_times_timeline_v1_en.svg){ class="shadow lightbox" title="The times of an exam at a glance" }
 
 - **Assessment mode**: Start and end define how long participants can only reach the exam in OpenOlat. The prep time locks OpenOlat before the start, the follow-up time keeps it locked after the end. If the assessment mode ends automatically, OpenOlat does not complete ongoing tests. When the assessment mode is ended manually, OpenOlat pulls the ongoing tests, as long as the preselected option "Automatically pull tests for completed exams" stays set in the "End the exam" dialog.<br>
-`Course > Administration > Assessment management > Tab "Configuration assessment mode"`
+`Course > Administration > Assessment management > Segment "Configuration assessment mode"`
 - **Test period**: During this period, participants can start the test. At the "Until" time, OpenOlat ends the test, even if the time limit has not yet run out.<br>
 `Course > Administration > Course editor > Course element "Test" > Tab "Test configuration" > "Set assessment period"`
 - **Time limit**: This is the maximum duration of a test run. It is set in the test learning resource and can be overridden in the course element.
 - **Extension and disadvantage compensation**: Both give a single person more time. For this person, the test and the assessment mode end later by the same amount of time, even after the "Until" time of the test period. If you have granted both, the minutes add up. A disadvantage compensation applies to every test run of the person, an extension only to the ongoing test run.<br>
-`Course > Administration > Assessment tool > Course element "Test" > Tab "Participants"`
+`Course > Administration > Assessment tool > Course element "Test" > Segment "Participants"`
 
 !!! info "Important"
 
@@ -148,7 +148,10 @@ Your response to this situation depends on how you have planned and configured t
 - Was an automatic start and an automatic end of the exam set up?
 - Are all participants late, or is it an individual person?
 
-If **all** exam participants start later, the preset automatic end of the exam can possibly still be adjusted. In that case the same settings apply to all participants. With a manual, delayed start, the configured duration stays the same and the end shifts back accordingly.
+If **all** exam participants start later, the procedure depends on the type of start:
+
+- **Manual start:** Start the exam later. It runs for the whole configured duration, and the end shifts back accordingly.
+- **Automatic start:** Adjust the start and the end before the assessment mode starts. The way there is shown under [What do I do if the assessment mode is configured incorrectly?](#wrong_config_assessment_mode)
 
 If **individual participants** arrive late, it is at the discretion of the supervisor to grant an individual extension.
 
@@ -156,21 +159,26 @@ If **individual participants** arrive late, it is at the discretion of the super
 
 - Open the assessment tool under `Course > Administration > Assessment tool`.
 - There, select the test course element.
-- As a coach, you will find all exam participants with their status displayed in the "Participants" tab.
+- As a coach, you will find all exam participants with their status displayed in the segment "Participants".
 - Select the checkbox in the first column for all affected people. As soon as at least one person is selected, additional buttons are displayed above the list.
 - Select the "Prolong" button.
 - Enter the extension time in minutes.
 
 !!! info "Note on the extension time"
 
-    The extension time can only be granted to people who have already started the test.<br>
+    You can grant an extension as soon as the person has started the test.<br>
     It applies equally to all selected people.
 
 - For individual persons you will also find the option "Extend test time" under the 3 dots at the end of a row.
 
 **Procedure, variant 2:**
 
-You can also conduct the exam as planned and also allow an automatic end by OpenOlat. After the end, all unaffected people can leave the exam room. Afterwards, as a coach, you can manually reopen the closed exam for the individual persons concerned in the assessment tool and also end it manually after a certain time.
+You let the exam end as planned and then give the late participants additional time:
+
+- After the end, all other people leave the exam room.
+- As a coach, open the segment "Participants" of the test course element in the assessment tool.
+- For the late person, select "Reopen finished test run" under the 3 dots at the end of the row.
+- When the additional time is up, select "Pull running test" in the same place.
 
 [Go to the top of the page ^](#exam_preparation)
 
@@ -212,11 +220,11 @@ You may also be able to add a note on how to proceed in an emergency and instruc
 
 ## What do I do if participants accidentally end a test too early and can no longer start it? {: #reset_trials}
 
-If it was configured that only 1 attempt is possible, it can happen that participants can no longer start the test after an accidental (too early) end. In this case, proceed as follows:
+If only 1 attempt is set, it is used up after the accidental end. This is how you give the person a new attempt:
 
 - Open the assessment tool under `Course > Administration > Assessment tool`.
 - There, select the test course element.
-- As a coach, you will find all exam participants with their status displayed in the "Participants" tab.
+- As a coach, you will find all exam participants with their status displayed in the segment "Participants".
 - Click the 3 dots at the end of the row for the person concerned.
 - There you will find the option "Reset number of attempts".
 
@@ -227,7 +235,7 @@ If it was configured that only 1 attempt is possible, it can happen that partici
 ## What do I do if the assessment mode is configured incorrectly? {: #wrong_config_assessment_mode}
 
 An assessment mode is created and set up under<br>
-`Course > Administration > Assessment management > Tab "Configuration assessment mode"`<br>
+`Course > Administration > Assessment management > Segment "Configuration assessment mode"`<br>
 As long as the assessment mode has not yet been started, it can be edited there.
 For an exam that is already running, subsequent editing of the assessment mode is no longer readily possible.
 
@@ -273,7 +281,7 @@ Changes in the course editor in these tabs during a running exam should be avoid
 
 <h3>B) Entry in the assessment mode</h3>
 
-`Course > Administration > Assessment management > Tab "Configuration assessment mode"`
+`Course > Administration > Assessment management > Segment "Configuration assessment mode"`
 
 This entry refers to the phase in which the assessment mode is active. That is, the time span during which the exam participants can exclusively work on this exam in OpenOlat.
 
@@ -284,7 +292,7 @@ If an assessment mode has already been started, the duration can no longer be ch
 In the case of an automatic ending of the assessment mode, the exam time can be extended for participants who have started the test.
 
 - As a coach, select the test course element.
-- Select the "Participants" tab.
+- Select the segment "Participants".
 - Select all the checkboxes in the first column for the participants who should receive an extension.
 - As soon as at least one checkbox is marked, the "Prolong" button also appears above the list.
 - Once you have clicked "Prolong", you can specify in the pop-up window by how many minutes the test time should be extended.
@@ -293,21 +301,17 @@ For individual persons, you will also find the option to extend the test time un
 
 !!! info "Important"
 
-    Please note that an extension can only be granted to people who have already started the test. (If a test is, for example, already being corrected, the working time can no longer be extended.)
+    You grant an extension while the person is working on the test: from the start of the test until it is submitted.
 
 
-As a further legitimate option for extending the test time, you can use the disadvantage compensation. You will also find the option "Add disadvantage compensation" under the 3 dots at the end of a row.
+If a person is entitled to additional time because of a disability or impairment, use the disadvantage compensation. You will also find the option "Add disadvantage compensation" under the 3 dots at the end of a row.
 
 !!! info "Important"
 
     Extension and disadvantage compensation also extend the assessment mode for the person concerned. For all other participants, the assessment mode ends at the planned time.<br>
-    If you end the exam manually, the "End the exam" dialog shows the participants with extension and with disadvantage compensation separately. OpenOlat only ends their exam if you explicitly select them there.
+    If you end the exam manually, the "End the exam" dialog shows the participants with extension and with disadvantage compensation separately. Select there whose exam OpenOlat also ends. Everyone else continues working until the end of their additional time.
 
 The graphic under ["How do the times of an exam fit together?"](#exam_times) shows how the times work together.
-
-!!! note "Note"
-
-    With a manual, delayed start, the configured duration stays the same and the end shifts back accordingly.
 
 
 [Go to the top of the page ^](#exam_preparation)
@@ -355,12 +359,12 @@ In an assessment mode, you can also restrict access to specific IP addresses. Th
 
 ## What do I do if the test was accidentally started a second time, but the first attempt should be assessed? {: #asses_other_attempts}
 
-It can happen that exam participants accidentally end a test that has not been fully completed and then start the test a second time. A restart is saved as a second attempt, in which everything can be started again from the beginning. The entries of the previous attempt are not carried over. However, all attempts are saved and can be viewed by coaches and course owners in the assessment tool.
+It can happen that exam participants accidentally end a test that has not been fully completed and then start the test a second time. A restart is saved as a second attempt that starts again from the beginning. All attempts remain saved and can be viewed by coaches and course owners in the assessment tool.
 
 - As a coach or course owner, select the course.
 - Open the assessment tool under `Course > Administration > Assessment tool`.
 - Select the relevant test course element.
-- Select the "Participants" tab.
+- Select the segment "Participants".
 - Open the overview of the person concerned by clicking on a name.
 - All test attempts of this person are displayed.
 - Click the 3 dots at the end of the row for the second test attempt and select "Invalidate".
@@ -373,7 +377,7 @@ It can happen that exam participants accidentally end a test that has not been f
 ## How can I prepare the inspection of the exam results? {: #assesment_inspection}
 
 In order to be able to create individual exam inspections for test participants after an exam, you must configure the [assessment inspection](../../manual_user/learningresources/Assessment_inspection.md) accordingly under:<br>
-`Course > Administration > Assessment management > Tab "Configuration assessment inspection"`<br>
+`Course > Administration > Assessment management > Segment "Configuration assessment inspection"`<br>
 Here you can, for example, define the duration, the display of results, and restrictions.
 
 Coaches can then schedule inspections for individual participants in the assessment tool according to these specifications.

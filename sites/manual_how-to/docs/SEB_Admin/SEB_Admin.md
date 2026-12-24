@@ -71,9 +71,9 @@ Download the browser from the [manufacturer's website (ETH Zurich)](http://www.s
 ### Step 2: Switch on the assessment mode {: #activate_assessment_mode}
 
 The Safe Exam Browser is always used within an assessment mode. Activating the assessment mode is therefore a prerequisite. You do this in the system administration under:<br>
-`Administration > e-Assessment > Assessment management > Tab "Assessment management configuration"`
+`Administration > e-Assessment > Assessment management > Segment "Assessment management configuration"`
 
-![Switch "Enable assessment mode" turned on in the tab Assessment Management Configuration](assets/SEB_Admin_step2_v1_en.png){ class="shadow lightbox" title="Assessment management in the system administration" }
+![Switch "Enable assessment mode" turned on in the segment Assessment management configuration](assets/SEB_Admin_step2_v1_en.png){ class="shadow lightbox" title="Assessment management in the system administration" }
 
 [To the top of the page ^](#SEB_admin)
 
@@ -87,9 +87,9 @@ As a system administrator, you can enforce the use of a specific minimum version
 A separate minimum version can be defined for each operating system.
 
 You make this setting in the system administration under:<br>
-`Administration > e-Assessment > Assessment management > Tab "Safe Exam Browser versions"`
+`Administration > e-Assessment > Assessment management > Segment "Safe Exam Browser versions"`
 
-![Switch "Enforce minimal SEB version" turned on, with the minimal versions for Windows, Mac and iOS](assets/SEB_Admin_step3_v1_en.png){ class="shadow lightbox" title="Tab Safe Exam Browser versions" }
+![Switch "Enforce minimal SEB version" turned on, with the minimal versions for Windows, Mac and iOS](assets/SEB_Admin_step3_v1_en.png){ class="shadow lightbox" title="Segment Safe Exam Browser versions" }
 
 
 !!! note "Note"
@@ -126,12 +126,12 @@ As a system administrator, clarify with those responsible for the exams whether 
 ### Step 6: Provide an SEB configuration template {: #SEB_config_file} 
 
 If configuration templates are to be used (clarification in step 5), the clarifications made in step 4 can now be described and stored in various configuration templates. In the system administration under
-`Administration > e-Assessment > Assessment management > Tab "Safe Exam Browser configuration"` you can provide a configuration template in 2 ways:
+`Administration > e-Assessment > Assessment management > Segment "Safe Exam Browser configuration"` you can provide a configuration template in 2 ways:
 
 - by creating a template directly in OpenOlat
 - by importing a .seb file
 
-![Buttons "Create template" and "Import SEB-File" marked](assets/SEB_Admin_step6_create_import_v1_en.png){ class="shadow lightbox" title="Tab Safe Exam Browser configuration" }
+![Buttons "Create template" and "Import SEB-File" marked](assets/SEB_Admin_step6_create_import_v1_en.png){ class="shadow lightbox" title="Segment Safe Exam Browser configuration" }
 
 #### Option 1:
 
@@ -145,22 +145,22 @@ Open the SEB and create/save/export the SEB configuration file there.
 
 #### List of templates
 
-All created or imported configuration templates are listed under the "Safe Exam Browser configuration" tab and can be edited, activated/deactivated or set as default by system administrators.
+All created or imported configuration templates are listed in the segment "Safe Exam Browser configuration" and can be edited, activated/deactivated or set as default by system administrators.
 
 !!! info "Columns of the template list"
 
-    ![Template list with the columns Name, Type, Status, Default and #Uses](assets/SEB_Admin_step6_list_v1_en.png){ class="shadow lightbox" title="Tab Safe Exam Browser configuration" }
+    ![Template list with the columns Name, Type, Status, Default and #Uses](assets/SEB_Admin_step6_list_v1_en.png){ class="shadow lightbox" title="Segment Safe Exam Browser configuration" }
 
     **Type column**<br>
     This column shows you how the template was created:<br>
-    Form -> This template was created directly in OpenOlat (see Option 1)<br>
-    SEB file -> This template was imported (Option 2). 
+    Form -> This template was created directly in OpenOlat (Option 1 above)<br>
+    SEB file -> This template was imported (Option 2 above). 
 
     **Status column**<br>
     A configuration template can have either the status "Active" or "Inactive".
 
     **Default column**<br>
-    This column shows you which templates you have set as default via the three-dot icon.
+    Exactly one template is the default. It is preselected as soon as someone switches on the Safe Exam Browser in an assessment mode. You define a different template via the three-dot icon with "Set as default".
 
     **#Uses column**<br>
     This shows you how often a template is already being used by authors in exam courses. 
@@ -186,29 +186,18 @@ All created or imported configuration templates are listed under the "Safe Exam 
 For anyone working with the [module "Events and absences"](../../manual_admin/administration/Modules_Events_and_Absences.md):<br>
 Exam mode and SEB configuration can also be set directly on an event.
 
-As a system administrator, you enable the module "Events and absences" in the system administration under: `Administration > Modules > Events and absences > Configuration tab`.<br>
-In this tab, in the section "Course-level configuration", you use the setting ["Safe Exam Browser - Type of use"](../../manual_admin/administration/Modules_Events_and_Absences.md#seb_type_of_use) to define where exams from events take the Safe Exam Browser settings from: "With manual keys" or "From template (recommended)". You also specify there whether a downloadable configuration file is available.
+As a system administrator, you enable the module "Events and absences" in the system administration under: `Administration > Modules > Events and absences > Segment "Configuration"`.<br>
+There you also define where exams from events take the settings of the Safe Exam Browser from. The setting is called ["Safe Exam Browser - Type of use"](../../manual_admin/administration/Modules_Events_and_Absences.md#seb_type_of_use) and is in the section "Course-level configuration":
 
-Course owners typically activate or create the SEB configuration under<br>
-`Course > Administration > Assessment management > Tab "Assessment mode configuration" > Select mode and click the edit icon > Tab "Safe Exam Browser"`<br> See [Creating the Configuration File >](#create_config_file)<br>
-Via `Course > Administration > Events and absences > Tab Events`, an assessment mode is created from an event. Its dialog is shorter and has no choice "SEB configuration": [Assessment mode from an event](../../manual_user/learningresources/Assessment_mode.md#exam_from_event)
+- **From template (recommended):** Whoever marks an event as an exam selects one of your active templates. You additionally define whether there is a downloadable configuration file.
+- **With manual keys:** You enter the keys of the permitted SEB configurations yourself, see [Key](#SEB_key).
 
-- After you've created an event, select the “Mark as Exam” option from the three-dot menu.
-(If the event has already been marked as an exam, you'll see the “Edit Exam” option in the three-dot menu.)
-- In the window that opens, toggle the “Use Safe Exam Browser” button to the “On” position.
-- Once the SEB is enabled, you can select one of the available configurations.
+The setting applies to exams from events. For an assessment mode that course owners create directly in the assessment management of the course, they choose the type per exam in the field "SEB configuration".
 
-!!! note "Note"
+What you need for questions from the courses:
 
-    The toggle in the module "Events and absences" controls only the path via an event. A directly created assessment mode ignores it completely.
-
-
-!!! note "Note"
-
-    There are different types of events in OpenOlat:<br> 
-    An event can (e.g. in Projects) have several assigned properties.<br>
-    In addition, there are also events that are merely calendar entries.<br>
-    When working with the module "Events and absences", you are always dealing with events in the first category, which have additional properties associated with them.
+- Directly created assessment mode: [Creating the configuration file](#create_config_file)
+- Assessment mode from an event: [Mark event as an exam](#mark_course_as_assessment) and [Assessment mode from an event](../../manual_user/learningresources/Assessment_mode.md#exam_from_event)
 
 
 [To the top of the page ^](#SEB_admin)
@@ -225,7 +214,7 @@ As a system administrator, you may need to answer questions from authors. The fo
 ### (by the course owner) Create an assessment mode {: #create_assessment_mode}
 
 As the author of the OpenOlat exam course, you create an assessment mode under<br> 
-`Course > Administration > Assessment management > Tab "Assessment mode configuration" > "Add assessment mode" button`
+`Course > Administration > Assessment management > Segment "Configuration assessment mode" > Button "Add assessment mode"`
 
 [To the top of the page ^](#SEB_admin)
 
@@ -234,7 +223,7 @@ As the author of the OpenOlat exam course, you create an assessment mode under<b
 ### (by the course owner) Creating the configuration file {: #create_config_file}
 
 Authors create a configuration file in the course (if necessary with the help of the configuration template) 
-under `Course > Administration > Assessment management > Tab "Assessment mode configuration" > Select/edit mode > Tab "Safe Exam Browser"`
+under `Course > Administration > Assessment management > Segment "Configuration assessment mode" > Select/edit mode > Tab "Safe Exam Browser"`
 
 See [Step 4: Configuration (for course owners) >](../../manual_how-to/SEB/SEB.md#SEB_configuration)
 
@@ -254,7 +243,7 @@ An event can be marked as an exam by
 
 Principals see the event list but do not receive the entry.
 
-You find the entry "Mark as exam" in the 3-dot menu of an event, in three places: in the course toolbar with the icon "Events", under `Course > Administration > Events and absences` and, for teachers, also under `Coaching > Events / Absences > Tab "Events"`.
+You find the entry "Mark as exam" in the 3-dot menu of an event, in three places: in the course toolbar with the icon "Events", under `Course > Administration > Events and absences` and, for teachers, also under `Coaching > Events / Absences > Segment "Events"`.
 
 The following requirements must be met for this option to appear:
 
@@ -296,13 +285,13 @@ To ensure that only the correct, locked-down browser can access the exam, proof 
 
 **Option A, "With manual keys":**<br>
 A key is entered manually. This is a type of password or checksum. Only those who know this key can access the exam.<br>
-A system-wide default value can be entered in the system administration under `Administration > Modules > Events and absences > Configuration tab > in the “Safe Exam Browser Key” field`. (This field appears as soon as “manual keys” is selected as the usage type.)<br>
-Course owners can then find this key in the course under `Course > Administration > Settings > Execution tab > in the "Safe Exam Browser Key" field`. (This field appears as soon as a manual key has been specified system-wide.)<br>
+A system-wide default value can be entered in the system administration under `Administration > Modules > Events and absences > Segment "Configuration" > in the "Safe Exam Browser Keys" field`. (This field appears as soon as "With manual keys" is selected as the type of use.)<br>
+Course owners can then find this key in the course under `Course > Administration > Settings > Execution tab > in the "Safe Exam Browser Keys" field`. (This field appears as soon as a manual key has been specified system-wide.)<br>
 
 
 **Option B, "From template (recommended)":**<br>
 A configuration template can also include the key. Instead of a manually entered key, a key contained in a pre-built configuration template is used. This is the more convenient method recommended by OpenOlat.<br>
-Whether the key should be included in the template is specified in the system administration under `Administration > Modules > Events and absences > Configuration tab > “Safe Exam Browser - Type of use”`
+Whether the key should be included in the template is specified in the system administration under `Administration > Modules > Events and absences > Segment "Configuration" > "Safe Exam Browser - Type of use"`
 
 [See Step 7 ^](#SEB_module_events)
 

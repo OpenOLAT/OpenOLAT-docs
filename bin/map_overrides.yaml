@@ -5,7 +5,7 @@
 # bleibt unverändert. Trägt die Map den Wert schon, meldet der Generator die Zeile als erledigt:
 # dann hier und im Register streichen.
 #
-# Felder: de, en (Begriff), man (Handbuchseite, mit Anker erlaubt).
+# Felder: de, en (Begriff), man (Handbuchseite, mit Anker erlaubt), desc, desc_en (Beschreibung).
 
 overrides:
   - key: roles.coach
@@ -248,3 +248,11 @@ overrides:
     field: man
     value: manual_user/learningresources/General_Functions_Infopage/index
     register: 114
+  - key: assessment.assessment_management
+    field: desc
+    value: "Die Verwaltung von Prüfungsmodus und Prüfungseinsicht. Im Kurs ist sie das Werkzeug der Kursadministration mit den beiden Segmenten Prüfungsmodus und Prüfungseinsicht. In der Administration unter e-Assessment listet sie die Prüfungsmodi aller Kurse und hält die Einstellungen."
+    register: 127
+  - key: assessment.assessment_management
+    field: desc_en
+    value: "The management of assessment mode and assessment inspection. In the course it is the tool of the course administration with the two segments assessment mode and assessment inspection. In the administration under e-Assessment it lists the assessment modes of all courses and holds the settings."
+    register: 127

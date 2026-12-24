@@ -63,9 +63,9 @@ Also ask all exam participants to install the SEB on their computer. Or, if sepa
 ### Step 2: Create assessment mode {: #create_assessment_mode}
 
 As author of the OpenOlat exam course, you create an assessment mode under<br> 
-`Course > Administration > Assessment management > Tab "Configuration assessment mode" > Button "Add assessment mode"`
+`Course > Administration > Assessment management > Segment "Configuration assessment mode" > Button "Add assessment mode"`
 
-![Marked path via Administration and Assessment management to the tab Configuration assessment mode, there the button Add assessment mode](assets/SEB_new_assessment_mode_v1_en.png){ class="shadow lightbox" title="Assessment management in the course" }
+![Marked path via Administration and Assessment management to the segment Configuration assessment mode, there the button Add assessment mode](assets/SEB_new_assessment_mode_v1_en.png){ class="shadow lightbox" title="Assessment management in the course" }
 
 If you work with events in the course, you can mark an event as an exam instead: in the 3-dot menu of the event with "Mark as exam". The assessment mode then takes the date, time and participants from the event. Its dialog has no tabs, and the system administration defines the type of the SEB configuration for all courses. Steps 3 and 4 therefore do not apply to this route: [Assessment mode from an event](../../manual_user/learningresources/Assessment_mode.md#exam_from_event)
 
@@ -79,7 +79,7 @@ If you work with events in the course, you can mark an event as an exam instead:
 
 The use of the SEB is optional in an assessment mode. If desired, activate this option under<br>
 
-`Course > Administration > Assessment management > Tab "Configuration assessment mode" > Select/edit mode > Tab "Safe Exam Browser"`
+`Course > Administration > Assessment management > Segment "Configuration assessment mode" > Select/edit mode > Tab "Safe Exam Browser"`
 
 ![Marked tab Safe Exam Browser with the switched-off toggle Use Safe Exam Browser, further options only appear afterwards](assets/SEB_activate_v1_en.png){ class="shadow lightbox" title="Tab Safe Exam Browser in the exam dialog" }
 
@@ -277,9 +277,9 @@ Don't forget to save the configuration!
 Once the configuration is complete (step 5), return to the previous level **"Assessment management"**, where all assessment modes are listed, to export the configuration file.
 
 For the relevant assessment mode, click on<br>
-`Course > Administration > Assessment management > Tab "Configuration assessment mode" > Icon "Download"`
+`Course > Administration > Assessment management > Segment "Configuration assessment mode" > Icon "Download"`
 
-![Marked download icon in the column SEB of an assessment mode row with the tooltip Download configuration for Safe Exam Browser](assets/SEB_configfile_download_v1_en.png){ class="shadow lightbox" title="Tab Configuration assessment mode" }
+![Marked download icon in the column SEB of an assessment mode row with the tooltip Download configuration for Safe Exam Browser](assets/SEB_configfile_download_v1_en.png){ class="shadow lightbox" title="Segment Configuration assessment mode" }
 
 Example: SEBClientSettings.seb
 
@@ -309,10 +309,10 @@ In order for the exam participants to be able to start a test in the SEB, they m
 ## Starting the exam by coaches
 
 The start and duration of the exam is determined by the specification in the configuration of the [Assessment mode](../../manual_user/learningresources/Assessment_mode.md). If a manual start by coaches is desired, the assessment mode can be started under 
-`Course > Administration > Assessment management > Tab "Configuration assessment mode"` 
+`Course > Administration > Assessment management > Segment "Configuration assessment mode"` 
 by clicking on the **Start button**. 
 
-![Marked column Start / End mode with the value Manual and the marked button Start in the column Start exam](assets/SEB_start_assessment_mode_v1_en.png){ class="shadow lightbox" title="Tab Configuration assessment mode" }
+![Marked column Start / End mode with the value Manual and the marked button Start in the column Start exam](assets/SEB_start_assessment_mode_v1_en.png){ class="shadow lightbox" title="Segment Configuration assessment mode" }
 
 [To the top of the page ^](#SEB)
 
@@ -394,15 +394,15 @@ or
 
 The SEB is used as part of an **assessment mode** in OpenOlat. If the assessment mode is ended, the SEB is also ended.
 The automatic end of an assessment mode is configured under<br> 
-`Course > Administration > Assessment management > Tab "Configuration assessment mode"`
+`Course > Administration > Assessment management > Segment "Configuration assessment mode"`
 
 ### End exam manually (end the exam for all at the same time, by coaches)
 
 This also applies here: If the **assessment mode** is ended by the coach, the SEB is also ended. The manual end of a running assessment mode is carried out by coaches under<br>
-`Course > Administration > Assessment management > Tab "Configuration assessment mode"`<br> 
+`Course > Administration > Assessment management > Segment "Configuration assessment mode"`<br> 
 As soon as an assessment mode has been activated, a "Finish" or "Finish exam" button is displayed. Click one of the two buttons. The status of the assessment mode then changes to "End".
 
-![Marked status bar of a running exam with the button Finish exam, in the list the status In progress and the button Finish](assets/SEB_quit_exam_mode_v1_en.png){ class="shadow lightbox" title="Tab Configuration assessment mode" }
+![Marked status bar of a running exam with the button Finish exam, in the list the status In progress and the button Finish](assets/SEB_quit_exam_mode_v1_en.png){ class="shadow lightbox" title="Segment Configuration assessment mode" }
 
 
 ### Individual exit via exit link
@@ -419,7 +419,7 @@ If it has been configured accordingly (see [Step 4](#SEB_configuration)), a Quit
 
 By using the SEB, all other activities on the computer can also be blocked while the exam results are being inspected.
 
-You activate the SEB for an inspection in the inspection schedule of the assessment inspection, not in the assessment mode. To do this, open as a course owner `Course > Administration > Assessment management > Tab "Configuration assessment inspection"`, select an inspection schedule and switch on the toggle **"Use Safe Exam Browser"** in the tab "Safe Exam Browser (SEB)". Then select the SEB configuration and the template.
+You activate the SEB for an inspection in the inspection schedule of the assessment inspection, not in the assessment mode. To do this, open as a course owner `Course > Administration > Assessment management > Segment "Configuration assessment inspection"`, select an inspection schedule and switch on the toggle **"Use Safe Exam Browser"** in the tab "Safe Exam Browser (SEB)". Then select the SEB configuration and the template.
 
 [See the details > ](../../manual_user/learningresources/Assessment_inspection.md#seb_tab)<br>
 [To the top of the page ^](#SEB)

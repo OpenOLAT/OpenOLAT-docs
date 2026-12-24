@@ -3,52 +3,51 @@
 Whoever looks after exams for the whole instance switches on assessment mode and assessment inspection here, keeps an eye on all assessment modes and provides the templates for the Safe Exam Browser. System administrators find the assessment management in the system administration under:<br>
 `Administration > e-Assessment > Assessment management`
 
+If assessment mode or assessment inspection is switched on, up to four buttons appear side by side above the view: the segments "Assessment management configuration", "Assessment modes", "Safe Exam Browser configuration" and "Safe Exam Browser versions". The active segment is highlighted, and a click on another one switches the view below.
 
-## Assessment Management Configuration Tab [:octicons-tag-16:{ title="from Release 18.2.2 (OO-7637)" }](https://track.frentix.com/issue/OO-7637)  {: #tab_config}
+## Assessment management configuration [:octicons-tag-16:{ title="from Release 18.2.2 (OO-7637)" }](https://track.frentix.com/issue/OO-7637)  {: #tab_config}
 
 Assessment management includes configuring the **assessment mode** and setting up **assessment inspection**. Both can be enabled or disabled separately here.
 
-The other tabs depend on these two switches: The tab "Assessment modes" only appears when assessment mode is switched on. The tabs "Safe Exam Browser configuration" and "Safe Exam Browser versions" appear as soon as assessment mode or assessment inspection is switched on.
+The other segments depend on these two switches: The segment "Assessment modes" only appears when assessment mode is switched on. The segments "Safe Exam Browser configuration" and "Safe Exam Browser versions" appear as soon as assessment mode or assessment inspection is switched on. If both are switched off, the page shows the configuration directly.
 
-![Switches Enable assessment mode and Enable assessment inspection, both switched on](assets/e-assessment_mgmt_tab_config_v1_en.png){ class="shadow lightbox" title="Assessment management configuration tab in the system administration" }
+![Switches Enable assessment mode and Enable assessment inspection, both switched on](assets/e-assessment_mgmt_tab_config_v1_en.png){ class="shadow lightbox" title="Segment Assessment management configuration in the system administration" }
 
 [To the top of the page ^](#assessment_mgmt)
 
 ---
 
-## Assessment modes tab  {: #tab_mode}
+## Assessment modes  {: #tab_mode}
 
 As a system administrator, you can view an overview of all assessment modes created in your OpenOlat instance.
 
 The search filters by "ID", "Name", "Start date" and "End date". For each assessment mode, the table shows the columns "Status", "Course", "Title", "Start", "End", "Prep time", "Follow-up" and "For".
 
-![Search fields ID, Name, Start date and End date, below them the table of all created assessment modes](assets/e-assessment_mgmt_tab_modes_v1_en.png){ class="shadow lightbox" title="Assessment modes tab in the system administration" }
+![Search fields ID, Name, Start date and End date, below them the table of all created assessment modes](assets/e-assessment_mgmt_tab_modes_v1_en.png){ class="shadow lightbox" title="Segment Assessment modes in the system administration" }
 
 [To the top of the page ^](#assessment_mgmt)
 
 ---
 
-## Safe Exam Browser Configuration Tab [:octicons-tag-16:{ title="from Release 20.3 (OO-9159)" }](https://track.frentix.com/issue/OO-9159) {: #tab_seb}
+## Safe Exam Browser configuration [:octicons-tag-16:{ title="from Release 20.3 (OO-9159)" }](https://track.frentix.com/issue/OO-9159) {: #tab_seb}
 
 Manage Safe Exam Browser configuration templates that can be applied to assessment modes.
 
-![Safe Exam Browser configuration tab with the buttons Create template and Import SEB-File, and the template list](assets/e-assessment_mgmt_tab_seb_v1_en.png){ class="shadow lightbox" title="Assessment management in the system administration" }
+![Buttons Create template and Import SEB-File as well as the template list](assets/e-assessment_mgmt_tab_seb_v1_en.png){ class="shadow lightbox" title="Segment Safe Exam Browser configuration in the system administration" }
 
-### Template list in the *Safe Exam Browser configuration* tab
+### Template list {: #template-list-in-the-safe-exam-browser-configuration-tab }
 
-The template list shows all created SEB configuration templates with various columns that can be configured individually via the gear icon.
+The template list shows all created SEB configuration templates. You select the columns you see via the gear icon.
 
 The "Type" column shows whether a template is a "Form" (configured in OpenOlat) or an imported "SEB-File".
 
-If **no template** has been created yet, the message is displayed: *"No Safe Exam Browser configuration templates have been created yet."*
-
 #### Adding / editing a template
 
-Use the **"Create template"** button to create a new SEB configuration template. Open existing templates with **"Edit"** in the three-dot menu, the dialog is then titled "Edit template". The form contains all existing settings of the Safe Exam Browser as well as the required field:
+Use the **"Create template"** button to create a new SEB configuration template. Open existing templates with **"Edit"** in the three-dot menu, the dialog is then titled "Edit template". The form contains the "Name" and "Status" of the template and the settings of the Safe Exam Browser, which the [Tab "Safe Exam Browser"](../../manual_user/learningresources/Assessment_mode.md#tab-safe-exam-browser) of the assessment mode explains.
 
 #### Name {: #name }
 
-Required field for naming the template.
+Authors select the template in the assessment mode by this name.
 
 #### Status {: #status }
 
@@ -95,11 +94,11 @@ Deactivated templates are no longer available for selection when configuring an 
 ---
 
 
-## Safe Exam Browser Versions Tab [:octicons-tag-16:{ title="from Release 20.3.7 (OO-9660)" }](https://track.frentix.com/issue/OO-9660)  {: #tab_seb_versions}
+## Safe Exam Browser versions [:octicons-tag-16:{ title="from Release 20.3.7 (OO-9660)" }](https://track.frentix.com/issue/OO-9660)  {: #tab_seb_versions}
 
-Via this tab, you can require a minimal version of the Safe Exam Browser instance-wide. This way, exams only run with SEB versions that you approve.
+In this segment, you can require a minimal version of the Safe Exam Browser instance-wide. This way, exams only run with SEB versions that you approve. To do this, switch on ["Enforce minimal SEB version"](#enforce_min_seb_version).
 
-![Switch Enforce minimal SEB version switched off](assets/e-assessment_mgmt_tab_version_v1_en.png){ class="shadow lightbox" title="Safe Exam Browser versions tab in the system administration" }
+![Switch Enforce minimal SEB version switched off](assets/e-assessment_mgmt_tab_version_v1_en.png){ class="shadow lightbox" title="Segment Safe Exam Browser versions in the system administration" }
 
 If participants open an exam or an assessment inspection with an older version, they see the message "Please update the Safe Exam Browser" instead of the start button.
 
@@ -107,7 +106,7 @@ If participants open an exam or an assessment inspection with an older version, 
 
 Activate **"Enforce minimal SEB version"**. Then set the required version separately per operating system, for example 3.10.1:
 
-![Switch switched on, below it the fields Minimal version Windows, Mac and iOS, each with a version number](assets/e-assessment_mgmt_tab_version_on_v1_en.png){ class="shadow lightbox" title="Safe Exam Browser versions tab, minimal version enforced" }
+![Switch switched on, below it the fields Minimal version Windows, Mac and iOS, each with a version number](assets/e-assessment_mgmt_tab_version_on_v1_en.png){ class="shadow lightbox" title="Segment Safe Exam Browser versions, minimal version enforced" }
 
 The message to the participants names the minimum version that you enter here for their operating system. If OpenOlat does not recognise the operating system, it names the highest of the three versions. What the participants then do is described under [Messages about the Safe Exam Browser](../../manual_user/learningresources/Assessment_mode.md#seb_dialogs).
 

@@ -61,7 +61,7 @@ If you are the owner of a course that already has a course badge, the wizard sta
 3. **Award criteria**: Fill in the criteria description and choose the award procedure: "Award automatically" based on the selected criteria, or "Award manually only". The criteria are described in [Award course badges](Award_Course_Badges.md#award_criteria). When you create a new version, this step is skipped and the award criteria remain unchanged.
 ![Criteria description, award procedure Award automatically and the rule Course element passed, so you define what the badge is awarded for](../assets/openbadges_wizard_award_criteria_v1_en.png){ class="shadow lightbox" title="Step Award criteria in the wizard for course badges · 2026.10.22" }
 
-4. **Details**: Mandatory details are the name, description and issuer of the badge. Under "Language" you select the language of the badge. Optionally, you enter an issuer URL and an issuer email. If system administrators have added LinkedIn organizations in the system administration under `Administration > e-Assessment > OpenBadges > Tab "Configuration"`, you select one of them under "LinkedIn organization". Under "Expiration" you choose "Never" or "Valid for" with a validity period, for example 12 months. OpenOlat assigns the version itself: a new badge starts with the first version, and each new version increases the version number.
+4. **Details**: Mandatory details are the name, description and issuer of the badge. Under "Language" you select the language of the badge. Optionally, you enter an issuer URL and an issuer email. If system administrators have added LinkedIn organizations in the system administration under `Administration > e-Assessment > OpenBadges > Segment "Configuration"`, you select one of them under "LinkedIn organization". Under "Expiration" you choose "Never" or "Valid for" with a validity period, for example 12 months. OpenOlat assigns the version itself: a new badge starts with the first version, and each new version increases the version number.
 ![Fields Language, Name, Description, Issuer, Issuer URL, Issuer email, LinkedIn organization and Expiration with a validity period of 12 months, there is no field for the version](../assets/openbadges_wizard_details_v1_en.png){ class="shadow lightbox" title="Step Details in the wizard for course badges · 2026.10.22" }
 
 5. **Summary**: Shows the image, name, language, description, badge expiry and the award criteria for checking.
@@ -82,15 +82,15 @@ If you are the owner of a course that already has a course badge, the wizard sta
 
 How you change a badge depends on its status. The column "Status" in the list of badges shows it:
 
-* **Status "Preparation":** The badge has not yet been awarded to anyone. With "Edit badge" you open the wizard at the step "Award criteria" and change the criteria and details. You do not change the image and the customization there.
-* **Status "Active":** The badge has been awarded at least once. Instead of editing, you choose "Create a new version and edit". [:octicons-tag-16:{ title="from Release 20.1 (OO-8287)" }](https://track.frentix.com/issue/OO-8287) You adapt the image and the description. The award criteria and the validity period remain unchanged, and badges already awarded keep their previous version. If other criteria are to apply, create a new badge, for example with "Create from existing badge". The list of badges shows the version in a separate column.
+* **Status "Preparation":** The badge is waiting for its first award. With "Edit badge" you open the wizard at the step "Award criteria" and change the criteria and details.
+* **Status "Active":** The badge has been awarded at least once. Instead of editing, you choose "Create a new version and edit". [:octicons-tag-16:{ title="from Release 20.1 (OO-8287)" }](https://track.frentix.com/issue/OO-8287) You adapt the image and the description. The new version takes over the award criteria and the validity period, and badges already awarded keep their previous version. If other criteria are to apply, create a new badge, for example with "Create from existing badge". The list of badges shows the version in a separate column.
 
 You find these actions in two places:
 
 * **In the course administration:** Under `Course > Administration > Badges` you expand the details of a badge with the plus icon at the start of the row. There you find the buttons "Edit badge" or "Create a new version and edit". Course owners also find the same actions in the menu with the three dots at the end of the row. A click on the name opens the detail page of the badge with the tabs "Overview" and "Recipients".
-* **In the course element:** Open an assessable course element in the course, not in the course editor. Its tab "Badges" shows the badges of the course whose rules concern this course element, with the same buttons.
+* **In the course element:** Open an assessable course element in the course, not in the course editor. Its segment "Badges" shows the badges of the course whose rules concern this course element, with the same buttons.
 
-Coaches only see the menu item "Badges" in the course administration and the tab "Badges" in the course element if manual awarding is allowed for them. They edit and award badges but do not create new ones, see [Award course badges](Award_Course_Badges.md#award_right).
+Coaches only see the menu item "Badges" in the course administration and the segment "Badges" in the course element if manual awarding is allowed for them. They edit and award existing badges, course owners create new ones, see [Award course badges](Award_Course_Badges.md#award_right).
 
 [To the top of the page ^](#create)
 

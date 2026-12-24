@@ -61,9 +61,9 @@ Fordern Sie auch alle Prüfungsteilnehmer:innen auf, den SEB auf ihrem Rechner z
 ### Schritt 2: Prüfungsmodus erstellen {: #create_assessment_mode}
 
 Als Autor:in des OpenOlat-Prüfungskurses erstellen Sie einen Prüfungsmodus unter<br> 
-`Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungsmodus" > Button "Prüfungsmodus hinzufügen"`
+`Kurs > Administration > Prüfungsverwaltung > Segment "Konfiguration Prüfungsmodus" > Button "Prüfungsmodus hinzufügen"`
 
-![Markierter Weg über Administration und Prüfungsverwaltung zum Tab Konfiguration Prüfungsmodus, dort der Button Prüfungsmodus hinzufügen](assets/SEB_new_assessment_mode_v1_de.png){ class="shadow lightbox" title="Prüfungsverwaltung im Kurs" }
+![Markierter Weg über Administration und Prüfungsverwaltung zum Segment Konfiguration Prüfungsmodus, dort der Button Prüfungsmodus hinzufügen](assets/SEB_new_assessment_mode_v1_de.png){ class="shadow lightbox" title="Prüfungsverwaltung im Kurs" }
 
 Arbeiten Sie im Kurs mit Terminen, können Sie stattdessen einen Termin als Prüfung markieren: im 3-Punkte-Menü des Termins mit "Als Prüfung markieren". Der Prüfungsmodus übernimmt dann Datum, Zeit und Teilnehmende aus dem Termin. Sein Dialog hat keine Tabs, und die Art der SEB-Konfiguration gibt die System-Administration für alle Kurse vor. Die Schritte 3 und 4 gelten für diesen Weg deshalb nicht: [Prüfungsmodus aus einem Termin](../../manual_user/learningresources/Assessment_mode.de.md#exam_from_event)
 
@@ -77,7 +77,7 @@ Arbeiten Sie im Kurs mit Terminen, können Sie stattdessen einen Termin als Prü
 
 In einem Prüfungsmodus ist die Verwendung des SEB optional. Wird es gewünscht, aktivieren Sie diese Option unter<br>
 
-`Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungsmodus" > Modus auswählen/bearbeiten > Tab "Safe Exam Browser"`
+`Kurs > Administration > Prüfungsverwaltung > Segment "Konfiguration Prüfungsmodus" > Modus auswählen/bearbeiten > Tab "Safe Exam Browser"`
 
 ![Markierter Tab Safe Exam Browser mit dem ausgeschalteten Schalter Safe Exam Browser verwenden, weitere Optionen erscheinen erst danach](assets/SEB_activate_v1_de.png){ class="shadow lightbox" title="Tab Safe Exam Browser im Dialog einer Prüfung" }
 
@@ -275,9 +275,9 @@ Vergessen Sie nicht die Konfiguration zu speichern!
 Ist die Konfiguration abgeschlossen (Schritt 5), kehren Sie zum Exportieren der Konfigurationsdatei zurück zur vorherigen Ebene **"Prüfungsverwaltung"**, in der alle Prüfungsmodi aufgelistet sind.
 
 Klicken Sie dort beim betreffenden Prüfungsmodus auf<br>
-`Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungsmodus" > Icon "Herunterladen"`
+`Kurs > Administration > Prüfungsverwaltung > Segment "Konfiguration Prüfungsmodus" > Icon "Herunterladen"`
 
-![Markiertes Download-Icon in der Spalte SEB einer Prüfungsmodus-Zeile mit dem Tooltip SEB-Konfiguration herunterladen](assets/SEB_configfile_download_v1_de.png){ class="shadow lightbox" title="Tab Konfiguration Prüfungsmodus" }
+![Markiertes Download-Icon in der Spalte SEB einer Prüfungsmodus-Zeile mit dem Tooltip SEB-Konfiguration herunterladen](assets/SEB_configfile_download_v1_de.png){ class="shadow lightbox" title="Segment Konfiguration Prüfungsmodus" }
 
 Beispiel: SEBClientSettings.seb
 
@@ -307,10 +307,10 @@ Damit die Prüfungsteilnehmer:innen einen Test im SEB starten können, müssen s
 ## Starten der Prüfung durch Betreuer:innen
 
 Der Start und die Dauer der Prüfung wird durch die Angabe in der Konfiguration des [Prüfungsmodus](../../manual_user/learningresources/Assessment_mode.de.md) bestimmt. Wird ein manueller Start durch Betreuer:innen gewünscht, kann der Prüfungsmodus unter 
-`Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungsmodus"` 
+`Kurs > Administration > Prüfungsverwaltung > Segment "Konfiguration Prüfungsmodus"` 
 durch Klicken auf den **Starten-Button** begonnen werden. 
 
-![Markierte Spalte Art des Beginns/Endes mit dem Wert manuell und daneben der markierte Button Starten in der Spalte Prüfung starten](assets/SEB_start_assessment_mode_v1_de.png){ class="shadow lightbox" title="Tab Konfiguration Prüfungsmodus" }
+![Markierte Spalte Art des Beginns/Endes mit dem Wert manuell und daneben der markierte Button Starten in der Spalte Prüfung starten](assets/SEB_start_assessment_mode_v1_de.png){ class="shadow lightbox" title="Segment Konfiguration Prüfungsmodus" }
 
 [Zum Seitenanfang ^](#SEB)
 
@@ -393,15 +393,15 @@ oder
 
 Der SEB wird im Rahmen eines **Prüfungsmodus** in OpenOlat verwendet. Wird der Prüfungsmodus beendet, wird auch der SEB beendet.
 Das automatische Beenden eines Prüfungsmodus wird konfiguriert unter<br> 
-`Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungsmodus"`
+`Kurs > Administration > Prüfungsverwaltung > Segment "Konfiguration Prüfungsmodus"`
 
 ### Prüfung manuell beenden (Prüfung gleichzeitig für alle Beenden, durch Betreuer:innen)
 
 Es gilt auch hier: Wird der **Prüfungsmodus** durch den/die Betreuer:in beendet, wird auch der SEB beendet. Das manuelle Beenden eines laufenden Prüfungsmodus erfolgt durch Betreuer:innen unter<br>
-`Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungsmodus"`<br> 
+`Kurs > Administration > Prüfungsverwaltung > Segment "Konfiguration Prüfungsmodus"`<br> 
 Sobald ein Prüfungsmodus aktiviert wurde, wird ein Button "Beenden" bzw "Prüfung beenden" angezeigt. Klicken Sie einen der beiden Buttons. Anschliessend wechselt der Status des Prüfungsmodus auf "Beendet".
 
-![Markiertes Statusband einer laufenden Prüfung mit dem Button Prüfung beenden, in der Liste die Status Laufend und Beendet sowie der Button Beenden](assets/SEB_quit_exam_mode_v1_de.png){ class="shadow lightbox" title="Tab Konfiguration Prüfungsmodus" }
+![Markiertes Statusband einer laufenden Prüfung mit dem Button Prüfung beenden, in der Liste die Status Laufend und Beendet sowie der Button Beenden](assets/SEB_quit_exam_mode_v1_de.png){ class="shadow lightbox" title="Segment Konfiguration Prüfungsmodus" }
 
 
 ### Individuelles Beenden per Exit-Link
@@ -418,7 +418,7 @@ Wurde es entsprechend konfiguriert (siehe [Schritt 4](#SEB_configuration)), wird
 
 Durch Verwendung des SEB können alle anderen Aktivitäten auf dem Computer auch während der Einsichtnahme in die Prüfungsergebnisse gesperrt werden.
 
-Sie aktivieren den SEB für eine Einsichtnahme im Ablaufschema der Prüfungseinsicht, nicht im Prüfungsmodus. Öffnen Sie dazu als Kursbesitzer:in `Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungseinsicht"`, wählen Sie ein Ablaufschema und schalten Sie im Tab "Safe Exam Browser (SEB)" den Schalter **"Safe Exam Browser verwenden"** ein. Danach wählen Sie die SEB-Konfiguration und die Vorlage.
+Sie aktivieren den SEB für eine Einsichtnahme im Ablaufschema der Prüfungseinsicht, nicht im Prüfungsmodus. Öffnen Sie dazu als Kursbesitzer:in `Kurs > Administration > Prüfungsverwaltung > Segment "Konfiguration Prüfungseinsicht"`, wählen Sie ein Ablaufschema und schalten Sie im Tab "Safe Exam Browser (SEB)" den Schalter **"Safe Exam Browser verwenden"** ein. Danach wählen Sie die SEB-Konfiguration und die Vorlage.
 
 [zu den Details > ](../../manual_user/learningresources/Assessment_inspection.de.md#seb_tab)<br>
 [Zum Seitenanfang ^](#SEB)

@@ -97,7 +97,7 @@ Wie Punkte, Erfolgsstatus, Rangliste, Badges und Zertifikat aufeinander aufbauen
 
 | Punkte | Noten | Leistungsnachweise | Badges, kursbezogen | Globale Badges | Zertifikate | Kreditpunkte |
 | -------| ----- | ------------------ | ------------------- | -------------- | ----------- | ------------ |
-| Durch Autor:innen beim Erstellen der Fragen und Kursbausteine | Im Kurseditor im Kursbaustein mit der Option "Bewertung mit Einstufung/Noten", Bewertungssysteme in der System-Administration unter `Administration > e-Assessment > Einstufung/Noten` | Option "Leistungsnachweis den Teilnehmer:innen anzeigen" unter `Kurs > Administration > Einstellungen > Tab "Bewertung"` | Durch Kursbesitzer:innen im Kurseditor (Tab "Badges") oder unter `Kurs > Administration > Badges` | In der System-Administration unter `Administration > e-Assessment > OpenBadges > Tab "Globale Badges"` | Abschnitt "Zertifikat" unter `Kurs > Administration > Einstellungen > Tab "Bewertung"` | Kreditpunktesysteme in der System-Administration unter `Administration > e-Assessment > Kreditpunkte`, Vergabe je Kurs unter `Kurs > Administration > Einstellungen > Tab "Bewertung"` |
+| Durch Autor:innen beim Erstellen der Fragen und Kursbausteine | Im Kurseditor im Kursbaustein mit der Option "Bewertung mit Einstufung/Noten", Bewertungssysteme in der System-Administration unter `Administration > e-Assessment > Einstufung/Noten` | Option "Leistungsnachweis den Teilnehmer:innen anzeigen" unter `Kurs > Administration > Einstellungen > Tab "Bewertung"` | Durch Kursbesitzer:innen im Kurseditor (Tab "Badges") oder unter `Kurs > Administration > Badges` | In der System-Administration unter `Administration > e-Assessment > OpenBadges > Segment "Globale Badges"` | Abschnitt "Zertifikat" unter `Kurs > Administration > Einstellungen > Tab "Bewertung"` | Kreditpunktesysteme in der System-Administration unter `Administration > e-Assessment > Kreditpunkte`, Vergabe je Kurs unter `Kurs > Administration > Einstellungen > Tab "Bewertung"` |
 
 
 
@@ -325,7 +325,7 @@ Der Ablauf folgt der Bewertung von unten nach oben. Bei einem unerwarteten Ergeb
 
 Eine Testquittung ist eine digital signierte Bestätigung über einen abgeschlossenen Testversuch. Sie belegt später, was die teilnehmende Person zu welchem Zeitpunkt abgegeben hat. Autor:innen aktivieren sie in den Testeinstellungen mit der Option "Testquittung erstellen". Nach Beenden des Tests können die Teilnehmenden die Testquittung herunterladen, mit der Option "Testquittung per Mail schicken" erhalten sie sie zusätzlich per E-Mail. Betreuer:innen prüfen eine Testquittung im Bewertungswerkzeug mit "Testquittung validieren".
 
-Voraussetzung ist, dass Systemadministrator:innen die Testquittung in der System-Administration unter `Administration > e-Assessment > Test` im Tab "QTI" eingerichtet haben.
+Voraussetzung ist, dass Systemadministrator:innen die Testquittung in der System-Administration unter `Administration > e-Assessment > Test` im Segment "QTI" eingerichtet haben.
 
 [Mehr zur Testquittung >](../../manual_user/learningresources/Test_settings.de.md#digital_signature)<br>
 [Mehr zum Validieren der Testquittung >](../../manual_user/learningresources/Assessing_tests.de.md)<br>

@@ -35,7 +35,7 @@ The management of assessment mode and assessment inspection.
 
 ??? note "Assessment management in detail"
 
-    The management of assessment mode and assessment inspection. In the course it is the tool of the course administration with the two tabs assessment mode and assessment inspection. In the administration under e-Assessment it lists the assessment modes of all courses and holds the settings.
+    The management of assessment mode and assessment inspection. In the course it is the tool of the course administration with the two segments assessment mode and assessment inspection. In the administration under e-Assessment it lists the assessment modes of all courses and holds the settings.
 
     **German:** Prüfungsverwaltung
 

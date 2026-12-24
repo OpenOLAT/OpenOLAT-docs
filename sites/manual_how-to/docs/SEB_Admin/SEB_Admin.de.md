@@ -71,9 +71,9 @@ Laden Sie den Browser auf der [Website des Herstellers (ETH Zürich)](http://www
 ### Schritt 2: Prüfungsmodus einschalten {: #activate_assessment_mode}
 
 Der Safe Exam Browser wird immer im Rahmen eines Prüfungsmodus verwendet. Deshalb ist die Aktivierung des Prüfungsmodus Voraussetzung. Sie nehmen diese in der System-Administration vor unter:<br>
-`Administration > e-Assessment > Prüfungsverwaltung > Tab "Prüfungsverwaltung Konfiguration"`
+`Administration > e-Assessment > Prüfungsverwaltung > Segment "Prüfungsverwaltung Konfiguration"`
 
-![Schalter "Prüfungsmodus einschalten" eingeschaltet im Tab Prüfungsverwaltung Konfiguration](assets/SEB_Admin_step2_v1_de.png){ class="shadow lightbox" title="Prüfungsverwaltung in der System-Administration" }
+![Schalter "Prüfungsmodus einschalten" eingeschaltet im Segment Prüfungsverwaltung Konfiguration](assets/SEB_Admin_step2_v1_de.png){ class="shadow lightbox" title="Prüfungsverwaltung in der System-Administration" }
 
 [Zum Seitenanfang ^](#SEB_admin)
 
@@ -87,9 +87,9 @@ Als Systemadministrator:in können Sie systemweit die Verwendung einer bestimmte
 Es kann pro Betriebssystem eine eigene Mindestversion festgelegt werden.
 
 Die Einstellung nehmen Sie in der System-Administration vor unter:<br>
-`Administration > e-Assessment > Prüfungsverwaltung > Tab "Safe-Exam-Browser-Versionen"`
+`Administration > e-Assessment > Prüfungsverwaltung > Segment "Safe-Exam-Browser-Versionen"`
 
-![Schalter "Mindest SEB Version erzwingen" eingeschaltet, mit den Mindestversionen für Windows, Mac und iOS](assets/SEB_Admin_step3_v1_de.png){ class="shadow lightbox" title="Tab Safe Exam Browser Versionen" }
+![Schalter "Mindest SEB Version erzwingen" eingeschaltet, mit den Mindestversionen für Windows, Mac und iOS](assets/SEB_Admin_step3_v1_de.png){ class="shadow lightbox" title="Segment Safe-Exam-Browser-Versionen" }
 
 
 !!! note "Hinweis"
@@ -126,12 +126,12 @@ Klären Sie als Systemadministrator:in mit den Prüfungsverantwortlichen ab, ob 
 ### Schritt 6: SEB-Konfigurationsvorlage bereitstellen {: #SEB_config_file} 
 
 Sollen Konfigurationsvorlagen verwendet werden (Abklärung Schritt 5), können nun die in Schritt 4 gemachten Abklärungen in verschiedenen Konfigurationsvorlagen beschrieben und abgelegt werden. In der System-Administration unter
-`Administration > e-Assessment > Prüfungsverwaltung > Tab "Safe-Exam-Browser-Konfiguration"` können Sie auf 2 Arten eine Konfigurationsvorlage bereitstellen:
+`Administration > e-Assessment > Prüfungsverwaltung > Segment "Safe-Exam-Browser-Konfiguration"` können Sie auf 2 Arten eine Konfigurationsvorlage bereitstellen:
 
 - durch Erstellen einer Vorlage direkt in OpenOlat
 - durch Import einer .seb-Datei
 
-![Buttons "Vorlage erstellen" und "SEB-Datei importieren" markiert](assets/SEB_Admin_step6_create_import_v1_de.png){ class="shadow lightbox" title="Tab Safe Exam Browser Konfiguration" }
+![Buttons "Vorlage erstellen" und "SEB-Datei importieren" markiert](assets/SEB_Admin_step6_create_import_v1_de.png){ class="shadow lightbox" title="Segment Safe-Exam-Browser-Konfiguration" }
 
 #### Variante 1:
 
@@ -145,22 +145,22 @@ Alternativ können Sie auch eine unverschlüsselte .seb-Datei als Vorlage import
 
 #### Liste der Vorlagen
 
-Alle erstellten oder importierten Konfigurationsvorlagen werden unter dem Tab "Safe-Exam-Browser-Konfiguration" aufgelistet und können durch Systemadministrator:innen bearbeitet, aktiviert/deaktiviert oder als Standard gesetzt werden.
+Alle erstellten oder importierten Konfigurationsvorlagen werden im Segment "Safe-Exam-Browser-Konfiguration" aufgelistet und können durch Systemadministrator:innen bearbeitet, aktiviert/deaktiviert oder als Standard gesetzt werden.
 
 !!! info "Spalten der Vorlagenliste"
 
-    ![Vorlagenliste mit den Spalten Name, Typ, Status, Standard und #Verwendungen](assets/SEB_Admin_step6_list_v1_de.png){ class="shadow lightbox" title="Tab Safe Exam Browser Konfiguration" }
+    ![Vorlagenliste mit den Spalten Name, Typ, Status, Standard und #Verwendungen](assets/SEB_Admin_step6_list_v1_de.png){ class="shadow lightbox" title="Segment Safe-Exam-Browser-Konfiguration" }
 
     **Spalte Typ**<br>
     Sie sehen in dieser Spalte, wie die Vorlage entstanden ist:<br>
-    Formular -> Diese Vorlage wurde direkt in OpenOlat erstellt (siehe Variante 1)<br>
-    SEB-Datei -> Diese Vorlage wurde importiert (Variante 2). 
+    Formular -> Diese Vorlage wurde direkt in OpenOlat erstellt (oben Variante 1)<br>
+    SEB-Datei -> Diese Vorlage wurde importiert (oben Variante 2). 
 
     **Spalte Status**<br>
     Eine Konfigurationsvorlage kann entweder den Status "Aktiv" oder "Inaktiv" haben.
 
     **Spalte "Standard"**<br>
-    Dieser Spalte entnehmen Sie, welche Vorlagen Sie via 3-Punkte-Icon als Standard gesetzt haben.
+    Genau eine Vorlage ist der Standard. Sie ist vorausgewählt, sobald jemand den Safe Exam Browser in einem Prüfungsmodus einschaltet. Eine andere Vorlage bestimmen Sie über das 3-Punkte-Icon mit "Als Standard setzen".
 
     **Spalte Verwendungen**<br>
     Hier wird Ihnen angezeigt, wie oft eine Vorlage bereits von Autor:innen in Prüfungskursen verwendet wird. 
@@ -186,29 +186,18 @@ Alle erstellten oder importierten Konfigurationsvorlagen werden unter dem Tab "S
 Für alle, die mit dem [Modul "Termine und Absenzen"](../../manual_admin/administration/Modules_Events_and_Absences.de.md) arbeiten:<br>
 Der Prüfungsmodus und die SEB-Konfiguration können auch direkt auf einem Termin konfiguriert werden.
 
-Als Systemadministrator:in nehmen Sie die grundsätzliche Aktivierung des Moduls "Termine und Absenzen" in der System-Administration vor unter: `Administration > Module > Termine und Absenzen > Tab Konfiguration`.<br>
-In diesem Tab legen Sie im Abschnitt "Konfiguration auf Kursebene" mit der Einstellung ["Safe Exam Browser - Art der Benutzung"](../../manual_admin/administration/Modules_Events_and_Absences.de.md#seb_type_of_use) fest, woher Prüfungen aus Terminen die Einstellungen des Safe Exam Browser beziehen: "Mit manuellen Keys" oder "Aus Vorlage (empfohlen)". Ausserdem bestimmen Sie dort, ob es eine herunterladbare Konfigurationsdatei gibt.
+Als Systemadministrator:in nehmen Sie die grundsätzliche Aktivierung des Moduls "Termine und Absenzen" in der System-Administration vor unter: `Administration > Module > Termine und Absenzen > Segment "Konfiguration"`.<br>
+Bestimmen Sie dort auch, woher Prüfungen aus Terminen die Einstellungen des Safe Exam Browser beziehen. Die Einstellung heisst ["Safe Exam Browser - Art der Benutzung"](../../manual_admin/administration/Modules_Events_and_Absences.de.md#seb_type_of_use) und steht im Abschnitt "Konfiguration auf Kursebene":
 
-Kursbesitzer:innen aktivieren/erstellen normalerweise die SEB-Konfiguration unter<br> 
-`Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungsmodus" > Modus auswählen und Icon zum Bearbeiten klicken > Tab "Safe Exam Browser"`<br> Siehe [Erstellung der Konfigurationsdatei >](#create_config_file)<br>
-Über `Kurs > Administration > Termine und Absenzen > Tab Termine` entsteht ein Prüfungsmodus aus einem Termin. Dessen Dialog ist kürzer und hat keine Auswahl "SEB-Konfiguration": [Prüfungsmodus aus einem Termin](../../manual_user/learningresources/Assessment_mode.de.md#exam_from_event)
+- **Aus Vorlage (empfohlen):** Wer einen Termin als Prüfung markiert, wählt eine Ihrer aktiven Vorlagen aus. Sie bestimmen zusätzlich, ob es eine herunterladbare Konfigurationsdatei gibt.
+- **Mit manuellen Keys:** Sie tragen die Schlüssel der erlaubten SEB-Konfigurationen selbst ein, siehe [Key](#SEB_key).
 
-- Nachdem Sie einen Termin erstellt haben, wählen Sie bei diesem unter den 3 Punkten die Option "Als Prüfung markieren".
-(Wurde der Termin bereits als Prüfung markiert, erhalten Sie unter den 3 Punkten die Option "Prüfung editieren".)
-- In der Maske, die sich daraufhin öffnet, aktivieren Sie den Toggle-Button "Safe Exam Browser verwenden".
-- Sobald der SEB aktiviert ist, können Sie eine der bereitgestellten Konfigurationen auswählen.
+Die Einstellung gilt für Prüfungen aus Terminen. Bei einem Prüfungsmodus, den Kursbesitzer:innen direkt in der Prüfungsverwaltung des Kurses anlegen, wählen sie die Art pro Prüfung im Feld "SEB-Konfiguration".
 
-!!! note "Hinweis"
+Was Sie bei Rückfragen aus den Kursen brauchen:
 
-    Der Umschalter im Modul "Termine und Absenzen" steuert ausschliesslich den Weg über einen Termin. Ein direkt angelegter Prüfungsmodus ignoriert ihn vollständig.
-
-
-!!! note "Hinweis"
-
-    In OpenOlat gibt es verschiedene Termine:<br> 
-    Ein Termin kann (z.B. in Projekten) mehrere zugeordnete Eigenschaften haben.<br>
-    Daneben gibt es auch Termine, die lediglich Kalendereinträge sind.<br>
-    Im Zusammenhang mit dem Modul "Termine und Absenzen" haben Sie es immer mit Terminen der ersten Kategorie zu tun, bei denen weitere Eigenschaften angehängt sind.
+- Direkt angelegter Prüfungsmodus: [Erstellung der Konfigurationsdatei](#create_config_file)
+- Prüfungsmodus aus einem Termin: [Termin als Prüfung markieren](#mark_course_as_assessment) und [Prüfungsmodus aus einem Termin](../../manual_user/learningresources/Assessment_mode.de.md#exam_from_event)
 
 
 [Zum Seitenanfang ^](#SEB_admin)
@@ -225,7 +214,7 @@ Als Systemadministrator:in sollen Sie möglicherweise Fragen von Autor:innen bea
 ### (durch Kursbesitzer:in) Prüfungsmodus erstellen {: #create_assessment_mode}
 
 Als Autor:in des OpenOlat-Prüfungskurses erstellen Sie einen Prüfungsmodus unter<br> 
-`Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungsmodus" > Button "Prüfungsmodus hinzufügen"`
+`Kurs > Administration > Prüfungsverwaltung > Segment "Konfiguration Prüfungsmodus" > Button "Prüfungsmodus hinzufügen"`
 
 [Zum Seitenanfang ^](#SEB_admin)
 
@@ -234,7 +223,7 @@ Als Autor:in des OpenOlat-Prüfungskurses erstellen Sie einen Prüfungsmodus unt
 ### (durch Kursbesitzer:in) Erstellung der Konfigurationsdatei {: #create_config_file}
 
 Autor:innen erstellen im Kurs (ggf. mit Hilfe der Konfigurationsvorlage) eine Konfigurationsdatei 
-unter `Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungsmodus" > Modus auswählen/bearbeiten > Tab "Safe Exam Browser"`
+unter `Kurs > Administration > Prüfungsverwaltung > Segment "Konfiguration Prüfungsmodus" > Modus auswählen/bearbeiten > Tab "Safe Exam Browser"`
 
 Siehe [Schritt 4: Konfiguration (für Kursbesitzer:innen) >](../../manual_how-to/SEB/SEB.de.md#SEB_configuration)
 
@@ -254,7 +243,7 @@ Einen Termin als Prüfung markieren können
 
 Principals sehen die Terminliste, erhalten den Eintrag aber nicht.
 
-Den Eintrag "Als Prüfung markieren" finden Sie im 3-Punkte-Menü eines Termins, und zwar an drei Orten: in der Kurs-Toolbar beim Icon "Termine", unter `Kurs > Administration > Termine und Absenzen` und für Dozent:innen zusätzlich unter `Coaching > Termine / Absenzen > Tab "Termine"`.
+Den Eintrag "Als Prüfung markieren" finden Sie im 3-Punkte-Menü eines Termins, und zwar an drei Orten: in der Kurs-Toolbar beim Icon "Termine", unter `Kurs > Administration > Termine und Absenzen` und für Dozent:innen zusätzlich unter `Coaching > Termine / Absenzen > Segment "Termine"`.
 
 Voraussetzungen, damit sie angezeigt wird, sind:
 
@@ -296,13 +285,13 @@ Damit nur der richtige abgeriegelte Browser auf die Prüfung zugreifen darf, bra
 
 **Variante A, "Mit manuellen Keys":**<br>
 Es wird von Hand ein Schlüssel (Key) hinterlegt. Das ist eine Art Passwort/Prüfsumme. Nur wer diesen Schlüssel kennt, kommt in die Prüfung.<br>
-Die Eingabe eines systemweiten Vorgabewertes ist in der System-Administration möglich unter `Administration > Module > Termine und Absenzen > Tab Konfiguration > im Feld "Safe Exam Browser Key"`. (Das Feld wird angezeigt, sobald als Art der Benutzung "manuelle Keys" gewählt wurde.)<br> 
+Die Eingabe eines systemweiten Vorgabewertes ist in der System-Administration möglich unter `Administration > Module > Termine und Absenzen > Segment "Konfiguration" > im Feld "Safe Exam Browser Key"`. (Das Feld wird angezeigt, sobald als Art der Benutzung "manuelle Keys" gewählt wurde.)<br> 
 Kursbesitzer:innen finden diesen Schlüssel dann im Kurs unter `Kurs > Administration > Einstellungen > Tab Durchführung > im Feld "Safe Exam Browser Key"`. (Das Feld wird angezeigt, sobald systemweit ein manueller Key vorgegeben wurde.)<br>
 
 
 **Variante B, "Aus Vorlage (empfohlen)":**<br>
 Eine Konfigurationsvorlage kann den Schlüssel auch mitbringen. Statt eines manuell hinterlegten Schlüssels wird ein Schlüssel benutzt, der in einer fertigen Konfigurationsvorlage enthalten ist. Das ist die von OpenOlat empfohlene, komfortablere Methode.<br>
-Ob der Key in der Vorlage enthalten sein soll, wird in der System-Administration festgelegt unter `Administration > Module > Termine und Absenzen > Tab Konfiguration > "Safe Exam Browser - Art der Benutzung"`
+Ob der Key in der Vorlage enthalten sein soll, wird in der System-Administration festgelegt unter `Administration > Module > Termine und Absenzen > Segment "Konfiguration" > "Safe Exam Browser - Art der Benutzung"`
 
 [Siehe Schritt 7 ^](#SEB_module_events)
 

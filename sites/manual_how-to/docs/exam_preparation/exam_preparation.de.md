@@ -71,7 +71,7 @@ Melden sich die Teilnehmenden selbst zur Prüfung oder zu einem von mehreren Pr�
 2. Legen Sie im Tab "Konfiguration" unter "Lerngruppen" mit "Erstellen" je Prüfungstermin eine Gruppe an.
 3. Begrenzen Sie bei jeder Gruppe die Plätze mit "Vorgesehene Anzahl Teilnehmende", bei Bedarf mit "Warteliste": `Gruppe > Administration > Beschreibung`.
 4. Publizieren Sie den Kurs. Die Teilnehmenden melden sich im Kursbaustein mit "Einschreiben" an.
-5. Wählen Sie im [Prüfungsmodus](../../manual_user/learningresources/Assessment_mode.de.md) im Tab "Zugang" unter "Teilnehmende" die Option "Nur Gruppenteilnehmende" und über "Gruppen auswählen" die Gruppe des Termins: `Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungsmodus"`.
+5. Wählen Sie im [Prüfungsmodus](../../manual_user/learningresources/Assessment_mode.de.md) im Tab "Zugang" unter "Teilnehmende" die Option "Nur Gruppenteilnehmende" und über "Gruppen auswählen" die Gruppe des Termins: `Kurs > Administration > Prüfungsverwaltung > Segment "Konfiguration Prüfungsmodus"`.
 
 Finden mehrere Prüfungstermine gleichzeitig statt, legen Sie je Gruppe einen eigenen Prüfungsmodus an.
 
@@ -84,7 +84,7 @@ Finden mehrere Prüfungstermine gleichzeitig statt, legen Sie je Gruppe einen ei
 
 Ja. Bei diesen zwei Wegen gilt der Test weiterhin als "unbenutzt", und Sie können ihn danach uneingeschränkt bearbeiten:
 
-* **Selbst durchspielen:** Öffnen Sie als Besitzer:in die Test-Lernressource direkt, oder wählen Sie im Kurs beim Kursbaustein "Test" den Tab "Vorschau".
+* **Selbst durchspielen:** Öffnen Sie als Besitzer:in die Test-Lernressource direkt, oder wählen Sie im Kurs beim Kursbaustein "Test" das Segment "Vorschau".
 * **Durch andere testen lassen:** Kopieren Sie die Test-Lernressource im Autorenbereich und lassen Sie die ausgewählten Personen mit der Kopie testen.
 
 !!! warning "Achtung"
@@ -104,11 +104,11 @@ Der Start und die Dauer der Prüfung wird durch die Angaben in der Konfiguration
 
 Ein Prüfungsmodus kann automatisch oder manuell aktiviert und deaktiviert werden. Dies wird von Autor:innen voreingestellt.
 Für automatischen Start und Ende muss ein entsprechendes Zeitfenster eingerichtet werden unter:<br>
-`Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungsmodus"`
+`Kurs > Administration > Prüfungsverwaltung > Segment "Konfiguration Prüfungsmodus"`
 
 Soll eine Person die Prüfung von Hand starten, zum Beispiel die Aufsicht im Prüfungsraum, wählen Sie bei "Art des Beginns/Endes" die Option "Manuell". Ab dem Prüfungstag startet sie die Prüfung mit dem Button "Prüfung starten" im Bewertungswerkzeug oder mit dem Button "Starten" in der Prüfungsverwaltung:<br>
 `Kurs > Administration > Bewertungswerkzeug`<br>
-`Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungsmodus"`<br>
+`Kurs > Administration > Prüfungsverwaltung > Segment "Konfiguration Prüfungsmodus"`<br>
 Nach dem Start steht an derselben Stelle der Button "Prüfung beenden" bzw. "Beenden". Nach dem Klick wechselt der Status des Prüfungsmodus auf "Beendet".
 
 Betreuer:innen sehen diese Buttons nur mit einem zusätzlichen Recht. Wer die Buttons sieht und welches Recht die Aufsicht braucht, beschreibt der Abschnitt [Wer eine Prüfung manuell starten und beenden kann](../../manual_user/learningresources/Assessment_mode.de.md#start_stop_rights).
@@ -124,12 +124,12 @@ Planen Sie eine Online-Prüfung, legen Sie vier Zeitangaben an verschiedenen Ste
 ![Zeitstrahl der Prüfungszeiten: mit Zusatzzeit enden Test und Prüfungsmodus für eine Person später](assets/exam_preparation_times_timeline_v1_de.svg){ class="shadow lightbox" title="Die Zeiten einer Prüfung im Überblick" }
 
 - **Prüfungsmodus**: Beginn und Ende legen fest, wie lange die Teilnehmenden in OpenOlat nur die Prüfung erreichen. Die Vorlaufzeit sperrt OpenOlat schon vor dem Beginn, die Nachlaufzeit noch nach dem Ende. Endet der Prüfungsmodus automatisch, schliesst OpenOlat laufende Tests nicht ab. Beim manuellen Beenden zieht OpenOlat die laufenden Tests ein, solange im Dialog "Prüfung beenden" die vorausgewählte Option "Tests für beendete Prüfungen automatisch einziehen" gesetzt bleibt.<br>
-`Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungsmodus"`
+`Kurs > Administration > Prüfungsverwaltung > Segment "Konfiguration Prüfungsmodus"`
 - **Testzeitraum**: In diesem Zeitraum können die Teilnehmenden den Test starten. Zur Bis-Zeit beendet OpenOlat den Test, auch wenn die Zeitbeschränkung noch nicht abgelaufen ist.<br>
 `Kurs > Administration > Kurseditor > Kursbaustein "Test" > Tab "Test-Konfiguration" > "Testzeitraum festlegen"`
 - **Zeitbeschränkung**: So lange dauert ein Testversuch höchstens. Sie wird in der Test-Lernressource festgelegt und kann im Kursbaustein übersteuert werden.
 - **Verlängerung und Nachteilsausgleich**: Beide geben einer einzelnen Person mehr Zeit. Für diese Person enden der Test und der Prüfungsmodus um dieselbe Zeit später, auch nach der Bis-Zeit des Testzeitraums. Haben Sie beides vergeben, zählen die Minuten zusammen. Ein Nachteilsausgleich gilt für jeden Testversuch der Person, eine Verlängerung nur für den laufenden Testversuch.<br>
-`Kurs > Administration > Bewertungswerkzeug > Kursbaustein "Test" > Tab "Teilnehmer:innen"`
+`Kurs > Administration > Bewertungswerkzeug > Kursbaustein "Test" > Segment "Teilnehmer:innen"`
 
 !!! info "Wichtig"
 
@@ -146,7 +146,10 @@ Ihre Reaktion auf diese Situation hängt davon ab, wie Sie die Prüfung geplant 
 - Wurde ein automatischer Beginn und ein automatisches Beenden der Prüfung eingerichtet?
 - Kommen alle Teilnehmenden zu spät oder handelt es sich um eine Einzelperson? 
 
-Wenn **alle** Prüfungsteilnehmer:innen später beginnen, kann evtl. noch das voreingestellte automatische Beenden der Prüfung angepasst werden. Dann gelten für alle Teilnehmenden die gleichen Einstellungen. Bei manuellem, verspätetem Start bleibt die konfigurierte Dauer gleich, das Ende verschiebt sich entsprechend nach hinten.
+Beginnen **alle** Prüfungsteilnehmer:innen später, hängt das Vorgehen von der Art des Beginns ab:
+
+- **Manueller Beginn:** Starten Sie die Prüfung später. Sie läuft über die ganze konfigurierte Dauer, das Ende verschiebt sich entsprechend nach hinten.
+- **Automatischer Beginn:** Passen Sie Beginn und Ende an, bevor der Prüfungsmodus startet. Den Weg dorthin zeigt [Was tue ich, wenn der Prüfungsmodus fehlerhaft konfiguriert ist?](#wrong_config_assessment_mode)
 
 Kommen **einzelne Teilnehmer:innen** zu spät, liegt es im Ermessen der Aufsichtsperson, individuelle Verlängerung zu gewähren. 
 
@@ -154,21 +157,26 @@ Kommen **einzelne Teilnehmer:innen** zu spät, liegt es im Ermessen der Aufsicht
 
 - Öffnen Sie das Bewertungswerkzeug unter `Kurs > Administration > Bewertungswerkzeug`.
 - Wählen Sie dort den Test-Kursbaustein.
-- Als Betreuer:in finden Sie im Tab "Teilnehmer:innen" alle Prüfungsteilnehmer:innen mit ihrem Status angezeigt.
+- Als Betreuer:in finden Sie im Segment "Teilnehmer:innen" alle Prüfungsteilnehmer:innen mit ihrem Status angezeigt.
 - Selektieren Sie bei allen betroffenen Personen die Checkbox in der ersten Spalte. Sobald mindestens eine Person ausgewählt ist, werden Ihnen über der Liste zusätzliche Buttons angezeigt.
 - Wählen Sie den Button "Verlängern".
 - Geben Sie die Verlängerungszeit in Minuten an. 
 
 !!! info "Hinweis zur Verlängerungszeit"
 
-    Die Verlängerungszeit kann nur Personen gewährt werden, die den Test bereits gestartet haben.<br> 
+    Verlängern können Sie, sobald die Person den Test gestartet hat.<br> 
     Sie gilt für alle ausgewählten Personen gleich.
 
 - Für Einzelpersonen finden Sie unter den 3 Punkten am Ende einer Zeile auch die Option "Testzeit verlängern". 
 
 **Vorgehen Variante 2:**
 
-Sie können die Prüfung auch wie geplant durchführen und Sie lassen auch eine automatische Beendigung durch OpenOlat zu. Nach dem Beenden können alle nicht betroffenen Personen den Prüfungsraum verlassen. Anschliessend können Sie als Betreuer:in im Bewertungswerkzeug für die betreffenden Einzelpersonen die geschlossene Prüfung manuell erneut öffnen und sie nach einer bestimmten Zeit auch manuell beenden.
+Sie lassen die Prüfung wie geplant enden und geben den Verspäteten danach zusätzliche Zeit:
+
+- Nach dem Ende verlassen alle übrigen Personen den Prüfungsraum.
+- Öffnen Sie als Betreuer:in im Bewertungswerkzeug beim Test-Kursbaustein das Segment "Teilnehmer:innen".
+- Wählen Sie bei der verspäteten Person unter den 3 Punkten am Ende der Zeile "Beendeten Testdurchlauf wieder öffnen".
+- Ist die zusätzliche Zeit um, wählen Sie am gleichen Ort "Laufenden Test einziehen".
 
 [zum Seitenanfang ^](#exam_preparation)
 
@@ -210,11 +218,11 @@ Evtl. können Sie auch im Prüfungskurs selbst einen Hinweis auf das Vorgehen im
 
 ## Was tue ich, wenn Teilnehmende einen Test versehentlich zu früh beenden und ihn nicht mehr starten können? {: #reset_trials}
 
-Wurde konfiguriert, dass nur 1 Lösungsversuch möglich ist, kann es passieren, dass Teilnehmende nach einem versehentlichen (zu frühen) Beenden den Test nicht mehr starten können. Gehen Sie in diesem Fall folgendermassen vor:
+Ist nur 1 Lösungsversuch eingestellt, ist er nach dem versehentlichen Beenden verbraucht. So geben Sie der Person einen neuen Versuch:
 
 - Öffnen Sie das Bewertungswerkzeug unter `Kurs > Administration > Bewertungswerkzeug`.
 - Wählen Sie dort den Test-Kursbaustein.
-- Als Betreuer:in finden Sie im Tab "Teilnehmer:innen" alle Prüfungsteilnehmer:innen mit ihrem Status angezeigt.
+- Als Betreuer:in finden Sie im Segment "Teilnehmer:innen" alle Prüfungsteilnehmer:innen mit ihrem Status angezeigt.
 - Klicken Sie bei der betreffenden Person auf die 3 Punkte am Ende der Zeile.
 - Sie finden dort die Option "Anzahl Versuche zurücksetzen".
 
@@ -225,7 +233,7 @@ Wurde konfiguriert, dass nur 1 Lösungsversuch möglich ist, kann es passieren, 
 ## Was tue ich, wenn der Prüfungsmodus fehlerhaft konfiguriert ist? {: #wrong_config_assessment_mode}
 
 Ein Prüfungsmodus wird erstellt und eingerichtet unter<br>
-`Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungsmodus"`<br>
+`Kurs > Administration > Prüfungsverwaltung > Segment "Konfiguration Prüfungsmodus"`<br>
 Solange der Prüfungsmodus noch nicht gestartet wurde, kann er dort bearbeitet werden. 
 Bei einer bereits laufenden Prüfung ist eine nachträgliche Bearbeitung des Prüfungsmodus nicht mehr ohne weiteres möglich.
 
@@ -271,7 +279,7 @@ Hier finden Sie einen Toggle-Button "Testzeitraum festlegen". Während diesem Te
 
 <h3>B) Angabe im Prüfungsmodus</h3>
 
-`Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungsmodus"`
+`Kurs > Administration > Prüfungsverwaltung > Segment "Konfiguration Prüfungsmodus"`
 
 Diese Angabe bezieht sich auf die Phase, in der der Prüfungsmodus aktiv ist. Also die Zeitspanne, in der die Prüfungsteilnehmer:innen in OpenOlat ausschliesslich diese Prüfung bearbeiten können.
 
@@ -282,7 +290,7 @@ Wurde ein Prüfungsmodus bereits gestartet, kann die Dauer nicht mehr geändert 
 Im Fall einer automatischen Beendigung des Prüfungsmodus kann die Prüfungszeit für Teilnehmer:innen, die den Test gestartet haben, verlängert werden.
 
 - Wählen Sie als Betreuer:in den Test-Kursbaustein.
-- Wählen Sie den Tab "Teilnehmer:innen".
+- Wählen Sie das Segment "Teilnehmer:innen".
 - Selektieren Sie in der ersten Spalte alle Checkboxen der Teilnehmer:innen, die eine Verlängerung erhalten sollen.
 - Sobald mindestens eine Checkbox markiert ist, erscheint über der Liste auch der Button "Verlängern".
 - Wenn Sie "Verlängern" geklickt haben, können Sie im Popup-Fenster angeben um wie viele Minuten die Testzeit verlängert werden soll.
@@ -291,21 +299,17 @@ Für Einzelpersonen finden Sie die Option zur Testzeitverlängerung auch unter d
 
 !!! info "Wichtig"
 
-    Beachten Sie, dass eine Verlängerung nur bei Personen gegeben werden kann, die den Test bereits gestartet haben. (Wird ein Test z.B. bereits korrigiert, kann die Bearbeitungszeit nicht mehr verlängert werden.)
+    Eine Verlängerung geben Sie, während die Person den Test bearbeitet: vom Start des Tests bis zur Abgabe.
 
 
-Als weitere legitime Möglichkeit zur Verlängerung der Testzeit können Sie den Nachteilsausgleich verwenden. Sie finden die Option "Nachteilsausgleich hinzufügen" ebenfalls unter den 3 Punkten am Ende einer Zeile.
+Hat eine Person wegen einer Behinderung oder Beeinträchtigung Anspruch auf Zusatzzeit, verwenden Sie den Nachteilsausgleich. Sie finden die Option "Nachteilsausgleich hinzufügen" ebenfalls unter den 3 Punkten am Ende einer Zeile.
 
 !!! info "Wichtig"
 
     Verlängerung und Nachteilsausgleich verlängern für die betroffene Person auch den Prüfungsmodus. Für alle übrigen Teilnehmenden endet der Prüfungsmodus zur geplanten Zeit.<br>
-    Beenden Sie die Prüfung manuell, zeigt der Dialog "Prüfung beenden" die Teilnehmer:innen mit Verlängerung und mit Nachteilsausgleich getrennt an. Deren Prüfung beendet OpenOlat nur, wenn Sie sie dort ausdrücklich auswählen.
+    Beenden Sie die Prüfung manuell, zeigt der Dialog "Prüfung beenden" die Teilnehmer:innen mit Verlängerung und mit Nachteilsausgleich getrennt an. Wählen Sie dort aus, wessen Prüfung OpenOlat ebenfalls beendet. Alle anderen arbeiten bis zum Ende ihrer Zusatzzeit weiter.
 
 Wie die Zeiten zusammenwirken, zeigt die Grafik unter ["Wie hängen die Zeiten einer Prüfung zusammen?"](#exam_times).
-
-!!! note "Hinweis"
-
-    Bei manuellem, verspätetem Start bleibt die konfigurierte Dauer gleich, das Ende verschiebt sich entsprechend nach hinten.
 
 
 [zum Seitenanfang ^](#exam_preparation)
@@ -353,12 +357,12 @@ In einem Prüfungsmodus können Sie den Zugang auch auf bestimmte IP-Adressen ei
 
 ## Was tue ich, wenn der Test versehentlich ein zweites Mal gestartet wurde, aber der erste Versuch bewertet werden soll? {: #asses_other_attempts}
 
-Es kann vorkommen, dass Prüfungsteilnehmer:innen versehentlich einen nicht vollständig bearbeiteten Test beendet haben und dann den Test ein zweites Mal starten. Ein Neustart wird als zweiter Versuch gespeichert, bei dem wieder ganz von vorne begonnen werden kann. Die Einträge des vorangehenden Versuchs werden nicht übernommen. Alle Versuche werden jedoch gespeichert und können von Betreuer:innen und Kursbesitzer:innen im Bewertungswerkzeug eingesehen werden.
+Es kann vorkommen, dass Prüfungsteilnehmer:innen versehentlich einen nicht vollständig bearbeiteten Test beendet haben und dann den Test ein zweites Mal starten. Ein Neustart wird als zweiter Versuch gespeichert, der wieder ganz von vorne beginnt. Alle Versuche bleiben gespeichert und können von Betreuer:innen und Kursbesitzer:innen im Bewertungswerkzeug eingesehen werden.
 
 - Wählen Sie als Betreuer:in oder Kursbesitzer:in den Kurs.
 - Öffnen Sie das Bewertungswerkzeug unter `Kurs > Administration > Bewertungswerkzeug`.
 - Wählen Sie den betreffenden Test-Kursbaustein.
-- Wählen Sie den Tab "Teilnehmer:innen".
+- Wählen Sie das Segment "Teilnehmer:innen".
 - Öffnen Sie die Übersicht der betreffenden Person durch Klick auf einen Namen.
 - Es werden alle Testversuche dieser Person angezeigt. 
 - Klicken Sie beim zweiten Testversuch auf die 3 Punkte am Ende der Zeile und wählen Sie "Annullieren".
@@ -371,7 +375,7 @@ Es kann vorkommen, dass Prüfungsteilnehmer:innen versehentlich einen nicht voll
 ## Wie kann ich die Einsichtnahme in die Prüfungsergebnisse vorbereiten? {: #assesment_inspection}
 
 Um nach einer Prüfung individuelle Prüfungseinsichten für Teilnehmer:innen von Tests erstellen zu können, müssen Sie die [Prüfungseinsicht](../../manual_user/learningresources/Assessment_inspection.de.md) entsprechend konfigurieren unter:<br>
-`Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungseinsicht"`<br>
+`Kurs > Administration > Prüfungsverwaltung > Segment "Konfiguration Prüfungseinsicht"`<br>
 Hier können Sie z.B. die Dauer, die Resultatanzeige, sowie Einschränkungen festlegen.
 
 Betreuer:innen können dann im Bewertungswerkzeug mit diesen Vorgaben für einzelne Teilnehmer:innen Einsichtnahmen terminieren.

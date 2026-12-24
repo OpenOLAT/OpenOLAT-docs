@@ -97,7 +97,7 @@ How points, success status, highscore, badges and certificate build on each othe
 
 | Points | Grades | Evidence of achievement | Badges, course related | Global badges | Certificates | Credit points |
 | -------| ----- | ------------------ | ------------------- | -------------- | ----------- | ------------ |
-| By authors when creating questions and course elements | In the course editor in the course element with the option "Levels/Grading", rating systems in the system administration under `Administration > e-Assessment > Levels/Grading` | Option "Show evidence of achievement to participants" under `Course > Administration > Settings > Tab "Assessment"` | By course owners in the course editor (tab "Badges") or under `Course > Administration > Badges` | In the system administration under `Administration > e-Assessment > OpenBadges > Tab "Global badges"` | Section "Certificate" under `Course > Administration > Settings > Tab "Assessment"` | Credit point systems in the system administration under `Administration > e-Assessment > Credit points`, award per course under `Course > Administration > Settings > Tab "Assessment"` |
+| By authors when creating questions and course elements | In the course editor in the course element with the option "Levels/Grading", rating systems in the system administration under `Administration > e-Assessment > Levels/Grading` | Option "Show evidence of achievement to participants" under `Course > Administration > Settings > Tab "Assessment"` | By course owners in the course editor (tab "Badges") or under `Course > Administration > Badges` | In the system administration under `Administration > e-Assessment > OpenBadges > Segment "Global badges"` | Section "Certificate" under `Course > Administration > Settings > Tab "Assessment"` | Credit point systems in the system administration under `Administration > e-Assessment > Credit points`, award per course under `Course > Administration > Settings > Tab "Assessment"` |
 
 
 
@@ -325,7 +325,7 @@ The procedure follows the assessment from bottom to top. If a result is unexpect
 
 A test receipt is a digitally signed confirmation of a completed test attempt. It proves later what the participant submitted at what time. Authors activate it in the test settings with the option "Generate a test receipt". After finishing the test, participants can download the test receipt; with the option "Send the test receipt per mail" they also receive it by e-mail. Coaches check a test receipt in the assessment tool with "Validate test receipt".
 
-The prerequisite is that system administrators have set up the test receipt in the system administration under `Administration > e-Assessment > Test` in the "QTI" tab.
+The prerequisite is that system administrators have set up the test receipt in the system administration under `Administration > e-Assessment > Test` in the segment "QTI".
 
 [More about the test receipt >](../../manual_user/learningresources/Test_settings.md#digital_signature)<br>
 [More about validating the test receipt >](../../manual_user/learningresources/Assessing_tests.md)<br>

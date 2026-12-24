@@ -3,54 +3,53 @@
 Wer Prüfungen für die ganze Instanz betreut, schaltet hier Prüfungsmodus und Prüfungseinsicht ein, behält alle Prüfungsmodi im Blick und stellt die Vorlagen für den Safe Exam Browser bereit. Systemadministrator:innen finden die Prüfungsverwaltung in der System-Administration unter:<br>
 `Administration > e-Assessment > Prüfungsverwaltung`
 
+Ist Prüfungsmodus oder Prüfungseinsicht eingeschaltet, stehen über der Ansicht bis zu vier Schaltflächen nebeneinander, die Segmente "Prüfungsverwaltung Konfiguration", "Prüfungsmodus", "Safe-Exam-Browser-Konfiguration" und "Safe-Exam-Browser-Versionen". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter.
 
-## Tab Prüfungsverwaltung Konfiguration [:octicons-tag-16:{ title="ab Release 18.2.2 (OO-7637)" }](https://track.frentix.com/issue/OO-7637)  {: #tab_config}
+## Prüfungsverwaltung Konfiguration [:octicons-tag-16:{ title="ab Release 18.2.2 (OO-7637)" }](https://track.frentix.com/issue/OO-7637)  {: #tab_config}
 
 Die Prüfungsverwaltung umfasst die Konfiguration des **Prüfungsmodus** und die Konfiguration der **Prüfungseinsicht**. Beides kann hier separat aktiviert/deaktiviert werden.
 
-Die übrigen Tabs hängen von diesen beiden Schaltern ab: Der Tab "Prüfungsmodus" erscheint nur bei eingeschaltetem Prüfungsmodus. Die Tabs "Safe-Exam-Browser-Konfiguration" und "Safe-Exam-Browser-Versionen" erscheinen, sobald der Prüfungsmodus oder die Prüfungseinsicht eingeschaltet ist.
+Die übrigen Segmente hängen von diesen beiden Schaltern ab: Das Segment "Prüfungsmodus" erscheint nur bei eingeschaltetem Prüfungsmodus. Die Segmente "Safe-Exam-Browser-Konfiguration" und "Safe-Exam-Browser-Versionen" erscheinen, sobald der Prüfungsmodus oder die Prüfungseinsicht eingeschaltet ist. Sind beide ausgeschaltet, zeigt die Seite direkt die Konfiguration.
 
-![Schalter Prüfungsmodus einschalten und Prüfungseinsicht einschalten, beide eingeschaltet](assets/e-assessment_mgmt_tab_config_v1_de.png){ class="shadow lightbox" title="Tab Prüfungsverwaltung Konfiguration in der System-Administration" }
+![Schalter Prüfungsmodus einschalten und Prüfungseinsicht einschalten, beide eingeschaltet](assets/e-assessment_mgmt_tab_config_v1_de.png){ class="shadow lightbox" title="Segment Prüfungsverwaltung Konfiguration in der System-Administration" }
 
 [Zum Seitenanfang ^](#assessment_mgmt)
 
 ---
 
 
-## Tab Prüfungsmodus  {: #tab_mode}
+## Prüfungsmodus  {: #tab_mode}
 
 Als Systemadministrator:in können Sie sich einen Überblick über alle in Ihrer OpenOlat-Instanz angelegten Prüfungsmodi verschaffen.
 
 Die Suche filtert nach "ID", "Name", "Beginn Datum" und "End Datum". Die Tabelle zeigt je Prüfungsmodus die Spalten "Status", "Kurs", "Titel", "Beginn", "Ende", "Vorlauf", "Nachlauf" und "Für".
 
-![Suchfelder ID, Name, Beginn Datum und End Datum, darunter die Tabelle aller angelegten Prüfungsmodi](assets/e-assessment_mgmt_tab_modes_v1_de.png){ class="shadow lightbox" title="Tab Prüfungsmodus in der System-Administration" }
+![Suchfelder ID, Name, Beginn Datum und End Datum, darunter die Tabelle aller angelegten Prüfungsmodi](assets/e-assessment_mgmt_tab_modes_v1_de.png){ class="shadow lightbox" title="Segment Prüfungsmodus in der System-Administration" }
 
 [Zum Seitenanfang ^](#assessment_mgmt)
 
 ---
 
 
-## Tab Safe-Exam-Browser-Konfiguration [:octicons-tag-16:{ title="ab Release 20.3 (OO-9159)" }](https://track.frentix.com/issue/OO-9159)  {: #tab_seb}
+## Safe-Exam-Browser-Konfiguration [:octicons-tag-16:{ title="ab Release 20.3 (OO-9159)" }](https://track.frentix.com/issue/OO-9159)  {: #tab_seb}
 
 Verwalten Sie Safe-Exam-Browser-Konfigurationsvorlagen, die auf Prüfungsmodi angewendet werden können.
 
-![Tab Safe Exam Browser Konfiguration mit den Buttons Vorlage erstellen und SEB-Datei importieren sowie der Vorlagenliste](assets/e-assessment_mgmt_tab_seb_v2_de.png){ class="shadow lightbox" title="Prüfungsverwaltung in der System-Administration · 2026.10.07" }
+![Buttons Vorlage erstellen und SEB-Datei importieren sowie die Vorlagenliste](assets/e-assessment_mgmt_tab_seb_v2_de.png){ class="shadow lightbox" title="Segment Safe-Exam-Browser-Konfiguration in der System-Administration · 2026.10.07" }
 
-### Die Vorlagenliste im Tab *Safe-Exam-Browser-Konfiguration*
+### Die Vorlagenliste {: #die-vorlagenliste-im-tab-safe-exam-browser-konfiguration }
 
-Die Vorlagenliste zeigt alle angelegten SEB-Konfigurationsvorlagen mit verschiedenen, über das Zahnradsymbol, persönlich konfigurierbaren Spalten.
+Die Vorlagenliste zeigt alle angelegten SEB-Konfigurationsvorlagen. Welche Spalten Sie sehen, wählen Sie über das Zahnradsymbol.
 
 Die Spalte "Typ" zeigt, ob eine Vorlage als "Formular" (in OpenOlat konfiguriert) oder als importierte "SEB-Datei" vorliegt.
 
-Ist noch **keine Vorlage** vorhanden, erscheint der Hinweis: *«Es wurden noch keine Safe-Exam-Browser-Konfigurationsvorlagen erstellt.»*
-
 #### Vorlage hinzufügen / bearbeiten
 
-Mit dem Button **"Vorlage erstellen"** legen Sie eine neue SEB-Konfigurationsvorlage an. Bestehende Vorlagen öffnen Sie mit **"Bearbeiten"** im 3-Punkte-Menü, der Dialog trägt dann den Titel "Vorlage bearbeiten". Das Formular enthält alle bestehenden Einstellungen des Safe Exam Browser sowie das Pflichtfeld:
+Mit dem Button **"Vorlage erstellen"** legen Sie eine neue SEB-Konfigurationsvorlage an. Bestehende Vorlagen öffnen Sie mit **"Bearbeiten"** im 3-Punkte-Menü, der Dialog trägt dann den Titel "Vorlage bearbeiten". Das Formular enthält "Name" und "Status" der Vorlage und die Einstellungen des Safe Exam Browser, die der [Tab "Safe Exam Browser"](../../manual_user/learningresources/Assessment_mode.de.md#tab-safe-exam-browser) des Prüfungsmodus erklärt.
 
 #### Name {: #name }
 
-Pflichtfeld zur Benennung der Vorlage.
+Unter diesem Namen wählen Autor:innen die Vorlage im Prüfungsmodus aus.
 
 #### Status {: #status }
 
@@ -98,11 +97,11 @@ Deaktivierte Vorlagen stehen bei der Konfiguration eines Prüfungsmodus nicht me
 ---
 
 
-## Tab Safe-Exam-Browser-Versionen [:octicons-tag-16:{ title="ab Release 20.3.7 (OO-9660)" }](https://track.frentix.com/issue/OO-9660)  {: #tab_seb_versions}
+## Safe-Exam-Browser-Versionen [:octicons-tag-16:{ title="ab Release 20.3.7 (OO-9660)" }](https://track.frentix.com/issue/OO-9660)  {: #tab_seb_versions}
 
-Über diesen Tab können Sie systemweit eine minimale Version des Safe Exam Browser verlangen. So laufen Prüfungen nur mit SEB-Versionen, die Sie freigeben.
+In diesem Segment können Sie systemweit eine minimale Version des Safe Exam Browser verlangen. So laufen Prüfungen nur mit SEB-Versionen, die Sie freigeben. Dazu schalten Sie ["Mindest SEB Version erzwingen"](#enforce_min_seb_version) ein.
 
-![Schalter Mindest SEB Version erzwingen ausgeschaltet](assets/e-assessment_mgmt_tab_version_v1_de.png){ class="shadow lightbox" title="Tab Safe Exam Browser Versionen in der System-Administration" }
+![Schalter Mindest SEB Version erzwingen ausgeschaltet](assets/e-assessment_mgmt_tab_version_v1_de.png){ class="shadow lightbox" title="Segment Safe-Exam-Browser-Versionen in der System-Administration" }
 
 Öffnen Teilnehmende eine Prüfung oder eine Prüfungseinsicht mit einer älteren Version, sehen sie statt des Startbuttons den Hinweis "Bitte aktualisieren Sie den Safe Exam Browser".
 
@@ -110,7 +109,7 @@ Deaktivierte Vorlagen stehen bei der Konfiguration eines Prüfungsmodus nicht me
 
 Aktivieren Sie dazu **"Mindest SEB Version erzwingen"**. Anschliessend legen Sie die geforderte Version je Betriebssystem getrennt fest, zum Beispiel 3.10.1:
 
-![Schalter eingeschaltet, darunter die Felder Minimal Version Windows, Mac und iOS mit je einer Versionsnummer](assets/e-assessment_mgmt_tab_version_on_v1_de.png){ class="shadow lightbox" title="Tab Safe Exam Browser Versionen, Mindestversion erzwungen" }
+![Schalter eingeschaltet, darunter die Felder Minimal Version Windows, Mac und iOS mit je einer Versionsnummer](assets/e-assessment_mgmt_tab_version_on_v1_de.png){ class="shadow lightbox" title="Segment Safe-Exam-Browser-Versionen, Mindestversion erzwungen" }
 
 Der Hinweis an die Teilnehmenden nennt die Mindestversion, die Sie hier für ihr Betriebssystem eintragen. Erkennt OpenOlat das Betriebssystem nicht, nennt er die höchste der drei Versionen. Was die Teilnehmenden dann tun, steht unter [Hinweise zum Safe Exam Browser](../../manual_user/learningresources/Assessment_mode.de.md#seb_dialogs).
 
