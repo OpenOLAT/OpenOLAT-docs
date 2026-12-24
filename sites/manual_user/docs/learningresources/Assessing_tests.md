@@ -2,15 +2,17 @@
 
 After a test, you assess the participants' results in the assessment tool: you correct answers by hand, compensate for flawed questions and release the results.
 
-Open the assessment tool via `Course > Administration > Assessment tool` and, in the left-hand overview that reflects the course structure, select the test you want to assess. Here you find two tabs: "Overview" and "Participants".
+Open the assessment tool via `Course > Administration > Assessment tool` and, in the left-hand overview that reflects the course structure, select the test you want to assess. Two buttons appear side by side above the view of the test: the segments "Overview" and "Participants". The active segment is highlighted, and a click on the other one switches the view below.
 
-The "Overview" tab summarises the assessment status of this course element, for example how many persons have already passed it. In the "Participants" tab you see the participants and start the assessment.
+The segment "Overview" summarises the assessment status of this course element, for example how many persons have already passed it. In the segment "Participants" you see the participants and start the assessment.
 
-## Tab Participants
+If system administrators have switched on the [assessment inspection](Assessment_inspection.md) and a configuration for it exists in the course, the segment "Assessment inspection" appears next to them.
+
+## Participants {: #tab-participants}
 
 **General action options**
 
-![Buttons Test Statistics, Export results, Pull tests and Correction tool, Delete all data in the menu with three dots, below them the list of participants](assets/assessing_tests_participants_buttons_v1_en.png){ class="shadow lightbox" title="Participants tab in the assessment tool of a test · 2026.10.07" }
+![Buttons Test Statistics, Export results, Pull tests and Correction tool, Delete all data in the menu with three dots, below them the list of participants](assets/assessing_tests_participants_buttons_v1_en.png){ class="shadow lightbox" title="Segment Participants in the assessment tool of a test · 2026.10.07" }
 
 Course coaches and course owners have the possibility, via the corresponding buttons, to:
 
@@ -24,6 +26,8 @@ Course coaches and course owners have the possibility, via the corresponding but
 * send an email to one or more participants,
 * correct the tests question by question (button "Correction tool"),
 * adjust the previously configured rating scale again.
+
+The buttons "Finalize assessment", "Release", "Withdraw release", "Prolong" and "E-Mail" appear as soon as you select persons in the list.
 
 !!! note "Note"
 
@@ -220,7 +224,7 @@ A click on a person opens their question list. There you select a question and a
 
 If you only want to assess a single person, proceed as follows:
 
-Select the desired test in the left navigation and select the tab "Participants". Then click the name of the person to be assessed. A list with all test runs of this person appears. For the most recent run, click the pencil icon "Correct" in the "Correction" column.
+Select the desired test in the left navigation and select the segment "Participants". Then click the name of the person to be assessed. A list with all test runs of this person appears. For the most recent run, click the pencil icon "Correct" in the "Correction" column, which has a pencil icon as its heading.
 
 ![List of the test runs of a person with the columns Score, Score (auto) with adjustment in brackets, Score (manual), #To correct, #To review and Correction](assets/assessing_tests_test_runs_v1_en.png){ class="shadow lightbox" title="Test runs of a person in the assessment tool · 2026.09.28" }
 
@@ -281,17 +285,18 @@ With "Reset data of test", in contrast, you delete all attempts of the person. T
 
 ## Assessment in the course view [:octicons-tag-16:{ title="from Release 15.5 (OO-5211)" }](https://track.frentix.com/issue/OO-5211) {: #assessment-in-the-course-run}
 
-You can also assess a single test directly in the course, without opening the assessment tool: with the course editor closed, select the "Test" course element. The tabs "Overview" and "Participants" there offer largely the same options as in the assessment tool. In addition, there are the tabs "Preview", "Communication" and "Reminders".
+You can also assess a single test directly in the course, without opening the assessment tool: with the course editor closed, select the "Test" course element. The segments "Overview" and "Participants" there offer largely the same options as in the assessment tool. In addition, there are the segments "Preview" and "Communication", and for course owners also "Reminders". Depending on the course, "Assessment mode", "Assessment inspections" and "Badges" are added.
 
-The "Preview" tab shows the test from the participants' point of view. The "Communication" tab serves for exchanges with the participants during an ongoing test, for example in online exams. In the "Reminders" tab you send reminder emails when certain conditions of the test processing are met, for example a certain score, a certain number of attempts, or passing and failing, see [Reminders](Course_Reminders.md).
+The segment "Preview" shows the test from the participants' point of view. The segment "Communication" serves for exchanges with the participants during an ongoing test, for example in online exams. In the segment "Reminders", course owners set up reminder emails. OpenOlat sends them when certain conditions of the test processing are met, for example a certain score, a certain number of attempts, or passing and failing, see [Reminders](Course_Reminders.md).
 
-![Tabs Preview, Communication and Reminders next to Overview and Participants marked, together with the Correction tool button and Delete all data in the menu with three dots](assets/assessing_tests_course_run_v1_en.png){ class="shadow lightbox" title="Test course element in the course view · 2026.10.07" }
+![Segments Preview, Communication and Reminders next to Overview and Participants marked, together with the Correction tool button and Delete all data in the menu with three dots](assets/assessing_tests_course_run_v1_en.png){ class="shadow lightbox" title="Test course element in the course view · 2026.10.07" }
 
 ---
 
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Assessment management: assessment inspection >](Assessment_inspection.md)<br>
 [Test statistics >](Statistics_Test.md)<br>
 [Export tests >](Test_export.md)<br>
 [Coaching - Assessment Orders >](../area_modules/Coaching_Assessment_Orders.md)<br>

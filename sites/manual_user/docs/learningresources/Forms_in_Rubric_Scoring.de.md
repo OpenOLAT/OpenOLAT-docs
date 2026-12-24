@@ -17,9 +17,9 @@ Fügen Sie im Kurseditor den [Kursbaustein "Bewertung"](../learningresources/Cou
 
 Klicken Sie danach auf "Rubrik-Formular auswählen". Im Dialog wählen Sie ein vorhandenes Formular aus oder legen ein neues an.
 
-![Dialog Rubrik-Formular auswählen mit den eigenen Formularen im Tab Meine Einträge; der Haken in der Spalte Auswählen übernimmt ein Formular](assets/forms_in_rubric_scoring_select_form_v1_de.png){ class="shadow lightbox" title="Dialog Rubrik-Formular auswählen im Kurseditor · 2026.10.20" }
+![Dialog Rubrik-Formular auswählen mit den eigenen Formularen im Segment Meine Einträge; der Haken in der Spalte Auswählen übernimmt ein Formular](assets/forms_in_rubric_scoring_select_form_v1_de.png){ class="shadow lightbox" title="Dialog Rubrik-Formular auswählen im Kurseditor · 2026.10.20" }
 
-Der Dialog öffnet im Tab "Meine Einträge" mit den Formularen, deren Besitzer:in Sie sind. In den Tabs "Alle Einträge" und "Suchen" finden Sie weitere Formulare, die Sie einbinden dürfen. Mit einem Klick auf das Häkchen in der Spalte "Auswählen" übernehmen Sie ein Formular in den Kursbaustein.
+Über der Liste stehen drei Schaltflächen nebeneinander, die Segmente "Alle Einträge", "Meine Einträge" und "Suchen". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter. Der Dialog öffnet im Segment "Meine Einträge" mit den Formularen, deren Besitzer:in Sie sind. In den Segmenten "Alle Einträge" und "Suchen" finden Sie weitere Formulare, die Sie einbinden dürfen. Mit einem Klick auf das Häkchen in der Spalte "Auswählen" übernehmen Sie ein Formular in den Kursbaustein.
 
 Gibt es noch kein passendes Formular, legen Sie mit "Erstellen" eine neue Lernressource Formular an oder laden mit "Datei importieren" ein vorhandenes Formular hoch. Das neue Formular erscheint danach ebenfalls in der Liste und lässt sich auswählen.
 
@@ -61,9 +61,9 @@ Alle Optionen des Tabs beschreibt die Seite [Kursbaustein "Bewertung"](../learni
 
 ### Rubrik-Bewertung vornehmen
 
-Besitzer:innen und Betreuer:innen bewerten die Teilnehmenden bei geschlossenem Kurseditor, entweder direkt im Kursbaustein oder im [Bewertungswerkzeug](Assessment_tool_overview/index.de.md). Im Kursbaustein zeigt der Tab "Teilnehmer:innen" alle Teilnehmenden mit Punkten, Bestanden und Status. Die Tabs über der Liste filtern die Personen, zum Beispiel "Zu korrigieren" oder "Freizugeben".
+Besitzer:innen und Betreuer:innen bewerten die Teilnehmenden bei geschlossenem Kurseditor, entweder direkt im Kursbaustein oder im [Bewertungswerkzeug](Assessment_tool_overview/index.de.md). Im Kursbaustein zeigt das Segment "Teilnehmer:innen" alle Teilnehmenden mit Punkten, Bestanden und Status. Die Tabs über der Liste filtern die Personen, zum Beispiel "Zu korrigieren" oder "Freizugeben".
 
-![Liste der Teilnehmenden mit Punkten, Bestanden und Status je Person, darüber die Tabs von Alle bis Ausgenommen und die Schaltfläche Neue Massenbewertung starten](assets/forms_in_rubric_scoring_participants_v1_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen eines Kursbausteins Bewertung im Kurs · 2026.10.20" }
+![Liste der Teilnehmenden mit Punkten, Bestanden und Status je Person, darüber die Tabs von Alle bis Ausgenommen und die Schaltfläche Neue Massenbewertung starten](assets/forms_in_rubric_scoring_participants_v1_de.png){ class="shadow lightbox" title="Segment Teilnehmer:innen eines Kursbausteins Bewertung im Kurs · 2026.10.20" }
 
 Wählen Sie die zu bewertende Person in der Liste aus, um ihre Bewertung zu öffnen. Dort öffnet "Editieren" im Abschnitt "Rubrik-Bewertung" das Rubrik-Formular, in dem Sie je Kriterium die zutreffende Stufe markieren. "Anzeigen" zeigt die Rubrik ohne Bearbeitung, und eine abgeschlossene Rubrik-Bewertung öffnen Sie mit "Wieder öffnen" erneut. Übernimmt der Kursbaustein die Punkte aus dem Rubrik-Formular, setzt OpenOlat sie aus der Rubrik ein. [:octicons-tag-16:{ title="ab Release 19.0 (OO-7757)" }](https://track.frentix.com/issue/OO-7757){:target="_blank"}
 

@@ -2,15 +2,17 @@
 
 Nach einem Test bewerten Sie im Bewertungswerkzeug die Ergebnisse der Teilnehmenden: Sie korrigieren Antworten von Hand, gleichen fehlerhafte Fragen aus und geben die Resultate frei.
 
-Öffnen Sie das Bewertungswerkzeug über `Kurs > Administration > Bewertungswerkzeug` und wählen Sie in der linken Übersicht, die die Kursstruktur widerspiegelt, den Test aus, den Sie bewerten möchten. Hier finden Sie zwei Tabs: "Übersicht" und "Teilnehmer:innen".
+Öffnen Sie das Bewertungswerkzeug über `Kurs > Administration > Bewertungswerkzeug` und wählen Sie in der linken Übersicht, die die Kursstruktur widerspiegelt, den Test aus, den Sie bewerten möchten. Über der Ansicht des Tests stehen zwei Schaltflächen nebeneinander, die Segmente "Übersicht" und "Teilnehmer:innen". Das aktive Segment ist hervorgehoben, ein Klick auf das andere wechselt die Ansicht darunter.
 
-Der Tab "Übersicht" fasst den Stand der Bewertung dieses Kursbausteins zusammen, zum Beispiel wie viele Personen ihn schon bestanden haben. Im Tab "Teilnehmer:innen" sehen Sie die Teilnehmenden und starten die Bewertung.
+Das Segment "Übersicht" fasst den Stand der Bewertung dieses Kursbausteins zusammen, zum Beispiel wie viele Personen ihn schon bestanden haben. Im Segment "Teilnehmer:innen" sehen Sie die Teilnehmenden und starten die Bewertung.
 
-## Tab Teilnehmer:innen
+Haben Systemadministrator:innen die [Prüfungseinsicht](Assessment_inspection.de.md) eingeschaltet und ist im Kurs eine Konfiguration dafür angelegt, steht daneben das Segment "Prüfungseinsicht".
+
+## Teilnehmer:innen {: #tab-teilnehmerinnen}
 
 **Generelle Aktionsmöglichkeiten**
 
-![Buttons Teststatistiken, Resultate exportieren, Tests einziehen und Korrekturwerkzeug, im Menü mit drei Punkten Alle Daten löschen, darunter die Liste der Teilnehmenden](assets/assessing_tests_participants_buttons_v1_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen im Bewertungswerkzeug eines Tests · 2026.10.07" }
+![Buttons Teststatistiken, Resultate exportieren, Tests einziehen und Korrekturwerkzeug, im Menü mit drei Punkten Alle Daten löschen, darunter die Liste der Teilnehmenden](assets/assessing_tests_participants_buttons_v1_de.png){ class="shadow lightbox" title="Segment Teilnehmer:innen im Bewertungswerkzeug eines Tests · 2026.10.07" }
 
 Kursbetreuer:innen und Kursbesitzer:innen haben über die entsprechenden Buttons die Möglichkeit:
 
@@ -24,6 +26,8 @@ Kursbetreuer:innen und Kursbesitzer:innen haben über die entsprechenden Buttons
 * eine E-Mail an einen oder mehrere Teilnehmende zu versenden,
 * die Tests fragenweise zu korrigieren (Button "Korrekturwerkzeug"),
 * die zuvor eingerichtete Bewertungsskala noch einmal anzupassen.
+
+Die Buttons "Bewertung abschliessen", "Freigeben", "Freigabe zurückziehen", "Verlängern" und "E-Mail" erscheinen, sobald Sie in der Liste Personen auswählen.
 
 !!! note "Hinweis"
 
@@ -220,7 +224,7 @@ Ein Klick auf eine Person öffnet ihre Fragenliste. Dort wählen Sie eine Frage 
 
 Wollen Sie nur eine einzelne Person bewerten, gehen Sie so vor:
 
-Wählen Sie den gewünschten Test in der linken Navigation aus und wählen Sie den Tab "Teilnehmer:innen". Klicken Sie dann auf den Namen der zu bewertenden Person. Es erscheint eine Liste mit allen Testversuchen dieser Person. Beim jüngsten Versuch klicken Sie in der Spalte "Korrektur" auf das Stift-Symbol "Korrigieren".
+Wählen Sie den gewünschten Test in der linken Navigation aus und wählen Sie das Segment "Teilnehmer:innen". Klicken Sie dann auf den Namen der zu bewertenden Person. Es erscheint eine Liste mit allen Testversuchen dieser Person. Beim jüngsten Versuch klicken Sie in der Spalte "Korrektur", die im Spaltenkopf ein Stift-Symbol trägt, auf das Stift-Symbol "Korrigieren".
 
 ![Liste der Testversuche einer Person mit den Spalten Punkte, Punkte (Auto) mit Anpassung in Klammern, Punkte (Manuell), #Zu korrigieren, #Zu überprüfen und Korrektur](assets/assessing_tests_test_runs_v1_de.png){ class="shadow lightbox" title="Testversuche einer Person im Bewertungswerkzeug · 2026.09.28" }
 
@@ -281,17 +285,18 @@ Mit "Testdaten zurücksetzen" löschen Sie dagegen alle Versuche der Person. Die
 
 ## Bewertung in der Kursansicht [:octicons-tag-16:{ title="ab Release 15.5 (OO-5211)" }](https://track.frentix.com/issue/OO-5211) {: #assessment-in-the-course-run}
 
-Einen einzelnen Test bewerten Sie auch direkt im Kurs, ohne das Bewertungswerkzeug zu öffnen: Wählen Sie bei geschlossenem Kurseditor den Kursbaustein "Test". Die Tabs "Übersicht" und "Teilnehmer:innen" bieten dort weitgehend dieselben Möglichkeiten wie im Bewertungswerkzeug. Zusätzlich gibt es die Tabs "Vorschau", "Kommunikation" und "Erinnerungen".
+Einen einzelnen Test bewerten Sie auch direkt im Kurs, ohne das Bewertungswerkzeug zu öffnen: Wählen Sie bei geschlossenem Kurseditor den Kursbaustein "Test". Die Segmente "Übersicht" und "Teilnehmer:innen" bieten dort weitgehend dieselben Möglichkeiten wie im Bewertungswerkzeug. Zusätzlich gibt es die Segmente "Vorschau" und "Kommunikation", für Kursbesitzer:innen auch "Erinnerungen". Je nach Kurs kommen "Prüfungsmodus", "Prüfungseinsicht" und "Badges" dazu.
 
-Der Tab "Vorschau" zeigt den Test aus Sicht der Teilnehmenden. Der Tab "Kommunikation" dient dem Austausch mit den Teilnehmenden während eines laufenden Tests, zum Beispiel bei Online-Klausuren. Im Tab "Erinnerungen" verschicken Sie Erinnerungsmails, wenn bestimmte Bedingungen der Testbearbeitung erfüllt sind, zum Beispiel eine bestimmte Punktzahl, eine bestimmte Anzahl Versuche oder Bestehen und Nichtbestehen, siehe [Erinnerung](Course_Reminders.de.md).
+Das Segment "Vorschau" zeigt den Test aus Sicht der Teilnehmenden. Das Segment "Kommunikation" dient dem Austausch mit den Teilnehmenden während eines laufenden Tests, zum Beispiel bei Online-Klausuren. Im Segment "Erinnerungen" richten Kursbesitzer:innen Erinnerungsmails ein. OpenOlat verschickt sie, wenn bestimmte Bedingungen der Testbearbeitung erfüllt sind, zum Beispiel eine bestimmte Punktzahl, eine bestimmte Anzahl Versuche oder Bestehen und Nichtbestehen, siehe [Erinnerung](Course_Reminders.de.md).
 
-![Tabs Vorschau, Kommunikation und Erinnerungen neben Übersicht und Teilnehmer:innen markiert, dazu der Button Korrekturwerkzeug und im Menü mit drei Punkten Alle Daten löschen](assets/assessing_tests_course_run_v1_de.png){ class="shadow lightbox" title="Test-Kursbaustein in der Kursansicht · 2026.10.07" }
+![Segmente Vorschau, Kommunikation und Erinnerungen neben Übersicht und Teilnehmer:innen markiert, dazu der Button Korrekturwerkzeug und im Menü mit drei Punkten Alle Daten löschen](assets/assessing_tests_course_run_v1_de.png){ class="shadow lightbox" title="Test-Kursbaustein in der Kursansicht · 2026.10.07" }
 
 ---
 
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Prüfungsverwaltung: Prüfungseinsicht >](Assessment_inspection.de.md)<br>
 [Teststatistiken >](Statistics_Test.de.md)<br>
 [Tests exportieren >](Test_export.de.md)<br>
 [Coaching - Bewertungsaufträge >](../area_modules/Coaching_Assessment_Orders.de.md)<br>

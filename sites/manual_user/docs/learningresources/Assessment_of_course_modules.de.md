@@ -121,18 +121,18 @@ Fragt eine Person nach ihrem Resultat aus SCORM, sehen Sie in der Liste über ih
 
 Besitzer:innen und Betreuer:innen öffnen die Liste einer Person auf zwei Wegen, beide zeigen dieselbe Liste:
 
-* **Im Bewertungswerkzeug:** Kursbaustein "SCORM 1.2" wählen, im Tab "Teilnehmer:innen" auf den Namen der Person klicken oder in ihrem 3-Punkte-Menü "Details anzeigen / bewerten" wählen.<br>
-`Kurs > Administration > Bewertungswerkzeug > Kursbaustein "SCORM 1.2" > Tab "Teilnehmer:innen" > "Name der Person"`
-* **Im Kurs:** Kursbaustein "SCORM 1.2" öffnen, im Tab "Teilnehmer:innen" auf den Namen der Person klicken.<br>
-`Kurs > Kursbaustein "SCORM 1.2" > Tab "Teilnehmer:innen" > "Name der Person"`
+* **Im Bewertungswerkzeug:** Kursbaustein "SCORM 1.2" wählen, im Segment "Teilnehmer:innen" auf den Namen der Person klicken oder in ihrem 3-Punkte-Menü "Details anzeigen / bewerten" wählen.<br>
+`Kurs > Administration > Bewertungswerkzeug > Kursbaustein "SCORM 1.2" > Segment "Teilnehmer:innen" > "Name der Person"`
+* **Im Kurs:** Kursbaustein "SCORM 1.2" öffnen, im Segment "Teilnehmer:innen" auf den Namen der Person klicken.<br>
+`Kurs > Kursbaustein "SCORM 1.2" > Segment "Teilnehmer:innen" > "Name der Person"`
 
 Gehen Sie im Bewertungswerkzeug von der Person aus, öffnet "Auswählen" beim Kursbaustein "SCORM 1.2" dieselbe Liste, siehe [Lernende bewerten](Assessment_of_learners.de.md#assess_all_course_element). Auch im Coaching unter "Personen" führt der Weg über die Person, den Kurs und "Auswählen" beim Kursbaustein zu dieser Liste, siehe [Coaching - Personen](../area_modules/Coaching_People/index.de.md).
 
-![Detailliste mit markierten Filter-Tabs Alle und Letztes Versuch und Spalten Letztes Versuch und SCO ID: Last run kennzeichnet je SCO den aktuellen Stand, frühere Stände bleiben ohne Markierung](assets/assessment_of_course_modules_scorm_details_v1_de.png){ class="shadow lightbox" title="Details eines SCORM-Kursbausteins im Bewertungswerkzeug · 2026.10.28" }
+![Detailliste mit markierten Filter-Tabs Alle und Letzter Versuch und Spalten Letzter Versuch und SCO ID: Last run kennzeichnet je SCO den aktuellen Stand, frühere Stände bleiben ohne Markierung](assets/assessment_of_course_modules_scorm_details_v1_de.png){ class="shadow lightbox" title="Details eines SCORM-Kursbausteins im Bewertungswerkzeug · 2026.10.28" }
 
 Die Liste zeigt die neueste Zeile zuoberst und hat diese Spalten:
 
-* **Letztes Versuch:** markiert je SCO die Zeile mit dem aktuellen Stand, mit dem Text "Last run". Bei den übrigen Zeilen bleibt die Zelle leer.
+* **Letzter Versuch:** markiert je SCO die Zeile mit dem aktuellen Stand, mit dem Text "Last run". Bei den übrigen Zeilen bleibt die Zelle leer.
 * **SCO ID:** das SCO, zu dem die Zeile gehört.
 * **Datum:** der Zeitpunkt, zu dem OpenOlat diesen Stand gespeichert hat.
 * **Dauer:** die Gesamtzeit, die das SCO für diesen Stand gemeldet hat.
@@ -141,7 +141,7 @@ Die Liste zeigt die neueste Zeile zuoberst und hat diese Spalten:
 
 Jedes Mal, wenn eine Person ein SCO beendet, legt OpenOlat zusätzlich eine Kopie des Stands ab. Diese Kopien erscheinen als weitere Zeilen desselben SCO, ohne Markierung. Ist die jüngste Kopie identisch mit dem aktuellen Stand, blendet OpenOlat sie aus. Ein SCO kann deshalb mehrmals in der Liste stehen, und die markierte Zeile zeigt den Stand, den es zuletzt übermittelt hat.
 
-Über der Liste wählen Sie zwischen "Alle" und "Letztes Versuch". "Letztes Versuch" zeigt nur die markierten Zeilen, also den aktuellen Stand jedes SCO. "Alle" zeigt auch die früheren Stände. "Letztes Versuch" steht ausserdem bei den Filtern der Liste zur Wahl. Das Suchfeld findet Zeilen über die SCO ID.
+Über der Liste wählen Sie zwischen "Alle" und "Letzter Versuch". "Letzter Versuch" zeigt nur die markierten Zeilen, also den aktuellen Stand jedes SCO. "Alle" zeigt auch die früheren Stände. "Letzter Versuch" steht ausserdem bei den Filtern der Liste zur Wahl. Das Suchfeld findet Zeilen über die SCO ID.
 
 "Auswählen" öffnet ein Fenster mit der SCO ID im Titel. Es listet alle Daten, die das SCO übermittelt hat, in den Spalten "Frage", "Schlüssel" und "Wert". "Schlüssel" ist der technische Name des SCORM-Datenfelds, etwa `cmi.core.score.raw`, "Frage" dessen Bezeichnung in OpenOlat, etwa "Endergebnis", und "Wert" der übermittelte Inhalt. Das Suchfeld im Fenster findet Einträge über Frage, Schlüssel oder Wert.
 

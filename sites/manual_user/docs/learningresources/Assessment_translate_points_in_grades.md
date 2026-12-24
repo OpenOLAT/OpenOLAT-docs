@@ -19,7 +19,7 @@ Course owners can activate the function in the course editor and configure it th
 Go to the course editor and select the course element for which the levels should be activated. In the "Assessment" tab you can set up the details
 (for tests, in the "Test configuration" tab). Make sure that "Score granted" is also activated, and activate "Levels/Grading".
 2. **Select assignment**<br>
-You can choose between manual and automatic assignment. With the assignment "Manually by coach", the coach triggers the assignment and makes it visible to the participants. The open cases are collected by the coaching under [Assessment orders](../area_modules/Coaching_Assessment_Orders.md#tab_open_classifications_scores) in the tab "Open levels/gradings". Coaches without ownership assign there as long as the option "assign Levels/Grading" is switched on. The option is switched on by default. In learning path courses, course owners switch it off or on under `Course > Administration > Settings > Tab "Assessment"` in the [section Assessment rights](Course_Settings_Assessment/index.md#section_assessment_rights); conventional courses do not have this section. With the assignment "Automatically on score change" OpenOlat assigns the grade itself.
+You can choose between manual and automatic assignment. With the assignment "Automatically on score change" OpenOlat assigns the grade itself. With the assignment "Manually by coach", the coach triggers the assignment and makes it visible to the participants. The open cases are collected by the coaching under [Assessment orders](../area_modules/Coaching_Assessment_Orders.md#tab_open_classifications_scores) in the segment "Open levels/gradings". Coaches without ownership assign there as long as the option "assign Levels/Grading" is switched on. The option is switched on by default. In learning path courses, course owners switch it off or on under `Course > Administration > Settings > Tab "Assessment"` in the [section Assessment rights](Course_Settings_Assessment/index.md#section_assessment_rights); conventional courses do not have this section.
 
 3. **Select and customize the rating scale**<br>
 Define the minimum and maximum points (save) and click "Edit rating scale". The window "Edit rating scale" opens. When you open it for the first time, the field "Rating system" contains the [default rating system](../../manual_admin/administration/Assessment_translate_points_in_grades_admin.md#default_rating_system) that system administrators set for the instance in the system administration. [:octicons-tag-16:{ title="from Release 21.1.0 (OO-9596)" }](https://track.frentix.com/issue/OO-9596) With "Change" you select another enabled rating system. Then you further customize the rating scale. Changes of the rating scale take effect immediately, even without publishing the course.
@@ -59,13 +59,13 @@ A result of exactly 3.75 points results in the grade 5 and not the grade 4.5, be
 
 The rating scale is also reflected in the assessment tool.
 
-* **Tab "Overview" of a course element**:<br>
+* **Segment "Overview" of a course element**:<br>
 The key figures of the assessment also contain the grades, plus the normal distribution and important settings.
 
-* **Tab "Participants" of a course element**:<br>
+* **Segment "Participants" of a course element**:<br>
 The grades are shown in a separate column after the score. If required, show the column using the gear icon. If the assignment is set to "Manually by coach", you assign the grades here.
 
-To adjust the rating scale afterwards or to assign new grades, click the button "Adjust rating scale" at the top.
+To adjust the rating scale afterwards, click "Adjust grade scale" above the list in the segment "Participants". OpenOlat recalculates grades that have already been assigned with the new scale and shows you the changes before you confirm. With the assignment "Manually by coach", you select in the same procedure who newly receives a grade.
 
 [To the top of the page ^](#rating_grades)
 

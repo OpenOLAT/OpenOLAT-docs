@@ -119,10 +119,10 @@ If a person asks about their result from SCORM, the list above their assessment 
 
 Owners and coaches open the list of a person in two ways, both show the same list:
 
-* **In the assessment tool:** select the course element "SCORM 1.2", then in the tab "Participants" click the name of the person or select "Show details / assess" in their 3-point menu.<br>
-`Course > Administration > Assessment tool > Course element "SCORM 1.2" > Tab "Participants" > "Name of the person"`
-* **In the course:** open the course element "SCORM 1.2", then in the tab "Participants" click the name of the person.<br>
-`Course > Course element "SCORM 1.2" > Tab "Participants" > "Name of the person"`
+* **In the assessment tool:** select the course element "SCORM 1.2", then in the segment "Participants" click the name of the person or select "Show details / assess" in their 3-point menu.<br>
+`Course > Administration > Assessment tool > Course element "SCORM 1.2" > Segment "Participants" > "Name of the person"`
+* **In the course:** open the course element "SCORM 1.2", then in the segment "Participants" click the name of the person.<br>
+`Course > Course element "SCORM 1.2" > Segment "Participants" > "Name of the person"`
 
 If you start from the person in the assessment tool, "Select" next to the course element "SCORM 1.2" opens the same list, see [Assessment of learners](Assessment_of_learners.md#assess_all_course_element). In coaching under "People", the path via the person, the course and "Select" next to the course element also leads to this list, see [Coaching - People](../area_modules/Coaching_People/index.md).
 

@@ -1,6 +1,6 @@
 # Leistungen bewerten: Übersicht {: #assess}
 
-Ihre Teilnehmenden haben einen Test abgeschlossen oder eine Aufgabe abgegeben, und Sie wollen Punkte vergeben und eine Rückmeldung schreiben. Im Bewertungswerkzeug bewerten Sie Tests und Aufgaben auf dieselbe Weise: Wählen Sie links den Kursbaustein aus und öffnen Sie im Tab "Teilnehmer:innen" die Person, die Sie bewerten.
+Ihre Teilnehmenden haben einen Test abgeschlossen oder eine Aufgabe abgegeben, und Sie wollen Punkte vergeben und eine Rückmeldung schreiben. Im Bewertungswerkzeug bewerten Sie Tests und Aufgaben auf dieselbe Weise: Wählen Sie links den Kursbaustein aus und öffnen Sie im Segment "Teilnehmer:innen" die Person, die Sie bewerten.
 
 Sie öffnen das Bewertungswerkzeug unter:<br>
 `Kurs > Administration > Bewertungswerkzeug`

@@ -4,16 +4,17 @@ Whoever assesses submissions in the course elements "Task" and "Group task" does
 
 You open the assessment tool under:<br>`Course > Administration > Assessment tool`
 
-On the left, select the course element you want to assess. It has two tabs: In the tab "Overview" you see the state of the assessment of this course element, for example how many persons have already passed it. In the tab "Participants" you see the participants and start the assessment.
+On the left, select the course element you want to assess. Two buttons appear side by side above its view: the segments "Overview" and "Participants". The active segment is highlighted, and a click on the other one switches the view below.
 
+In the segment "Overview" you see the state of the assessment of this course element, for example how many persons have already passed it. In the segment "Participants" you see the participants and start the assessment.
 
-## Tab Participants
+## Participants {: #tab-participants}
 
 **General action options**
 
-![Buttons "Start new bulk assessment", "Export results", "Export data" and "Statistic" above the participant list](assets/assessment_tool_task_participants_en.png){ class="shadow lightbox" title="Tab Participants in the assessment tool" }
+![Buttons "Start new bulk assessment", "Export results", "Export data" and "Statistic" above the participant list](assets/assessment_tool_task_participants_en.png){ class="shadow lightbox" title="Segment Participants in the assessment tool" }
 
-Course coaches and course owners have various action options via the corresponding buttons:
+Course coaches and course owners have various action options via the corresponding buttons. Some of the buttons only appear when you select persons in the list:
 
 * Use "Export results" to download the submitted documents of all or selected participants together with an [Excel report](#results_export).
 * Use "Export data" to output the assessment data of the participants.
@@ -114,7 +115,7 @@ You record points, feedback and further assessment details in the lower part in 
 You assess submissions in the course element "Group task" in a similar way as in the course element "Task".
 
  * Open the desired group task.
- * Select the desired group in the tab "Overview" or filter for the desired group in the tab "Participants".
+ * Select the desired group in the segment "Overview" or filter for the desired group in the segment "Participants".
  * If a group member has submitted for the group, the submission applies to the whole group and can be assessed for the whole group.
  * Click on a group member or select the option "Show details / assess" in the 3-dot menu. This opens the assessment workflow of the group.
  * Assess the group as with the course element "Task".

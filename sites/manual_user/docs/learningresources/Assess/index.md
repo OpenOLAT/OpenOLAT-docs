@@ -1,6 +1,6 @@
 # Assessing performance: Overview {: #assess}
 
-Your participants have completed a test or submitted a task, and you want to award points and write feedback. In the assessment tool you assess tests and tasks in the same way: select the course element on the left and open the person you are assessing in the tab "Participants".
+Your participants have completed a test or submitted a task, and you want to award points and write feedback. In the assessment tool you assess tests and tasks in the same way: select the course element on the left and open the person you are assessing in the segment "Participants".
 
 You open the assessment tool under:<br>
 `Course > Administration > Assessment tool`

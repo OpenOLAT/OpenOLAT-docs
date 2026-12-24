@@ -16,9 +16,9 @@ In the course editor, add the [course element "Assessment"](../learningresources
 
 Then click "Choose form". In the dialog you select an existing form or create a new one.
 
-![Choose form dialog with your own forms in the My entries tab; the checkmark in the Select column takes over a form](assets/forms_in_rubric_scoring_select_form_v1_en.png){ class="shadow lightbox" title="Choose form dialog in the course editor · 2026.10.20" }
+![Choose form dialog with your own forms in the segment My entries; the checkmark in the Select column takes over a form](assets/forms_in_rubric_scoring_select_form_v1_en.png){ class="shadow lightbox" title="Choose form dialog in the course editor · 2026.10.20" }
 
-The dialog opens in the "My entries" tab with the forms you own. In the "All entries" and "Search" tabs you find further forms that you may embed. Click the checkmark in the "Select" column to add a form to the course element.
+Three buttons appear side by side above the list: the segments "All entries", "My entries" and "Search". The active segment is highlighted, and a click on another one switches the view below. The dialog opens in the segment "My entries" with the forms you own. In the segments "All entries" and "Search" you find further forms that you may embed. Click the checkmark in the "Select" column to add a form to the course element.
 
 If there is no suitable form yet, create a new learning resource form with "Create" or upload an existing form with "Import file". The new form then also appears in the list and can be selected.
 
@@ -60,9 +60,9 @@ All options of the tab are described on the page [Course Element "Assessment"](.
 
 ### Carry out rubric assessment
 
-Owners and coaches assess the participants with the course editor closed, either directly in the course element or in the [assessment tool](Assessment_tool_overview/index.md). In the course element, the "Participants" tab shows all participants with score, passed and status. The tabs above the list filter the persons, for example "To review" or "To release".
+Owners and coaches assess the participants with the course editor closed, either directly in the course element or in the [assessment tool](Assessment_tool_overview/index.md). In the course element, the segment "Participants" shows all participants with score, passed and status. The tabs above the list filter the persons, for example "To review" or "To release".
 
-![List of participants with score, passed and status per person, above it the tabs from All to Excluded and the button Start new bulk assessment](assets/forms_in_rubric_scoring_participants_v1_en.png){ class="shadow lightbox" title="Participants tab of an Assessment course element in the course · 2026.10.20" }
+![List of participants with score, passed and status per person, above it the tabs from All to Excluded and the button Start new bulk assessment](assets/forms_in_rubric_scoring_participants_v1_en.png){ class="shadow lightbox" title="Segment Participants of an Assessment course element in the course · 2026.10.20" }
 
 Select the person to be assessed in the list to open their assessment. There, "Edit" in the "Rubric assessment" section opens the rubric form, in which you mark the applicable level for each criterion. "Open" shows the rubric without editing, and you reopen a completed rubric assessment with "Reopen". If the course element takes the score from the rubric form, OpenOlat fills it in from the rubric. [:octicons-tag-16:{ title="from Release 19.0 (OO-7757)" }](https://track.frentix.com/issue/OO-7757){:target="_blank"}
 

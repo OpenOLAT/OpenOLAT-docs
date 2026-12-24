@@ -4,15 +4,17 @@ Wer Abgaben in den Kursbausteinen "Aufgabe" und "Gruppenaufgabe" bewertet, erled
 
 Sie öffnen das Bewertungswerkzeug unter:<br>`Kurs > Administration > Bewertungswerkzeug`
 
-Wählen Sie links den Kursbaustein aus, den Sie bewerten möchten. Er hat zwei Tabs: Im Tab "Übersicht" sehen Sie den Stand der Bewertung dieses Kursbausteins, zum Beispiel wie viele Personen ihn schon bestanden haben. Im Tab "Teilnehmer:innen" sehen Sie die Teilnehmenden und starten die Bewertung.
+Wählen Sie links den Kursbaustein aus, den Sie bewerten möchten. Über seiner Ansicht stehen zwei Schaltflächen nebeneinander, die Segmente "Übersicht" und "Teilnehmer:innen". Das aktive Segment ist hervorgehoben, ein Klick auf das andere wechselt die Ansicht darunter.
 
-## Tab Teilnehmer:innen
+Im Segment "Übersicht" sehen Sie den Stand der Bewertung dieses Kursbausteins, zum Beispiel wie viele Personen ihn schon bestanden haben. Im Segment "Teilnehmer:innen" sehen Sie die Teilnehmenden und starten die Bewertung.
+
+## Teilnehmer:innen {: #tab-teilnehmerinnen}
 
 **Generelle Aktionsmöglichkeiten**
 
-![Buttons "Neue Massenbewertung starten", "Resultate exportieren", "Daten exportieren" und "Statistik" über der Teilnehmerliste](assets/assessment_tool_task_participants_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen im Bewertungswerkzeug" }
+![Buttons "Neue Massenbewertung starten", "Resultate exportieren", "Daten exportieren" und "Statistik" über der Teilnehmerliste](assets/assessment_tool_task_participants_de.png){ class="shadow lightbox" title="Segment Teilnehmer:innen im Bewertungswerkzeug" }
 
-Betreuer:innen und Besitzer:innen haben über die entsprechenden Buttons verschiedene Aktionsmöglichkeiten: 
+Betreuer:innen und Besitzer:innen haben über die entsprechenden Buttons verschiedene Aktionsmöglichkeiten. Ein Teil der Buttons erscheint erst, wenn Sie in der Liste Personen auswählen:
 
 * Über "Resultate exportieren" die abgegebenen Dokumente aller oder ausgewählter Teilnehmenden samt einem [Excel-Report](#results_export) herunterladen.
 * Über "Daten exportieren" die Bewertungsdaten der Teilnehmenden ausgeben.
@@ -113,7 +115,7 @@ Punkte, Feedback und weitere Angaben zur Bewertung hinterlegen Sie im unteren Te
 Abgaben im Kursbaustein "Gruppenaufgabe" bewerten Sie ähnlich wie im Kursbaustein "Aufgabe".
 
  * Öffnen Sie die gewünschte Gruppenaufgabe.
- * Wählen Sie im Tab "Übersicht" die gewünschte Gruppe oder filtern Sie im Tab "Teilnehmer:innen" nach der gewünschten Gruppe.
+ * Wählen Sie im Segment "Übersicht" die gewünschte Gruppe oder filtern Sie im Segment "Teilnehmer:innen" nach der gewünschten Gruppe.
  * Hat ein Gruppenmitglied für die Gruppe abgegeben, gilt die Abgabe für die ganze Gruppe und lässt sich für die ganze Gruppe bewerten.
  * Klicken Sie auf ein Gruppenmitglied oder wählen Sie im 3-Punkte-Menü die Option "Details anzeigen / bewerten". Damit öffnen Sie den Bewertungsflow der Gruppe.
  * Bewerten Sie die Gruppe wie beim Kursbaustein "Aufgabe".

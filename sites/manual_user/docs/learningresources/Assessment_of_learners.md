@@ -6,9 +6,9 @@ Course owners, coaches and members with the right ["Assessment tool"](Members_ma
 
 ## This is how you assess all assessable course elements of a person {: #assess_all_course_element}
 
-1. In the left column, click on the name of the course, above the course elements, and select the tab "Participants".
+1. In the left column, click on the name of the course, above the course elements. On the right, two buttons appear side by side: the segments "Overview" and "Participants". The active segment is highlighted, and a click on the other one switches the view below. Select the segment "Participants".
 
-    ![Course name in the left column, tab Participants and the names of the participants are marked: a name opens the overview of this person](assets/assessment_of_learners_course_participants_v1_en.png){ class="shadow lightbox" title="Assessment tool, course, tab Participants · 2026.11.10" }
+    ![Course name in the left column, segment Participants and the names of the participants are marked: a name opens the overview of this person](assets/assessment_of_learners_course_participants_v1_en.png){ class="shadow lightbox" title="Assessment tool, course, segment Participants · 2026.11.10" }
 
 2. The list shows the current assessment status of all participants. Click on the name of the person you want to assess.
 
@@ -22,15 +22,17 @@ Course owners, coaches and members with the right ["Assessment tool"](Members_ma
 
     ![Assessment form of the task with status, release, passed, the comment fields and the buttons Intermediate save and Finalize assessment and release](assets/assessment_of_learners_assessment_form_v1_en.png){ class="shadow lightbox" title="Assessment tool, assessment form of a course element · 2026.11.10" }
 
+    Save your entries with "Intermediate save" or finalize the assessment before you move on.
+
 5. With "Next" in the top right corner, you move to the next assessable course element of this person, with "Previous" to the previous one. The menu between them carries the name of the current course element. It opens the course structure, in which you select another assessable course element directly.
 
     ![Previous and Next in the top right corner, between them the menu with the current course element: navigation to the next assessable course element](assets/assessment_of_learners_next_v1_en.png){ class="shadow lightbox" title="Assessment tool, assessment form, navigation in the top right corner · 2026.11.10" }
 
 ## This is how you assess the solutions of a particular course element {: #assess_solutions}
 
-1. Select the desired course element in the left column and click on the tab "Participants".
+1. Select the desired course element in the left column and click on the segment "Participants".
 
-    ![Course element Task in the left navigation, tab Participants and the names of the participants are marked: list of all participants to be assessed for this course element](assets/assessment_of_learners_element_participants_v1_en.png){ class="shadow lightbox" title="Assessment tool, course element, tab Participants · 2026.11.10" }
+    ![Course element Task in the left navigation, segment Participants and the names of the participants are marked: list of all participants to be assessed for this course element](assets/assessment_of_learners_element_participants_v1_en.png){ class="shadow lightbox" title="Assessment tool, course element, segment Participants · 2026.11.10" }
 
     The list again shows all participants you assess, this time only for the selected course element.
 
@@ -40,7 +42,7 @@ Course owners, coaches and members with the right ["Assessment tool"](Members_ma
 
     Which fields and buttons it shows depends on the type of the course element and on its settings.
 
-3. With the arrows in the top right corner, you move to the next or previous person in this course element, if needed.
+3. Save your entries or finalize the assessment. With the arrows in the top right corner, you move to the next or previous person in this course element, if needed.
 
 ## Bulk assessment [:octicons-tag-16:{ title="from Release 9.2 (OO-852)" }](https://track.frentix.com/issue/OO-852) {: #bulk_assessment}
 
@@ -57,7 +59,7 @@ The how-to [How and where can I do a bulk assessment?](../../manual_how-to/bulk_
 
 In the course elements "Assessment" and "Task", "Start new bulk assessment" is also located directly above the list of participants. The course element is then already selected.
 
-![You start a bulk assessment at the top right of the assessment tool or in the course element Task directly above the participant list](../../manual_how-to/bulk_assessment/assets/bulk_assessment_ce_task_v2_en.png){ class="shadow lightbox" title="Assessment tool, course element Task, tab Participants · 2026.12.23" }
+![You start a bulk assessment at the top right of the assessment tool or in the course element Task directly above the participant list](../../manual_how-to/bulk_assessment/assets/bulk_assessment_ce_task_v2_en.png){ class="shadow lightbox" title="Assessment tool, course element Task, segment Participants · 2026.12.23" }
 
 In the "Task", this button appears if one of these switches is on in the course editor in the [tab "Workflow"](Course_Element_Task/Task_Setup.md#workflow):
 

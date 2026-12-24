@@ -6,10 +6,10 @@ Wie Aufgaben und Gruppenaufgaben im Bewertungswerkzeug bewertet werden, erfahren
 
 ## Bewerten im Kurs {: #assess_in_course}
 
-Im Kurs bewerten Sie im Tab "Teilnehmer:innen" des Kursbausteins:<br>
-`Kurs > "Titel des Kursbausteins" > Tab "Teilnehmer:innen"`
+Im Kurs bewerten Sie im Segment "Teilnehmer:innen" des Kursbausteins:<br>
+`Kurs > "Titel des Kursbausteins" > Segment "Teilnehmer:innen"`
 
-Welche Tabs, Spalten und Aktionen Ihnen dort zur Verfügung stehen, beschreibt die Seite [Aufgabe betreuen](Course_Element_Task/Task_Coaching.de.md#coach_overview).
+Welche Segmente, Spalten und Aktionen Ihnen dort zur Verfügung stehen, beschreibt die Seite [Aufgabe betreuen](Course_Element_Task/Task_Coaching.de.md#coach_overview).
 
 Mit Klick auf eine Person öffnen Sie ihren Workflow. Dort laden Sie je nach Konfiguration der Aufgabe Feedback-Dokumente hoch und vergeben Punkte. Mit "Bewertung abschliessen" schliessen Sie die Bewertung ab, die Spalte "Schritt" zeigt danach "Bewertet". "Bewertung abschliessen und freigeben" gibt die Bewertung im selben Schritt frei. Die Teilnehmenden sehen eine Bewertung, sobald sie freigegeben ist.
 

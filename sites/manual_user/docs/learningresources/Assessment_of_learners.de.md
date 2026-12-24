@@ -6,9 +6,9 @@ Kursbesitzer:innen, Betreuer:innen und Mitglieder mit dem Recht ["Bewertungs-Wer
 
 ## So bewerten Sie alle bewertbaren Kursbausteine einer Person {: #assess_all_course_element}
 
-1. Klicken Sie in der linken Spalte auf den Namen des Kurses, über den Kursbausteinen, und wählen Sie den Tab "Teilnehmer:innen".
+1. Klicken Sie in der linken Spalte auf den Namen des Kurses, über den Kursbausteinen. Rechts stehen zwei Schaltflächen nebeneinander, die Segmente "Übersicht" und "Teilnehmer:innen". Das aktive Segment ist hervorgehoben, ein Klick auf das andere wechselt die Ansicht darunter. Wählen Sie das Segment "Teilnehmer:innen".
 
-    ![Kursname in der linken Spalte, Tab Teilnehmer:innen und die Namen der Teilnehmenden sind markiert: Über einen Namen öffnen Sie die Übersicht dieser Person](assets/assessment_of_learners_course_participants_v1_de.png){ class="shadow lightbox" title="Bewertungswerkzeug, Kurs, Tab Teilnehmer:innen · 2026.11.10" }
+    ![Kursname in der linken Spalte, Segment Teilnehmer:innen und die Namen der Teilnehmenden sind markiert: Über einen Namen öffnen Sie die Übersicht dieser Person](assets/assessment_of_learners_course_participants_v1_de.png){ class="shadow lightbox" title="Bewertungswerkzeug, Kurs, Segment Teilnehmer:innen · 2026.11.10" }
 
 2. Die Liste zeigt den aktuellen Bewertungsstand aller Teilnehmenden. Klicken Sie auf den Namen der Person, die Sie bewerten wollen.
 
@@ -22,15 +22,17 @@ Kursbesitzer:innen, Betreuer:innen und Mitglieder mit dem Recht ["Bewertungs-Wer
 
     ![Bewertungsformular der Aufgabe mit Status, Freigabe, Bestanden, den Kommentarfeldern und den Buttons Zwischenspeichern sowie Bewertung abschliessen und freigeben](assets/assessment_of_learners_assessment_form_v1_de.png){ class="shadow lightbox" title="Bewertungswerkzeug, Bewertungsformular eines Kursbausteins · 2026.11.10" }
 
+    Speichern Sie Ihre Eingaben mit "Zwischenspeichern" oder schliessen Sie die Bewertung ab, bevor Sie weitergehen.
+
 5. Mit "Weiter" rechts oben wechseln Sie zum nächsten bewertbaren Kursbaustein dieser Person, mit "Zurück" zum vorherigen. Das Menü dazwischen trägt den Namen des aktuellen Kursbausteins. Es öffnet die Kursstruktur, in der Sie einen anderen bewertbaren Kursbaustein direkt auswählen.
 
     ![Zurück und Weiter rechts oben, dazwischen das Menü mit dem aktuellen Kursbaustein: Wechsel zum nächsten bewertbaren Kursbaustein](assets/assessment_of_learners_next_v1_de.png){ class="shadow lightbox" title="Bewertungswerkzeug, Bewertungsformular, Navigation rechts oben · 2026.11.10" }
 
 ## So bewerten Sie die Lösungen ausgehend von einem bestimmten Kursbaustein {: #assess_solutions}
 
-1. Wählen Sie in der linken Spalte den gewünschten Kursbaustein aus und klicken Sie auf den Tab "Teilnehmer:innen".
+1. Wählen Sie in der linken Spalte den gewünschten Kursbaustein aus und klicken Sie auf das Segment "Teilnehmer:innen".
 
-    ![Kursbaustein Aufgabe in der linken Navigation, Tab Teilnehmer:innen und die Namen der Teilnehmenden sind markiert: Liste aller zu bewertenden Teilnehmenden für diesen Kursbaustein](assets/assessment_of_learners_element_participants_v1_de.png){ class="shadow lightbox" title="Bewertungswerkzeug, Kursbaustein, Tab Teilnehmer:innen · 2026.11.10" }
+    ![Kursbaustein Aufgabe in der linken Navigation, Segment Teilnehmer:innen und die Namen der Teilnehmenden sind markiert: Liste aller zu bewertenden Teilnehmenden für diesen Kursbaustein](assets/assessment_of_learners_element_participants_v1_de.png){ class="shadow lightbox" title="Bewertungswerkzeug, Kursbaustein, Segment Teilnehmer:innen · 2026.11.10" }
 
     Die Liste zeigt wieder alle Teilnehmenden, die Sie bewerten, diesmal nur für den gewählten Kursbaustein.
 
@@ -40,7 +42,7 @@ Kursbesitzer:innen, Betreuer:innen und Mitglieder mit dem Recht ["Bewertungs-Wer
 
     Welche Felder und Buttons es zeigt, hängt vom Typ des Kursbausteins und von seinen Einstellungen ab.
 
-3. Mit den Pfeilen rechts oben wechseln Sie bei Bedarf zur nächsten oder vorherigen Person in diesem Kursbaustein.
+3. Speichern Sie Ihre Eingaben oder schliessen Sie die Bewertung ab. Mit den Pfeilen rechts oben wechseln Sie bei Bedarf zur nächsten oder vorherigen Person in diesem Kursbaustein.
 
 ## Massenbewertung [:octicons-tag-16:{ title="ab Release 9.2 (OO-852)" }](https://track.frentix.com/issue/OO-852) {: #bulk_assessment}
 
@@ -57,7 +59,7 @@ Das How-to [Wie und wo kann ich eine Massenbewertung vornehmen?](../../manual_ho
 
 In den Kursbausteinen "Bewertung" und "Aufgabe" steht "Neue Massenbewertung starten" zusätzlich direkt über der Liste der Teilnehmenden. Der Kursbaustein ist dann schon gewählt.
 
-![Massenbewertung starten Sie oben rechts im Bewertungswerkzeug oder im Kursbaustein Aufgabe direkt über der Teilnehmerliste](../../manual_how-to/bulk_assessment/assets/bulk_assessment_ce_task_v2_de.png){ class="shadow lightbox" title="Bewertungswerkzeug, Kursbaustein Aufgabe, Tab Teilnehmer:innen · 2026.12.23" }
+![Massenbewertung starten Sie oben rechts im Bewertungswerkzeug oder im Kursbaustein Aufgabe direkt über der Teilnehmerliste](../../manual_how-to/bulk_assessment/assets/bulk_assessment_ce_task_v2_de.png){ class="shadow lightbox" title="Bewertungswerkzeug, Kursbaustein Aufgabe, Segment Teilnehmer:innen · 2026.12.23" }
 
 In der "Aufgabe" erscheint dieser Button, wenn im Kurseditor im [Tab "Workflow"](Course_Element_Task/Task_Setup.de.md#workflow) einer dieser Schalter eingeschaltet ist:
 
