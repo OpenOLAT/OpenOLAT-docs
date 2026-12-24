@@ -9,10 +9,10 @@ Name | E-Mail
 Icon | :o_icon_o_icon_mail:
 Available since | Release 8.0 (2011)
 Functional group | User tools
-Purpose | Read received and sent e-mails in the OpenOlat inbox
-Specialty / Note | Appears only if the administration enables the OpenOlat inbox
+Purpose | Read received and sent e-mails in the internal inbox
+Specialty / Note | Appears only if the administration enables the internal inbox
 
-OpenOlat has an internal e-mail system that lets you send e-mails from various places. If the OpenOlat inbox is enabled, e-mails are also delivered internally. If not, all e-mails created in OpenOlat are sent exclusively to the personal e-mail address of the recipients. System administrators enable the inbox in the [Email Settings](../../manual_admin/administration/E-Mail_Settings.md) of the system administration: `Administration > Core configuration > E-mail`.
+OpenOlat has an internal e-mail system that lets you send e-mails from various places. If the internal inbox is enabled, e-mails are also delivered internally. If not, all e-mails created in OpenOlat are sent exclusively to the personal e-mail address of the recipients. System administrators enable the inbox in the [Email Settings](../../manual_admin/administration/E-Mail_Settings.md) of the system administration: `Administration > Core configuration > E-mail`.
 
 ## The inbox {: #inbox}
 

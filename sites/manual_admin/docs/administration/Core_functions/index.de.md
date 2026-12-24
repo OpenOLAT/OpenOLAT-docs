@@ -28,7 +28,7 @@ Suchen Sie einen Menüpunkt, sagt Ihnen die Übersicht in einem Satz, wozu er di
 | [Persönliche Werkzeuge](#personal_tools) | Festlegen, welche Werkzeuge den Benutzer:innen zur Verfügung stehen und welche davon standardmässig in der Hauptnavigation erscheinen. Beschrieben weiter unten auf dieser Seite. |
 | [Kalender](#calendar_administration) | Den Kalender für das ganze System oder für einzelne Orte ein- oder ausschalten. Beschrieben weiter unten auf dieser Seite. |
 | [WebSocket](#websocket) | Die ständige Verbindung zwischen Browser und Server einschalten, über die Änderungen sofort erscheinen. Beschrieben weiter unten auf dieser Seite. |
-| [E-Mail](../E-Mail_Settings.de.md) | Die Vorgaben zur E-Mail-Adresse und zum OpenOlat Postfach festlegen und das Aussehen der versendeten E-Mails bestimmen. |
+| [E-Mail](../E-Mail_Settings.de.md) | Die Vorgaben zur E-Mail-Adresse und zum internen Postfach festlegen und das Aussehen der versendeten E-Mails bestimmen. |
 | [Dateien und Ordner](../Files_and_Folders.de.md) | Festlegen, wie viel Speicherplatz Ordner belegen dürfen, wie OpenOlat Dateiversionen aufbewahrt und wann der Papierkorb endgültig geleert wird. |
 | [WebDAV](../WebDAV.de.md) | Den Zugang einschalten und einrichten, über den Benutzer:innen von ihrem Computer aus auf ihre Ordner in OpenOlat zugreifen. |
 | [Zugangskontrolle](#access_control) | Die Zugangskontrolle über Angebote einschalten und die Angebotsarten wählen, die zur Verfügung stehen. Beschrieben weiter unten auf dieser Seite. |

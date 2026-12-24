@@ -55,9 +55,9 @@ The e-mail does not arrive exactly when your interval expires. OpenOlat sends no
 
 #### E-mail delivery {: #mail_delivery}
 
-Under "E-mail delivery" you set where OpenOlat delivers your e-mails. The field only appears when system administrators have switched on the OpenOlat inbox in the system administration: `Administration > Core configuration > E-mail`.<br>
-**"Send e-mails to the OpenOlat internal inbox"**: The messages stay in OpenOlat. You read them under `Personal menu > E-mail`. In the notification mail you also find a note about new e-mails in the OpenOlat inbox.<br>
-**"Send e-mails to the OpenOlat internal inbox and the address ..."**: OpenOlat puts every message into the inbox and forwards it to the address shown as well. The address shown is the one from your profile. This is the permanent forwarding.<br>
+Under "E-mail delivery" you set where OpenOlat delivers your e-mails. The field only appears when system administrators have switched on the internal inbox in the system administration: `Administration > Core configuration > E-mail`.<br>
+**"Send e-mails to the internal inbox"** ("OpenOlat internal inbox"): The messages stay in OpenOlat. You read them under `Personal menu > E-mail`. In the notification mail you also find a note about new e-mails in the internal inbox.<br>
+**"Send e-mails to the internal inbox and the address ..."**: OpenOlat puts every message into the inbox and forwards it to the address shown as well. The address shown is the one from your profile. This is the permanent forwarding.<br>
 Your choice overrides the system-wide default setting. If you make no choice, the default of the system administration applies: [Email Settings](../../manual_admin/administration/E-Mail_Settings.md#e-mail-inbox-and-outbox).<br>
 You can also forward a single message without this setting: [User tools: E-Mail](E-Mail.md#forward).
 

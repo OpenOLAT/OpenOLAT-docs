@@ -28,7 +28,7 @@ If you are looking for a menu item, the overview tells you in one sentence what 
 | [User tools](#personal_tools) | Define which tools are available to users and which of them appear by default in the main navigation. Described further down on this page. |
 | [Calendar](#calendar_administration) | Switch the calendar on or off for the whole system or for individual places. Described further down on this page. |
 | [WebSocket](#websocket) | Switch on the permanent connection between browser and server through which changes appear at once. Described further down on this page. |
-| [E-mail](../E-Mail_Settings.md) | Define the requirements for the e-mail address and the OpenOlat mailbox and determine the look of the e-mails sent. |
+| [E-mail](../E-Mail_Settings.md) | Define the requirements for the e-mail address and the internal inbox and determine the look of the e-mails sent. |
 | [Files and folders](../Files_and_Folders.md) | Define how much storage space folders may use, how OpenOlat keeps file versions and when the trash is emptied for good. |
 | [WebDAV](../WebDAV.md) | Switch on and set up the access through which users access their folders in OpenOlat from their computer. |
 | [Access control](#access_control) | Switch on access control via offers and choose the offer types that are available. Described further down on this page. |

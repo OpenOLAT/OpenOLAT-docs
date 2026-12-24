@@ -3,7 +3,7 @@
 In den E-Mail Einstellungen legen Sie fest, ob jedes Konto eine eindeutige E-Mail-Adresse braucht, wohin OpenOlat E-Mails zustellt und wie die E-Mails aussehen. Sie liegen in der System-Administration unter:<br>
 `Administration > Core-Konfiguration > E-Mail`
 
-Die Seite hat zwei Segmente: "Einstellungen" mit den Vorgaben zur E-Mail-Adresse und zum OpenOlat Postfach, und "E-Mail-Vorlage" mit dem Aussehen der versendeten E-Mails.
+Die Seite hat zwei Segmente: "Einstellungen" mit den Vorgaben zur E-Mail-Adresse und zum internen Postfach, und "E-Mail-Vorlage" mit dem Aussehen der versendeten E-Mails.
 
 ## E-Mail-Adresse [:octicons-tag-16:{ title="ab Release 12.2 (OO-2981)" }](https://track.frentix.com/issue/OO-2981) {: #email_address}
 
@@ -30,16 +30,16 @@ Ist diese Option ausgeschaltet, können mehrere Konten dieselbe E-Mail-Adresse h
 
 !!! warning "Achtung"
 
-    Ist die E-Mail-Adresse optional oder nicht eindeutig, erreicht eine E-Mail nicht jede Person über ihre E-Mail-Adresse. Aktivieren Sie deshalb das interne [OpenOlat Postfach](#e-mail-inbox-and-outbox): Dort erhält jede Person ihre E-Mails auch ohne eigene E-Mail-Adresse.
+    Ist die E-Mail-Adresse optional oder nicht eindeutig, erreicht eine E-Mail nicht jede Person über ihre E-Mail-Adresse. Aktivieren Sie deshalb das [interne Postfach](#e-mail-inbox-and-outbox): Dort erhält jede Person ihre E-Mails auch ohne eigene E-Mail-Adresse.
 
 ## E-Mail-Postfach und Versand {: #e-mail-inbox-and-outbox}
 
-OpenOlat verfügt über ein internes Postfach, das alle in OpenOlat gesendeten und empfangenen E-Mails im persönlichen Postfach jeder Person auflistet: [Persönliche Werkzeuge: E-Mail](../../manual_user/personal_menu/E-Mail.de.md). Das OpenOlat Postfach ist eine optionale Komponente.
+OpenOlat verfügt über ein internes Postfach, das alle in OpenOlat gesendeten und empfangenen E-Mails im persönlichen Postfach jeder Person auflistet: [Persönliche Werkzeuge: E-Mail](../../manual_user/personal_menu/E-Mail.de.md). Das interne Postfach ist eine optionale Komponente.
 
 ### Internes Postfach aktivieren
 
-  * Ist das OpenOlat Postfach ausgeschaltet, so werden alle in OpenOlat erstellten E-Mails ausschliesslich an die persönliche E-Mail-Adresse versandt. Das OpenOlat Postfach ist in den persönlichen Werkzeugen nicht sichtbar.
-  * Ist das OpenOlat Postfach eingeschaltet, so werden alle empfangenen und gesendeten E-Mails im persönlichen Postfach jeder Person aufgelistet.
+  * Ist das interne Postfach ausgeschaltet, so werden alle in OpenOlat erstellten E-Mails ausschliesslich an die persönliche E-Mail-Adresse versandt. Das interne Postfach ist in den persönlichen Werkzeugen nicht sichtbar.
+  * Ist das interne Postfach eingeschaltet, so werden alle empfangenen und gesendeten E-Mails im persönlichen Postfach jeder Person aufgelistet.
 
 Unter "Standardeinstellung für E-Mail-Versand" legen Sie als Systemadministrator:in das Standardverhalten fest. Die Auswahl lässt sich ändern, wenn "Internes Postfach aktivieren" gewählt ist. Zur Wahl stehen:
 

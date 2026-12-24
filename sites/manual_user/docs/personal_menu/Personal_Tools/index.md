@@ -27,7 +27,7 @@ If you are looking for a tool, the overview tells you in one sentence what it is
 | [Portfolio 2.0](../Portfolio/index.md) | Collect learning products in portfolio binders, reflect on your own learning process and share binders with other persons. |
 | [Media Center](../Media_Center.md) | Create, upload and manage your media to use them, for example, in courses or in the portfolio, and see the media that others have shared with you. |
 | [To-dos](../To-Dos.md) | See all to-dos to which you are assigned or delegated, for example from courses and projects, and create personal to-dos. |
-| [E-mail](../E-Mail.md) | See the e-mails you have received or sent in OpenOlat. OpenOlat shows the menu item when the OpenOlat inbox is enabled. |
+| [E-mail](../E-Mail.md) | See the e-mails you have received or sent in OpenOlat. OpenOlat shows the menu item when the internal inbox is enabled. |
 
 Evidence of achievement, certificates, badges, competences and credit points are in the personal menu in the section "Achievements/Successes". You find the links to these pages in the quick links on the page [Personal menu](../index.md#sections).
 

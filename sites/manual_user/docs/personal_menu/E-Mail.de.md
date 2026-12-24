@@ -9,10 +9,10 @@ Name | E-Mail
 Icon | :o_icon_o_icon_mail:
 Verfügbar seit | Release 8.0 (2011)
 Funktionsgruppe | Persönliche Werkzeuge
-Verwendungszweck | Erhaltene und gesendete E-Mails im OpenOlat-Postfach lesen
-Spezialität / Hinweis | Erscheint nur, wenn die Administration das OpenOlat-Postfach aktiviert
+Verwendungszweck | Erhaltene und gesendete E-Mails im internen Postfach lesen
+Spezialität / Hinweis | Erscheint nur, wenn die Administration das interne Postfach aktiviert
 
-OpenOlat verfügt über ein internes E-Mail-System, über das Sie an verschiedenen Orten E-Mails versenden können. Ist das OpenOlat Postfach aktiviert, werden E-Mails auch intern zugestellt. Falls nicht, werden alle in OpenOlat erstellten E-Mails ausschliesslich an die persönliche E-Mail-Adresse der Empfänger:innen versandt. Das Postfach schalten Systemadministrator:innen in den [E-Mail Einstellungen](../../manual_admin/administration/E-Mail_Settings.de.md) der System-Administration ein: `Administration > Core-Konfiguration > E-Mail`.
+OpenOlat verfügt über ein internes E-Mail-System, über das Sie an verschiedenen Orten E-Mails versenden können. Ist das interne Postfach aktiviert, werden E-Mails auch intern zugestellt. Falls nicht, werden alle in OpenOlat erstellten E-Mails ausschliesslich an die persönliche E-Mail-Adresse der Empfänger:innen versandt. Das Postfach schalten Systemadministrator:innen in den [E-Mail Einstellungen](../../manual_admin/administration/E-Mail_Settings.de.md) der System-Administration ein: `Administration > Core-Konfiguration > E-Mail`.
 
 ## Das Postfach {: #inbox}
 

@@ -55,9 +55,9 @@ Die E-Mail kommt nicht genau dann, wenn Ihr Intervall abläuft. OpenOlat verschi
 
 #### E-Mail Versand {: #mail_delivery}
 
-Unter "E-Mail Versand" legen Sie fest, wohin OpenOlat Ihre E-Mails zustellt. Das Feld erscheint nur, wenn Systemadministrator:innen das OpenOlat Postfach in der System-Administration eingeschaltet haben: `Administration > Core-Konfiguration > E-Mail`.<br>
-**"E-Mails an das interne OpenOlat Postfach zustellen"**: Die Nachrichten bleiben in OpenOlat. Sie lesen sie unter `Persönliches Menü > E-Mail`. In der Benachrichtigungsmail finden Sie zusätzlich einen Hinweis auf neue E-Mails im OpenOlat-Postfach.<br>
-**"E-Mails an das interne OpenOlat Postfach und die Adresse ... zustellen"**: OpenOlat legt jede Nachricht ins Postfach und leitet sie zusätzlich an die angezeigte Adresse weiter. Angezeigt wird die Adresse aus Ihrem Profil. Das ist die dauerhafte Weiterleitung.<br>
+Unter "E-Mail Versand" legen Sie fest, wohin OpenOlat Ihre E-Mails zustellt. Das Feld erscheint nur, wenn Systemadministrator:innen das interne Postfach in der System-Administration eingeschaltet haben: `Administration > Core-Konfiguration > E-Mail`.<br>
+**"E-Mails an das interne Postfach zustellen"** ("internes OpenOlat Postfach"): Die Nachrichten bleiben in OpenOlat. Sie lesen sie unter `Persönliches Menü > E-Mail`. In der Benachrichtigungsmail finden Sie zusätzlich einen Hinweis auf neue E-Mails im internen Postfach.<br>
+**"E-Mails an das interne Postfach und die Adresse ... zustellen"**: OpenOlat legt jede Nachricht ins Postfach und leitet sie zusätzlich an die angezeigte Adresse weiter. Angezeigt wird die Adresse aus Ihrem Profil. Das ist die dauerhafte Weiterleitung.<br>
 Ihre Wahl überschreibt die systemweite Standardeinstellung. Treffen Sie keine Wahl, gilt die Vorgabe der System-Administration: [E-Mail Einstellungen](../../manual_admin/administration/E-Mail_Settings.de.md#e-mail-inbox-and-outbox).<br>
 Eine einzelne Nachricht leiten Sie auch ohne diese Einstellung weiter: [Persönliche Werkzeuge: E-Mail](E-Mail.de.md#forward).
 

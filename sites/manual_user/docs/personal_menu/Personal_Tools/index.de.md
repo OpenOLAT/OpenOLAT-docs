@@ -27,7 +27,7 @@ Suchen Sie ein Werkzeug, sagt Ihnen die Übersicht in einem Satz, wozu es dient,
 | [Portfolio 2.0](../Portfolio/index.de.md) | Lernprodukte in Portfoliomappen sammeln, über den eigenen Lernprozess reflektieren und Mappen mit anderen Personen teilen. |
 | [Media Center](../Media_Center.de.md) | Ihre Medien erstellen, hochladen und verwalten, um sie etwa in Kursen oder im Portfolio zu verwenden, und die Medien sehen, die andere für Sie freigegeben haben. |
 | [To-dos](../To-Dos.de.md) | Alle To-dos sehen, bei denen Sie zugewiesen oder delegiert sind, etwa aus Kursen und Projekten, und persönliche To-dos erstellen. |
-| [E-Mail](../E-Mail.de.md) | Die E-Mails sehen, die Sie in OpenOlat erhalten oder versendet haben. Den Menüpunkt zeigt OpenOlat, wenn das OpenOlat Postfach eingeschaltet ist. |
+| [E-Mail](../E-Mail.de.md) | Die E-Mails sehen, die Sie in OpenOlat erhalten oder versendet haben. Den Menüpunkt zeigt OpenOlat, wenn das interne Postfach eingeschaltet ist. |
 
 Leistungsnachweise, Zertifikate, Badges, Kompetenzen und Kreditpunkte stehen im persönlichen Menü im Abschnitt "Erfolge/Leistungen". Die Links auf diese Seiten finden Sie in den Quick Links auf der Seite [Persönliches Menü](../index.de.md#sections).
 

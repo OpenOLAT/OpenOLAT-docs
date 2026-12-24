@@ -3,7 +3,7 @@
 In the email settings you define whether every account needs a unique email address, where OpenOlat delivers emails and what the emails look like. They are located in the system administration under:<br>
 `Administration > Core configuration > E-mail`
 
-The page has two segments: "Settings" with the specifications for the email address and the OpenOlat inbox, and "E-mail template" with the appearance of the emails sent.
+The page has two segments: "Settings" with the specifications for the email address and the internal inbox, and "E-mail template" with the appearance of the emails sent.
 
 ## User email address [:octicons-tag-16:{ title="from Release 12.2 (OO-2981)" }](https://track.frentix.com/issue/OO-2981) {: #email_address}
 
@@ -30,16 +30,16 @@ If this option is switched off, several accounts can have the same email address
 
 !!! warning "Attention"
 
-    If the email address is optional or not unique, an email does not reach every person via their email address. Therefore activate the internal [OpenOlat inbox](#e-mail-inbox-and-outbox): there every person receives their emails even without an email address of their own.
+    If the email address is optional or not unique, an email does not reach every person via their email address. Therefore activate the [internal inbox](#e-mail-inbox-and-outbox): there every person receives their emails even without an email address of their own.
 
 ## E-mail inbox and outbox {: #e-mail-inbox-and-outbox}
 
-OpenOlat has an internal inbox that lists all emails sent and received in OpenOlat in the personal inbox of each person: [User tools: E-Mail](../../manual_user/personal_menu/E-Mail.md). The OpenOlat inbox is an optional component.
+OpenOlat has an internal inbox that lists all emails sent and received in OpenOlat in the personal inbox of each person: [User tools: E-Mail](../../manual_user/personal_menu/E-Mail.md). The internal inbox is an optional component.
 
 ### Enable the internal inbox
 
-  * If the OpenOlat inbox is switched off, all emails created in OpenOlat are sent exclusively to the personal email address. The OpenOlat inbox is not visible in the user tools.
-  * If the OpenOlat inbox is switched on, all received and sent emails are listed in the personal inbox of each person.
+  * If the internal inbox is switched off, all emails created in OpenOlat are sent exclusively to the personal email address. The internal inbox is not visible in the user tools.
+  * If the internal inbox is switched on, all received and sent emails are listed in the personal inbox of each person.
 
 Under "Standard settings for e-mail sending" you define the default behaviour as a system administrator. You can change the selection when "Enable the internal inbox" is selected. The options are:
 
