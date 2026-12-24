@@ -78,7 +78,7 @@ With the toggle "Show advanced configuration" on the right-hand side, you grant 
 
 #### Edit participants {: #topic_broker_edit_participants}
 
-By default, only course owners may edit the topic selection of participants and thereby override it. With the checkbox "Coach", the coaches also receive this right. Coaches without this right can only view the selection and the priorities of a person: the plus symbol in front of a name opens the detail view of this person, under: `Course > Course element "Topic broker" > Tab "Participants"`.<br>
+By default, only course owners may edit the topic selection of participants and thereby override it. With the checkbox "Coach", the coaches also receive this right. Coaches without this right can only view the selection and the priorities of a person: the plus symbol in front of a name opens the detail view of this person, under: `Course > Course element "Topic broker" > Segment "Participants"`.<br>
 With the toggle "Show advanced configuration" on the right-hand side, you also grant this right specifically to roles, individual persons or groups, optionally with a begin and an end.
 
 !!! info "Important"
@@ -117,7 +117,7 @@ If the toggle is switched on, this field appears by default as a column in the t
 
 ## "Topics" tab (Capturing topics) {: #topic_broker_setup_tab_topic}
 
-Course owners add the selectable topics in the course editor in the "Topics" tab and describe them there with "Add topic". In the course view, you also record topics in the "Topics" tab of the course element. There, coaches with the right ["Edit topic"](#topic_broker_edit_topic) add topics as well.
+Course owners add the selectable topics in the course editor in the "Topics" tab and describe them there with "Add topic". In the course view, you record topics in the segment "Topics" of the course element. There, coaches with the right ["Edit topic"](#topic_broker_edit_topic) add topics as well.
 
 The list of topics shows "Identifier", "Title", "Min." and "Max." among others for each topic. When a topic takes place is shown in the columns "Begin/First date", "End/Last date", "Schedule" with "Anytime", "Fixed period" or "Specific dates", and "Number of dates" (calendar icon in the column header).
 
@@ -150,9 +150,9 @@ In the following example, the list gets a fourth topic: a paper without fixed da
 
 If a topic takes place at fixed times, for example a seminar on several afternoons or a block week, you enter this in the "Schedule" section of the topic. The participants see this information when they make their selection and know on which days they must attend. If the [criterion](#topic_broker_criteria) against overlaps is set in the "Configuration" tab, OpenOlat assigns a person only topics that fit together in time. Otherwise, all entries serve to inform the participants.
 
-You find the "Schedule" section in the dialog "Add topic" and in the dialog "Edit topic". You open it in the list of topics in the menu of a topic with "Edit".<br>
+You find the "Schedule" section in the dialog "Add topic" and in the dialog "Edit topic". You open the dialog "Edit topic" in the list of topics: click the menu with three dots at the end of the row and then "Edit".<br>
 `Course > Administration > Course editor > Course element "Topic broker" > Tab "Topics" > Button "Add topic"`<br>
-In the course view, course owners and coaches with the right "Edit topic" record topics under: `Course > Course element "Topic broker" > Tab "Topics"`.
+In the course view, course owners and coaches with the right "Edit topic" record topics under: `Course > Course element "Topic broker" > Segment "Topics"`.
 
 ## Schedule type {: #topic_broker_execution_type}
 
@@ -202,9 +202,9 @@ With the export you save topics, requests and enrollments as a file or transfer 
 
 ## Export topics {: #topic_broker_export_topics}
 
-You find the button "Export data" in the "Topics" tab, in the course editor as well as in the course view:<br>
+You find the button "Export data" in the course editor in the "Topics" tab and in the course view in the segment "Topics":<br>
 `Course > Administration > Course editor > Course element "Topic broker" > Tab "Topics" > Button "Export data"`<br>
-`Course > Course element "Topic broker" > Tab "Topics" > Button "Export data"`
+`Course > Course element "Topic broker" > Segment "Topics" > Button "Export data"`
 
 OpenOlat creates the ZIP file "topicbroker.zip". It contains:
 
@@ -215,13 +215,13 @@ OpenOlat creates the ZIP file "topicbroker.zip". It contains:
 - the folder "topic files" with the teaser image, the teaser video and the files of the custom fields for each topic,
 - the folder "topic enrollments" with one Excel file per topic.
 
-![Save topics, requests and enrollments as a file with the button Export data](../assets/course_element_topic_broker_topic_export1_v2_en.png){ class="shadow lightbox" title="Topics tab in the course view · 2026.12.23" }
+![Save topics, requests and enrollments as a file with the button Export data](../assets/course_element_topic_broker_topic_export1_v2_en.png){ class="shadow lightbox" title="Segment Topics in the course view · 2026.12.23" }
 
 ## Import topics {: #topic_broker_import_topics}
 
 With the import you create several topics at once or transfer topics from another course element "Topic broker".
 
-In the "Topics" tab, click the small arrow next to the button "Add topic" and select "Import topics". The entry is available in the course editor and in the course view until the enrollment is done. In the course view, course owners and coaches with the right "Edit topic" see it.
+Open the "Topics" tab in the course editor or the segment "Topics" in the course view. Click the small arrow next to the button "Add topic" and select "Import topics". The entry is available in both places until the enrollment is done. In the course view, course owners and coaches with the right "Edit topic" see it.
 
 ![The entry Import topics opens via the small arrow next to the button Add topic](../assets/course_element_topic_broker_topics_import_entry_v1_en.png){ class="shadow lightbox" title="Topics tab in the course editor · 2026.12.23" }
 
@@ -259,7 +259,7 @@ Here you add the teaser image, the teaser video and the files of the custom fiel
 
 For a new topic that you insert in the section "Topics" of the same import, create a folder with its identifier in the same structure.
 
-Put at most one file in each folder, pack the folders as a ZIP file again and upload it in the field "File (.zip)". Instead of the template, you can also upload the whole ZIP file from "Export data": OpenOlat takes the files from its folder "topic files". OpenOlat assigns files only to topics that already exist in the course element or that you insert in the section "Topics" of the same import. [:octicons-tag-16:{ title="from Release 20.1 (OO-7898)" }](https://track.frentix.com/issue/OO-7898)
+Put at most one file in each folder, pack the folders named after the identifiers together as a ZIP file again and upload it in the field "File (.zip)". Instead of the template, you can also upload the whole ZIP file from "Export data": OpenOlat takes the files from its folder "topic files". OpenOlat assigns files only to topics that already exist in the course element or that you insert in the section "Topics" of the same import. [:octicons-tag-16:{ title="from Release 20.1 (OO-7898)" }](https://track.frentix.com/issue/OO-7898)
 
 [To the top of the page ^](#topic_broker_setup)
 

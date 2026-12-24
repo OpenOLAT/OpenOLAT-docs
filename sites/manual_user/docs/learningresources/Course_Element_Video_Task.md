@@ -200,7 +200,7 @@ During a test, on the other hand, the participants do not receive any feedback. 
 
 ### Results for coaches in exercises
 
-If coaches open the course element of an exercise in the course, they see the tabs "Participants" and "Preview".
+If coaches open the course element of an exercise in the course, two buttons appear side by side above the view: the segments "Participants" and "Preview". The active segment is highlighted, and a click on the other one switches the view below. These buttons share only the name with the segments in the video, that is, the video sections.
 
 * **Participants**: A list shows the processing status of the coached participants.
 * **Preview**: The video appears as participants see it.
@@ -212,18 +212,18 @@ In the menu with three dots in the row of a participant, coaches find these entr
 * **Release** or **Withdraw release** defines whether the person sees their result.
 * **Reset number of attempts** resets the attempts of the person.
 
-You delete the data of all participants with the entry "Delete all data", see below.
+Course owners delete the data of all participants with the entry "Delete all data", see below.
 
-![Menu with three dots in the row of a participant opened with the entries Show details / assess, Finalize assessment, Release and Reset number of attempts](assets/course_element_video_task_row_menu_v1_en.png){ class="shadow lightbox" title="Participants tab of the coach view · 2026.10.07" }
+![Menu with three dots in the row of a participant opened with the entries Show details / assess, Finalize assessment, Release and Reset number of attempts](assets/course_element_video_task_row_menu_v1_en.png){ class="shadow lightbox" title="Segment Participants of the coach view · 2026.10.07" }
 
 
 ### "Play all attempts" button
 
-So that the attempts in exercises remain anonymous, coaches do not see any results that can be attributed to specific persons. Instead, a common display shows the attempts of all participants as strokes.
+Coaches see the answers from exercises collectively and anonymously: a common display shows the attempts of all participants as strokes. OpenOlat shows the answers of an individual person only in the [test](#results-for-test-coaches).
 
 To do this, click the button "Play all attempts".
 
-![Button Play all attempts marked, next to it the menu with three dots](assets/course_element_video_task_play_all_attempts_v1_en.png){ class="shadow lightbox" title="Participants tab of the coach view of a video task · 2026.11.02" }
+![Button Play all attempts marked, next to it the menu with three dots](assets/course_element_video_task_play_all_attempts_v1_en.png){ class="shadow lightbox" title="Segment Participants of the coach view of a video task · 2026.11.02" }
 
 In the timeline of the video, correct answers appear as green lines, wrong answers as red lines. In this way coaches recognise, for example, knowledge gaps that many participants share, or a task that should be adapted.
 
@@ -232,22 +232,25 @@ In the timeline of the video, correct answers appear as green lines, wrong answe
 
 ### "Delete all data"
 
-You find the entry "Delete all data" in the menu with three dots next to the buttons of the "Participants" tab.
+Course owners find the entry "Delete all data" in the segment "Participants", in the menu with three dots next to the buttons. Coaches see it if they have the right "Assessment tool" in the course.
 
-![Menu with three dots next to the Play all attempts button opened, entry Delete all data marked](assets/course_element_video_task_delete_all_menu_v1_en.png){ class="shadow lightbox" title="Participants tab of the coach view of a video task · 2026.10.07" }
+![Menu with three dots next to the Play all attempts button opened, entry Delete all data marked](assets/course_element_video_task_delete_all_menu_v1_en.png){ class="shadow lightbox" title="Segment Participants of the coach view of a video task · 2026.10.07" }
 
 After clicking on the entry, the dialog "Delete data of video task" appears. It names the number of persons whose results are permanently deleted. You confirm the checkbox "I understand that the data will be definitely deleted." and click "Delete all data". Before deleting, OpenOlat creates an archive file with the previous data.
 
 ![Dialog Delete data of video task with the number of affected users, the confirmation checkbox and the Delete all data button](assets/course_element_video_task_delete_all_dialog_v1_en.png){ class="shadow lightbox" title="Confirmation prompt before deleting all data of a video task · 2026.10.07" }
 
 
-### Results for test coaches
+### Results for coaches in tests {: #results-for-test-coaches}
 
-If the mode "Test: Identify situations" is selected for the video task, the tabs "Overview" and "Reminders" appear in addition to the tabs "Participants" and "Preview". In the tab "Reminders", coaches set up automatic emails to course members. OpenOlat sends them as soon as the configured rules apply, for example one day before a test that has not yet been completed.
+If the mode "Test: Identify situations" is selected for the video task, further segments are added to "Participants" and "Preview":
 
-![Tabs Overview and Reminders marked, Overview tab open with pass rate and score distribution](assets/course_element_video_task_test_coach_tabs_v1_en.png){ class="shadow lightbox" title="Coach view of a video task in test mode · 2026.11.02" }
+* **Overview**: Coaches and course owners see the pass rate and the score distribution here.
+* **Reminders**: Course owners set up automatic emails to course members here, for example one day before a test that has not yet been completed, see [Reminders](Course_Reminders.md#create).
 
-In the tab "Participants", owners and coaches of the course see the results of each person in detail. Instead of the button "Play all attempts", the test mode shows two other buttons above the list:
+![Segments Overview and Reminders marked, segment Overview open with pass rate and score distribution](assets/course_element_video_task_test_coach_tabs_v1_en.png){ class="shadow lightbox" title="Video task in test mode from the owners' view · 2026.11.02" }
+
+In the segment "Participants", owners and coaches of the course see the results of each person in detail. Instead of the button "Play all attempts", the test mode shows two other buttons above the list:
 
 * **Export results** downloads an Excel file with all attempts in this video task.
 * **Video task statistics** opens the evaluation of the test: the area "Key figures" with, among other things, the number of participants, passed and not passed, arithmetic average, median, standard deviation and average completion time, below it the area "Attempts".

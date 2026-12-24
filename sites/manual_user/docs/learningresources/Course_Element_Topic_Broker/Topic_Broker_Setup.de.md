@@ -78,7 +78,7 @@ Mit dem Schalter "Erweiterte Konfiguration anzeigen" am rechten Rand vergeben Si
 
 #### Teilnehmer:innen bearbeiten {: #topic_broker_edit_participants}
 
-Standardmässig dürfen nur Kursbesitzer:innen die Themenauswahl der Teilnehmer:innen bearbeiten und damit übersteuern. Mit dem Häkchen bei "Betreuer:innen" erhalten auch die Betreuer:innen dieses Recht. Betreuer:innen ohne dieses Recht können die Wahl und die Prioritäten einer Person nur ansehen: Das Plussymbol vor einem Namen öffnet die Detailansicht dieser Person, unter: `Kurs > Kursbaustein "Themenbörse" > Tab "Teilnehmer:innen"`.<br>
+Standardmässig dürfen nur Kursbesitzer:innen die Themenauswahl der Teilnehmer:innen bearbeiten und damit übersteuern. Mit dem Häkchen bei "Betreuer:innen" erhalten auch die Betreuer:innen dieses Recht. Betreuer:innen ohne dieses Recht können die Wahl und die Prioritäten einer Person nur ansehen: Das Plussymbol vor einem Namen öffnet die Detailansicht dieser Person, unter: `Kurs > Kursbaustein "Themenbörse" > Segment "Teilnehmer:innen"`.<br>
 Mit dem Schalter "Erweiterte Konfiguration anzeigen" am rechten Rand vergeben Sie auch dieses Recht gezielt an Rollen, einzelne Personen oder Gruppen, auf Wunsch mit Beginn und Ende.
 
 !!! info "Wichtig"
@@ -117,7 +117,7 @@ Ist der Schalter eingeschaltet, erscheint dieses Feld standardmässig als Spalte
 
 ## Tab "Themen" (Erfassen von Themen) {: #topic_broker_setup_tab_topic}
 
-Die wählbaren Themen fügen Kursbesitzer:innen im Kurseditor im Tab "Themen" hinzu und beschreiben sie dort mit "Thema hinzufügen". In der Kursansicht erfassen Sie Themen ebenfalls im Tab "Themen" des Kursbausteins. Dort fügen auch Betreuer:innen mit dem Recht ["Thema bearbeiten"](#topic_broker_edit_topic) Themen hinzu.
+Die wählbaren Themen fügen Kursbesitzer:innen im Kurseditor im Tab "Themen" hinzu und beschreiben sie dort mit "Thema hinzufügen". In der Kursansicht erfassen Sie Themen im Segment "Themen" des Kursbausteins. Dort fügen auch Betreuer:innen mit dem Recht ["Thema bearbeiten"](#topic_broker_edit_topic) Themen hinzu.
 
 Die Liste der Themen zeigt je Thema unter anderem "Kennzeichen", "Titel", "Min." und "Max.". Wann ein Thema stattfindet, zeigen die Spalten "Beginn/Erster Termin", "Ende/Letzter Termin", "Durchführung" mit "Jederzeit", "Zeitraum" oder "Einzeltermine" und "Anzahl Termine" (Kalender-Symbol im Spaltenkopf).
 
@@ -150,9 +150,9 @@ Im folgenden Beispiel erhält die Liste ein viertes Thema: eine Literaturarbeit 
 
 Findet ein Thema zu festen Zeiten statt, etwa ein Seminar an mehreren Nachmittagen oder eine Blockwoche, erfassen Sie das im Bereich "Durchführung" des Themas. Die Teilnehmer:innen sehen die Angaben bei der Wahl und wissen so, an welchen Tagen sie anwesend sein müssen. Ist im Tab "Konfiguration" das [Kriterium](#topic_broker_criteria) gegen Überschneidungen gesetzt, teilt OpenOlat einer Person nur Themen zu, die zeitlich zueinander passen. Sonst dienen alle Angaben der Information der Teilnehmer:innen.
 
-Den Bereich "Durchführung" finden Sie im Dialog "Thema hinzufügen" und im Dialog "Thema bearbeiten". Diesen öffnen Sie in der Liste der Themen im Menü eines Themas mit "Bearbeiten".<br>
+Den Bereich "Durchführung" finden Sie im Dialog "Thema hinzufügen" und im Dialog "Thema bearbeiten". Den Dialog "Thema bearbeiten" öffnen Sie in der Liste der Themen: Klicken Sie am Ende der Zeile auf das Menü mit drei Punkten und dann auf "Bearbeiten".<br>
 `Kurs > Administration > Kurseditor > Kursbaustein "Themenbörse" > Tab "Themen" > Button "Thema hinzufügen"`<br>
-In der Kursansicht erfassen Kursbesitzer:innen und Betreuer:innen mit dem Recht "Thema bearbeiten" Themen unter: `Kurs > Kursbaustein "Themenbörse" > Tab "Themen"`.
+In der Kursansicht erfassen Kursbesitzer:innen und Betreuer:innen mit dem Recht "Thema bearbeiten" Themen unter: `Kurs > Kursbaustein "Themenbörse" > Segment "Themen"`.
 
 ## Typ der Durchführung {: #topic_broker_execution_type}
 
@@ -202,9 +202,9 @@ Mit dem Export sichern Sie Themen, Wünsche und Einschreibungen als Datei oder �
 
 ## Themen exportieren {: #topic_broker_export_topics}
 
-Den Button "Daten exportieren" finden Sie im Tab "Themen", im Kurseditor wie in der Kursansicht:<br>
+Den Button "Daten exportieren" finden Sie im Kurseditor im Tab "Themen" und in der Kursansicht im Segment "Themen":<br>
 `Kurs > Administration > Kurseditor > Kursbaustein "Themenbörse" > Tab "Themen" > Button "Daten exportieren"`<br>
-`Kurs > Kursbaustein "Themenbörse" > Tab "Themen" > Button "Daten exportieren"`
+`Kurs > Kursbaustein "Themenbörse" > Segment "Themen" > Button "Daten exportieren"`
 
 OpenOlat erstellt die ZIP-Datei "topicbroker.zip". Sie enthält:
 
@@ -215,13 +215,13 @@ OpenOlat erstellt die ZIP-Datei "topicbroker.zip". Sie enthält:
 - den Ordner "topic files" mit Teaser-Bild, Teaser-Video und den Dateien der benutzerdefinierten Felder je Thema,
 - den Ordner "topic enrollments" mit einer Excel-Datei je Thema.
 
-![Themen, Wünsche und Einschreibungen mit dem Button Daten exportieren als Datei sichern](../assets/course_element_topic_broker_topic_export1_v2_de.png){ class="shadow lightbox" title="Tab Themen in der Kursansicht · 2026.12.23" }
+![Themen, Wünsche und Einschreibungen mit dem Button Daten exportieren als Datei sichern](../assets/course_element_topic_broker_topic_export1_v2_de.png){ class="shadow lightbox" title="Segment Themen in der Kursansicht · 2026.12.23" }
 
 ## Themen importieren {: #topic_broker_import_topics}
 
 Mit dem Import legen Sie mehrere Themen gleichzeitig an oder übernehmen Themen aus einem anderen Kursbaustein "Themenbörse".
 
-Klicken Sie im Tab "Themen" auf den kleinen Pfeil neben dem Button "Thema hinzufügen" und wählen Sie "Themen importieren". Der Eintrag steht im Kurseditor und in der Kursansicht bis zum Abschluss der Einschreibung zur Verfügung. In der Kursansicht sehen ihn Kursbesitzer:innen und Betreuer:innen mit dem Recht "Thema bearbeiten".
+Öffnen Sie im Kurseditor den Tab "Themen" oder in der Kursansicht das Segment "Themen". Klicken Sie auf den kleinen Pfeil neben dem Button "Thema hinzufügen" und wählen Sie "Themen importieren". Der Eintrag steht an beiden Orten bis zum Abschluss der Einschreibung zur Verfügung. In der Kursansicht sehen ihn Kursbesitzer:innen und Betreuer:innen mit dem Recht "Thema bearbeiten".
 
 ![Der Eintrag Themen importieren öffnet sich über den kleinen Pfeil neben dem Button Thema hinzufügen](../assets/course_element_topic_broker_topics_import_entry_v1_de.png){ class="shadow lightbox" title="Tab Themen im Kurseditor · 2026.12.23" }
 
@@ -259,7 +259,7 @@ Hier fügen Sie den Themen Teaser-Bild, Teaser-Video und die Dateien der benutze
 
 Für ein neues Thema, das Sie im selben Import im Bereich "Themen" einfügen, legen Sie einen Ordner mit dessen Kennzeichen in derselben Struktur an.
 
-Legen Sie in jeden Ordner höchstens eine Datei, packen Sie die Ordner wieder als ZIP-Datei und laden Sie diese im Feld "Datei (.zip)" hoch. Statt der Vorlage können Sie auch die ganze ZIP-Datei aus "Daten exportieren" hochladen: OpenOlat übernimmt die Dateien aus deren Ordner "topic files". Dateien ordnet OpenOlat nur Themen zu, die es im Kursbaustein schon gibt oder die Sie im selben Import im Bereich "Themen" einfügen. [:octicons-tag-16:{ title="ab Release 20.1 (OO-7898)" }](https://track.frentix.com/issue/OO-7898)
+Legen Sie in jeden Ordner höchstens eine Datei, packen Sie die Ordner mit den Kennzeichen wieder zusammen als ZIP-Datei und laden Sie diese im Feld "Datei (.zip)" hoch. Statt der Vorlage können Sie auch die ganze ZIP-Datei aus "Daten exportieren" hochladen: OpenOlat übernimmt die Dateien aus deren Ordner "topic files". Dateien ordnet OpenOlat nur Themen zu, die es im Kursbaustein schon gibt oder die Sie im selben Import im Bereich "Themen" einfügen. [:octicons-tag-16:{ title="ab Release 20.1 (OO-7898)" }](https://track.frentix.com/issue/OO-7898)
 
 [Zum Seitenanfang ^](#topic_broker_setup)
 

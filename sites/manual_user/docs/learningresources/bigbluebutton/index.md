@@ -45,19 +45,21 @@ When integrating BigBlueButton into a course, you decide whether only the modera
 
 ![Access restricted to moderators: in the field "Access authorisation" the option "Only moderators are allowed to open this virtual classroom" is checked](../assets/bigbluebutton_editor_access_v1_en.png){ class="shadow lightbox" title="Tab Configuration in the course editor · 2026.11.02" }
 
-## Create, configure and enter rooms
+## Create, configure and enter online-meetings {: #create-configure-and-enter-rooms}
 
 You create online-meetings in the course element itself, with the course editor closed.
 
-### Tab "Meeting management"
+### Meeting management {: #tab-meeting-management}
 
-In the tab "Meeting management" the owners and coaches of the course create and configure new online-meetings. Online-meetings that already exist can also be copied or deleted here. The tab is missing as long as no enabled room template is released for their role. System administrators set the release in the room template in the field "Room template activated for" ([BigBlueButton module](../../../manual_admin/administration/BigBlueButton_module.md#room_config)).
+When the owners and coaches of the course open the course element, two buttons appear side by side above its view: the segments "Online-meetings" and "Meeting management". The active segment is highlighted, and a click on the other one switches the view below. In the segment "Meeting management" they create and configure new online-meetings. Online-meetings that already exist can also be copied or deleted here.
 
-![Button "Add online-meeting" above the list of online-meetings, each row with start date, end date, room-template and the link "Edit" or "View"](../assets/bigbluebutton_meeting_management_v1_en.png){ class="shadow lightbox" title="Tab Meeting management in the course element BigBlueButton · 2026.11.02" }
+![Button "Add online-meeting" above the list of online-meetings, each row with start date, end date, room-template and the link "Edit" or "View"](../assets/bigbluebutton_meeting_management_v1_en.png){ class="shadow lightbox" title="Segment Meeting management in the course element BigBlueButton · 2026.11.02" }
 
-The list "Online-meetings" shows the name, start date, end date and room-template of each meeting. If OpenOlat deletes online-meetings automatically, the column "Auto delete" shows the date of deletion [:octicons-tag-16:{ title="from Release 17.1 (OO-5191)" }](https://track.frentix.com/issue/OO-5191){:target="_blank"}. With "Edit" you open a meeting. Once the meeting has started, the link reads "View", because its settings can no longer be changed.
+The list "Online-meetings" shows the name, start date, end date and room-template of each meeting. If OpenOlat deletes online-meetings automatically, the column "Auto delete" shows the date of deletion [:octicons-tag-16:{ title="from Release 17.1 (OO-5191)" }](https://track.frentix.com/issue/OO-5191){:target="_blank"}. With "Edit" you open a meeting. Once the meeting is over, the link reads "View".
 
-The following variants can be created:
+If the two segments are missing, no room template has been released for your role yet. A room template bundles the default settings of a room, for example the number of participants. The course element then directly shows the list of online-meetings. System administrators set the release in the room template in the field "Room template activated for" ([BigBlueButton module](../../../manual_admin/administration/BigBlueButton_module.md#room_config)).
+
+In the segment "Meeting management", click "Add online-meeting" and select a variant:
 
 * **Add single meeting**<br>
   Useful if there is to be only one specific date for the course element.
@@ -68,7 +70,7 @@ The following variants can be created:
 * **Add weekly recurring meeting**<br>
   Creates weekly meetings quickly, for example for webinar series or a semester.
 
-The variants only differ in the way the meetings are created. Separate online-meetings or reservations are created, which can then be edited individually. Depending on the configuration of the server, different options are available.
+Recurring meetings also create separate online-meetings, which can then be edited individually. Depending on the configuration of the server, different options are available.
 
 ![Fields of an online-meeting from "Name" to "Follow-up (min.)", mandatory fields Name, Room-template, Start date and End date marked with an asterisk](../assets/bigbluebutton_add_meeting_v1_en.png){ class="shadow lightbox" title="Dialog Add single meeting · 2026.11.02" }
 
@@ -109,19 +111,19 @@ For recurring meetings, the meetings can be edited, deleted or supplemented with
 
 !!! warning "Attention"
 
-    Once a BigBlueButton meeting has been started, i.e. the online room has been opened, the settings of the online-meeting can no longer be edited.
+    Define the room template, recording, access and times before the start. From the start minus the prep time, these settings are locked. You can edit the name, the description and the "Main presenter" until the end of the follow-up time, a permanent meeting room at any time.
 
-### Tab "Online-meetings" [:octicons-tag-16:{ title="from Release 15.2 (OO-4818)" }](https://track.frentix.com/issue/OO-4818){:target="_blank"}
+### Online-meetings [:octicons-tag-16:{ title="from Release 15.2 (OO-4818)" }](https://track.frentix.com/issue/OO-4818){:target="_blank"} {: #tab-online-meetings}
 
-In the tab "Online-meetings" you open a specific online-meeting or room.
+In the segment "Online-meetings", click "Select" in the row of an online-meeting. On the page of the online-meeting, you enter the room with the button "Join the online-meeting". If only moderators are allowed to open the room, the button for them is called "Start the online-meeting" as long as the room is still closed. The button is active from the start, for moderators already during the prep time.
 
 In the detail view, owners and coaches of the course see on which day OpenOlat deletes the online-meeting, the link for external users and the slides. They upload slides before the meeting so that they are ready at the start. OpenOlat displays the top document of the list directly. The button "Upload slides" and the "Delete" buttons for each slide are only available until the start time of the online-meeting, for a permanent meeting room at any time. Each upload takes one file.
 
-![Three uploaded slides, each with a button "Delete", below them the button "Upload slides"](../assets/bigbluebutton_slides_v1_en.png){ class="shadow lightbox" title="Online-meeting detail view in the tab Online-meetings · 2026.11.02" }
+![Three uploaded slides, each with a button "Delete", below them the button "Upload slides"](../assets/bigbluebutton_slides_v1_en.png){ class="shadow lightbox" title="Online-meeting detail view in the segment Online-meetings · 2026.11.02" }
 
 ### Recordings
 
-The recordings of a meeting can also be found in the tab "Online-meetings". Automatically published recordings are directly selectable here. If no role is selected under "Publish recording automatically for" in the online-meeting, only owners and coaches see the recordings at first and define under "Publish" for which target group the recording should be provided. Depending on the server configuration, a recording can also be downloaded. Depending on the server configuration, a note above the list of recordings says that recordings can only be viewed with Google Chrome or Firefox.
+The recordings of a meeting can also be found in the segment "Online-meetings". Automatically published recordings are directly selectable here. If no role is selected under "Publish recording automatically for" in the online-meeting, only owners and coaches see the recordings at first and define under "Publish" for which target group the recording should be provided. Depending on the server configuration, a recording can also be downloaded. Depending on the server configuration, a note above the list of recordings says that recordings can only be viewed with Google Chrome or Firefox.
 
 !!! warning "Attention"
 

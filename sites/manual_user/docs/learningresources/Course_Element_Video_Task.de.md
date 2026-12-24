@@ -200,7 +200,7 @@ Während eines Tests erhalten die Teilnehmer:innen dagegen keinerlei Feedback. A
 
 ### Ergebnisse für Betreuer:innen in Übungen
 
-Öffnen Betreuer:innen bei einer Übung den Kursbaustein im Kurs, sehen sie die Tabs "Teilnehmer:innen" und "Vorschau".
+Öffnen Betreuer:innen bei einer Übung den Kursbaustein im Kurs, stehen über der Ansicht zwei Schaltflächen nebeneinander, die Segmente "Teilnehmer:innen" und "Vorschau". Das aktive Segment ist hervorgehoben, ein Klick auf das andere wechselt die Ansicht darunter. Mit den Segmenten im Video, also den Videoabschnitten, haben diese Schaltflächen nur den Namen gemeinsam.
 
 * **Teilnehmer:innen**: Eine Liste zeigt den Bearbeitungsstand der betreuten Teilnehmer:innen.
 * **Vorschau**: Das Video erscheint so, wie es Teilnehmer:innen sehen.
@@ -212,18 +212,18 @@ Im Menü mit drei Punkten in der Zeile einer teilnehmenden Person stehen Betreue
 * **Freigeben** bzw. **Freigabe zurückziehen** legt fest, ob die Person ihr Resultat sieht.
 * **Anzahl Versuche zurücksetzen** setzt die Versuche der Person zurück.
 
-Die Daten aller Teilnehmer:innen löschen Sie mit dem Eintrag "Alle Daten löschen", siehe unten.
+Die Daten aller Teilnehmer:innen löschen Kursbesitzer:innen mit dem Eintrag "Alle Daten löschen", siehe unten.
 
-![Menü mit drei Punkten in der Zeile einer teilnehmenden Person geöffnet mit den Einträgen Details anzeigen / bewerten, Bewertung abschliessen, Freigeben und Anzahl Versuche zurücksetzen](assets/course_element_video_task_row_menu_v1_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen der Betreuer:innen-Ansicht · 2026.10.07" }
+![Menü mit drei Punkten in der Zeile einer teilnehmenden Person geöffnet mit den Einträgen Details anzeigen / bewerten, Bewertung abschliessen, Freigeben und Anzahl Versuche zurücksetzen](assets/course_element_video_task_row_menu_v1_de.png){ class="shadow lightbox" title="Segment Teilnehmer:innen der Betreuer:innen-Ansicht · 2026.10.07" }
 
 
 ### Button "Alle Versuche abspielen"
 
-Damit die Versuche in Übungen anonym bleiben, sehen Betreuer:innen keine Resultate, die sich bestimmten Personen zuordnen lassen. Stattdessen zeigt eine gemeinsame Darstellung die Versuche aller Teilnehmer:innen als Striche.
+Die Antworten aus Übungen sehen Betreuer:innen gesammelt und anonym: Eine gemeinsame Darstellung zeigt die Versuche aller Teilnehmer:innen als Striche. Die Antworten einer einzelnen Person zeigt OpenOlat nur im [Test](#ergebnisse-fur-betreuerinnen-in-tests).
 
 Klicken Sie dazu auf den Button "Alle Versuche abspielen".
 
-![Button Alle Versuche abspielen markiert, daneben das Menü mit drei Punkten](assets/course_element_video_task_play_all_attempts_v1_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen der Betreuer:innen-Ansicht einer Videoaufgabe · 2026.11.02" }
+![Button Alle Versuche abspielen markiert, daneben das Menü mit drei Punkten](assets/course_element_video_task_play_all_attempts_v1_de.png){ class="shadow lightbox" title="Segment Teilnehmer:innen der Betreuer:innen-Ansicht einer Videoaufgabe · 2026.11.02" }
 
 In der Timeline des Videos erscheinen richtige Antworten als grüne Striche, falsche Antworten als rote Striche. So erkennen Betreuer:innen zum Beispiel Wissenslücken, die viele Teilnehmer:innen teilen, oder eine Aufgabenstellung, die angepasst werden sollte.
 
@@ -232,22 +232,25 @@ In der Timeline des Videos erscheinen richtige Antworten als grüne Striche, fal
 
 ### "Alle Daten löschen"
 
-Den Eintrag "Alle Daten löschen" finden Sie im Menü mit drei Punkten neben den Buttons des Tabs "Teilnehmer:innen".
+Den Eintrag "Alle Daten löschen" finden Kursbesitzer:innen im Segment "Teilnehmer:innen", im Menü mit drei Punkten neben den Buttons. Betreuer:innen sehen ihn, wenn sie im Kurs das Recht "Bewertungs-Werkzeug" haben.
 
-![Menü mit drei Punkten neben dem Button Alle Versuche abspielen geöffnet, Eintrag Alle Daten löschen markiert](assets/course_element_video_task_delete_all_menu_v1_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen der Betreuer:innen-Ansicht einer Videoaufgabe · 2026.10.07" }
+![Menü mit drei Punkten neben dem Button Alle Versuche abspielen geöffnet, Eintrag Alle Daten löschen markiert](assets/course_element_video_task_delete_all_menu_v1_de.png){ class="shadow lightbox" title="Segment Teilnehmer:innen der Betreuer:innen-Ansicht einer Videoaufgabe · 2026.10.07" }
 
 Nach Klick auf den Eintrag erscheint der Dialog "Daten von Videoaufgabe löschen". Er nennt die Anzahl Personen, deren Resultate endgültig gelöscht werden. Sie bestätigen das Kontrollkästchen "Ich verstehe, dass die Daten endgültig gelöscht werden." und klicken auf "Alle Daten löschen". Vor dem Löschen erstellt OpenOlat eine Archivdatei mit den bisherigen Daten.
 
 ![Dialog Daten von Videoaufgabe löschen mit der Anzahl betroffener Personen, dem Kontrollkästchen zur Bestätigung und dem Button Alle Daten löschen](assets/course_element_video_task_delete_all_dialog_v1_de.png){ class="shadow lightbox" title="Sicherheitsabfrage vor dem Löschen aller Daten einer Videoaufgabe · 2026.10.07" }
 
 
-### Ergebnisse für Betreuer:innen in Tests
+### Ergebnisse für Betreuer:innen in Tests {: #ergebnisse-fur-betreuerinnen-in-tests}
 
-Ist für die Videoaufgabe der Modus "Test: Situationen erkennen" gewählt, erscheinen ausser den Tabs "Teilnehmer:innen" und "Vorschau" auch die Tabs "Übersicht" und "Erinnerungen". Im Tab "Erinnerungen" richten Betreuer:innen automatische E-Mails an Kursmitglieder ein. OpenOlat verschickt sie, sobald die hinterlegten Regeln zutreffen, zum Beispiel einen Tag vor einem noch nicht absolvierten Test.
+Ist für die Videoaufgabe der Modus "Test: Situationen erkennen" gewählt, kommen zu den Segmenten "Teilnehmer:innen" und "Vorschau" weitere hinzu:
 
-![Tabs Übersicht und Erinnerungen markiert, Tab Übersicht geöffnet mit Bestehensquote und Punkteverteilung](assets/course_element_video_task_test_coach_tabs_v1_de.png){ class="shadow lightbox" title="Betreuer:innen-Ansicht einer Videoaufgabe im Testmodus · 2026.11.02" }
+* **Übersicht**: Betreuer:innen und Kursbesitzer:innen sehen hier Bestehensquote und Punkteverteilung.
+* **Erinnerungen**: Kursbesitzer:innen richten hier automatische E-Mails an Kursmitglieder ein, zum Beispiel einen Tag vor einem noch nicht absolvierten Test, siehe [Erinnerungen](Course_Reminders.de.md#create).
 
-Im Tab "Teilnehmer:innen" sehen Besitzer:innen und Betreuer:innen des Kurses die Resultate jeder Person im Detail. Statt des Buttons "Alle Versuche abspielen" stehen im Testmodus zwei andere Buttons über der Liste:
+![Segmente Übersicht und Erinnerungen markiert, Segment Übersicht geöffnet mit Bestehensquote und Punkteverteilung](assets/course_element_video_task_test_coach_tabs_v1_de.png){ class="shadow lightbox" title="Videoaufgabe im Testmodus aus Sicht der Besitzer:innen · 2026.11.02" }
+
+Im Segment "Teilnehmer:innen" sehen Besitzer:innen und Betreuer:innen des Kurses die Resultate jeder Person im Detail. Statt des Buttons "Alle Versuche abspielen" stehen im Testmodus zwei andere Buttons über der Liste:
 
 * **Resultate exportieren** lädt eine Excel-Datei mit allen Versuchen in dieser Videoaufgabe herunter.
 * **Videoaufgabe Statistiken** öffnet die Auswertung des Tests: den Bereich "Kennzahlen" unter anderem mit der Anzahl Teilnehmer:innen, Bestanden und Nicht bestanden, Mittelwert, Median, Standardabweichung und durchschnittlicher Bearbeitungsdauer, darunter den Bereich "Versuche".

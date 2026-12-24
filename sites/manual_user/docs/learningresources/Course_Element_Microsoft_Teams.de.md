@@ -48,8 +48,8 @@ In einem Online-Termin mit MS Teams gibt es drei Rollen:
 
 ## Online-Termine anlegen bei geschlossenem Kurseditor [:octicons-tag-16:{ title="ab Release 15.4 (OO-5124)" }](https://track.frentix.com/issue/OO-5124) {: #closed_editor_configuration}
 
-Damit Teilnehmende einen Online-Termin mit Microsoft Teams direkt aus dem Kurs betreten können, legen Besitzer:innen und Betreuer:innen des Kurses dafür Online-Termine an. Das geschieht im laufenden Kurs, nicht im Kurseditor: Kursbaustein "Microsoft Teams" öffnen, dann im Tab "Terminverwaltung" die Auswahl "Online-Termin hinzufügen" öffnen:<br>
-`Kursbaustein "Microsoft Teams" > Terminverwaltung > Online-Termin hinzufügen`
+Damit Teilnehmende einen Online-Termin mit Microsoft Teams direkt aus dem Kurs betreten können, legen Besitzer:innen und Betreuer:innen des Kurses dafür Online-Termine an. Das geschieht im laufenden Kurs, nicht im Kurseditor. Öffnen sie den Kursbaustein "Microsoft Teams", stehen über seiner Ansicht zwei Schaltflächen nebeneinander, die Segmente "Online-Termine" und "Terminverwaltung". Das aktive Segment ist hervorgehoben, ein Klick auf das andere wechselt die Ansicht darunter. Die Auswahl "Online-Termin hinzufügen" steht im Segment "Terminverwaltung":<br>
+`Kursbaustein "Microsoft Teams" > Segment "Terminverwaltung" > Online-Termin hinzufügen`
 
 ### Varianten beim Anlegen von Online-Terminen {: #meeting_variants}
 
@@ -60,9 +60,9 @@ Die Auswahl "Online-Termin hinzufügen" bietet vier Varianten an:
   * **Täglich wiederkehrende Online-Termine hinzufügen**: ein Online-Termin pro Werktag, Montag bis Freitag, in einer gewählten Zeitspanne.
   * **Wöchentlich wiederkehrende Online-Termine hinzufügen**: ein Online-Termin pro Woche in einer gewählten Zeitspanne.
 
-![Geöffnete Auswahl Online-Termin hinzufügen mit vier Varianten, markiert ist Permanente Reservierung hinzufügen](assets/course_element_microsoft_teams_add_meeting_v1_de.png){ class="shadow lightbox" title="Tab Terminverwaltung im Kursbaustein Microsoft Teams · 2026.10.05" }
+![Geöffnete Auswahl Online-Termin hinzufügen mit vier Varianten, markiert ist Permanente Reservierung hinzufügen](assets/course_element_microsoft_teams_add_meeting_v1_de.png){ class="shadow lightbox" title="Segment Terminverwaltung im Kursbaustein Microsoft Teams · 2026.10.05" }
 
-Jede Variante legt eigenständige Online-Termine an, bei wiederkehrenden Terminen einen je Datum. Im Tab "Terminverwaltung" öffnet der Link "Bearbeiten" jeden Online-Termin einzeln. Ist ein Online-Termin samt Nachlaufzeit vorbei, steht dort "Ansehen". Der Link "Löschen" entfernt einen Online-Termin nach einer Rückfrage. Mehrere Online-Termine löschen Sie gemeinsam, indem Sie sie ankreuzen und dann "Löschen" wählen.
+Jede Variante legt eigenständige Online-Termine an, bei wiederkehrenden Terminen einen je Datum. Im Segment "Terminverwaltung" öffnet der Link "Bearbeiten" jeden Online-Termin einzeln. Ist ein Online-Termin samt Nachlaufzeit vorbei, steht dort "Ansehen". Der Link "Löschen" entfernt einen Online-Termin nach einer Rückfrage. Mehrere Online-Termine löschen Sie gemeinsam, indem Sie sie ankreuzen und dann "Löschen" wählen.
 
 ## Online-Termin hinzufügen: Die Einstellungen im Detail {: #add_meeting}
 
@@ -146,9 +146,9 @@ Das Bild zeigt die Seite eines Online-Termins kurz nach dem Ende: Die Aufzeichnu
 
 ![Hinweis Aufzeichnungen mit Ich bin einverstanden über dem Button Meeting beitreten, darunter eine Aufzeichnung noch ohne Link Öffnen](assets/course_element_microsoft_teams_recording_start_page_v1_de.png){ class="shadow lightbox" title="Seite eines Online-Termins mit Terminaufzeichnung · 2026.10.05" }
 
-Besitzer:innen und Betreuer:innen sehen zusätzlich die Spalte "Veröffentlichen" und je Aufzeichnung das Menü "Weitere Aktionen" am Zeilenende. Ist in der System-Administration bei "Aufzeichnungen automatisch löschen" eine Zahl Tage eingetragen, zeigt ihnen die Spalte "Wird nicht automatisch gelöscht" (Schloss-Symbol), welche Aufzeichnungen davon ausgenommen sind.
+Besitzer:innen und Betreuer:innen sehen zusätzlich die Spalte "Veröffentlichen" ("Publizieren") und je Aufzeichnung das Menü "Weitere Aktionen" am Zeilenende. Ist in der System-Administration bei "Aufzeichnungen automatisch löschen" eine Zahl Tage eingetragen, zeigt ihnen die Spalte "Wird nicht automatisch gelöscht" (Schloss-Symbol), welche Aufzeichnungen davon ausgenommen sind.
 
-"Veröffentlichen" öffnet das Fenster "Veröffentlichen für:" mit denselben vier Rollen wie im Online-Termin. Angekreuzt sind die Rollen, für die die Aufzeichnung bereits veröffentlicht ist. Der Button "Veröffentlichen" übernimmt die Auswahl. So geben Sie eine Aufzeichnung nachträglich frei oder ziehen die Freigabe zurück.
+Der Link "Veröffentlichen" in der Zeile einer Aufzeichnung öffnet das Fenster "Veröffentlichen für:" mit denselben vier Rollen wie im Online-Termin. Angekreuzt sind die Rollen, für die die Aufzeichnung bereits veröffentlicht ist. Der Button "Veröffentlichen" ("Publizieren") übernimmt die Auswahl. So geben Sie eine Aufzeichnung nachträglich frei oder ziehen die Freigabe zurück.
 
 ![Vier Rollen zum Publizieren, angekreuzt nur Besitzer:innen / Betreuer:innen, darunter der Button Publizieren](assets/course_element_microsoft_teams_recording_publish_v1_de.png){ class="shadow lightbox" title="Fenster Publizieren für in der Liste Aufzeichnungen · 2026.10.05" }
 
@@ -159,8 +159,6 @@ Das Menü "Weitere Aktionen" einer Aufzeichnung bietet drei Aktionen:
   *  **Löschen**: löscht die Aufzeichnung nach einer Rückfrage endgültig. Der Online-Termin bleibt bestehen.
 
 ![Drei Aktionen einer Aufzeichnung: Öffnen, Aufzeichnung nicht löschbar und Löschen](assets/course_element_microsoft_teams_recording_actions_v1_de.png){ class="shadow lightbox" title="Menü Weitere Aktionen in der Liste Aufzeichnungen · 2026.10.05" }
-
-Das automatische Löschen betrifft nur Aufzeichnungen, nie den Online-Termin. Die Zahl Tage legt die System-Administration fest.
 
 ## Breakout-Räume {: #breakout_rooms}
 
@@ -189,9 +187,9 @@ Wer die Online-Termine des Kurses im Blick behalten will, findet sie im Kurskale
 
 ## Online-Termin starten {: #start_meeting}
 
-Damit Teilnehmende einem Online-Termin beitreten können, muss ihn zuerst jemand starten. Das macht eine Besitzer:in oder Betreuer:in des Kurses auf der Seite des Online-Termins: Tab "Online-Termine", dann "Auswählen". Dafür muss sie in OpenOlat mit ihrem Microsoft-Konto der Organisation angemeldet sein, siehe [Modul Microsoft Teams: Voraussetzungen](../../manual_admin/administration/Teams_module.de.md#prerequisites). Dann zeigt die Seite den Button "Online-Termin starten". Er ist ab dem Beginn abzüglich der Vorlaufzeit aktiv, bei Online-Terminen ohne Datum jederzeit. Läuft der Online-Termin bereits, heisst der Button "Meeting beitreten". Daneben steht der Name, unter dem die Person beitritt.
+Damit Teilnehmende einem Online-Termin beitreten können, muss ihn zuerst jemand starten. Das macht eine Besitzer:in oder Betreuer:in des Kurses auf der Seite des Online-Termins: Segment "Online-Termine", dann "Auswählen". Dafür muss sie in OpenOlat mit ihrem Microsoft-Konto der Organisation angemeldet sein, siehe [Modul Microsoft Teams: Voraussetzungen](../../manual_admin/administration/Teams_module.de.md#prerequisites). Dann zeigt die Seite den Button "Online-Termin starten". Er ist ab dem Beginn abzüglich der Vorlaufzeit aktiv, bei Online-Terminen ohne Datum jederzeit. Läuft der Online-Termin bereits, heisst der Button "Meeting beitreten". Daneben steht der Name, unter dem die Person beitritt.
 
-Teilnehmende starten den Online-Termin auf derselben Seite, wenn "Teilnehmer:innen können den Termin eröffnen" auf "Erlaubt" steht und sie mit ihrem Microsoft-Konto der Organisation angemeldet sind. Für sie ist der Button "Online-Termin starten" ab dem Beginn aktiv, ohne Vorlaufzeit, bei Online-Terminen ohne Datum jederzeit. Täglich oder wöchentlich wiederkehrende Online-Termine muss eine Besitzer:in oder Betreuer:in starten. Schritt für Schritt: [Wie starten Teilnehmende einen Online-Termin mit Microsoft Teams?](../../manual_how-to/teams_participants_open/teams_participants_open.de.md)
+Teilnehmende starten den Online-Termin auf derselben Seite, wenn "Teilnehmer:innen können den Termin eröffnen" auf "Erlaubt" steht und sie mit ihrem Microsoft-Konto der Organisation angemeldet sind. Für sie ist der Button "Online-Termin starten" ab dem Beginn aktiv, bei Online-Terminen ohne Datum jederzeit. Täglich oder wöchentlich wiederkehrende Online-Termine muss eine Besitzer:in oder Betreuer:in starten. Schritt für Schritt: [Wie starten Teilnehmende einen Online-Termin mit Microsoft Teams?](../../manual_how-to/teams_participants_open/teams_participants_open.de.md)
 
 Ohne Microsoft-Anmeldung zeigt die Seite auch Besitzer:innen und Betreuer:innen die Warnung "Sie müssen sich mit einem Microsoft Azure Konto einloggen, um neue MS Teams Meetings eröffnen zu können." Der Button "Meeting beitreten" bleibt dann gesperrt, bis jemand mit Microsoft-Anmeldung den Online-Termin gestartet hat. Daneben steht "(als Gast)".
 
@@ -201,9 +199,9 @@ Dürfen Teilnehmende den Online-Termin eröffnen, sehen auch sie ohne Microsoft-
 
 ## Sicht der Teilnehmenden {: #participant_perspective}
 
-Ruft ein:e Teilnehmer:in den Kursbaustein auf, erscheint die Liste "Aktuelle und zukünftige Online-Termine". Gibt es vergangene Online-Termine, folgt darunter die Liste "Vergangene Online-Termine". Online-Termine ohne Datum sind in der Spalte "Ohne Datum" markiert und stehen immer in der ersten Liste. Ein Klick auf "Auswählen" öffnet die Seite des jeweiligen Online-Termins. Besitzer:innen und Betreuer:innen sehen dieselbe Liste im Tab "Online-Termine", daneben den Tab "Terminverwaltung".
+Ruft ein:e Teilnehmer:in den Kursbaustein auf, erscheint die Liste "Aktuelle und zukünftige Online-Termine". Gibt es vergangene Online-Termine, folgt darunter die Liste "Vergangene Online-Termine". Online-Termine ohne Datum sind in der Spalte "Ohne Datum" markiert und stehen immer in der ersten Liste. Ein Klick auf "Auswählen" öffnet die Seite des jeweiligen Online-Termins. Besitzer:innen und Betreuer:innen sehen dieselben Listen im Segment "Online-Termine", daneben das Segment "Terminverwaltung".
 
-![Liste Aktuelle und zukünftige Online-Termine mit vier Online-Terminen, drei davon ohne Datum, je mit Link Auswählen](assets/course_element_microsoft_teams_overview_v1_de.png){ class="shadow lightbox" title="Tab Online-Termine aus Sicht der Besitzer:innen · 2026.10.05" }
+![Liste Aktuelle und zukünftige Online-Termine mit vier Online-Terminen, drei davon ohne Datum, je mit Link Auswählen](assets/course_element_microsoft_teams_overview_v1_de.png){ class="shadow lightbox" title="Segment Online-Termine aus Sicht der Besitzer:innen · 2026.10.05" }
 
 Welchen Button Teilnehmende auf der Seite des Online-Termins sehen, hängt davon ab, ob der Online-Termin schon läuft:
 

@@ -51,7 +51,7 @@ The assignment of topics in the course element "Topic broker" therefore takes pl
 
 !!! info "Important"
 
-    OpenOlat distributes the topics among the participants who have selected topics by the end of the selection period. Anyone who joins the course afterwards only receives a topic manually, see [Correction of the enrollment](Topic_Broker_Coaching.md#topic_broker_adjustment). For courses that new participants join continuously, the course elements ["Topic assignment"](../Course_Element_Topic_Assignment.md) and ["Enrollment"](../Course_Element_Enrolment.md) are therefore suitable, where participants enroll themselves with their choice.
+    OpenOlat distributes the topics among the participants who have selected topics by the end of the selection period. Anyone who joins the course afterwards only receives a topic manually, see [Correct the enrollments of a person](Topic_Broker_Coaching.md#topic_broker_adjustment). For courses that new participants join continuously, the course elements ["Topic assignment"](../Course_Element_Topic_Assignment.md) and ["Enrollment"](../Course_Element_Enrolment.md) are therefore suitable, where participants enroll themselves with their choice.
 
 [To the top of the page ^](#topic_broker)
 
@@ -60,7 +60,7 @@ The assignment of topics in the course element "Topic broker" therefore takes pl
 
 * By default, the course owners record the topics.
 
-* Course owners grant coaches the right "Edit topic" in the section "User rights" under: `Course > Administration > Course editor > Course element "Topic broker" > Tab "Configuration"`. The coaches then record topics in the course view under: `Course > Course element "Topic broker" > Tab "Topics"`.
+* Course owners grant coaches the right "Edit topic" in the section "User rights" under: `Course > Administration > Course editor > Course element "Topic broker" > Tab "Configuration"`. The coaches then record topics in the course view under: `Course > Course element "Topic broker" > Segment "Topics"`.
 
 * In the same place, course owners also grant coaches the right "Edit participants" (assign topic, adjust priorities, enroll or remove participants).
 

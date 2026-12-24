@@ -45,19 +45,21 @@ Bei der Einbindung von BigBlueButton im Kurs legen Sie fest, ob nur die Moderier
 
 ![Zugang auf Moderierende beschränkt: im Feld "Zugang" ist die Option "Nur Moderatoren dürfen diesen Raum eröffnen" angekreuzt](../assets/bigbluebutton_editor_access_v1_de.png){ class="shadow lightbox" title="Tab Konfiguration im Kurseditor · 2026.11.02" }
 
-## Räume erstellen, konfigurieren und betreten
+## Online-Termine anlegen, konfigurieren und betreten {: #raume-erstellen-konfigurieren-und-betreten}
 
 Online-Termine legen Sie im Kursbaustein selbst an, bei geschlossenem Kurseditor.
 
-### Tab "Terminverwaltung"
+### Terminverwaltung {: #tab-terminverwaltung}
 
-Im Tab "Terminverwaltung" legen die Besitzer:innen und Betreuer:innen des Kurses neue Online-Termine an und konfigurieren sie. Bereits angelegte Online-Termine lassen sich hier auch kopieren oder löschen. Der Tab fehlt, solange für ihre Rolle keine aktivierte Raumvorlage freigegeben ist. Die Freigabe setzen Systemadministrator:innen in der Raumvorlage im Feld "Raumvorlage aktiviert für" ([Modul BigBlueButton](../../../manual_admin/administration/BigBlueButton_module.de.md#room_config)).
+Öffnen die Besitzer:innen und Betreuer:innen des Kurses den Kursbaustein, stehen über seiner Ansicht zwei Schaltflächen nebeneinander, die Segmente "Online-Termine" und "Terminverwaltung". Das aktive Segment ist hervorgehoben, ein Klick auf das andere wechselt die Ansicht darunter. Im Segment "Terminverwaltung" legen sie neue Online-Termine an und konfigurieren sie. Bereits angelegte Online-Termine lassen sich hier auch kopieren oder löschen.
 
-![Schaltfläche "Online-Termin hinzufügen" über der Liste der Online-Termine, je Zeile mit Beginn, Ende, Raumvorlage und dem Link "Bearbeiten" oder "Ansehen"](../assets/bigbluebutton_meeting_management_v1_de.png){ class="shadow lightbox" title="Tab Terminverwaltung im Kursbaustein BigBlueButton · 2026.11.02" }
+![Schaltfläche "Online-Termin hinzufügen" über der Liste der Online-Termine, je Zeile mit Beginn, Ende, Raumvorlage und dem Link "Bearbeiten" oder "Ansehen"](../assets/bigbluebutton_meeting_management_v1_de.png){ class="shadow lightbox" title="Segment Terminverwaltung im Kursbaustein BigBlueButton · 2026.11.02" }
 
-Die Liste "Online-Termine" zeigt je Termin Name, Beginn, Ende und Raumvorlage. Löscht OpenOlat Online-Termine automatisch, nennt die Spalte "Automatisch löschen" das Datum der Löschung [:octicons-tag-16:{ title="ab Release 17.1 (OO-5191)" }](https://track.frentix.com/issue/OO-5191){:target="_blank"}. Mit "Bearbeiten" öffnen Sie einen Termin. Hat der Termin schon begonnen, steht dort "Ansehen", weil sich seine Einstellungen nicht mehr ändern lassen.
+Die Liste "Online-Termine" zeigt je Termin Name, Beginn, Ende und Raumvorlage. Löscht OpenOlat Online-Termine automatisch, nennt die Spalte "Automatisch löschen" das Datum der Löschung [:octicons-tag-16:{ title="ab Release 17.1 (OO-5191)" }](https://track.frentix.com/issue/OO-5191){:target="_blank"}. Mit "Bearbeiten" öffnen Sie einen Termin. Ist der Termin vorbei, steht dort "Ansehen".
 
-Folgende Varianten lassen sich erstellen:
+Fehlen die beiden Segmente, ist für Ihre Rolle noch keine Raumvorlage freigegeben. Eine Raumvorlage bündelt die Voreinstellungen eines Raums, zum Beispiel die Anzahl Teilnehmende. Der Kursbaustein zeigt dann direkt die Liste der Online-Termine. Die Freigabe setzen Systemadministrator:innen in der Raumvorlage im Feld "Raumvorlage aktiviert für" ([Modul BigBlueButton](../../../manual_admin/administration/BigBlueButton_module.de.md#room_config)).
+
+Klicken Sie im Segment "Terminverwaltung" auf "Online-Termin hinzufügen" und wählen Sie eine Variante:
 
 * **Einzelnen Online-Termin hinzufügen**<br>
   Bietet sich an, wenn es nur einen konkreten Termin für den Kursbaustein geben soll.
@@ -68,7 +70,7 @@ Folgende Varianten lassen sich erstellen:
 * **Wöchentlich wiederkehrende Online-Termine hinzufügen**<br>
   Erstellt rasch wöchentliche Termine, zum Beispiel für Webinar-Serien oder ein Semester.
 
-Die Varianten unterscheiden sich nur in der Erstellung der Termine. Es entstehen separate Online-Termine beziehungsweise Reservierungen, die sich anschliessend einzeln bearbeiten lassen. Je nach Konfiguration des Servers stehen unterschiedliche Auswahlmöglichkeiten bereit.
+Auch bei wiederkehrenden Terminen entstehen separate Online-Termine, die sich anschliessend einzeln bearbeiten lassen. Je nach Konfiguration des Servers stehen unterschiedliche Auswahlmöglichkeiten bereit.
 
 ![Felder eines Online-Termins von "Name" bis "Nachlaufzeit (Min.)", Pflichtfelder Name, Raumvorlage, Beginn und Ende mit Stern markiert](../assets/bigbluebutton_add_meeting_v1_de.png){ class="shadow lightbox" title="Dialog Einzelnen Online-Termin hinzufügen · 2026.11.02" }
 
@@ -109,19 +111,19 @@ Bei wiederkehrenden Terminen lassen sich die Termine im zweiten Prozessschritt "
 
 !!! warning "Achtung"
 
-    Sobald ein BigBlueButton-Meeting gestartet, das heisst der Online-Raum geöffnet wurde, lassen sich die Einstellungen am Online-Termin nicht mehr bearbeiten.
+    Legen Sie Raumvorlage, Aufnahme, Zugang und Zeiten vor dem Beginn fest. Ab dem Beginn abzüglich der Vorlaufzeit sind diese Einstellungen gesperrt. Name, Beschreibung und "Hauptmoderator:in" bearbeiten Sie bis zum Ende der Nachlaufzeit, eine permanente Reservierung jederzeit.
 
-### Tab "Online-Termine" [:octicons-tag-16:{ title="ab Release 15.2 (OO-4818)" }](https://track.frentix.com/issue/OO-4818){:target="_blank"}
+### Online-Termine [:octicons-tag-16:{ title="ab Release 15.2 (OO-4818)" }](https://track.frentix.com/issue/OO-4818){:target="_blank"} {: #tab-online-termine}
 
-Im Tab "Online-Termine" öffnen Sie einen bestimmten Online-Termin beziehungsweise Raum.
+Im Segment "Online-Termine" klicken Sie in der Zeile eines Online-Termins auf "Auswählen". Auf der Seite des Online-Termins betreten Sie den Raum mit dem Button "Meeting beitreten". Dürfen nur Moderierende den Raum eröffnen, heisst der Button für sie "Online-Termin starten", solange der Raum noch geschlossen ist. Der Button ist ab dem Beginn aktiv, für Moderierende schon während der Vorlaufzeit.
 
 In der Detailansicht sehen Besitzer:innen und Betreuer:innen des Kurses, an welchem Tag OpenOlat den Online-Termin löscht, den Link für externe Benutzer:innen und die Präsentationsfolien. Folien laden sie vor dem Meeting hoch, damit sie bei Beginn bereitstehen. OpenOlat zeigt das oberste Dokument der Liste direkt an. Die Schaltfläche "Präsentationsfolien hochladen" und die Schaltflächen "Löschen" je Folie stehen nur bis zur Beginnzeit des Online-Termins bereit, bei einer permanenten Reservierung jederzeit. Der Upload nimmt je Durchgang eine Datei auf.
 
-![Drei hochgeladene Präsentationsfolien mit je einer Schaltfläche "Löschen", darunter die Schaltfläche "Präsentationsfolien hochladen"](../assets/bigbluebutton_slides_v1_de.png){ class="shadow lightbox" title="Detailansicht eines Online-Termins im Tab Online-Termine · 2026.11.02" }
+![Drei hochgeladene Präsentationsfolien mit je einer Schaltfläche "Löschen", darunter die Schaltfläche "Präsentationsfolien hochladen"](../assets/bigbluebutton_slides_v1_de.png){ class="shadow lightbox" title="Detailansicht eines Online-Termins im Segment Online-Termine · 2026.11.02" }
 
 ### Aufzeichnungen
 
-Die Aufzeichnungen eines Meetings finden Sie ebenfalls im Tab "Online-Termine". Automatisch veröffentlichte Aufzeichnungen sind hier direkt wählbar. Ist im Online-Termin unter "Aufnahme automatisch veröffentlichen für" keine Rolle gewählt, sehen zunächst nur Besitzer:innen und Betreuer:innen die Aufzeichnungen und legen unter "Publizieren" fest, für welche Zielgruppe die Aufzeichnung bereitstehen soll. Je nach Serverkonfiguration lässt sich eine Aufzeichnung auch herunterladen. Über der Liste der Aufzeichnungen erscheint je nach Serverkonfiguration der Hinweis, dass sich Aufzeichnungen nur mit Google Chrome oder Firefox ansehen lassen.
+Die Aufzeichnungen eines Meetings finden Sie ebenfalls im Segment "Online-Termine". Automatisch veröffentlichte Aufzeichnungen sind hier direkt wählbar. Ist im Online-Termin unter "Aufnahme automatisch veröffentlichen für" keine Rolle gewählt, sehen zunächst nur Besitzer:innen und Betreuer:innen die Aufzeichnungen und legen unter "Publizieren" fest, für welche Zielgruppe die Aufzeichnung bereitstehen soll. Je nach Serverkonfiguration lässt sich eine Aufzeichnung auch herunterladen. Über der Liste der Aufzeichnungen erscheint je nach Serverkonfiguration der Hinweis, dass sich Aufzeichnungen nur mit Google Chrome oder Firefox ansehen lassen.
 
 !!! warning "Achtung"
 

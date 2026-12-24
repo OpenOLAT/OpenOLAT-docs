@@ -50,7 +50,7 @@ Die Zuteilung der Themen im Kursbaustein "Themenbörse" geschieht deshalb in 2 S
 
 !!! info "Wichtig"
 
-    OpenOlat verteilt die Themen unter den Teilnehmer:innen, die bis zum Ende des Auswahlzeitraums Themen gewählt haben. Wer danach in den Kurs kommt, erhält sein Thema nur noch von Hand, siehe [Korrektur der Einschreibung](Topic_Broker_Coaching.de.md#topic_broker_adjustment). Für Kurse, in die laufend neue Teilnehmer:innen kommen, eignen sich deshalb die Kursbausteine ["Themenvergabe"](../Course_Element_Topic_Assignment.de.md) und ["Einschreibung"](../Course_Element_Enrolment.de.md), in denen sich Teilnehmer:innen mit ihrer Wahl selbst einschreiben.
+    OpenOlat verteilt die Themen unter den Teilnehmer:innen, die bis zum Ende des Auswahlzeitraums Themen gewählt haben. Wer danach in den Kurs kommt, erhält sein Thema nur noch von Hand, siehe [Einschreibungen einer Person korrigieren](Topic_Broker_Coaching.de.md#topic_broker_adjustment). Für Kurse, in die laufend neue Teilnehmer:innen kommen, eignen sich deshalb die Kursbausteine ["Themenvergabe"](../Course_Element_Topic_Assignment.de.md) und ["Einschreibung"](../Course_Element_Enrolment.de.md), in denen sich Teilnehmer:innen mit ihrer Wahl selbst einschreiben.
 
 [Zum Seitenanfang ^](#topic_broker)
 
@@ -59,7 +59,7 @@ Die Zuteilung der Themen im Kursbaustein "Themenbörse" geschieht deshalb in 2 S
 
 * Per Voreinstellung erfassen die Kursbesitzer:innen die Themen.
 
-* Kursbesitzer:innen erteilen Betreuer:innen das Recht "Thema bearbeiten" im Bereich "Berechtigungen" unter: `Kurs > Administration > Kurseditor > Kursbaustein "Themenbörse" > Tab "Konfiguration"`. Die Betreuer:innen erfassen Themen dann in der Kursansicht unter: `Kurs > Kursbaustein "Themenbörse" > Tab "Themen"`.
+* Kursbesitzer:innen erteilen Betreuer:innen das Recht "Thema bearbeiten" im Bereich "Berechtigungen" unter: `Kurs > Administration > Kurseditor > Kursbaustein "Themenbörse" > Tab "Konfiguration"`. Die Betreuer:innen erfassen Themen dann in der Kursansicht unter: `Kurs > Kursbaustein "Themenbörse" > Segment "Themen"`.
 
 * Am selben Ort erteilen Kursbesitzer:innen Betreuer:innen auch das Recht "Teilnehmer:innen bearbeiten" (Thema zuweisen, Priorisierung anpassen, Teilnehmer:innen ein- oder ausschreiben).
 
