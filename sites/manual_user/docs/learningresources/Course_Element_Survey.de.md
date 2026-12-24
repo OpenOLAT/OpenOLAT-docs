@@ -15,11 +15,15 @@ Spezialität / Hinweis |
 
 Mit dem Kursbaustein "Umfrage" befragen Sie die Mitglieder Ihres Kurses mit einem Online-Fragebogen, etwa zur Zufriedenheit mit dem Kurs. Der Kursbaustein verknüpft dazu eine Lernressource "Formular". Die Resultate einer Umfrage speichert OpenOlat standardmässig anonymisiert.
 
+Teilnehmende sehen zuerst einen Hinweis zur anonymen Teilnahme und darunter die Fragen. Mit "Zwischenspeichern" sichern sie ihre Antworten, mit "Speichern und abschliessen" geben sie die Umfrage ab.
+
+![Teilnehmende beantworten die Fragen auf einer Seite und geben die Umfrage sofort ab oder füllen sie später fertig aus](assets/course_element_survey_view_v1_de.png){ class="shadow lightbox" title="Kursbaustein Umfrage aus Sicht der Teilnehmenden · 2026.12.24" }
+
 Wenn Sie noch kein Formular für Ihre Umfrage erstellt haben, zeigt die Anleitung [Wie erstelle ich eine Formular-Lernressource?](../../manual_how-to/create_a_form/create_a_form.de.md), wie das geht.
 
 !!! info "Wichtig"
 
-    Ein Formular, das in einem Kurs verlinkt ist, bearbeiten Sie im [Formulareditor](Form_Editor/index.de.md) nur so lange vollständig, bis jemand das Formular zum ersten Mal aufgerufen hat. Danach ändern Sie nur noch Texte, etwa um Tippfehler zu korrigieren.
+    Stellen Sie das Formular im [Formulareditor](Form_Editor/index.de.md) fertig, bevor es jemand im Kurs öffnet. Danach ändern Sie nur noch Texte, etwa um Tippfehler zu korrigieren.
 
 !!! warning "Achtung"
 
@@ -93,9 +97,9 @@ Hat eine Personengruppe (zum Beispiel Teilnehmende) nur das Recht, die Umfrage a
 
 ![Meldung "Formular ausgefüllt, Sie haben das Formular bereits ausgefüllt. Vielen Dank für Ihre Teilnahme."](assets/course_element_survey_completed_v1_de.png){ class="shadow lightbox" title="Kursbaustein Umfrage nach dem Ausfüllen · 2026.11.03" }
 
-Eine Umfrage füllt jede Person einmal aus. Mit dem Abschicken sind die Antworten endgültig, darauf weist OpenOlat hin. Wer den Fragebogen später abschicken will, sichert die Antworten mit "Zwischenspeichern".
+Eine Umfrage füllt jede Person einmal aus. Mit "Speichern und abschliessen" sind die Antworten endgültig, darauf weist OpenOlat hin. Wer den Fragebogen später abgeben will, sichert die Antworten mit "Zwischenspeichern".
 
-Personengruppen ohne diese beiden Rechte sehen die Meldung "Kein Zugang".
+Wer weder die Umfrage ausfüllen noch die Resultate sehen darf, sieht die Meldung "Kein Zugang".
 
 ### Ansicht der Resultate einer Umfrage {: #view_survey_results}
 

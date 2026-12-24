@@ -15,11 +15,15 @@ Specialty / Note |
 
 With the course element "Survey" you question the members of your course with an online questionnaire, for example on their satisfaction with the course. For this, the course element links a learning resource "Form". OpenOlat stores the results of a survey anonymised by default.
 
+Participants first see a note on anonymous participation and below it the questions. With "Quick save" they save their answers, with "Save and finish" they submit the survey.
+
+![Participants answer the questions on one page and submit the survey right away or complete it later](assets/course_element_survey_view_v1_en.png){ class="shadow lightbox" title="Course element Survey as seen by participants · 2026.12.24" }
+
 If you have not yet created a form for your survey, the instructions [How do I create a form learning resource?](../../manual_how-to/create_a_form/create_a_form.md) show how.
 
 !!! info "Important"
 
-    You can edit a form that is linked in a course completely in the [form editor](Form_Editor/index.md) only until someone opens the form for the first time. After that, you can only change texts, for example to correct typing errors.
+    Complete the form in the [form editor](Form_Editor/index.md) before anyone opens it in the course. After that, you can only change texts, for example to correct typing errors.
 
 !!! warning "Attention"
 
@@ -92,9 +96,9 @@ If a group of persons (for example participants) only has the right to fill in t
 
 ![Message "Survey finished, You have already finished this survey. Thank you for your participation."](assets/course_element_survey_completed_v1_en.png){ class="shadow lightbox" title="Course element Survey after filling in · 2026.11.03" }
 
-Each person fills in a survey once. The answers are final once submitted, OpenOlat points this out. Anyone who wants to submit the questionnaire later saves the answers with "Quick save".
+Each person fills in a survey once. With "Save and finish" the answers are final, OpenOlat points this out. Anyone who wants to submit the questionnaire later saves the answers with "Quick save".
 
-Groups of persons without these two rights see the message "No access".
+Anyone who may neither fill in the survey nor see the results sees the message "No access".
 
 ### View the results of a survey {: #view_survey_results}
 

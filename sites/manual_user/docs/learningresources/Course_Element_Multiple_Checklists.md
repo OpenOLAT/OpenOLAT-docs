@@ -1,6 +1,6 @@
 # Wizard "Multiple checklists" {: #multiple_checklists}
 
-If you need the same checklist several times, for example for different dates or to check the same object at different points in time, the wizard "Multiple checklists" creates them all in one go, bundled as one chapter in the course menu. You create the checkboxes once as a template, and the wizard uses it to create up to 12 course elements "Check list" below one common course element "Structure".
+The wizard "Multiple checklists" creates the same checklist several times in one go, for example for different dates. In the course menu, they all appear as one chapter. You create the checkboxes once as a template, and the wizard uses it to create up to 12 course elements "Check list" below one common course element "Structure".
 
 ## Profile
 
@@ -11,6 +11,8 @@ Available since | Release 9.4 (OO-937)
 Functional group | [Assessment](Course_Elements/Assessment/index.md)
 Purpose | Wizard that creates up to 12 checklists from a common template in one step
 Creates | per checklist: course element ["Check list"](Course_Element_Checklist.md), up to 12<br>for all checklists together: one course element ["Structure"](Course_Element_Structure.md)
+
+![Participants see the three checklists in the course menu as one chapter and tick off each one separately](assets/course_element_multiple_checklists_view_v1_en.png){ class="shadow lightbox" title="Checklists created with the wizard as seen by participants · 2026.12.24" }
 
 ## All checklists in one chapter {: #structure}
 
@@ -31,9 +33,13 @@ Use "Add checkbox" to create the checkboxes that each checklist should contain. 
 
 ### Step 2: Configuration {: #step_configuration}
 
-Under "Title", enter the common title. Each checklist receives this title with its sequential number, for example "Lab 1", "Lab 2". Under "Quantity", choose between 1 and 12.
+Under "Title", enter the common title. Each checklist receives this title with its sequential number, for example "Set-up day 1", "Set-up day 2". Under "Quantity", choose between 1 and 12.
+
+![From the title Set-up day and the quantity 3, the wizard creates the checklists Set-up day 1, Set-up day 2 and Set-up day 3](assets/course_element_multiple_checklists_config_v1_en.png){ class="shadow lightbox" title="Wizard Multiple checklists, step Configuration · 2026.12.24" }
 
 The other fields apply to all checklists, for example whether a score is granted or when a checklist counts as passed. They correspond to the [tab "Configuration"](Course_Element_Checklist.md#tab_configuration) of a single checklist.
+
+The deadline is an exception: you set it per checklist in [step 3](#step_titles). Leave the toggle "Lock checklist for users on deadline" switched off here, it has no effect on the checklists.
 
 ### Step 3: Title and deadline {: #step_titles}
 

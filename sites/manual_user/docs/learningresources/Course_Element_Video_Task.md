@@ -15,6 +15,10 @@ Specialty / Note | Additional quizzes included in the video are not assessable
 
 With the course element "Video task" you use learning resources "Video" for interactive exercises (formative) or for tasks with assessment (summative). Participants identify relevant situations in the video and assign terms to them. You define the sections in the video (segments) and the terms in the video editor of the learning resource "Video". Two practices and one test are available. Only the test can be assessed.
 
+Before the start, participants see the task, the terms used, the number of video segments and, depending on the mode, of answer attempts. With "Start video task" they open the video.
+
+![Before the start, participants see the task, the terms used and the number of answer attempts; Start video task opens the video](assets/course_element_video_task_view_v1_en.png){ class="shadow lightbox" title="Course element Video task as seen by participants · 2026.12.24" }
+
 [To the top of the page ^](#video_task)
 
 ---
@@ -71,7 +75,7 @@ In this mode, the segments (video sections) in the video are not marked. Unlike 
 
 !!! info "Important"
 
-    In addition to the three tasks with segments, the video can also show quiz questions at different times. The evaluation does not take them into account.
+    In the two practices, the video can also show quiz questions at different times. The evaluation does not take them into account.
 
 [To the top of the page ^](#video_task)
 
@@ -100,7 +104,7 @@ In order to assign segments (video sections), the video task needs a learning re
 | Elements of the Learning resource:                  |                                    |
 | ----------------- | ---------------------------------- |
 | Chapter           | optional                           |
-| Notes       | optional                           |
+| Annotations | optional                           |
 | Segments          | Required for a video task |
 | Comments        | optional                           |
 | Quiz              | optional (not assessed)       | 
@@ -127,12 +131,7 @@ Add a course element "Video task" to the course.
 
 ### Step 3
 
-In the tab "Configuration" of the course element:
-
-1. Select the learning resource "Video" with the prepared segments.
-2. Select the desired [task](#task_modes) under "Modes".
-
-As long as no video is selected, the tab shows the note "No video selected yet" and offers three ways:
+Open the tab "Configuration" of the course element and select the learning resource "Video" with the prepared segments. As long as no video is selected, the tab shows the note "No video selected yet" and offers three ways:
 
 * **Select**: You connect the course element with a video that already exists as a learning resource.
 * **Import**: You upload a video file. OpenOlat creates a new learning resource "Video" from it, whose segments you then create in the video editor.
@@ -140,20 +139,27 @@ As long as no video is selected, the tab shows the note "No video selected yet" 
 
 With "Select", the dialog "Select video" opens. It first shows the view "My videos" with all videos you own. Click the row of a video and then "Select" to assign the video to the video task. Which videos the other views show and what the tip in the dialog means is described under [Selecting a learning resource](General_Configuration_of_Course_Elements.md#select_learning_resource).
 
-Once a video is selected, the tab shows its title and the number of "Terms" and "Segments". If "Segments" shows 0, the video lacks the segments for the video task. How to add them is described in the tip under step 4. With "Preview" you play the video. With "Replace" you select a different video; via the arrow next to it, you import one with "Import" or embed one with "Embed via URL". Before OpenOlat replaces the previous video, you confirm the change in the dialog "Replace video". If participants have already worked on the video in a video task, the tab shows the note "The learning resource is already used for the assessment. Editing is limited."
+Once a video is selected, the tab shows its title and the number of "Terms" and "Segments". Then select the desired [task](#task_modes) under "Modes".
+
+![The selected learning resource Video shows the number of terms and segments; under Modes you select one of the three tasks](assets/course_element_video_task_config_v1_en.png){ class="shadow lightbox" title="Course editor, video task, tab Configuration · 2026.12.24" }
+
+If "Segments" shows 0, the video lacks the segments for the video task. How to add them is described in the tip under step 4.
 
 ### Step 4
 
 Check in the tab "Configuration":
 
-* Under "Terms used" the correct terms are selected.
-* Under "Order of terms in the video task" the order is correct.
-
-Under "Display video elements", "Segments" is permanently selected.
+* Under "Terms used" the correct terms are selected, at least one.
+* Under "Order of terms in the video task" the order is correct: "Preset order" takes it from the video editor, "Alphabetical" sorts alphabetically.
+* Under "Display video elements" the elements are selected that participants additionally see in the video: "Annotations", "Comments" and, in the two practices, "Quiz". "Segments" is permanently selected.
 
 !!! tip "Tip"
 
     With the button "Edit learning resource" you open the learning resource "Video". There you edit the segments under `Administration > Video editor`. Owners of the video, learning resource managers and administrators see the button.
+
+### Replace the video {: #replace_video}
+
+In the tab "Configuration", you play the selected video with "Preview". With "Replace" you select a different video; via the arrow next to it, you import one with "Import" or embed one with "Embed via URL". Before OpenOlat replaces the previous video, you confirm the change in the dialog "Replace video". If participants have already worked on the video in a video task, the tab shows the note "The learning resource is already used for the assessment. Editing is limited." You can then no longer change the start, end and term of the segments.
 
 ### Tab "Assessment" [:octicons-tag-16:{ title="from Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647){:target="_blank"} {: #tab_assessment}
 

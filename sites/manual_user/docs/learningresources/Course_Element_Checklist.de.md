@@ -18,7 +18,11 @@ Erreichte Ziele, fehlende Aufgaben, richtige oder falsche Lösungen - Checkliste
 
 Teilnehmende nutzen die Checkliste als Arbeitshilfe, etwa als To-do-Liste für kleinere Aufgaben oder als Prüfliste. Auch Aufgaben ausserhalb von OpenOlat lassen sich so festhalten, zum Beispiel eine Laborübung, deren Erledigung Betreuer:innen abhaken.
 
-Öffnen Teilnehmende die Checkliste, sehen sie zuoberst ihre Bewertung, etwa Punkte oder den Bestanden-Status, soweit die Checkliste bewertet wird. Darunter steht das Abgabedatum, falls eines gesetzt ist: Nach diesem Datum können Teilnehmende die Checkliste nicht mehr bearbeiten. Es folgt die eigentliche Liste mit allen Checkboxen, inklusive Beschreibungen und Dateien zum Download. Erscheint eine Checkbox ausgegraut, können sie entweder nur Betreuer:innen abhaken (Einstellung ["Freigabe"](#checkbox_release) der Checkbox), oder das Abgabedatum ist bereits abgelaufen.
+Öffnen Teilnehmende die Checkliste, sehen sie alle Checkboxen untereinander: links die Checkbox mit ihrer Beschriftung, etwa "Erledigt", rechts den Titel, die Beschreibung und, falls vorhanden, eine Datei zum Download.
+
+![Teilnehmende haken links jede Checkbox ab, sobald der Punkt erledigt ist; rechts stehen Titel und Beschreibung](assets/course_element_checklist_view_v1_de.png){ class="shadow lightbox" title="Kursbaustein Checkliste aus Sicht der Teilnehmenden · 2026.12.24" }
+
+Wird die Checkliste bewertet, steht die Bewertung über der Liste, etwa die Punkte oder der Bestanden-Status. Dort steht auch das Abgabedatum, falls eines gesetzt ist. Ausgegraut ist eine Checkbox, wenn nur Betreuer:innen sie abhaken können (Einstellung ["Freigabe"](#checkbox_release) der Checkbox) oder wenn das Abgabedatum abgelaufen ist.
 
 Brauchen Sie dieselbe Checkliste mehrmals, etwa für verschiedene Termine, legen Sie sie mit dem [Assistenten "Mehrere Checklisten"](Course_Element_Multiple_Checklists.de.md) in einem Durchgang an.
 
@@ -96,7 +100,11 @@ Wenn Sie diese Checkbox markieren, können Sie bei der Bewertung jeder teilnehme
 
 ## Tab Checkboxen [:octicons-tag-16:{ title="ab Release 15.1 (OO-4758)" }](https://track.frentix.com/issue/OO-4758){:target="_blank"} {: #tab_checkboxes}
 
-In diesem Tab erstellen und bearbeiten Sie die Checkboxen, die Teilnehmende oder Betreuer:innen anschliessend abhaken. Klicken Sie auf die Schaltfläche "Checkbox hinzufügen", um eine neue Checkbox zu erstellen. Es öffnet sich ein Formular mit den folgenden Feldern.
+In diesem Tab erstellen und bearbeiten Sie die Checkboxen, die Teilnehmende oder Betreuer:innen anschliessend abhaken. Die Tabelle zeigt alle Checkboxen im Überblick. Mit den Pfeilen in den Spalten "Hoch" und "Runter" ändern Sie die Reihenfolge, mit "Bearbeiten" öffnen Sie eine bestehende Checkbox.
+
+![Die Tabelle zeigt alle Checkboxen mit ihrer Freigabe; hier bearbeiten Sie jede Checkbox und ändern mit Hoch und Runter die Reihenfolge](assets/course_element_checklist_config_v1_de.png){ class="shadow lightbox" title="Kurseditor, Checkliste, Tab Checkboxen · 2026.12.24" }
+
+Mit "Checkbox hinzufügen" erstellen Sie eine neue Checkbox. Es öffnet sich dasselbe Formular wie beim Bearbeiten, mit den folgenden Feldern.
 
 ### Titel {: #checkbox_title}
 
@@ -112,7 +120,7 @@ Sie können zwischen 11 verschiedenen Checkbox-Arten auswählen: Erreicht, Erled
 
 ### Punkte {: #checkbox_points}
 
-Legen Sie fest, ob Punkte für markierte Checkboxen vergeben werden und wie viele.
+Legen Sie fest, ob und wie viele Punkte es für die markierte Checkbox gibt. Das Feld erscheint, wenn im Tab "Konfiguration" der Schalter ["Punkte vergeben"](#score_granted) eingeschaltet ist.
 
 ### Beschreibung {: #checkbox_description}
 
@@ -121,8 +129,6 @@ Die Beschreibung erscheint in der Checkliste zusammen mit dem Titel, der Anzahl 
 ### Datei {: #checkbox_file}
 
 Falls benötigt, fügen Sie hier für die Teilnehmenden eine Datei zum Download hinzu.
-
-In der Tabelle des Tabs sehen Sie anschliessend die erstellten Checkboxen im Überblick. Hier ändern Sie auch ihre Reihenfolge.
 
 ## Tab Badges [:octicons-tag-16:{ title="ab Release 18.0 (OO-7003)" }](https://track.frentix.com/issue/OO-7003){:target="_blank"}
 Haben Kursbesitzer:innen unter `Kurs > Administration > Einstellungen > Tab "Bewertung" > Abschnitt "Badges"` die Vergabe von Badges aktiviert, zeigt der Kurseditor zu diesem Kursbaustein den Tab "Badges". Dort erstellen Sie einen Badge eigens für diesen Kursbaustein.

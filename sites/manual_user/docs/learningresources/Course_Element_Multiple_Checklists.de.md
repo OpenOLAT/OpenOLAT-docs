@@ -1,6 +1,6 @@
 # Assistent "Mehrere Checklisten" {: #multiple_checklists}
 
-Brauchen Sie dieselbe Checkliste mehrmals, etwa für verschiedene Termine oder um denselben Gegenstand zu verschiedenen Zeitpunkten zu prüfen, legt der Assistent "Mehrere Checklisten" alle in einem Durchgang an, gebündelt als ein Kapitel im Kursmenü. Sie erstellen die Checkboxen einmal als Vorlage, und der Assistent erzeugt daraus bis zu 12 Kursbausteine "Checkliste" unter einem gemeinsamen Kursbaustein "Struktur".
+Der Assistent "Mehrere Checklisten" legt dieselbe Checkliste mehrmals in einem Durchgang an, etwa für verschiedene Termine. Im Kursmenü erscheinen alle als ein Kapitel. Sie erstellen die Checkboxen einmal als Vorlage, und der Assistent erzeugt daraus bis zu 12 Kursbausteine "Checkliste" unter einem gemeinsamen Kursbaustein "Struktur".
 
 ## Steckbrief
 
@@ -11,6 +11,8 @@ Verfügbar seit | Release 9.4 (OO-937)
 Funktionsgruppe | [Wissensüberprüfung](Course_Elements/Assessment/index.de.md)
 Verwendungszweck | Assistent, der nach einer gemeinsamen Vorlage in einem Schritt bis zu 12 Checklisten anlegt
 Legt an | je Checkliste: Kursbaustein ["Checkliste"](Course_Element_Checklist.de.md), bis zu 12<br>für alle Checklisten zusammen: ein Kursbaustein ["Struktur"](Course_Element_Structure.de.md)
+
+![Teilnehmende sehen die drei Checklisten im Kursmenü als ein Kapitel und haken jede für sich ab](assets/course_element_multiple_checklists_view_v1_de.png){ class="shadow lightbox" title="Mit dem Assistenten angelegte Checklisten aus Sicht der Teilnehmenden · 2026.12.24" }
 
 ## Alle Checklisten in einem Kapitel {: #structure}
 
@@ -31,9 +33,13 @@ Erstellen Sie mit "Checkbox hinzufügen" die Checkboxen, die jede Checkliste erh
 
 ### Schritt 2: Konfiguration {: #step_configuration}
 
-Legen Sie unter "Titel" den gemeinsamen Titel fest. Jede Checkliste erhält diesen Titel mit ihrer Laufnummer, etwa "Labor 1", "Labor 2". Unter "Anzahl Checklisten" wählen Sie zwischen 1 und 12.
+Legen Sie unter "Titel" den gemeinsamen Titel fest. Jede Checkliste erhält diesen Titel mit ihrer Laufnummer, etwa "Aufbau Tag 1", "Aufbau Tag 2". Unter "Anzahl Checklisten" wählen Sie zwischen 1 und 12.
+
+![Aus dem Titel Aufbau Tag und der Anzahl 3 erzeugt der Assistent die Checklisten Aufbau Tag 1, Aufbau Tag 2 und Aufbau Tag 3](assets/course_element_multiple_checklists_config_v1_de.png){ class="shadow lightbox" title="Assistent Mehrere Checklisten, Schritt Konfiguration · 2026.12.24" }
 
 Die übrigen Felder gelten für alle Checklisten, etwa ob Punkte vergeben werden oder wann eine Checkliste als bestanden gilt. Sie entsprechen dem [Tab "Konfiguration"](Course_Element_Checklist.de.md#tab_configuration) einer einzelnen Checkliste.
+
+Eine Ausnahme ist das Abgabedatum: Sie setzen es je Checkliste in [Schritt 3](#step_titles). Lassen Sie den Schalter "Checkliste bei Abgabedatum für Benutzer:innen sperren" hier ausgeschaltet, er wirkt sich nicht auf die Checklisten aus.
 
 ### Schritt 3: Titel und Datum {: #step_titles}
 

@@ -18,7 +18,11 @@ Achieved goals, missing tasks, correct or incorrect solutions - checklists make 
 
 Participants use the checklist as a work aid, for example as a to-do list for smaller tasks or as a check list. Tasks outside of OpenOlat can also be recorded this way, for example a lab exercise whose completion coaches check off.
 
-When participants open the checklist, they see their assessment at the top, for example the score or the passed status, if the checklist is assessed. Below it is the deadline, if one is set: after this date, participants can no longer edit the checklist. Then follows the actual list with all the checkboxes, including descriptions and files to download. If a checkbox appears grayed out, either only coaches can check it (setting ["Access"](#checkbox_release) of the checkbox), or the deadline has already passed.
+When participants open the checklist, they see all checkboxes one below the other: on the left the checkbox with its label, for example "Done", on the right the title, the description and, if available, a file to download.
+
+![Participants tick each checkbox on the left as soon as the item is done; title and description are on the right](assets/course_element_checklist_view_v1_en.png){ class="shadow lightbox" title="Course element Check list as seen by participants · 2026.12.24" }
+
+If the checklist is assessed, the assessment appears above the list, for example the score or the passed status. The deadline also appears there, if one is set. A checkbox is grayed out if only coaches can check it (setting ["Access"](#checkbox_release) of the checkbox) or if the deadline has passed.
 
 If you need the same checklist several times, for example for different dates, create them in one go with the [wizard "Multiple checklists"](Course_Element_Multiple_Checklists.md).
 
@@ -66,7 +70,7 @@ If you switch on the toggle, participants see "Passed" or "Failed". If it is swi
 
 #### Type of display {: #output_type}
 
-The field appears if "Display passed / not passed" is switched on. With "Automatic (using cut value)" or "Automatic (using number of checks)", OpenOlat allocates the passed status automatically, based on a cut value or on a certain number of marked checkboxes. With "Manually by tutor", coaches allocate the status themselves.
+The field appears if "Display passed / not passed" is switched on. With "Automatic (using cut value)" or "Automatic (using number of checks)", OpenOlat allocates the passed status automatically, based on a cut value or on a certain number of marked checkboxes. With "Manually by coach", coaches allocate the status themselves.
 
 #### Passed cut value {: #cut_value}
 
@@ -96,7 +100,11 @@ When checking this box, you can provide documents to each participant during the
 
 ## Tab Checkboxes [:octicons-tag-16:{ title="from Release 15.1 (OO-4758)" }](https://track.frentix.com/issue/OO-4758){:target="_blank"} {: #tab_checkboxes}
 
-In this tab you create and edit the checkboxes that participants or coaches tick afterwards. Click the button "Add checkbox" to create a new checkbox. A form with the following fields opens.
+In this tab you create and edit the checkboxes that participants or coaches tick afterwards. The table shows all checkboxes at a glance. With the arrows in the columns "Up" and "Down" you change the order, with "Edit" you open an existing checkbox.
+
+![The table shows all checkboxes with their access; here you edit each checkbox and change the order with Up and Down](assets/course_element_checklist_config_v1_en.png){ class="shadow lightbox" title="Course editor, check list, tab Checkboxes · 2026.12.24" }
+
+With "Add checkbox" you create a new checkbox. The same form opens as when editing, with the following fields.
 
 ### Title {: #checkbox_title}
 
@@ -112,7 +120,7 @@ You can select from 11 different types of checkboxes: Achieved, Done, Processed,
 
 ### Score {: #checkbox_points}
 
-Specify whether points are awarded for marked checkboxes and how many.
+Specify whether the marked checkbox earns points and how many. The field appears if the toggle ["Score granted"](#score_granted) is switched on in the tab "Configuration".
 
 ### Description {: #checkbox_description}
 
@@ -121,8 +129,6 @@ The description appears in the checklist to the right of the checkbox along with
 ### File {: #checkbox_file}
 
 If necessary, add a file for the participants to download here.
-
-The table of the tab then shows an overview of the checkboxes you have created. Here you also change their order.
 
 ## Tab Badges [:octicons-tag-16:{ title="from Release 18.0 (OO-7003)" }](https://track.frentix.com/issue/OO-7003){:target="_blank"}
 

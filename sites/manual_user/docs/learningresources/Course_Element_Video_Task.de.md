@@ -15,6 +15,10 @@ Spezialität / Hinweis | Zusätzliche im Video enthaltene Quizzes sind nicht bew
 
 Mit dem Kursbaustein "Videoaufgabe" verwenden Sie Lernressourcen "Video" für interaktive Übungen (formativ) oder für Aufgaben mit Bewertung (summativ). Teilnehmende erkennen im Video relevante Situationen und ordnen ihnen Begriffe zu. Die Abschnitte im Video (Segmente) und die Begriffe legen Sie im Videoeditor der Lernressource "Video" fest. Zur Wahl stehen zwei Übungen und ein Test. Bewertbar ist nur der Test.
 
+Vor dem Start sehen Teilnehmende die Aufgabenstellung, die verwendeten Begriffe, die Anzahl der Videoabschnitte und je nach Modus der Antwortversuche. Mit "Videoaufgabe starten" öffnen sie das Video.
+
+![Vor dem Start sehen Teilnehmende die Aufgabenstellung, die verwendeten Begriffe und die Anzahl Antwortversuche; Videoaufgabe starten öffnet das Video](assets/course_element_video_task_view_v1_de.png){ class="shadow lightbox" title="Kursbaustein Videoaufgabe aus Sicht der Teilnehmenden · 2026.12.24" }
+
 [Zum Seitenanfang ^](#video_task)
 
 ---
@@ -71,7 +75,7 @@ In diesem Modus sind die Segmente (Videoabschnitte) im Video nicht markiert. Im 
 
 !!! info "Wichtig"
 
-    Neben den drei Aufgabenstellungen mit Segmenten kann das Video auch Quizfragen zu verschiedenen Zeitpunkten zeigen. Die Auswertung berücksichtigt sie nicht.
+    In den beiden Übungen kann das Video zusätzlich Quizfragen zu verschiedenen Zeitpunkten zeigen. Die Auswertung berücksichtigt sie nicht.
 
 
 [Zum Seitenanfang ^](#video_task)
@@ -127,12 +131,7 @@ Fügen Sie einen Kursbaustein "Videoaufgabe" in den Kurs ein.
 
 ### Schritt 3
 
-Im Tab "Konfiguration" des Kursbausteins:
-
-1. Wählen Sie die Lernressource "Video" mit den vorbereiteten Segmenten aus.
-2. Wählen Sie unter "Modus" die gewünschte [Aufgabenstellung](#task_modes).
-
-Solange kein Video ausgewählt ist, zeigt der Tab den Hinweis "Noch kein Video ausgewählt" und bietet drei Wege an:
+Öffnen Sie den Tab "Konfiguration" des Kursbausteins und wählen Sie die Lernressource "Video" mit den vorbereiteten Segmenten aus. Solange kein Video ausgewählt ist, zeigt der Tab den Hinweis "Noch kein Video ausgewählt" und bietet drei Wege an:
 
 * **Auswählen**: Sie verbinden den Kursbaustein mit einem Video, das bereits als Lernressource besteht.
 * **Import**: Sie laden eine Videodatei hoch. OpenOlat legt daraus eine neue Lernressource "Video" an, deren Segmente Sie danach im Videoeditor anlegen.
@@ -140,20 +139,27 @@ Solange kein Video ausgewählt ist, zeigt der Tab den Hinweis "Noch kein Video a
 
 Mit "Auswählen" öffnet sich der Dialog "Video auswählen". Er zeigt zuerst die Ansicht "Meine Videos" mit allen Videos, deren Besitzer:in Sie sind. Klicken Sie auf die Zeile eines Videos und dann auf "Auswählen", um das Video der Videoaufgabe zuzuordnen. Welche Videos die übrigen Ansichten zeigen und was der Tipp im Dialog bedeutet, steht unter [Lernressource auswählen](General_Configuration_of_Course_Elements.de.md#select_learning_resource).
 
-Ist ein Video ausgewählt, zeigt der Tab seinen Titel und die Zahl der "Begriffe" und "Segmente". Steht bei "Segmente" eine 0, fehlen dem Video die Segmente für die Videoaufgabe. Wie Sie sie ergänzen, steht im Tipp unter Schritt 4. Mit "Vorschau" spielen Sie das Video ab. Mit "Ersetzen" wählen Sie ein anderes Video aus, über den Pfeil daneben importieren Sie eines mit "Import" oder binden eines mit "Per URL einbinden" ein. Bevor OpenOlat das bisherige Video austauscht, bestätigen Sie den Wechsel im Dialog "Video auswechseln". Haben Teilnehmende das Video in einer Videoaufgabe bereits bearbeitet, zeigt der Tab den Hinweis "Die Lernressource wird bereits für die Auswertung verwendet. Die Bearbeitung ist begrenzt."
+Ist ein Video ausgewählt, zeigt der Tab seinen Titel und die Zahl der "Begriffe" und "Segmente". Wählen Sie danach unter "Modus" die gewünschte [Aufgabenstellung](#task_modes).
+
+![Die gewählte Lernressource Video zeigt die Zahl der Begriffe und Segmente; unter Modus wählen Sie eine der drei Aufgabenstellungen](assets/course_element_video_task_config_v1_de.png){ class="shadow lightbox" title="Kurseditor, Videoaufgabe, Tab Konfiguration · 2026.12.24" }
+
+Steht bei "Segmente" eine 0, fehlen dem Video die Segmente für die Videoaufgabe. Wie Sie sie ergänzen, steht im Tipp unter Schritt 4.
 
 ### Schritt 4
 
 Prüfen Sie im Tab "Konfiguration":
 
-* Unter "Verwendete Begriffe" sind die richtigen Begriffe gewählt.
-* Unter "Reihenfolge der Begriffe in der Videoaufgabe" stimmt die Reihenfolge.
-
-Unter "Videoelemente anzeigen" ist "Segmente" fest gewählt.
+* Unter "Verwendete Begriffe" sind die richtigen Begriffe gewählt, mindestens einer.
+* Unter "Reihenfolge der Begriffe in der Videoaufgabe" stimmt die Reihenfolge: "Vorgegebene Reihenfolge" übernimmt sie aus dem Videoeditor, "Alphabetisch" sortiert nach dem Alphabet.
+* Unter "Videoelemente anzeigen" sind die Elemente gewählt, die Teilnehmende zusätzlich im Video sehen: "Anmerkungen", "Kommentare" und in den beiden Übungen "Quiz". "Segmente" ist fest gewählt.
 
 !!! tip "Tipp"
 
     Mit dem Button "Lernressource bearbeiten" öffnen Sie die Lernressource "Video". Die Segmente bearbeiten Sie dort unter `Administration > Videoeditor`. Den Button sehen Besitzer:innen des Videos, Lernressourcenverwalter:innen und Administrator:innen.
+
+### Video ersetzen {: #replace_video}
+
+Im Tab "Konfiguration" spielen Sie das gewählte Video mit "Vorschau" ab. Mit "Ersetzen" wählen Sie ein anderes Video aus, über den Pfeil daneben importieren Sie eines mit "Import" oder binden eines mit "Per URL einbinden" ein. Bevor OpenOlat das bisherige Video austauscht, bestätigen Sie den Wechsel im Dialog "Video auswechseln". Haben Teilnehmende das Video in einer Videoaufgabe bereits bearbeitet, zeigt der Tab den Hinweis "Die Lernressource wird bereits für die Auswertung verwendet. Die Bearbeitung ist begrenzt." Beginn, Ende und Begriff der Segmente ändern Sie dann nicht mehr.
 
 ### Tab "Bewertung" [:octicons-tag-16:{ title="ab Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647){:target="_blank"} {: #tab_assessment}
 

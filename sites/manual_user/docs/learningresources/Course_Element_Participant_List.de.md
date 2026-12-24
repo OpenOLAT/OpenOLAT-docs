@@ -14,9 +14,13 @@ Spezialität / Hinweis |
 
 
 
-Der Kursbaustein "Liste der Teilnehmer:innen", oft auch Teilnehmerliste genannt, zeigt allen, die ihn öffnen, wer im Kurs dabei ist. Je nach Einstellung erscheinen darin die Kursadministrator:innen, die Betreuer:innen, die Teilnehmer:innen oder eine Auswahl dieser Gruppen. Die [Mitgliederverwaltung](../learningresources/Members_management.de.md) dagegen öffnen nur Besitzer:innen und Personen, die den Kurs mitverwalten, etwa mit dem Recht "Mitglieder-Verwaltung".
+Der Kursbaustein "Liste der Teilnehmer:innen", oft auch Teilnehmerliste genannt, zeigt allen, die ihn öffnen, wer im Kurs dabei ist. Je nach Einstellung erscheinen darin die Kursadministrator:innen (Besitzer:innen des Kurses), die Betreuer:innen, die Teilnehmer:innen oder eine Auswahl dieser Gruppen. Die [Mitgliederverwaltung](../learningresources/Members_management.de.md) dagegen öffnen nur Besitzer:innen und Personen, die den Kurs mitverwalten, etwa mit dem Recht "Mitglieder-Verwaltung".
 
-Die Liste zeigt die Mitglieder mit Foto, gruppiert unter "Kursadministrator:innen", "Betreuer:innen" und "Teilnehmer:innen". Wer mehrere Rollen hat, erscheint nur einmal, unter der höchsten Rolle. Welche Benutzergruppen die Liste anzeigt, legen Sie im Kurseditor fest:<br>
+Die Liste zeigt die Mitglieder mit Foto, gruppiert unter "Kursadministrator:innen", "Betreuer:innen" und "Teilnehmer:innen". Wer mehrere Rollen hat, erscheint nur einmal, unter der höchsten Rolle. Mit den beiden Buttons oben rechts wechseln Sie zwischen dieser Ansicht und einer Tabelle. OpenOlat merkt sich Ihre Wahl.
+
+![Die Liste zeigt Betreuer:innen und Teilnehmer:innen mit Foto und Online-Status; oben rechts wechseln Sie zwischen Karten und Tabelle](assets/course_element_participant_list_view_v1_de.png){ class="shadow lightbox" title="Kursbaustein Liste der Teilnehmer:innen aus Sicht der Teilnehmenden · 2026.12.24" }
+
+Welche Benutzergruppen die Liste anzeigt, legen Sie im Kurseditor fest:<br>
 `Kurs > Administration > Kurseditor > Kursbaustein wählen > Tab "Konfiguration"`
 
 Für Betreuer:innen und Teilnehmer:innen wählen Sie zusätzlich, wer genau in der Liste erscheint:
@@ -25,7 +29,7 @@ Für Betreuer:innen und Teilnehmer:innen wählen Sie zusätzlich, wer genau in d
 - "Alle Kursbetreuer:innen" bzw. "Alle Kursteilnehmer:innen": die Mitglieder des Kurses, auch die aus dem Course Planner, aber nicht die Mitglieder der Gruppen
 - "Alle Betreuer:innen der selektierten Gruppen" bzw. "Alle Teilnehmer:innen der selektierten Gruppen": nur die Mitglieder der Gruppen, die Sie auswählen, einzeln oder über einen Lernbereich, der mehrere Gruppen zusammenfasst
 
-Ist der Kurs im Course Planner eingebunden, steht zusätzlich die Option "Alle Betreuer:innen des ausgewählten Elements" bzw. "Alle Teilnehmer:innen des ausgewählten Elements" zur Wahl.
+Ist der Kurs im Course Planner eingebunden, steht zusätzlich die Option "Alle Betreuer:innen des ausgewählten Elements" bzw. "Alle Teilnehmer:innen des ausgewählten Elements" zur Wahl. Die Liste zeigt dann nur die Mitglieder eines Elements aus dem Course Planner, etwa einer Durchführung. Sie bestimmen es mit "Element auswählen".
 
 ![Checkboxen für drei Rollen legen fest, wer in der Liste erscheint; darunter E-Mail- und Downloadfunktion freischalten](assets/course_element_participant_list_configuration_v1_de.png){ class="shadow lightbox" title="Konfiguration des Kursbausteins Liste der Teilnehmer:innen im Kurseditor · 2026.10.22" }
 
