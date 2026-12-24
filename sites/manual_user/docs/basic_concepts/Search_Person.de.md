@@ -45,7 +45,7 @@ Hat ein Kursbaustein nur die Ansicht "Teilnehmer:innen", öffnet sich die Liste 
 
 Grenzen Sie die Liste mit den Tabs und Filtern ein, oder geben Sie den Namen ins Suchfeld ein. Mit einem Klick auf die Person sehen Sie ihren Bearbeitungsstand und ihre Ergebnisse in diesem Kursbaustein.
 
-![Tabs Alle, Relevant, Zu korrigieren, Freizugeben, Bestanden, Nicht bestanden und Ausgenommen mit Filtern und Suchfeld über der Teilnehmerliste](assets/search_person_in_course_v1_de.png){ class="shadow lightbox" title="Segment Teilnehmer:innen eines Kursbausteins Test" }
+![Tabs Alle, Relevant, Zu korrigieren, Freizugeben, Bestanden, Nicht bestanden und Ausgenommen mit Filtern und Suchfeld über der Teilnehmerliste](assets/search_person_in_course_v2_de.png){ class="shadow lightbox" title="Segment Teilnehmer:innen eines Kursbausteins Test · 2026.12.24" }
 
 Kursmitglieder ohne Zugriff auf den gewählten Kursbaustein finden Sie im Tab "Ausgenommen".
 

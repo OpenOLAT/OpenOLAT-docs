@@ -75,7 +75,7 @@ The video recording in the "Group task" course element works in the same way as 
 **Videos recorded within a course element** are also saved for this course element.
 They are not listed in the authoring area, the storage folder or the Media Center. The course element Page is an exception: you find its recordings in the Media Center.
 
-![Recorded mp4 file in the File column of the assignment list](assets/video_recording_task_storage_v1_de.png){ class=" shadow lightbox" title="Segment Manage in the course element Task" }
+![The recorded mp4 file is in the column File of the assignment list, next to the uploaded assignments](assets/video_recording_task_storage_v2_en.png){ class="shadow lightbox" title="Segment Manage in the course element Task · 2026.12.24" }
 
 However, if the **video recording is started in the Media Center**, the video is also saved in the Media Center.
 
@@ -117,7 +117,7 @@ In the bottom left-hand corner, you can see the available storage space (for the
 
 You download video recordings from the assignment and from the sample solution directly in the course element. To do this, open the 3-dot menu at the end of the row in the segment "Manage" and select "Download file".
 
-![Entry Download file in the 3-dot menu of an assignment row](assets/video_recording_task_download_v1_de.png){ class=" shadow lightbox" title="Segment Manage in the course element Task" }
+![Entry Download file in the 3-dot menu of an assignment row](assets/video_recording_task_download_v2_en.png){ class="shadow lightbox" title="Segment Manage in the course element Task · 2026.12.24" }
 
 
 ### Download from the Media Center

@@ -128,7 +128,7 @@ Besitzer:innen und Betreuer:innen öffnen die Liste einer Person auf zwei Wegen,
 
 Gehen Sie im Bewertungswerkzeug von der Person aus, öffnet "Auswählen" beim Kursbaustein "SCORM 1.2" dieselbe Liste, siehe [Lernende bewerten](Assessment_of_learners.de.md#assess_all_course_element). Auch im Coaching unter "Personen" führt der Weg über die Person, den Kurs und "Auswählen" beim Kursbaustein zu dieser Liste, siehe [Coaching - Personen](../area_modules/Coaching_People/index.de.md).
 
-![Detailliste mit markierten Filter-Tabs Alle und Letzter Versuch und Spalten Letzter Versuch und SCO ID: Last run kennzeichnet je SCO den aktuellen Stand, frühere Stände bleiben ohne Markierung](assets/assessment_of_course_modules_scorm_details_v1_de.png){ class="shadow lightbox" title="Details eines SCORM-Kursbausteins im Bewertungswerkzeug · 2026.10.28" }
+![Detailliste mit markierten Filter-Tabs Alle und Letzter Versuch und Spalten Letzter Versuch und SCO ID: Last run kennzeichnet je SCO den aktuellen Stand, frühere Stände bleiben ohne Markierung](assets/assessment_of_course_modules_scorm_details_v2_de.png){ class="shadow lightbox" title="Details eines SCORM-Kursbausteins im Segment Teilnehmer:innen · 2026.12.24" }
 
 Die Liste zeigt die neueste Zeile zuoberst und hat diese Spalten:
 

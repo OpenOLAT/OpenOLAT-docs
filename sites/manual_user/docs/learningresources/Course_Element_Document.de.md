@@ -32,7 +32,7 @@ OpenOlat zeigt PDF-Dateien in einem integrierten PDF-Viewer (pdf.js) an [:octico
 
 Sie richten den Kursbaustein im Kurseditor im Tab "Dokument" ein. Eine Datei kommt auf drei Wegen in den Kursbaustein: Sie laden sie hoch, Sie verknüpfen eine bestehende Datei, oder Sie erstellen eine neue.
 
-![Drei Wege, einen Inhalt hinzuzufügen: Datei hochladen, aus Ablageordner oder Lernressourcenverwaltung verknüpfen, oder neu erstellen](assets/KB_Dokument.png){ class="lightbox" title="Tab Dokument im Kurseditor" }
+![Drei Wege, einen Inhalt hinzuzufügen: Datei hochladen, aus Ablageordner oder Lernressourcenverwaltung verknüpfen, oder neu erstellen](assets/course_element_document_add_v1_de.png){ class="shadow lightbox" title="Kurseditor, Dokument, Tab Dokument · 2026.12.24" }
 
 
 ### Datei hochladen {: #upload_file}
@@ -53,7 +53,7 @@ Unter "Bestehendes Dokument auswählen" wählen Sie eine Datei, die schon vorhan
 
 Für eine neue Datei klicken Sie auf "Dokument erstellen" und wählen im Dialog "Neues Dokument erstellen" das Format.
 
-![Dateiformat Word, Excel oder PowerPoint wählbar, Pflichtfeld Dateiname, dazu Beschreibung und Lizenz](assets/Dokument_erstellen.png){ class="lightbox" title="Dialog Dokument erstellen" }
+![Dateiformat Word, Excel oder PowerPoint wählbar, Pflichtfeld Dateiname, dazu Beschreibung, Lizenz und Lizenzgeber](assets/course_element_document_create_v1_de.png){ class="shadow lightbox" title="Dialog Neues Dokument erstellen · 2026.12.24" }
 
 Alternativ erstellen Sie die Datei als Lernressource: Klicken Sie auf "Aus Lernressourcenverwaltung" und dann auf "Erstellen".
 

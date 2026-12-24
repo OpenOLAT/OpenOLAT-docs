@@ -45,7 +45,7 @@ If a course element only has the view "Participants", the list opens directly.
 
 Narrow down the list with the tabs and filters, or enter the name in the search field. With a click on the person you see their progress and their results in this course element.
 
-![Tabs All, Relevant, To correct, To release, Passed, Failed and Excluded with filters and search field above the participant list](assets/search_person_in_course_v1_de.png){ class="shadow lightbox" title="Segment Participants of a course element Test" }
+![Tabs All, Relevant, To review, To release, Passed, Not passed and Excluded with filters and search field above the participant list](assets/search_person_in_course_v2_en.png){ class="shadow lightbox" title="Segment Participants of a course element Test · 2026.12.24" }
 
 You find course members without access to the selected course element in the tab "Excluded".
 

@@ -172,7 +172,7 @@ Ein neues Angebot erstellen Sie mit dem Button "Angebot hinzufügen". Er öffnet
 
 Unter dem Button steht jedes Angebot in einem eigenen Kasten. Sein Titel nennt die Angebotsart und, falls im Dialog vergeben, die "Interne Bezeichnung". Der Kasten nennt unter "Veröffentlicht in" den Katalog, unter "Freigegeben für" die Organisationen und unter "Verfügbar wenn", in welchem Status des Kurses und, falls festgelegt, in welchem Zeitraum das Angebot gilt. Rechts oben im Kasten steht der Status des Angebots selbst, nicht der des Kurses, zum Beispiel "Buchbar", "Geplant" oder "Beendet". Mit den Buttons "Angebot editieren" und "Angebot löschen" unten im Kasten ändern oder entfernen Sie das Angebot.
 
-![Übersicht mit Externer Katalog Nicht verfügbar und Interner Katalog Buchbar, darunter der Button Angebot hinzufügen über dem Angebot Frei verfügbar](../assets/course_settings_share_offer_bookable_v1_de.png){ class="shadow lightbox" title="Abschnitt Angebot eines buchbaren Kurses im Tab Freigabe · 2026.11.12" }
+![Übersicht mit Externer Katalog Nicht verfügbar, Interner Katalog Buchbar und Angebot in Fachbereichen, darunter der Button Angebot hinzufügen über dem Angebot Frei verfügbar](../assets/course_settings_share_offer_bookable_v2_de.png){ class="shadow lightbox" title="Abschnitt Angebot eines buchbaren Kurses im Tab Freigabe · 2026.12.24" }
 
 Ist "Buchbare und offene Angebote" gespeichert, erreichen Sie den Button "Angebot hinzufügen" so:<br>
 `Kurs > Administration > Einstellungen > Tab "Freigabe" > Abschnitt "Angebot" > Button "Angebot hinzufügen"`

@@ -22,7 +22,7 @@ Sie erstellen ein Ablaufschema unter:<br>
 
 Klicken Sie dort auf "Prüfungseinsicht hinzufügen". Bereits erstellte Ablaufschemata stehen in der Liste darunter.
 
-![Button "Prüfungseinsicht hinzufügen" markiert](assets/assessment_management_tab_inspection_v1_de.png){ class="shadow lightbox" title="Segment Konfiguration Prüfungseinsicht in der Prüfungsverwaltung" }
+![Der Button "Prüfungseinsicht hinzufügen" steht rechts über der Liste der Ablaufschemata, die am Anfang leer ist](assets/assessment_management_tab_inspection_v2_de.png){ class="shadow lightbox" title="Segment Konfiguration Prüfungseinsicht in der Prüfungsverwaltung · 2026.12.24" }
 
 
 ### Tab "Allgemein"

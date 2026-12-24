@@ -32,7 +32,7 @@ OpenOlat displays PDF files in an integrated PDF viewer (pdf.js) [:octicons-tag-
 
 You set up the course element in the course editor in the "Document" tab. A file gets into the course element in three ways: you upload it, you link an existing file, or you create a new one.
 
-![Three ways to add content: upload a file, link it from the storage folder or learning resource repository, or create it new](assets/KB_Dokument.png){ class="lightbox" title="Tab Document in the course editor" }
+![Three ways to add content: upload a file, link it from the storage folder or learning resource repository, or create it new](assets/course_element_document_add_v1_en.png){ class="shadow lightbox" title="Course editor, Document, tab Document · 2026.12.24" }
 
 
 ### Upload a file {: #upload_file}
@@ -53,7 +53,7 @@ Under "Select existing document", you select a file that already exists:
 
 For a new file, click "Create document" and select the format in the dialog "Create new document".
 
-![File format Word, Excel or PowerPoint selectable, required field file name, plus description and license](assets/Dokument_erstellen.png){ class="lightbox" title="Dialog Create document" }
+![File format Word, Excel or PowerPoint selectable, required field File name, plus description, license and licensor](assets/course_element_document_create_v1_en.png){ class="shadow lightbox" title="Dialog Create new document · 2026.12.24" }
 
 Alternatively, you create the file as a learning resource: click "From learning resource repository" and then "Create".
 

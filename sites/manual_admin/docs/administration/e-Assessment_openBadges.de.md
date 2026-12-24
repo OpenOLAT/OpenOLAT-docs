@@ -90,7 +90,7 @@ Mit dem Button "Einen neuen Badge erstellen" über der Tabelle im Segment "Globa
 5. **Zusammenfassung**: Zeigt zur Kontrolle Bild, Name, Sprache, Beschreibung, Ablauf des Badges (die Angabe unter "Verfall") und die Vergabekriterien.
 ![Badge-Bild, Name, Sprache, Beschreibung, Ablauf des Badges Nie und die Regel, wenn der Kurs bestanden ist, dann wird der Badge vergeben](assets/badges-wizard_step5_v2_de.png){ class="shadow lightbox" title="Schritt Zusammenfassung im Assistenten für globale Badges" }
 6. **Empfänger**: Zeigt in einer Tabelle, welche Personen die gewählten Kriterien bereits erfüllen. Diese Personen erhalten den Badge, sobald Sie auf "Fertigstellen" klicken. Dieser Schritt erscheint nur, wenn Sie unter "Vergabeverfahren" die Option "Automatisch vergeben" gewählt haben.
-![Tabelle mit Anmeldename, Nachname und Vorname der Personen, die den Badge nach "Fertigstellen" erhalten](assets/badges-wizard_step6_v2_de.png){ class="shadow lightbox" title="Schritt Empfänger im Assistenten für globale Badges" }
+![Tabelle mit Anmeldename, Nachname und Vorname der Personen, die den Badge nach "Fertigstellen" erhalten](assets/badges-wizard_step6_v3_de.png){ class="shadow lightbox" title="Schritt Empfänger im Assistenten für globale Badges · 2026.12.24" }
 
 Solange ein globaler Badge den Status "Vorbereitung" hat, bearbeiten Sie ihn im Segment "Globale Badges" mit "Badge bearbeiten". Hat er den Status "Aktiv", steht stattdessen "Neue Version erstellen und bearbeiten" zur Verfügung. Beide Aktionen öffnen den Assistenten erneut. [:octicons-tag-16:{ title="ab Release 20.1 (OO-8287)" }](https://track.frentix.com/issue/OO-8287)
 
