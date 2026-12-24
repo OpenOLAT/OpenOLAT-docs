@@ -260,14 +260,16 @@ What the participants see depends on the permissions set in the tab "Survey":
 
 ## Step 7: Evaluate the results {: #step7}
 
-Whoever is authorized in the field "Results visible for", by default the owners and the coaches of the course, sees the following tabs when clicking on the course element "Survey":
+A click on the course element "Survey" opens the evaluation for everyone who is authorized in the field "Results visible for". By default, these are the owners and the coaches of the course. Anyone who also takes part in the survey sees the evaluation after filling it out.
+
+The evaluation consists of four segments. These are buttons that appear side by side above the evaluation. The active segment is highlighted, and a click on another one switches the view below.
 
 * **Overview**: Number of persons who have filled out the questionnaire, submission period, and average processing time. Depending on the question type, further key figures are listed.
 * **Tables**: The individual questions and answers, and for rubrics additional statistical evaluations. Free texts can be downloaded as an Excel table.
-* **Diagrams**: Graphical representation of the individual questions as bar charts with statistical data such as median, variance, and standard deviation.
+* **Diagrams**: Graphical representation of the individual questions as bar charts, for rubrics with statistical data such as median, variance, and standard deviation.
 * **Individual forms**: Access to each individual (anonymously) filled-out form.
 
-The contents of all tabs can be printed or downloaded as an Excel table or PDF.
+With "Print", "Export PDF" and "Export Excel" you print the contents of the four segments or download them.
 
 !!! info "Further ways to access the evaluation"
 

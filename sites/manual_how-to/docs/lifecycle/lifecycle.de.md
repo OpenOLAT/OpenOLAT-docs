@@ -75,31 +75,32 @@ Das Bild zeigt als Beispiel den Bereich "Kontoablauf" auf der Seite `Administrat
 
 ### Gruppen-Lebenszyklus {: #group_lifestyle}
 
-Gruppenverwalter:innen betreuen den Gruppen-Lebenszyklus auf Grundlage der Voreinstellungen in der System-Administration, unter:<br>
-`Gruppen > Tab "Gruppenverwaltung"`
+Gruppenverwalter:innen betreuen den Gruppen-Lebenszyklus unter:<br>
+`Gruppen > Segment "Gruppenverwaltung"`
 
-Klicken Sie unter `Gruppen > Tab "Gruppenverwaltung"` auf die grossen Pfeile mit der Beschreibung der Schritte. Die Beschreibungen auf den Pfeilen geben die Voreinstellungen aus der System-Administration wieder.
+Klicken Sie dort auf die grossen Pfeile mit der Beschreibung der Schritte. Die Beschreibungen auf den Pfeilen geben die Voreinstellungen aus der System-Administration wieder.
 
 * Im ersten Schritt, dem Pfeil "I. Aktive Gruppen", finden Sie alle aktiven Gruppen aufgelistet.
-* Ist die Inaktivierung auf manuell gestellt, sehen Sie im Filter "Zu inaktivieren" dieses Pfeils die zur Inaktivierung vorgeschlagenen Gruppen, gemäss den Regeln aus der System-Administration.
-* Selektieren Sie eine oder mehrere Gruppen, erscheinen Buttons oberhalb der Liste.
-* Mit den Buttons über der Liste oder dem Link am Ende einer Listenzeile können Sie nun konkrete einzelne Gruppen inaktivieren oder mit "Inaktivierung starten" über die bevorstehende Inaktivierung informieren. Eine gestartete Inaktivierung nehmen Sie mit "Inaktivierung abbrechen" zurück.
+* Selektieren Sie eine oder mehrere Gruppen, erscheinen Buttons oberhalb der Liste. Mit "Inaktivieren" setzen Sie die Gruppen direkt in den Status "Inaktiv".
+* Der Filter "Zu inaktivieren" schlägt Gruppen zur Inaktivierung vor, gemäss den Regeln aus der System-Administration. Er erscheint, wenn dort die manuelle Inaktivierung gewählt ist. Am Ende jeder Zeile steht dann auch ein Link zum Inaktivieren.
+* Bei manueller Inaktivierung mit Reaktionsfrist heisst die Aktion "Inaktivierung starten". OpenOlat benachrichtigt die verantwortlichen Personen und inaktiviert die Gruppe nach Ablauf der Frist, wenn niemand reagiert. Mit "Inaktivierung abbrechen" nehmen Sie den Start zurück.
 
-![Drei Pfeile für aktive, inaktive und gelöschte Gruppen mit den eingestellten Fristen, darunter der markierte Reiter Zu inaktivieren mit den Buttons zum Inaktivieren](assets/lifecycle_gruppen_aktiv_v1_de.png){ class="shadow lightbox" title="Schritt Aktive Gruppen im Tab Gruppenverwaltung" }
+![Drei Pfeile für aktive, inaktive und gelöschte Gruppen mit den eingestellten Fristen, darunter der markierte Filter Zu inaktivieren mit den Buttons zum Inaktivieren](assets/lifecycle_gruppen_aktiv_v1_de.png){ class="shadow lightbox" title="Schritt Aktive Gruppen im Segment Gruppenverwaltung" }
 
 <br>
 
 * Im zweiten Schritt, dem Pfeil "II. Inaktive Gruppen", finden Sie alle bereits inaktiven Gruppen aufgelistet.
 * Inaktive Gruppen aktivieren Sie hier mit "Reaktivieren" wieder, gleich ob OpenOlat oder eine Person sie inaktiviert hat. Betreuer:innen reaktivieren ihre Gruppe auch selbst, im Tab "Gruppen-Lebenszyklus" in der Administration der Gruppe.
+* Selektieren Sie inaktive Gruppen und klicken Sie auf "Löschen", wechseln sie in den Status "Gelöscht" und damit in den dritten Schritt.
 
-![Zweiter Pfeil Inaktive Gruppen aktiv, die Liste zeigt Inaktiviert am und Löschungsdatum, der Button Reaktivieren steht rechts](assets/lifecycle_gruppen_inaktiv_v1_de.png){ class="shadow lightbox" title="Schritt Inaktive Gruppen im Tab Gruppenverwaltung" }
+![Zweiter Pfeil Inaktive Gruppen aktiv, die Liste zeigt Inaktiviert am und Löschungsdatum, der Button Reaktivieren steht rechts](assets/lifecycle_gruppen_inaktiv_v1_de.png){ class="shadow lightbox" title="Schritt Inaktive Gruppen im Segment Gruppenverwaltung" }
 
 <br>
 
 * Im dritten Schritt, dem Pfeil "III. Gelöschte Gruppen", finden Sie alle gelöschten Gruppen aufgelistet.
-* Diese Liste entspricht dem "Papierkorb". Die Gruppen werden hier automatisch oder manuell unwiderruflich gelöscht. Mit "Wiederherstellen" holen Sie eine Gruppe in den Status "Aktiv" oder "Inaktiv" zurück.
+* Die Gruppen werden hier automatisch oder manuell unwiderruflich gelöscht. Markieren Sie eine Gruppe, erscheint über der Liste auch der Button "Wiederherstellen". Beim Wiederherstellen wählen Sie, ob die Gruppe den Status "Aktiv" oder "Inaktiv" erhält.
 
-![Dritter Pfeil Gelöschte Gruppen aktiv, die Liste nennt Gelöscht am und Datum Unwiderrufliches Löschen](assets/lifecycle_gruppen_geloescht_v1_de.png){ class="shadow lightbox" title="Schritt Gelöschte Gruppen im Tab Gruppenverwaltung" }
+![Dritter Pfeil Gelöschte Gruppen aktiv, die Liste nennt Gelöscht am und Datum Unwiderrufliches Löschen](assets/lifecycle_gruppen_geloescht_v1_de.png){ class="shadow lightbox" title="Schritt Gelöschte Gruppen im Segment Gruppenverwaltung" }
 
 [Zum Seitenanfang ^](#lifecycles)
 
@@ -167,10 +168,17 @@ Wie weit ein einzelnes Konto in diesen Schritten fortgeschritten ist, zeigt der 
 
 ### Durchführungs-Lebenszyklus {: #implementation_lifecycle}
 
-Wer im Course Planner Durchführungen plant, möchte, dass eine Durchführung zum richtigen Zeitpunkt startet und abschliesst, ohne jeden Statuswechsel von Hand zu setzen. Eine Durchführung durchläuft dafür die Status "Vorbereitung", "Provisorisch" und "Bestätigt" bis "Beendet" oder "Abgebrochen". Bei ihren Elementen, zum Beispiel Semestern oder Modulen, steht statt "Provisorisch" und "Bestätigt" der Status "Aktiv" zur Wahl. Ändern Sie den Status einer Durchführung, können Sie die enthaltenen Elemente im selben Schritt mitändern. Aus "Bestätigt" wird dabei bei den Elementen "Aktiv". Beide Abläufe zusammen sind der Durchführungs-Lebenszyklus. Anders als die drei anderen Lebenszyklen löscht er nichts, und er steht in der System-Administration nicht unter `Administration > Lebenszyklen`.
+Eine Durchführung im Course Planner soll zum richtigen Zeitpunkt starten und abschliessen. Der Durchführungs-Lebenszyklus umfasst dafür die Status der Durchführung und die Status ihrer Elemente, zum Beispiel der Semester oder Module:
+
+| Gilt für | Status |
+|---|---|
+| Durchführung | "Vorbereitung", "Provisorisch", "Bestätigt", dann "Beendet" oder "Abgebrochen" |
+| Elemente der Durchführung | "Vorbereitung", "Aktiv", dann "Beendet" oder "Abgebrochen" |
+
+Ändern Sie den Status einer Durchführung, können Sie die enthaltenen Elemente im selben Schritt mitändern. Aus "Bestätigt" wird dabei bei den Elementen "Aktiv".
 
 Die Status lassen sich von Hand setzen oder über die Automatisierung. Zeitgesteuerte Regeln der Automatisierung beziehen sich auf den Beginn oder das Ende des Durchführungszeitraums, andere greifen bei einem Statuswechsel. Systemadministrator:innen hinterlegen die Regeln je Elementtyp in der System-Administration unter:<br>
-`Administration > Module > Course Planner > Tab Elementtypen`
+`Administration > Module > Course Planner > Segment "Elementtypen"`
 
 Jede Durchführung übernimmt die Regeln ihres Elementtyps oder überschreibt sie, siehe [Automatisierung konfigurieren](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Automation.de.md#tab_settings_automation).
 
@@ -212,7 +220,7 @@ Bei Konten heisst der erste Schritt Deaktivierung. Zusätzlich gibt es für Kont
 **Gruppen-Lebenszyklus**
 
 - [x] durch Systemadministrator:innen: generelle Aktivierung und Konfiguration in der System-Administration unter `Administration > Lebenszyklen > Gruppen`
-- [x] durch Gruppenverwalter:innen: Gruppen inaktivieren, reaktivieren, löschen und wiederherstellen unter `Gruppen > Tab "Gruppenverwaltung"`
+- [x] durch Gruppenverwalter:innen: Gruppen inaktivieren, reaktivieren, löschen und wiederherstellen unter `Gruppen > Segment "Gruppenverwaltung"`
 - [x] Benachrichtigung der betroffenen Personen konfigurieren
 
 **Kurs-Lebenszyklus**
@@ -229,7 +237,7 @@ Bei Konten heisst der erste Schritt Deaktivierung. Zusätzlich gibt es für Kont
 
 **Durchführungs-Lebenszyklus**
 
-- [x] durch Systemadministrator:innen: Regeln der Automatisierung je Elementtyp in der System-Administration unter `Administration > Module > Course Planner > Tab Elementtypen`
+- [x] durch Systemadministrator:innen: Regeln der Automatisierung je Elementtyp in der System-Administration unter `Administration > Module > Course Planner > Segment "Elementtypen"`
 - [x] je Durchführung: Regeln des Elementtyps übernehmen oder überschreiben unter `Course Planner > Durchführungen > "Ihre Durchführung" > Tab Einstellungen > Automatisierung`
 
 [Zum Seitenanfang ^](#lifecycles)

@@ -35,7 +35,7 @@
 Durch Quotas kann die maximale Speichergrösse und das Upload-Limit für bestimmte Ordner definiert und angepasst werden.
 
 Wie viel Platz ein Ordner höchstens erhält, legen Personen mit einer administrativen Rolle fest, und sie erhöhen den Wert bei Bedarf. Die Standardwerte für jede Art von Ordner legen Systemadministrator:innen in der System-Administration fest:<br>
-`Administration > Core-Konfiguration > Dateien und Ordner > Tab "Quotas"`<br>
+`Administration > Core-Konfiguration > Dateien und Ordner > Segment "Quotas"`<br>
 Für die persönlichen Dateien und das Media Center unterscheiden die Standardwerte zusätzlich nach der Rolle der Person.
 
 Einen eigenen Wert für einen Ordner eines Kurses, etwa den Ablageordner oder einen Kursbaustein "Ordner", tragen Administrator:innen, Systemadministrator:innen und Lernressourcenverwalter:innen direkt im Kurs ein:<br>
@@ -44,14 +44,6 @@ Einen eigenen Wert für einen Ordner eines Kurses, etwa den Ablageordner oder ei
 <br>
 
 <h3> b) Wo und durch wen werden Quotas festgesetzt?</h3>
-
-Grundsätzlich werden die Quotas in der System-Administration festgelegt, unter:<br>
-`Administration > Core-Konfiguration > Dateien und Ordner`<br>
-Im Einzelfall werden Quotas je nach betroffenem Bereich in den dortigen Werkzeugen eingestellt.<br>
-Beispiel: Quota für Gruppenordner -> Administration der Gruppe<br>
-Beispiel: Quota für bestimmte Benutzer:innen -> Benutzerverwaltung
-
-<br>
 
 Eine Quota für einen einzelnen Ordner übersteuert den Standardwert der System-Administration. Ändern können sie nur Personen mit einer administrativen Rolle: Administrator:innen und Systemadministrator:innen, bei Kursen zusätzlich Lernressourcenverwalter:innen, bei Gruppenordnern Gruppenverwalter:innen, bei den persönlichen Dateien und dem Media Center einer Person Rollenverwalter:innen und Benutzerverwalter:innen. Kursbesitzer:innen ohne eine solche Rolle sehen die Quota in der Auswertung Speicherverbrauch.
 
@@ -103,7 +95,7 @@ Mehr dazu finden Sie im Administrationshandbuch unter:<br>
 OpenOlat kann zu allen Dokumenten (Word, Excel, HTML, Bilder, Videos, usw.) frühere Versionen aufbewahren.
 Die maximale Anzahl der Versionen kann definiert werden.
 
-Bei eingeschalteter Versionierung werden Dateien nicht überschrieben, sondern als neue Version (auch Revision genannt) angelegt. Ältere Versionen eines Dokumentes können heruntergeladen und bei Bedarf wiederhergestellt werden. Werden Dateien gelöscht, so erscheinen sie in der Liste der gelöschten Dateien und können wiederhergestellt werden. Ist die Versionierungsfunktion eingeschaltet, so können Dateien auch gesperrt werden, z.B. wenn eine Person an einem Dokument arbeitet und verhindern möchte, dass eine andere Person zwischenzeitlich eine neue Version erstellt.
+Bei eingeschalteter Versionierung legt OpenOlat jede Änderung einer Datei als neue Version (auch Revision genannt) an. Ältere Versionen eines Dokumentes können heruntergeladen und bei Bedarf wiederhergestellt werden. Werden Dateien gelöscht, so erscheinen sie in der Liste der gelöschten Dateien und können wiederhergestellt werden. Ist die Versionierungsfunktion eingeschaltet, so können Dateien auch gesperrt werden, z.B. wenn eine Person an einem Dokument arbeitet und verhindern möchte, dass eine andere Person zwischenzeitlich eine neue Version erstellt.
 
 Die Versionierung ist in allen Ordnern des Systems vorhanden:
 
@@ -118,13 +110,13 @@ Die Versionierung ist in allen Ordnern des Systems vorhanden:
 <h3> b) Wo und durch wen wird die Versionierung eingerichtet?</h3>
 
 Die Versionierung stellen Systemadministrator:innen in der System-Administration ein, unter:<br>
-`Administration > Core-Konfiguration > Dateien und Ordner`, Tab "Konfiguration"
+`Administration > Core-Konfiguration > Dateien und Ordner > Segment "Konfiguration"`
 
 <br>
 
 <h3> c) Wie kann die Versionierung helfen, Speicherbedarf zu sparen?</h3>
 
-Die Anzahl der gespeicherten Versionen kann angepasst werden. Wird jetzt beispielsweise von 5 Versionen auf 2 Versionen geändert, sind pro Dokument 3 Versionen überflüssig. Einmal gespeicherte Versionen werden jedoch nicht direkt gelöscht. Wenn Sie die Anzahl wieder auf 5 Versionen stellen, werden sie wieder sichtbar. Um diese Versionen ganz zu löschen, klicken Systemadministrator:innen im selben Tab "Konfiguration" auf den Button "Versionen aufräumen". Anschliessend können die Versionen nicht mehr wiederhergestellt werden.
+Systemadministrator:innen senken die Anzahl der Versionen, zum Beispiel von 5 auf 2. Pro Dokument sind dann bis zu 3 gespeicherte Versionen überzählig. Um Speicherplatz zu gewinnen, klicken sie danach im selben Segment "Konfiguration" auf den Button "Versionen aufräumen". Das löscht die überzähligen Versionen endgültig. Vor dem Aufräumen lassen sie sich zurückholen: Steht die Anzahl wieder auf 5, sind sie wieder sichtbar.
 
 ---
 
@@ -143,44 +135,51 @@ Gelegentliches Aufräumen sollte auch hier von einer verantwortlichen Person ini
 
 ## Massnahme 4: Dateien endgültig löschen
 
-Wenn Dateien in OpenOlat gelöscht werden, heisst das in vielen Fällen, dass sie zunächst in einen "Papierkorb" gelangen. Die Dateien können aus dem Papierkorb zurückgeholt und wiederhergestellt werden. Erst wenn sie (nach nochmaliger Bestätigung) endgültig gelöscht werden, sind sie nicht mehr verfügbar.
+Wenn Dateien in OpenOlat gelöscht werden, heisst das in vielen Fällen, dass sie zunächst in einen "Papierkorb" gelangen. Die Dateien können aus dem Papierkorb zurückgeholt und wiederhergestellt werden.
 
-Der Speicherplatz wird bei Dateien "im Papierkorb" weiterhin benötigt. Erst das endgültige Löschen reduziert den benötigten Speicherplatz.
+Dateien "im Papierkorb" belegen weiterhin Speicherplatz. Erst das endgültige Löschen, nach nochmaliger Bestätigung, gibt den Speicherplatz frei.
 
 <br>
 
 <h3> Löschen von Kursen/Lernressourcen</h3>
 
-Werden im Autorenbereich Kurse oder Lernressourcen gelöscht, erscheinen sie nicht mehr unter "Meine Einträge", sondern im Tab "Gelöscht":<br>
+Werden im Autorenbereich Kurse oder Lernressourcen gelöscht, wechseln sie in den Tab "Gelöscht":<br>
 `Autorenbereich > Tab "Gelöscht"`<br>
-Dieser Tab entspricht dem Papierkorb und dem Schritt vor dem endgültigen Löschen.
+Dieser Tab entspricht dem Papierkorb.
 Dort sehen die jeweiligen Besitzer:innen sowie Lernressourcenverwalter:innen und Administrator:innen die gelöschten Lernressourcen. Diese Personen können sie mit dem Button "Wiederherstellen" zurückholen.
 Endgültig löschen können nur Administrator:innen und Lernressourcenverwalter:innen. Sie markieren die Lernressourcen in diesem Tab und klicken auf den Button "Dauerhaft löschen".
 
+![Einen gelöschten Kurs markieren und mit dem Button Dauerhaft löschen endgültig entfernen](assets/reduce_storage_consumption_course_deleted_v1_de.png){ class="shadow lightbox" title="Tab Gelöscht im Autorenbereich, Ansicht für Administrator:innen · 2026.12.23" }
+
 !!! warning "Achtung"
 
-    "Wiederherstellen" holt die Lernressource mit ihrem Inhalt zurück. Schon beim Löschen entfernt OpenOlat die Mitglieder ausser den Besitzer:innen, die Verknüpfungen mit Gruppen und mit Elementen im Course Planner, die Katalogeinträge, das "Angebot für Gäste" und die Angebote "Ohne Buchung". Diese kommen nicht zurück. Was genau entfällt, steht unter [Was beim Löschen entfernt wird](../../manual_user/learningresources/Course_Delete.de.md#removed_on_delete).
+    "Wiederherstellen" holt die Lernressource mit ihrem Inhalt zurück. Folgendes entfernt OpenOlat schon beim ersten Löschen endgültig:
 
-![Einen gelöschten Kurs markieren und mit dem Button Dauerhaft löschen endgültig entfernen](assets/reduce_storage_consumption_course_deleted_v1_de.png){ class="shadow lightbox" title="Tab Gelöscht im Autorenbereich, Ansicht für Administrator:innen · 2026.12.23" }
+    * die Mitglieder, ausgenommen die Besitzer:innen
+    * die Verknüpfungen mit Gruppen und mit Elementen im Course Planner
+    * die Katalogeinträge
+    * das "Angebot für Gäste" und die Angebote "Ohne Buchung"
+
+    Die vollständige Liste steht unter [Was beim Löschen entfernt wird](../../manual_user/learningresources/Course_Delete.de.md#removed_on_delete).
 
 <br>
 
 <h3> Endgültiges Löschen durch Systemadministrator:innen</h3>
 
-Systemadministrator:innen können einzelne Dateien im Papierkorb gezielt endgültig löschen. Es muss also nicht der gesamte "Papierkorb" auf einmal geleert werden. Sie finden die Dateien in der System-Administration unter:<br>
-`Administration > Core-Konfiguration > Dateien und Ordner > Tab "Papierkorb"`<br>
+Systemadministrator:innen können einzelne Dateien im Papierkorb gezielt endgültig löschen. Sie finden die Dateien in der System-Administration unter:<br>
+`Administration > Core-Konfiguration > Dateien und Ordner > Segment "Papierkorb"`<br>
 Für eine einzelne Datei klicken Sie auf "Löschen" am Ende der Zeile. Für mehrere Dateien markieren Sie die Zeilen und klicken auf den Button "Endgültig löschen". Beide Aktionen löschen die Dateien endgültig.
 
-![Gelöschte Dateien mit Grösse, Löschdatum und Aktion Löschen je Zeile, darüber der Button Endgültig löschen für die markierten Zeilen](assets/trash_final_delete_v1_de.png){ class="shadow lightbox" title="Tab Papierkorb unter Dateien und Ordner" }
+![Gelöschte Dateien mit Grösse, Löschdatum und Aktion Löschen je Zeile, darüber der Button Endgültig löschen für die markierten Zeilen](assets/trash_final_delete_v1_de.png){ class="shadow lightbox" title="Segment Papierkorb unter Dateien und Ordner" }
 
-Damit sich der Papierkorb nicht unbemerkt füllt, löscht OpenOlat Dateien nach einer festgelegten Anzahl Tage automatisch endgültig aus dem Papierkorb. Die Frist legen Systemadministrator:innen im Feld "Nach x Tagen aus dem Papierkorb löschen" fest, in der System-Administration unter:<br>
-`Administration > Core-Konfiguration > Dateien und Ordner > Tab "Konfiguration"`
+OpenOlat löscht Dateien nach einer festgelegten Anzahl Tage automatisch endgültig aus dem Papierkorb. Die Frist legen Systemadministrator:innen im Feld "Nach x Tagen aus dem Papierkorb löschen" fest, in der System-Administration unter:<br>
+`Administration > Core-Konfiguration > Dateien und Ordner > Segment "Konfiguration"`
 
 <br>
 
 <h3> Löschen in den persönlichen Dateien</h3>
 
-Für das endgültige Löschen von Dateien in den "Persönlichen Dateien" im File Hub ist jede Person selbst verantwortlich. Es erscheint eine Abfrage zur Bestätigung. Daraufhin werden die Dateien endgültig gelöscht.
+In den "Persönlichen Dateien" im File Hub löscht jede Person ihre Dateien selbst endgültig und bestätigt dabei eine Abfrage. Wird der Speicherplatz knapp, fordern Sie die Benutzer:innen dazu auf.
 
 ---
 
@@ -189,11 +188,11 @@ Für das endgültige Löschen von Dateien in den "Persönlichen Dateien" im File
 Manche Dateiformate (z.B. Videos) benötigen generell mehr Speicherplatz. Deshalb lohnt es sich hier besonders, nicht mehr benötigte Dateien und Versionen zu löschen. Um sie zu finden, bietet OpenOlat ein Hilfsmittel an:
 
 Systemadministrator:innen können in der System-Administration gezielt nach grossen Dateien suchen und sich weitere Details zu diesen Dateien anzeigen lassen, unter:<br>
-`Administration > Core-Konfiguration > Dateien und Ordner > Tab "Grosse Dateien"`
+`Administration > Core-Konfiguration > Dateien und Ordner > Segment "Grosse Dateien"`
 
 Die Liste zeigt die grössten Dateien. Ein Klick auf den Eintrag in der Spalte "Kontext" zeigt, wo eine Datei liegt. So entscheiden Sie, welche Dateien gelöscht werden können. Löschen Sie die Datei danach an diesem Ort, zum Beispiel im Ablageordner des Kurses.
 
-![Suchmaske nach Alter, Versionen, Downloads und Mindestgrösse, darunter die grössten Dateien mit Kontext](assets/grosse_dateien_v2_de.png){ class="shadow lightbox" title="Tab Grosse Dateien unter Dateien und Ordner" }
+![Suchmaske nach Alter, Versionen, Downloads und Mindestgrösse, darunter die grössten Dateien mit Kontext](assets/grosse_dateien_v2_de.png){ class="shadow lightbox" title="Segment Grosse Dateien unter Dateien und Ordner" }
 
 ---
 

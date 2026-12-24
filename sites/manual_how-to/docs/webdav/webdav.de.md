@@ -35,14 +35,14 @@ Anwenderprogramme (z.B. Microsoft Office) WebDAV-Funktionalität an.
 
 Um einen Ordner auf OpenOlat über WebDAV zu erreichen, benötigen Sie:
 
-  * Einen WebDAV-Link: Diesen Link finden Sie unter `Persönliches Menü > Einstellungen > Tab "WebDAV"` oder in einem Ordner im Menü mit den drei Punkten unter "WebDAV-Link"
+  * Einen WebDAV-Link: Diesen Link finden Sie unter `Persönliches Menü > Einstellungen > Segment "WebDAV"` oder in einem Ordner im Menü mit den drei Punkten unter "WebDAV-Link"
   * Ihren OpenOlat-Benutzernamen, alternativ die hinterlegte E-Mail-Adresse
   * Ihr OpenOlat-Passwort oder, wenn Sie keines haben, ein eigenes WebDAV-Passwort (siehe Hinweis unten).
 
 !!! info "Hinweis zu Shibboleth und Cloud-Login"
 
     Falls Sie mit Shibboleth oder einem Cloud-Login auf OpenOlat zugreifen, richten Sie sich Ihr WebDAV-Passwort in den Einstellungen im persönlichen Menü ein:<br>
-    `Persönliches Menü > Einstellungen > Tab "WebDAV" > Button "Passwort einrichten"`<br>
+    `Persönliches Menü > Einstellungen > Segment "WebDAV" > Button "Passwort einrichten"`<br>
     Wenn Sie bereits über ein OpenOlat-Passwort verfügen, verwenden Sie dieses für den WebDAV-Zugang.
 
 

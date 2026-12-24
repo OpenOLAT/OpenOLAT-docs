@@ -74,31 +74,32 @@ The image shows as an example the area "Account expiration" on the page `Adminis
 
 ### Group lifecycle {: #group_lifestyle}
 
-Group managers manage the group life cycle based on the default settings in the system administration, under:<br>
-`Groups > Tab "Group management"`
+Group managers manage the group life cycle under:<br>
+`Groups > Segment "Group management"`
 
-Under `Groups > Tab "Group management"`, click on the big arrows with the description of the steps. The descriptions on the arrows reflect the default settings from the system administration.
+There, click on the big arrows with the description of the steps. The descriptions on the arrows reflect the default settings from the system administration.
 
 * In the first step, the arrow "I. Active groups", you will find all active groups listed.
-* If the inactivation is set to manual, you will see the groups proposed for inactivation in the "To inactivate" filter of this arrow, according to the rules from the system administration.
-* If you select one or more groups, buttons appear above the list.
-* With the buttons above the list or the link at the end of a list line you can now inactivate specific individual groups or use "Start inactivation" to inform about the upcoming inactivation. You can withdraw a started inactivation with "Cancel inactivation".
+* If you select one or more groups, buttons appear above the list. With "Inactivate" you set the groups directly to the status "Inactive".
+* The filter "To inactivate" proposes groups for inactivation, according to the rules from the system administration. It appears if manual inactivation is selected there. A link for inactivating is then also at the end of each row.
+* For manual inactivation with a reaction time, the action is called "Start inactivation". OpenOlat notifies the responsible persons and inactivates the group after the deadline if nobody reacts. With "Cancel inactivation" you withdraw the start.
 
-![Three arrows for active, inactive and deleted groups with the configured periods, below them the marked tab To inactivate with the buttons for inactivating](assets/lifecycle_groups_active_v1_en.png){ class="shadow lightbox" title="Step Active groups in the tab Group management" }
+![Three arrows for active, inactive and deleted groups with the configured periods, below them the marked filter To inactivate with the buttons for inactivating](assets/lifecycle_groups_active_v1_en.png){ class="shadow lightbox" title="Step Active groups in the segment Group management" }
 
 <br>
 
 * In the second step, the arrow "II. Inactive groups", you will find all already inactive groups listed.
 * You activate inactive groups again here with "Reactivate", no matter whether OpenOlat or a person inactivated them. Coaches also reactivate their group themselves, in the tab "Group lifecycle" in the administration of the group.
+* If you select inactive groups and click "Delete", they change to the status "Deleted" and thus move to the third step.
 
-![Second arrow Inactive groups active, the list shows Inactivated on and Deletion date, the button Reactivate is on the right](assets/lifecycle_groups_inactive_v1_en.png){ class="shadow lightbox" title="Step Inactive groups in the tab Group management" }
+![Second arrow Inactive groups active, the list shows Inactivated on and Deletion date, the button Reactivate is on the right](assets/lifecycle_groups_inactive_v1_en.png){ class="shadow lightbox" title="Step Inactive groups in the segment Group management" }
 
 <br>
 
 * In the third step, the arrow "III. Deleted groups", you will find all deleted groups listed.
-* This list corresponds to the "Trash". The groups are permanently deleted here, automatically or manually. With "Restore" you bring a group back to the status "Active" or "Inactive".
+* The groups are permanently deleted here, automatically or manually. If you select a group, the button "Restore" also appears above the list. When restoring, you choose whether the group receives the status "Active" or "Inactive".
 
-![Third arrow Deleted groups active, the list names Deleted on and Date of irrevocable deletion](assets/lifecycle_groups_deleted_v1_en.png){ class="shadow lightbox" title="Step Deleted groups in the tab Group management" }
+![Third arrow Deleted groups active, the list names Deleted on and Date of irrevocable deletion](assets/lifecycle_groups_deleted_v1_en.png){ class="shadow lightbox" title="Step Deleted groups in the segment Group management" }
 
 [To the top of the page ^](#lifecycles)
 
@@ -166,10 +167,17 @@ How far a single account has progressed through these steps is shown in the "Acc
 
 ### Implementation life cycle {: #implementation_lifecycle}
 
-Anyone who plans implementations in the Course Planner wants an implementation to start and finish at the right time without setting every status change by hand. For this, an implementation passes through the status values "Preparation", "Provisional" and "Confirmed" to "Finished" or "Cancelled". For its elements, for example semesters or modules, the status "Active" is available instead of "Provisional" and "Confirmed". If you change the status of an implementation, you can change the contained elements in the same step. "Confirmed" then becomes "Active" for the elements. Both sequences together are the implementation life cycle. Unlike the other three life cycles, it does not delete anything, and it is not in the system administration under `Administration > Lifecycles`.
+An implementation in the Course Planner should start and finish at the right time. For this, the implementation life cycle covers the status values of the implementation and those of its elements, for example the semesters or modules:
+
+| Applies to | Status |
+|---|---|
+| Implementation | "Preparation", "Provisional", "Confirmed", then "Finished" or "Cancelled" |
+| Elements of the implementation | "Preparation", "Active", then "Finished" or "Cancelled" |
+
+If you change the status of an implementation, you can change the contained elements in the same step. "Confirmed" then becomes "Active" for the elements.
 
 You can set the status values manually or via the automation. Time-controlled rules of the automation refer to the begin or the end of the execution period, other rules take effect on a status change. System administrators store the rules per element type in the system administration under:<br>
-`Administration > Modules > Course Planner > Tab Element types`
+`Administration > Modules > Course Planner > Segment "Element types"`
 
 Each implementation takes over the rules of its element type or overrides them, see [Configure automation](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Automation.md#tab_settings_automation).
 
@@ -211,7 +219,7 @@ For accounts, the first step is called deactivation. In addition, accounts have 
 **Group lifecycle**
 
 - [x] By system administrators: general activation and configuration in the system administration under `Administration > Lifecycles > Groups`
-- [x] By group managers: inactivate, reactivate, delete and restore groups under `Groups > Tab "Group management"`
+- [x] By group managers: inactivate, reactivate, delete and restore groups under `Groups > Segment "Group management"`
 - [x] Configure the notification of the affected persons
 
 **Course life cycle**
@@ -228,7 +236,7 @@ For accounts, the first step is called deactivation. In addition, accounts have 
 
 **Implementation life cycle**
 
-- [x] By system administrators: rules of the automation per element type in the system administration under `Administration > Modules > Course Planner > Tab Element types`
+- [x] By system administrators: rules of the automation per element type in the system administration under `Administration > Modules > Course Planner > Segment "Element types"`
 - [x] Per implementation: take over or override the rules of the element type under `Course Planner > Implementations > "your implementation" > Tab Settings > Automation`
 
 [To the top of the page ^](#lifecycles)

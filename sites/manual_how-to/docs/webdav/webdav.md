@@ -36,14 +36,14 @@ implemented directly into the software (e.g. Microsoft Office).
 
 In order to get access to a folder in OpenOlat via WebDAV you need:
 
-  * WebDAV link: You find this link under `Personal menu > Settings > Tab "WebDAV"` or in a folder in the menu with the three dots under "WebDAV link"
+  * WebDAV link: You find this link under `Personal menu > Settings > Segment "WebDAV"` or in a folder in the menu with the three dots under "WebDAV link"
   * Your OpenOlat username, alternatively the stored email address
   * Your OpenOlat password or, if you do not have one, a WebDAV password of its own (see note below).
 
 !!! info "Note to Shibboleth and Cloud login"
 
     If you access OpenOlat via Shibboleth or a Cloud login, set up your WebDAV password in the settings in the personal menu:<br>
-    `Personal menu > Settings > Tab "WebDAV" > Button "Set password"`<br>
+    `Personal menu > Settings > Segment "WebDAV" > Button "Set password"`<br>
     If you already have an OpenOlat password, use it for the WebDAV access.
 
 

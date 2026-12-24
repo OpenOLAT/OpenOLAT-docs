@@ -35,7 +35,7 @@
 Quotas can be used to define and adjust the maximum storage size and upload limit for specific folders.
 
 Persons with an administrative role define how much space a folder receives at most, and they increase the value when needed. System administrators set the default values for each type of folder in the system administration:<br>
-`Administration > Core configuration > Files and folders > Tab "Quotas"`<br>
+`Administration > Core configuration > Files and folders > Segment "Quotas"`<br>
 For the personal files and the Media Center, the default values additionally differ by the role of the person.
 
 Administrators, system administrators and learning resource managers enter a value of its own for a folder of a course, for example the storage folder or a course element "Folder", directly in the course:<br>
@@ -44,14 +44,6 @@ Administrators, system administrators and learning resource managers enter a val
 <br>
 
 <h3> b) Where and by whom are quotas set?</h3>
-
-Basically, the quotas are set in the system administration, under:<br>
-`Administration > Core configuration > Files and folders`<br>
-In individual cases, quotas are set in the tools available in the affected area.<br>
-Example: Quota for group folders -> administration of the group<br>
-Example: Quota for certain users -> user management
-
-<br>
 
 A quota for an individual folder overrides the default value of the system administration. Only persons with an administrative role can change it: administrators and system administrators, for courses also learning resource managers, for group folders group managers, for the personal files and the Media Center of a person role managers and user managers. Course owners without such a role see the quota in the storage usage evaluation.
 
@@ -103,7 +95,7 @@ You can find more about this in the administration manual under:<br>
 OpenOlat can keep previous versions for all documents (Word, Excel, HTML, images, videos, etc.).
 The maximum number of versions can be defined.
 
-When versioning is turned on, files are not overwritten but created as a new version (also called revision). Older versions of a document can be downloaded and restored if necessary. If files are deleted, they appear in the list of deleted files and can be restored. If the versioning function is switched on, files can also be locked, e.g. if one person is working on a document and wants to prevent another person from creating a new version in the meantime.
+When versioning is turned on, OpenOlat creates a new version (also called revision) for each change to a file. Older versions of a document can be downloaded and restored if necessary. If files are deleted, they appear in the list of deleted files and can be restored. If the versioning function is switched on, files can also be locked, e.g. if one person is working on a document and wants to prevent another person from creating a new version in the meantime.
 
 Versioning is available in all folders of the system:
 
@@ -118,13 +110,13 @@ Versioning is available in all folders of the system:
 <h3> b) Where and by whom is the versioning set up?</h3>
 
 System administrators set up versioning in the system administration, under:<br>
-`Administration > Core configuration > Files and folders`, tab "Configuration"
+`Administration > Core configuration > Files and folders > Segment "Configuration"`
 
 <br>
 
 <h3> c) How can versioning help save storage space?</h3>
 
-The number of stored versions can be adjusted. For example, if 5 versions are now changed to 2 versions, 3 versions are superfluous per document. However, once saved versions are not deleted directly. If you set the number back to 5 versions, they will become visible again. To delete these versions completely, system administrators click the button "Cleanup limit exceeding versions" in the same tab "Configuration". Subsequently, the versions can no longer be restored.
+System administrators reduce the number of versions, for example from 5 to 2. Up to 3 stored versions per document are then surplus. To gain storage space, they then click the button "Cleanup limit exceeding versions" in the same segment "Configuration". This deletes the surplus versions permanently. Before the cleanup, they can be brought back: if the number is set to 5 again, they are visible again.
 
 ---
 
@@ -143,44 +135,51 @@ Occasional cleaning up should also be initiated here by a responsible person.
 
 ## Measure 4: Delete files permanently
 
-When files are deleted in OpenOlat, in many cases this means that they are first placed in a "trash". The files can be retrieved from the trash and restored. Only when they are permanently deleted (after another confirmation) are they no longer available.
+When files are deleted in OpenOlat, in many cases this means that they are first placed in a "trash". The files can be retrieved from the trash and restored.
 
-The storage space is still required for files "in the trash". Only the permanent deletion reduces the required storage space.
+Files "in the trash" still take up storage space. Only the permanent deletion, after another confirmation, frees the storage space.
 
 <br>
 
 <h3> Delete courses/learning resources</h3>
 
-If courses or learning resources are deleted in the authoring area, they no longer appear under "My entries" but in the "Deleted" tab:<br>
+If courses or learning resources are deleted in the authoring area, they move to the "Deleted" tab:<br>
 `Authoring > Tab "Deleted"`<br>
-This tab corresponds to the trash and the step before permanent deletion.
+This tab corresponds to the trash.
 There they are visible to their respective owners as well as to learning resource managers and administrators. These persons can bring them back with the button "Restore".
 Only administrators and learning resource managers can delete them permanently. They select the learning resources in this tab and click the button "Delete permanently".
 
+![Select a deleted course and remove it for good with the button Delete permanently](assets/reduce_storage_consumption_course_deleted_v1_en.png){ class="shadow lightbox" title="Tab Deleted in the authoring area, view for administrators · 2026.12.23" }
+
 !!! warning "Attention"
 
-    "Restore" brings back the learning resource with its content. Already when the resource is deleted, OpenOlat removes the members other than the owners, the links to groups and to elements in the Course Planner, the catalog entries, the "Offer for guests" and the offers "Without booking". These do not come back. The details are listed under [What deleting removes](../../manual_user/learningresources/Course_Delete.md#removed_on_delete).
+    "Restore" brings back the learning resource with its content. OpenOlat already removes the following permanently with the first deletion:
 
-![Select a deleted course and remove it for good with the button Delete permanently](assets/reduce_storage_consumption_course_deleted_v1_en.png){ class="shadow lightbox" title="Tab Deleted in the authoring area, view for administrators · 2026.12.23" }
+    * the members, except for the owners
+    * the links to groups and to elements in the Course Planner
+    * the catalog entries
+    * the "Offer for guests" and the offers "Without booking"
+
+    The complete list is under [What deleting removes](../../manual_user/learningresources/Course_Delete.md#removed_on_delete).
 
 <br>
 
 <h3> Permanent deletion by system administrators</h3>
 
-System administrators can permanently delete individual files in the trash. This means that the whole "trash" does not have to be emptied at once. You find the files in the system administration under:<br>
-`Administration > Core configuration > Files and folders > Tab "Trash"`<br>
+System administrators can permanently delete individual files in the trash. You find the files in the system administration under:<br>
+`Administration > Core configuration > Files and folders > Segment "Trash"`<br>
 For a single file, click "Delete" at the end of the row. For several files, select the rows and click the button "Delete permanently". Both actions delete the files permanently.
 
-![Deleted files with size, deletion date and Delete action per row, above them the Delete permanently button for the selected rows](assets/trash_final_delete_v1_en.png){ class="shadow lightbox" title="Trash tab under Files and folders" }
+![Deleted files with size, deletion date and Delete action per row, above them the Delete permanently button for the selected rows](assets/trash_final_delete_v1_en.png){ class="shadow lightbox" title="Segment Trash under Files and folders" }
 
-So that the trash does not fill up unnoticed, OpenOlat automatically deletes files permanently from the trash after a set number of days. System administrators set this period in the field "Delete from trash after x days", in the system administration under:<br>
-`Administration > Core configuration > Files and folders > Tab "Configuration"`
+OpenOlat automatically deletes files permanently from the trash after a set number of days. System administrators set this period in the field "Delete from trash after x days", in the system administration under:<br>
+`Administration > Core configuration > Files and folders > Segment "Configuration"`
 
 <br>
 
 <h3> Delete in the personal files</h3>
 
-Every person is responsible for the final deletion of files in the "Personal files" in the File Hub. A confirmation prompt will appear. The files will then be deleted permanently.
+In the "Personal files" in the File Hub, every person permanently deletes their files themselves and confirms a prompt. If storage space becomes scarce, ask the users to do so.
 
 ---
 
@@ -189,11 +188,11 @@ Every person is responsible for the final deletion of files in the "Personal fil
 Some file formats (e.g. videos) generally require more storage space. Therefore, it is particularly worthwhile here to delete files and versions that are no longer needed. To find them, OpenOlat offers a tool:
 
 System administrators can search specifically for large files in the system administration and view further details about these files, under:<br>
-`Administration > Core configuration > Files and folders > Tab "Large files"`
+`Administration > Core configuration > Files and folders > Segment "Large files"`
 
 The list shows the largest files. A click on the entry in the column "Context" shows where a file is located. This way you decide which files can be deleted. Then delete the file at that location, for example in the storage folder of the course.
 
-![Search form by age, versions, downloads and minimum size, below it the largest files with context](assets/grosse_dateien_v2_en.png){ class="shadow lightbox" title="Large files tab under Files and folders" }
+![Search form by age, versions, downloads and minimum size, below it the largest files with context](assets/grosse_dateien_v2_en.png){ class="shadow lightbox" title="Segment Large files under Files and folders" }
 
 ---
 

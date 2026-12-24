@@ -77,19 +77,19 @@ Mit "Erlaubt" zählt, wer zuerst startet: Eine Betreuer:in wird nur Organizer, w
 
 ## Schritt 3: Online-Termin anlegen {: #step_3}
 
-Sie legen den Online-Termin im laufenden Kurs an, nicht im Kurseditor. Öffnen Sie den Kursbaustein und klicken Sie im Tab "Terminverwaltung" auf "Online-Termin hinzufügen". Es öffnet sich eine Auswahl von Varianten:<br>
-`Kursbaustein "Microsoft Teams" > Terminverwaltung > Online-Termin hinzufügen`
+Sie legen den Online-Termin im laufenden Kurs an. Öffnen Sie den Kursbaustein und klicken Sie im Segment "Terminverwaltung" auf "Online-Termin hinzufügen". Es öffnet sich eine Auswahl von Varianten:<br>
+`Kursbaustein "Microsoft Teams" > Segment "Terminverwaltung" > Online-Termin hinzufügen`
 
 Damit Teilnehmende starten können, wählen Sie eine dieser zwei Varianten:
 
 * **Online-Termin hinzufügen:** für ein Treffen mit festem Datum. Füllen Sie die Felder "Name", "Beginn" und "Ende" aus.
-* **Permanente Reservierung hinzufügen:** für eine Lerngruppe, die sich immer wieder trifft. Der Online-Termin hat kein Datum und steht jederzeit offen. Füllen Sie das Feld "Name" aus. Die Variante erscheint, wenn die System-Administration sie zulässt.
+* **Permanente Reservierung hinzufügen:** für eine Lerngruppe, die sich immer wieder trifft. Der Online-Termin steht jederzeit offen. Füllen Sie das Feld "Name" aus. Die Variante erscheint, wenn die System-Administration sie zulässt.
 
 !!! info "Wichtig"
 
     Eine Besitzer:in oder Betreuer:in muss täglich oder wöchentlich wiederkehrende Online-Termine starten, auch wenn "Erlaubt" gewählt ist. Versucht es eine Teilnehmer:in, erscheint die Fehlermeldung "Organizer fehlt". Für regelmässige Treffen einer Lerngruppe legen Sie deshalb einzelne Online-Termine oder eine permanente Reservierung an.
 
-**In einer Gruppe** öffnen Sie statt des Kursbausteins das Werkzeug "Microsoft Teams" im Menü der Gruppe. Die Schritte sind dieselben. Eine Ausnahme gilt, wenn in der Gruppe alle Mitglieder Online-Termine verwalten dürfen: Dann genügt den Mitgliedern die Anmeldung über "Microsoft Azure AD", und wer zuerst startet, wird selbst Organizer. Mehr dazu unter [Gruppenwerkzeuge](../../manual_user/groups/Using_Group_Tools.de.md).
+**In einer Gruppe** öffnen Sie statt des Kursbausteins das Werkzeug "Microsoft Teams" im Menü der Gruppe. Die Schritte sind dieselben. Dürfen in der Gruppe alle Mitglieder Online-Termine verwalten, genügt ihnen zum Starten die Anmeldung über "Microsoft Azure AD". Wer zuerst startet, wird selbst Organizer. Mehr dazu unter [Gruppenwerkzeuge](../../manual_user/groups/Using_Group_Tools.de.md).
 
 [Zum Seitenanfang ^](#teams_participants_open)
 

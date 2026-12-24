@@ -30,19 +30,19 @@ In a peer review, course participants should review each other's assignment resu
 2. Edit the course element and select the **Tab "Workflow"**.
 
 3. One step in the workflow of the course element "Task" is the **step "Feedback"**. Activate this step for the task.
-![Feedback switch turned on, With peer review selected as type, below it date and time for the peer review time period](assets/course_element_task_workflow_activate_fb_v1_de.png){ class="shadow lightbox" title="Workflow tab in the course element Task" }
 
 4. Under **Types**, select the option **"With peer review"**.
 
 5. Specify the **peer review time period** in which the peer review must be carried out.
+![Feedback switch turned on, With peer review selected as type, below it date and time for the peer review time period](assets/course_element_task_workflow_activate_fb_v1_de.png){ class="shadow lightbox" title="Workflow tab in the course element Task" }
 
-6. If the "With peer review" option has been selected in the Workflow tab, the rules for the submission of feedback by other participants can now be defined in the **"Revisions and feedback" tab**.
+6. In the **"Revisions and feedback" tab**, define the rules by which other participants submit their feedback. The image shows the settings of steps 7 to 12.
 ![Selected form for the peer review, below it relationship, form of the review, assignment, number of reviews and quality feedback](assets/course_element_task_fb_v1_de.png){ class="shadow lightbox" title="Revisions and feedback tab in the course element Task" }
 
 7. The feedback from the reviewers is given in a **form**. As the course owner, you provide this form. Choose an existing form or create a new form that course participants can use to complete the review. A form with only one rubric question is recommended to start with.
 
 8. Relationship<br>
-With the **"Mutual review"** checkbox you specify whether participants should review each other or not.
+With the **"Mutual review"** checkbox you specify that two participants at a time review each other. It appears if the option "Same task" is selected under "Assignment".
 
 9. Form of the review<br>
     * **Double-blind review**: all names are anonymous (except for coaches)
@@ -50,18 +50,22 @@ With the **"Mutual review"** checkbox you specify whether participants should re
     * **Open review**: All names are visible.
 
 10. Assignment<br>
-    * **Same task**: The reviewers receive review objects with the same task as themselves.
-    * **Other task**: The reviewers receive review objects with the same task, but not as their own.
-    * **Random task**: The reviewers receive random review objects.
+    * **Same task**: The reviewers assess work on the same task that they completed themselves.
+    * **Other task**: The reviewers assess work on a task other than their own. All work assigned to one reviewer has the same task.
+    * **Random task**: The reviewers assess randomly assigned work.
 
 11. Number of reviews<br>
-The participants of the course receive a review assignment for a certain number of other participants (not for *all* other participants). This number is specified here: 1 to 5 reviews, the default is 3.
+Specify how many other participants each participant reviews: 1 to 5 reviews, the default is 3.
 
 12. Quality feedback for reviewer<br>
 Feedback to the reviewers can also be enabled. If the switch is turned on, choose between "Helpful - Yes/No" and "Star rating" under **"Form of feedback"**.
 
 13. Rights<br>
-By default, only course owners see the "Trigger review assignment" button in the "Workflow" tab. Under **"Trigger of automatic review assignment"**, activate the option "Coach" if coaches may also trigger the review assignment.
+Further down in the same tab, under **"Trigger of automatic review assignment"**, activate the option "Coach" if coaches may also assign the reviews in addition to the course owners.
+
+14. Assign reviews<br>
+Leave the course editor. Assign the reviews in the course with the button "Trigger review assignment":<br>
+`Course element "Task" > Segment "Workflow" > Step "Peer review"`
 
 <br>
 
@@ -132,9 +136,11 @@ For example, a weighting could be applied in which the participants' reviews cou
 
 If the peer review has been prepared by the course owner, as a coach you can simply click on the corresponding course element with the task in the course menu. As a coach, you will then see a different view than the participants.
 
-In the "Workflow" tab, the "Peer review" step gives you an overview of all peer reviews completed by your course participants. The "Configuration" area summarizes the settings, the expandable lists "Awarded ratings" and "Received ratings" show the reviews per person with their status.
+Several buttons appear side by side above your view: the segments, among them "Participants" and "Workflow". The active segment is highlighted, and a click on another one switches the view below.
 
-![Peer review step with the configuration of number of reviews, assignment and form of the review, below it the expandable lists of ratings](assets/peer_review_coach_workflow_v1_de.png){ class="shadow lightbox" title="Workflow tab in the view for coaches" }
+In the segment "Workflow", the "Peer review" step gives you an overview of all peer reviews completed by your course participants. The "Configuration" area summarizes the settings, the expandable lists "Awarded ratings" and "Received ratings" show the reviews per person with their status.
+
+![Peer review step with the configuration of number of reviews, assignment and form of the review, below it the expandable lists of ratings](assets/peer_review_coach_workflow_v1_de.png){ class="shadow lightbox" title="Segment Workflow in the view for coaches" }
 
 ![Per author, the reviewers with rating, mean value, sum and status of the rating](assets/peer_review_coach_workflow_received_v1_de.png){ class="shadow lightbox" title="List Received ratings" }
 

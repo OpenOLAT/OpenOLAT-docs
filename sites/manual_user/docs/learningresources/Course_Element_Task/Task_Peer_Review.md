@@ -64,7 +64,7 @@ Here you determine which tasks the reviewers receive for review:<br>
 
 ### Relationship {: #peer_review_relationship}
 
-If "Mutual review" is selected, participants can assess each other, but do not have to.
+If "Mutual review" is selected, OpenOlat assigns the reviews in pairs: whoever reviews the work of a person also receives a review from that person. The option appears when "Same task" is selected under "Assignment".
 
 ### Number of reviews {: #peer_review_number}
 

@@ -385,7 +385,7 @@ Damit Sie die Fragen später über die Suchfilter wiederfinden und der Kursbaust
 
 10\. Der Dialog "Fragen auswählen" zeigt Ihre Fragen unter "Meine Favoriten" und "Meine Fragen", je nach Konfiguration auch unter "Meine Listen" und "Meine Shares". Ein Klick auf den Titel einer Frage fügt sie direkt ein. Für mehrere Fragen setzen Sie die Häkchen und klicken auf "Auswählen".
 
-![Dialog Fragen auswählen im Tab Meine Fragen, markiert sind die Spalte mit zwei gesetzten Häkchen und der Button Auswählen, mit dem Sie die angehakten Fragen in den Test übernehmen](assets/testerstellung_3_10_v2_de.png){ class="shadow lightbox" title="Dialog Fragen auswählen im Testeditor · 2026.11.10" }
+![Dialog Fragen auswählen im Segment Meine Fragen, markiert sind die Spalte mit zwei gesetzten Häkchen und der Button Auswählen, mit dem Sie die angehakten Fragen in den Test übernehmen](assets/testerstellung_3_10_v2_de.png){ class="shadow lightbox" title="Dialog Fragen auswählen im Testeditor · 2026.11.10" }
 
 11\. Mit Sektionen oder [Test-Parts](../../manual_user/learningresources/Configure_tests.de.md#testpart) gliedern Sie die Fragen im Test bei Bedarf weiter. Sind alle Fragen in der Test-Lernressource, verlassen Sie den Testeditor.
 

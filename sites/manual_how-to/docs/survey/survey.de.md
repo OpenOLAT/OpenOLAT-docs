@@ -259,14 +259,16 @@ Was die Teilnehmenden sehen, hängt von den im Tab "Umfrage" gesetzten Berechtig
 
 ## Schritt 7: Ergebnisse auswerten {: #step7}
 
-Wer im Feld "Resultate sichtbar für" berechtigt ist, in der Standardeinstellung die Besitzer:innen und die Betreuer:innen des Kurses, sieht bei Klick auf den Kursbaustein "Umfrage" folgende Tabs:
+Ein Klick auf den Kursbaustein "Umfrage" öffnet die Auswertung für alle, die im Feld "Resultate sichtbar für" berechtigt sind. Standardmässig sind das die Besitzer:innen und die Betreuer:innen des Kurses. Wer auch selbst an der Umfrage teilnimmt, sieht die Auswertung nach dem Ausfüllen.
+
+Die Auswertung besteht aus vier Segmenten. Das sind Schaltflächen, die nebeneinander über der Auswertung stehen. Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter.
 
 * **Übersicht**: Anzahl der Personen, die den Fragebogen ausgefüllt haben, Abgabezeitraum sowie durchschnittliche Bearbeitungsdauer. Je nach Fragetyp werden weitere Kennzahlen aufgeführt.
 * **Tabellen**: Die einzelnen Fragen und Antworten, bei Rubriken zusätzliche statistische Auswertungen. Freitexte lassen sich als Excel-Tabelle herunterladen.
-* **Diagramme**: Grafische Darstellung der einzelnen Fragen als Balkendiagramme mit statistischen Daten wie Median, Varianz und Standardabweichung.
+* **Diagramme**: Grafische Darstellung der einzelnen Fragen als Balkendiagramme, bei Rubriken mit statistischen Daten wie Median, Varianz und Standardabweichung.
 * **Einzelne Formulare**: Zugriff auf jedes einzelne (anonym) ausgefüllte Formular.
 
-Die Inhalte aller Tabs können ausgedruckt oder als Excel-Tabelle bzw. PDF heruntergeladen werden.
+Mit "Drucken", "Export PDF" und "Export Excel" drucken Sie die Inhalte der vier Segmente oder laden sie herunter.
 
 !!! info "Weitere Zugriffswege auf die Auswertung"
 

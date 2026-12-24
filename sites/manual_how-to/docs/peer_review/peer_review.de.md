@@ -30,19 +30,19 @@ Bei einem Peer-Review sollen Kursteilnehmer:innen gegenseitig abgegebene Aufgabe
 2. Editieren Sie den Kursbaustein und wählen Sie den **Tab "Workflow"**.
 
 3. Ein Schritt im Workflow des Kursbausteins "Aufgabe" ist der **Schritt "Feedback"**. Aktivieren Sie diesen Schritt für die Aufgabe.
-![Schalter Feedback eingeschaltet, als Art Mit Peer-Review gewählt, darunter Datum und Uhrzeit für den Peer-Review-Zeitraum](assets/course_element_task_workflow_activate_fb_v1_de.png){ class="shadow lightbox" title="Tab Workflow im Kursbaustein Aufgabe" }
 
 4. Wählen Sie unter **Art** die Option **"Mit Peer-Review"**. 
 
 5. Bestimmen Sie den **Peer-Review-Zeitraum**, in dem das Peer-Review durchgeführt werden muss.
+![Schalter Feedback eingeschaltet, als Art Mit Peer-Review gewählt, darunter Datum und Uhrzeit für den Peer-Review-Zeitraum](assets/course_element_task_workflow_activate_fb_v1_de.png){ class="shadow lightbox" title="Tab Workflow im Kursbaustein Aufgabe" }
 
-6. Wurde im Tab Workflow die Option "Mit Peer-Review" gewählt, können nun im **Tab "Rückgabe und Feedback"** die Regeln für die Abgabe eines Feedbacks durch andere Teilnehmer:innen festgelegt werden. 
+6. Legen Sie im **Tab "Rückgabe und Feedback"** die Regeln fest, nach denen andere Teilnehmer:innen ihr Feedback abgeben. Das Bild zeigt die Einstellungen der Schritte 7 bis 12.
 ![Gewähltes Formular für das Peer-Review, darunter Beziehung, Review-Form, Zuweisung, Anzahl Reviews und Qualitäts-Feedback](assets/course_element_task_fb_v1_de.png){ class="shadow lightbox" title="Tab Rückgabe und Feedback im Kursbaustein Aufgabe" }
 
 7. Das Feedback der Reviewer:innen wird jeweils in einem **Formular** gegeben. Als Kursbesitzer:in geben Sie dieses Formular vor. Wählen Sie ein bereits vorhandenes oder erstellen Sie ein neues Formular, mit dem die Kursteilnehmer:innen den Review vornehmen können. Für den Anfang wird ein Formular mit nur einer Rubrik-Frage empfohlen.
 
 8. Beziehung<br>
-Mit dem Kontrollkästchen **"Gegenseitige Beurteilung"** legen Sie fest, ob Teilnehmer:innen sich gegenseitig reviewen sollen oder nicht.
+Mit dem Kontrollkästchen **"Gegenseitige Beurteilung"** legen Sie fest, dass je zwei Teilnehmer:innen sich gegenseitig reviewen. Es erscheint, wenn unter "Zuweisung" die Option "Dieselbe Aufgabenstellung" gewählt ist.
 
 9. Review-Form<br>
     * **Doppelblind-Review**: alle Namen sind anonym (ausgenommen Betreuende)
@@ -50,18 +50,22 @@ Mit dem Kontrollkästchen **"Gegenseitige Beurteilung"** legen Sie fest, ob Teil
     * **Offenes Review**: Alle Namen sind ersichtlich.
 
 10. Zuweisung<br>
-    * **Dieselbe Aufgabenstellung**: Die Reviewer:innen erhalten Review-Objekte mit derselben Aufgabenstellung wie sie selbst.
-    * **Andere Aufgabenstellung**: Die Reviewer:innen erhalten Review-Objekte mit der gleichen Aufgabenstellung, aber nicht wie die eigene.
-    * **Zufällige Aufgabe**: Die Reviewer:innen erhalten zufällige Review-Objekte.
+    * **Dieselbe Aufgabenstellung**: Die Reviewer:innen beurteilen Arbeiten zu derselben Aufgabenstellung, die sie selbst bearbeitet haben.
+    * **Andere Aufgabenstellung**: Die Reviewer:innen beurteilen Arbeiten zu einer anderen Aufgabenstellung als der eigenen. Alle Arbeiten einer Reviewer:in haben dabei die gleiche Aufgabenstellung.
+    * **Zufällige Aufgabe**: Die Reviewer:innen beurteilen zufällig zugewiesene Arbeiten.
 
 11. Anzahl Reviews<br>
-Die Teilnehmer:innen des Kurses erhalten einen Reviewauftrag für eine bestimmte Anzahl anderer Teilnehmer:innen (nicht für *alle* anderen Teilnehmer:innen). Diese Anzahl wird hier vorgegeben: 1 bis 5 Reviews, voreingestellt sind 3.
+Geben Sie vor, wie viele andere Teilnehmer:innen jede Teilnehmer:in reviewt: 1 bis 5 Reviews, voreingestellt sind 3.
 
 12. Qualitäts-Feedback für Reviewer:in<br>
 Auch eine Rückmeldung an die Reviewer:innen kann ermöglicht werden. Ist der Schalter eingeschaltet, wählen Sie unter **"Form des Feedbacks"** zwischen "Hilfreich - Ja/Nein" und "Sterne Bewertung".
 
 13. Berechtigungen<br>
-Den Button "Review-Zuweisung auslösen" im Tab "Workflow" sehen standardmässig nur Kursbesitzer:innen. Aktivieren Sie unter **"Auslösung automatische Review-Zuweisung"** die Option "Betreuer:innen", wenn auch Betreuer:innen die Review-Zuweisung auslösen dürfen.
+Aktivieren Sie weiter unten im selben Tab unter **"Auslösung automatische Review-Zuweisung"** die Option "Betreuer:innen", wenn neben den Kursbesitzer:innen auch Betreuer:innen die Reviews zuweisen dürfen.
+
+14. Reviews zuweisen<br>
+Verlassen Sie den Kurseditor. Weisen Sie die Reviews im Kurs mit dem Button "Review-Zuweisung auslösen" zu:<br>
+`Kursbaustein "Aufgabe" > Segment "Workflow" > Schritt "Peer-Review"`
 
 <br>
 
@@ -132,9 +136,11 @@ Zum Beispiel könnte eine Gewichtung vorgenommen werden bei der die Reviews der 
 
 Wurde das Peer-Review von der Kursbesitzer:in vorbereitet, können Sie als Betreuer:in im Kursmenü einfach auf den entsprechenden Kursbaustein mit der Aufgabe klicken. Sie erhalten als Betreuer:in dann eine andere Ansicht als die Teilnehmer:innen. 
 
-Im Tab "Workflow" erhalten Sie im Schritt "Peer-Review" eine Übersicht über alle getätigten Peer-Reviews Ihrer Kursteilnehmer:innen. Der Bereich "Konfiguration" fasst die Einstellungen zusammen, die aufklappbaren Listen "Vergebene Beurteilungen" und "Erhaltene Beurteilungen" zeigen je Person die Reviews mit ihrem Status.
+Über Ihrer Ansicht stehen mehrere Schaltflächen nebeneinander, die Segmente, darunter "Teilnehmer:innen" und "Workflow". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter.
 
-![Schritt Peer-Review mit der Konfiguration aus Anzahl Reviews, Zuweisung und Review-Form, darunter die aufklappbaren Listen der Beurteilungen](assets/peer_review_coach_workflow_v1_de.png){ class="shadow lightbox" title="Tab Workflow in der Ansicht für Betreuer:innen" }
+Im Segment "Workflow" erhalten Sie im Schritt "Peer-Review" eine Übersicht über alle getätigten Peer-Reviews Ihrer Kursteilnehmer:innen. Der Bereich "Konfiguration" fasst die Einstellungen zusammen, die aufklappbaren Listen "Vergebene Beurteilungen" und "Erhaltene Beurteilungen" zeigen je Person die Reviews mit ihrem Status.
+
+![Schritt Peer-Review mit der Konfiguration aus Anzahl Reviews, Zuweisung und Review-Form, darunter die aufklappbaren Listen der Beurteilungen](assets/peer_review_coach_workflow_v1_de.png){ class="shadow lightbox" title="Segment Workflow in der Ansicht für Betreuer:innen" }
 
 ![Je Verfasser:in die Reviewer:innen mit Beurteilung, Mittelwert, Summe und Status der Beurteilung](assets/peer_review_coach_workflow_received_v1_de.png){ class="shadow lightbox" title="Liste Erhaltene Beurteilungen" }
 

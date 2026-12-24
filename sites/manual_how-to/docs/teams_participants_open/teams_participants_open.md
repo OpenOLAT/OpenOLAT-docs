@@ -77,19 +77,19 @@ With "Allowed", what counts is who starts first: a coach only becomes Organizer 
 
 ## Step 3: Create the online meeting {: #step_3}
 
-You create the online meeting in the running course, not in the course editor. Open the course element and click "Add online-meeting" in the tab "Meeting management". A selection of variants opens:<br>
-`Course element "Microsoft Teams" > Meeting management > Add online-meeting`
+You create the online meeting in the running course. Open the course element and click "Add online-meeting" in the segment "Meeting management". A selection of variants opens:<br>
+`Course element "Microsoft Teams" > Segment "Meeting management" > Add online-meeting`
 
 So that participants can start, select one of these two variants:
 
 * **Add online-meeting:** for a meeting with a fixed date. Fill in the fields "Name", "Start" and "End".
-* **Add permanent meeting room:** for a study group that meets again and again. The online meeting has no date and is open at any time. Fill in the field "Name". The variant appears if the system administration permits it.
+* **Add permanent meeting room:** for a study group that meets again and again. The online meeting is open at any time. Fill in the field "Name". The variant appears if the system administration permits it.
 
 !!! info "Important"
 
     An owner or coach must start daily or weekly recurring online meetings, even if "Allowed" is selected. If a participant tries to, the error message "Organizer is missing" appears. For regular meetings of a study group, therefore create individual online meetings or a permanent meeting room.
 
-**In a group**, open the tool "Microsoft Teams" in the menu of the group instead of the course element. The steps are the same. There is one exception if all members may manage online meetings in the group: the login via "Microsoft Azure AD" is then sufficient for the members, and whoever starts first becomes Organizer themselves. More on this under [Group tools](../../manual_user/groups/Using_Group_Tools.md).
+**In a group**, open the tool "Microsoft Teams" in the menu of the group instead of the course element. The steps are the same. If all members may manage online meetings in the group, the login via "Microsoft Azure AD" is sufficient for them to start. Whoever starts first becomes Organizer themselves. More on this under [Group tools](../../manual_user/groups/Using_Group_Tools.md).
 
 [To the top of the page ^](#teams_participants_open)
 

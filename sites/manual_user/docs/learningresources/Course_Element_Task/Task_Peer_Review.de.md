@@ -64,7 +64,7 @@ Hier bestimmen Sie, welche Aufgabenstellungen die Reviewer:innen zum Review erha
 
 ### Beziehung {: #peer_review_relationship}
 
-Ist "Gegenseitige Beurteilung" gewählt, können sich Teilnehmer:innen gegenseitig beurteilen, müssen es aber nicht.
+Ist "Gegenseitige Beurteilung" gewählt, weist OpenOlat die Reviews paarweise zu: Wer die Arbeit einer Person beurteilt, erhält von ihr ebenfalls ein Review. Die Option erscheint, wenn unter "Zuweisung" die Option "Dieselbe Aufgabenstellung" gewählt ist.
 
 ### Anzahl Reviews {: #peer_review_number}
 
