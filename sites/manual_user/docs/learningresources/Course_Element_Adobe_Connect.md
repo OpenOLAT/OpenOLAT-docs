@@ -28,32 +28,32 @@ Here, the "Configuration" tab is available for further settings:<br>
 
 ## Configuration in the course view {: #configuration-in-the-course-run-closed-editor}
 
-After you have added the course element, create a meeting room in the course with the course editor closed. To do this, click the button "Add meeting" in the tab "Configuration":<br>
-`Course > Course element "Adobe Connect" > Configuration > Add meeting`
+After you have added the course element, create a meeting as a course owner in the course with the course editor closed. To do this, open the course element: two buttons appear side by side above its view, the segments "Meetings" and "Configuration". The active segment is highlighted, and a click on the other one switches the view below. Click the button "Add meeting" in the segment "Configuration":<br>
+`Course > Course element "Adobe Connect" > Segment "Configuration" > Button "Add meeting"`
 
 Then the following dialog appears:
 
 ![Fields Name, Description, Template, type "Permanent", start and end date with prep and follow-up time](assets/AC_Anlegen_EN.png){ class="shadow lightbox" title="Add meeting dialog" }
 
-Under the entered title the room is displayed in the meeting area. The description becomes visible after you have selected the room.
+The meeting appears under the entered name in the segment "Meetings". The description is visible as soon as someone selects the meeting.
 
-If available, you can use a template provided by the hosting server or "No template". Also define whether the room should be available permanently or only at a certain date. For a time-bound room, you can add a lead time and a follow-up time.
+If your Adobe Connect server offers templates for rooms, choose one of them or "No template". Also define whether the meeting is available permanently or only on a certain date. To allow participants to join a scheduled meeting before it starts, enter a prep time in minutes. Add a follow-up time if necessary.
 
-Irrespective of the room configuration, access to the course element of the virtual classroom can also be configured like all other course elements via the Visibility and Access tabs in the course editor.
+You control access to the course element in the course editor via the tabs "Visibility" and "Access", as with all other course elements.
 
-A built-in Adobe Connect course element can contain multiple differently configured meeting rooms. Depending on the configuration in the system administration under `Administration > External Tools > Adobe Connect`, all meetings set up run in the same or different Adobe Connect rooms.
+A course element "Adobe Connect" can contain several differently configured meetings. System administrators define whether all meetings lead to the same or to different Adobe Connect rooms: `Administration > External Tools > Adobe Connect`.
 
-In the "Meetings" tab, the overview of the virtual rooms set up is displayed in the same way as they are visible to participants. Scheduled meetings are marked accordingly.
+The segment "Meetings" shows the meetings set up in the same overview that coaches and participants also see. Upcoming and permanent meetings are in the list "Upcoming meetings", past ones in the list "Old meetings".
 
-![Lists Upcoming meetings and Old meetings with start and end date, a "Select" link in each row](assets/AC_overview_EN.png){ class="shadow lightbox" title="Meetings tab in the Adobe Connect course element" }
+![Lists Upcoming meetings and Old meetings with start and end date, a "Select" link in each row](assets/AC_overview_EN.png){ class="shadow lightbox" title="Segment Meetings in the Adobe Connect course element" }
 
-"Select" takes you to the corresponding virtual classroom. At the first call you have to "register" for the meeting and afterwards you have the possibility to join the meeting via another dialog window. With "Join the meeting" you enter the virtual classroom and all room specific tools are available.
+"Select" opens the meeting. As a course owner or coach, you go from there to the virtual classroom with all tools of the room. Depending on the state of the meeting, the button is called "Start the meeting", "Join the meeting" or "Go to the meeting room". Participants register for the meeting with "Register" the first time, and OpenOlat sets up their account on the Adobe Connect server if necessary. After that, "Join the meeting" takes them to the virtual classroom.
 
 !!! note "Link to further information"
 
     Adobe Connect Provider Website: <https://www.adobe.com/de/products/adobeconnect.html>
 
-    Since many universities in Germany use the [DFN server](https://www.conf.dfn.de/anleitungen-und-dokumentation/adobe-connect) for Adobe Connect, the corresponding information can also be interesting.
+    If your university uses the [DFN server](https://www.conf.dfn.de/anleitungen-und-dokumentation/adobe-connect) of the German National Research and Education Network for Adobe Connect, you will find instructions there.
 
 ## Further information {: #further_information}
 

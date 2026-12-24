@@ -133,9 +133,11 @@ If course owners have activated the awarding of badges under `Course > Administr
 
 ## Use and evaluate checklists [:octicons-tag-16:{ title="from Release 16.1 (OO-5946)" }](https://track.frentix.com/issue/OO-5946){:target="_blank"}
 
-In the course, course owners and coaches see the tabs "Overview", "Participants" and "Preview" in the course element, depending on the configuration also "Reminders" and "Badges". Participants without coach rights see their checklist directly. If points have been assigned to the individual checkboxes, they are visible to the learners in their checklist. This way, the learners see directly how an overall score is made up.
+If you open the course element in the course as a course owner or coach, several buttons appear side by side above its view: the segments "Overview", "Participants" and "Preview". The active segment is highlighted, and a click on another one switches the view below. Depending on the configuration, course owners also see the segment "Reminders". If the awarding of badges (digital awards) is activated in the course, the segment "Badges" is added, for coaches only if they are allowed to award badges.
 
-The "Participants" tab offers you as course owner or coach an overview of all checklists of the participants coached by you. If you coach several groups, you can filter the overview table by group. In the same tab, you assess the checklists of the individual learners, either per person or via the button "Edit per checkbox".
+Participants see their checklist directly. If points are assigned to the individual checkboxes, they are visible to the learners in their checklist. This way, the learners see directly how an overall score is made up.
+
+The segment "Participants" offers you as course owner or coach an overview of all checklists of the participants coached by you. If you coach several groups, you can filter the overview table by group. In the same segment, you assess the checklists of the individual learners, either per person or via the button "Edit per checkbox".
 
 In addition, the button "PDF overview" prints the current state of the checklist across all participants as a PDF. In the PDF you find the column "Signature", with which participants confirm the correctness of the document.
 
@@ -143,16 +145,16 @@ The button "PDF marked checkboxes" creates a PDF containing a table per checkbox
 
 !!! warning "Attention"
 
-    If possible, change the checkboxes only after the deadline has expired.
+    If possible, change the checkboxes in the course editor only after the deadline has expired. Changing the points can affect the results of participants who have already marked checkboxes.
 
 Altogether you have four ways to edit the checklists of participants.
 
-  1. **Edit**: The link in the table opens the checklist of the individual person, in which you mark single checkboxes. From there you also have direct access to the assessment tool: open the tab "Assessment" to reach the assessment form. You also change the assessment in the assessment tool.
+  1. **Edit in the row**: The link opens a dialog for the individual person with the two segments "Checklist" and "Assessment". In the segment "Checklist" you mark single checkboxes, in the segment "Assessment" you fill in the [assessment form](#assessment_form) or change the assessment.
   2. **Edit per checkbox**: The button opens a list of all participants, sorted by checkbox. Select the desired checkbox in the dropdown list. This reduces the error rate, especially for large checklists with many checkboxes.
 
-      Filter by group beforehand in the table of the checklist management. You can sort the table by first or last name to match the participants list with the checklist more easily.
+      Filter by group beforehand in the table of the segment "Participants". You can sort the table by first or last name to match the participants list with the checklist more easily.
 
-  3. **Edit**: The button opens the overview table in edit mode, in which you edit all checkboxes of all participants.
+  3. **Edit above the table**: The button opens the overview table in edit mode, in which you edit all checkboxes of all participants.
   4. **Assessment tool**: And finally, you select or deselect checkboxes of individual participants in the [Assessment tool](../learningresources/Assessment_of_course_modules.md) as well.
 
 ## Creating multiple checklists at once {: #multi}

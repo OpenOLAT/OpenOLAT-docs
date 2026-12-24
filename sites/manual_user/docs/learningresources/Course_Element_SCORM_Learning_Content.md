@@ -18,11 +18,13 @@ With the course element "SCORM 1.2", you embed interactive learning content in a
 
 ## Coach view {: #coach_view}
 
-If you open the course element in the course as a coach, the tabs "Overview", "Participants" and "Preview" show you how far the participants have progressed.
+As a coach, you see in the course how far the participants have progressed. If you open the course element, several buttons appear side by side above its view: the segments "Overview", "Participants" and "Preview". The active segment is highlighted, and a click on another one switches the view below. "Overview" and "Participants" show the progress of the participants, "Preview" opens the learning content.
 
-![Role Coach selected, tabs Overview, Participants and Preview, the overview shows Passed, Not passed and the distribution of the score](assets/course_element_scorm_coach_v2_en.png){ class="shadow lightbox" title="Course view of the SCORM 1.2 course element · 2026.10.08" }
+![Role Coach selected, segments Overview, Participants and Preview, the overview shows Passed, Not passed and the distribution of the score](assets/course_element_scorm_coach_v2_en.png){ class="shadow lightbox" title="Course view of the SCORM 1.2 course element · 2026.10.08" }
 
-In the tab "Participants", a click on a person opens their assessment. Above it, a list shows which data the SCORM package has transmitted for this person, with the current state of each chapter (SCO). The section [Details of a SCORM course element](Assessment_of_course_modules.md#scorm_details) describes what the list shows. [:octicons-tag-16:{ title="from Release 20.3.11 / 21.0.6 / 21.1.1 (OO-9935)" }](https://track.frentix.com/issue/OO-9935)
+In the segment "Participants", a click on a person opens their assessment. Above the assessment, a list shows which data the SCORM package has transmitted for this person, with the current state of each chapter (SCO, Sharable Content Object). The section [Details of a SCORM course element](Assessment_of_course_modules.md#scorm_details) describes what the list shows. [:octicons-tag-16:{ title="from Release 20.3.11 / 21.0.6 / 21.1.1 (OO-9935)" }](https://track.frentix.com/issue/OO-9935)
+
+If the option "Don't transfer scoring information" is selected under "Transfer score from SCORM" in the course editor, the course element opens the learning content directly.
 
 [To the top of the page ^](#course_element_scorm)
 
@@ -30,9 +32,9 @@ In the tab "Participants", a click on a person opens their assessment. Above it,
 
 ## Owner view {: #owner_view}
 
-If you open the course element in the course as an owner, you also have the tab "Reminders", unlike coaches, and can set up reminders there.
+As an owner, you set up reminders directly in the course view. If you open the course element in the course, the segment "Reminders" is available for this in addition to the segments of the coaches.
 
-![Role Owner selected, additional tab Reminders next to Overview, Participants and Preview](assets/course_element_scorm_owner_v2_en.png){ class="shadow lightbox" title="Course view of the SCORM 1.2 course element · 2026.10.08" }
+![Role Owner selected, additional segment Reminders next to Overview, Participants and Preview](assets/course_element_scorm_owner_v2_en.png){ class="shadow lightbox" title="Course view of the SCORM 1.2 course element · 2026.10.08" }
 
 [To the top of the page ^](#course_element_scorm)
 
@@ -211,9 +213,9 @@ In the "HighScore" tab, you activate and configure the highscore for this course
 
 ### Tab "Reminders" [:octicons-tag-16:{ title="from Release 16.0.0 (OO-5447)" }](https://track.frentix.com/issue/OO-5447) {: #editor_tab_reminders}
 
-Owners of the course create reminders in the course editor or directly in the course: if they open the course element outside of the editor, the tab "Reminders" is available there as well.
+Owners of the course create reminders in the course editor in the tab "Reminders" or directly in the course: if they open the course element outside of the editor, the segment "Reminders" is available to them there.
 
-Both ways also show a preview and all sent reminders. Created reminders appear in a list. A click on the plus sign at the start of a row shows the rules of the reminder. In the expanded row, "Show e-mail message" shows the e-mail that is sent. With "Send reminders now" you trigger the dispatch by hand, without waiting for the next regular dispatch.
+Both ways let you create a new reminder with "Add reminder". In the three-dot menu next to it, "Show preview" shows which persons the rules currently apply to, and "Show sent reminders" lists the ones already sent. Created reminders appear in a list. A click on the plus sign at the start of a row shows the rules of the reminder. In the expanded row, "Show e-mail message" shows the e-mail that is sent. With "Send reminders now" you trigger the dispatch immediately.
 
 ![Add reminder button and menu with preview and sent reminders, below it one reminder with its rules](assets/course_element_scorm_tab_reminders_v3_en.png){ class="shadow lightbox" title="Tab Reminders in the course editor · 2026.10.08" }
 

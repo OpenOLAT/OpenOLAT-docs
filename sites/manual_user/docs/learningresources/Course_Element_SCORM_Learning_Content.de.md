@@ -18,11 +18,13 @@ Mit dem Kursbaustein "SCORM 1.2" binden Sie interaktive Lerninhalte in einen Kur
 
 ## Ansicht als Betreuer:in {: #coach_view}
 
-Rufen Sie den Kursbaustein im Kurs als Betreuer:in auf, sehen Sie in den Tabs "Übersicht", "Teilnehmer:innen" und "Vorschau", wie weit die Teilnehmenden sind.
+Als Betreuer:in sehen Sie im Kurs, wie weit die Teilnehmenden sind. Rufen Sie den Kursbaustein auf, stehen über seiner Ansicht mehrere Schaltflächen nebeneinander: die Segmente "Übersicht", "Teilnehmer:innen" und "Vorschau". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter. Den Stand der Teilnehmenden zeigen "Übersicht" und "Teilnehmer:innen", "Vorschau" öffnet den Lerninhalt.
 
-![Rolle Betreuer:in gewählt, Tabs Übersicht, Teilnehmer:innen und Vorschau, die Übersicht zeigt Bestanden, Nicht bestanden und die Verteilung der Punkte](assets/course_element_scorm_coach_v3_de.png){ class="shadow lightbox" title="Kursansicht des Kursbausteins SCORM 1.2 · 2026.10.09" }
+![Rolle Betreuer:in gewählt, Segmente Übersicht, Teilnehmer:innen und Vorschau, die Übersicht zeigt Bestanden, Nicht bestanden und die Verteilung der Punkte](assets/course_element_scorm_coach_v3_de.png){ class="shadow lightbox" title="Kursansicht des Kursbausteins SCORM 1.2 · 2026.10.09" }
 
-Im Tab "Teilnehmer:innen" öffnet ein Klick auf eine Person ihre Bewertung. Darüber zeigt eine Liste, welche Daten das SCORM-Paket für diese Person übermittelt hat, mit dem aktuellen Stand jedes Kapitels (SCO). Was die Liste zeigt, beschreibt der Abschnitt [Details eines SCORM-Kursbausteins](Assessment_of_course_modules.de.md#scorm_details). [:octicons-tag-16:{ title="ab Release 20.3.11 / 21.0.6 / 21.1.1 (OO-9935)" }](https://track.frentix.com/issue/OO-9935)
+Im Segment "Teilnehmer:innen" öffnet ein Klick auf eine Person ihre Bewertung. Über der Bewertung zeigt eine Liste, welche Daten das SCORM-Paket für diese Person übermittelt hat, mit dem aktuellen Stand jedes Kapitels (SCO, Sharable Content Object). Was die Liste zeigt, beschreibt der Abschnitt [Details eines SCORM-Kursbausteins](Assessment_of_course_modules.de.md#scorm_details). [:octicons-tag-16:{ title="ab Release 20.3.11 / 21.0.6 / 21.1.1 (OO-9935)" }](https://track.frentix.com/issue/OO-9935)
+
+Ist im Kurseditor unter "Resultat aus SCORM übertragen" die Option "Nicht übertragen" gewählt, öffnet der Kursbaustein direkt den Lerninhalt.
 
 [Zum Seitenanfang ^](#course_element_scorm)
 
@@ -30,9 +32,9 @@ Im Tab "Teilnehmer:innen" öffnet ein Klick auf eine Person ihre Bewertung. Dar�
 
 ## Ansicht als Besitzer:in {: #owner_view}
 
-Rufen Sie den Kursbaustein im Kurs als Besitzer:in auf, haben Sie im Vergleich zu Betreuer:innen zusätzlich den Tab "Erinnerungen" und können dort Erinnerungen einrichten.
+Als Besitzer:in richten Sie direkt in der Kursansicht Erinnerungen ein. Rufen Sie den Kursbaustein im Kurs auf, steht dafür neben den Segmenten der Betreuer:innen zusätzlich das Segment "Erinnerungen".
 
-![Rolle Besitzer:in gewählt, zusätzlicher Tab Erinnerungen neben Übersicht, Teilnehmer:innen und Vorschau](assets/course_element_scorm_owner_v3_de.png){ class="shadow lightbox" title="Kursansicht des Kursbausteins SCORM 1.2 · 2026.10.09" }
+![Rolle Besitzer:in gewählt, zusätzliches Segment Erinnerungen neben Übersicht, Teilnehmer:innen und Vorschau](assets/course_element_scorm_owner_v3_de.png){ class="shadow lightbox" title="Kursansicht des Kursbausteins SCORM 1.2 · 2026.10.09" }
 
 [Zum Seitenanfang ^](#course_element_scorm)
 
@@ -209,9 +211,9 @@ Im Tab "HighScore" aktivieren und konfigurieren Sie die Rangliste für diesen Ku
 
 ### Tab "Erinnerungen" [:octicons-tag-16:{ title="ab Release 16.0.0 (OO-5447)" }](https://track.frentix.com/issue/OO-5447) {: #editor_tab_reminders}
 
-Besitzer:innen des Kurses erstellen Erinnerungen im Kurseditor oder direkt im Kurs: Rufen sie den Kursbaustein ausserhalb des Editors auf, steht dort ebenfalls der Tab "Erinnerungen" zur Verfügung.
+Besitzer:innen des Kurses erstellen Erinnerungen im Kurseditor im Tab "Erinnerungen" oder direkt im Kurs: Rufen sie den Kursbaustein ausserhalb des Editors auf, steht ihnen dort das Segment "Erinnerungen" zur Verfügung.
 
-Über beide Wege zeigen Sie ausserdem eine Vorschau und alle versendeten Erinnerungen an. Erfasste Erinnerungen erscheinen in einer Liste. Ein Klick auf das Plus-Zeichen am Anfang einer Zeile zeigt die Bedingungen der Erinnerung. In der aufgeklappten Zeile zeigt "E-Mail-Benachrichtigung anzeigen" die E-Mail, die versendet wird. Mit "Erinnerung jetzt senden" lösen Sie den Versand von Hand aus, ohne auf den nächsten regulären Versand zu warten.
+Auf beiden Wegen erfassen Sie mit "Erinnerung hinzufügen" eine neue Erinnerung. Im Menü mit den drei Punkten daneben zeigt "Vorschau anzeigen", auf welche Personen die Bedingungen derzeit zutreffen, und "Versendete Erinnerungen zeigen" listet die bereits verschickten auf. Erfasste Erinnerungen erscheinen in einer Liste. Ein Klick auf das Plus-Zeichen am Anfang einer Zeile zeigt die Bedingungen der Erinnerung. In der aufgeklappten Zeile zeigt "E-Mail-Benachrichtigung anzeigen" die E-Mail, die versendet wird. Mit "Erinnerung jetzt senden" lösen Sie den Versand sofort aus.
 
 ![Button Erinnerung hinzufügen und Menü mit Vorschau und versendeten Erinnerungen, darunter eine Erinnerung mit ihren Bedingungen](assets/course_element_scorm_tab_reminders_v4_de.png){ class="shadow lightbox" title="Tab Erinnerungen im Kurseditor · 2026.10.09" }
 

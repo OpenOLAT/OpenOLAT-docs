@@ -132,9 +132,11 @@ Haben Kursbesitzer:innen unter `Kurs > Administration > Einstellungen > Tab "Bew
 
 ## Checklisten nutzen und bewerten [:octicons-tag-16:{ title="ab Release 16.1 (OO-5946)" }](https://track.frentix.com/issue/OO-5946){:target="_blank"}
 
-Im Kurs sehen Kursbesitzer:innen und Betreuer:innen beim Kursbaustein die Tabs "Übersicht", "Teilnehmer:innen" und "Vorschau", je nach Konfiguration zusätzlich "Erinnerungen" und "Badges". Teilnehmende ohne Betreuerrechte sehen direkt ihre Checkliste. Wurden den einzelnen Checkboxen Punkte zugeordnet, sind diese für die Lernenden in ihrer Checkliste sichtbar. So sehen die Lernenden direkt, wie sich eine Gesamtpunktzahl zusammensetzt.
+Öffnen Sie den Kursbaustein im Kurs als Kursbesitzer:in oder Betreuer:in, stehen über seiner Ansicht mehrere Schaltflächen nebeneinander: die Segmente "Übersicht", "Teilnehmer:innen" und "Vorschau". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter. Je nach Konfiguration sehen Kursbesitzer:innen zusätzlich das Segment "Erinnerungen". Ist im Kurs die Vergabe von Badges (digitalen Auszeichnungen) aktiviert, kommt das Segment "Badges" dazu, bei Betreuer:innen nur, wenn sie Badges vergeben dürfen.
 
-Der Tab "Teilnehmer:innen" bietet Ihnen als Kursbesitzer:in oder Betreuer:in eine Übersicht über alle Checklisten der von Ihnen betreuten Teilnehmenden. Falls Sie mehrere Gruppen betreuen, können Sie die Übersichtstabelle nach Gruppen filtern. Im selben Tab bewerten Sie die Checklisten der einzelnen Lernenden, entweder per Person oder über den Button "Per Box Bewertung".
+Teilnehmende sehen direkt ihre Checkliste. Sind den einzelnen Checkboxen Punkte zugeordnet, sind diese für die Lernenden in ihrer Checkliste sichtbar. So sehen die Lernenden direkt, wie sich eine Gesamtpunktzahl zusammensetzt.
+
+Das Segment "Teilnehmer:innen" bietet Ihnen als Kursbesitzer:in oder Betreuer:in eine Übersicht über alle Checklisten der von Ihnen betreuten Teilnehmenden. Falls Sie mehrere Gruppen betreuen, können Sie die Übersichtstabelle nach Gruppen filtern. Im selben Segment bewerten Sie die Checklisten der einzelnen Lernenden, entweder per Person oder über den Button "Per Box Bewertung".
 
 Zusätzlich drucken Sie mit der Schaltfläche "Übersicht als PDF" den aktuellen Stand der Checkliste über alle Teilnehmenden als PDF aus. Im PDF finden Sie die Spalte "Unterschrift", mit der Teilnehmende die Richtigkeit des Dokuments bestätigen.
 
@@ -142,16 +144,16 @@ Die Schaltfläche "Erledigte Checkboxen als PDF" erstellt ein PDF, das pro Check
 
 !!! warning "Achtung"
 
-    Ändern Sie die Checkboxen möglichst erst nach Ablauf des Abgabedatums.
+    Ändern Sie die Checkboxen im Kurseditor möglichst erst nach Ablauf des Abgabedatums. Eine Änderung der Punkte kann die Resultate von Teilnehmenden beeinflussen, die schon Checkboxen markiert haben.
 
 Insgesamt stehen Ihnen vier Wege zur Verfügung, die Checklisten der Teilnehmenden zu bearbeiten.
 
-  1. **Bearbeiten**: Der Link in der Tabelle öffnet die Checkliste der einzelnen Person, in der Sie einzelne Checkboxen markieren. Von dort haben Sie auch direkten Zugriff auf das Bewertungswerkzeug: Öffnen Sie den Tab "Bewertung", um das Bewertungsformular zu erreichen. Die Bewertung ändern Sie ebenfalls im Bewertungswerkzeug.
+  1. **Bearbeiten in der Zeile**: Der Link öffnet einen Dialog zur einzelnen Person mit den zwei Segmenten "Checkliste" und "Bewertung". Im Segment "Checkliste" markieren Sie einzelne Checkboxen, im Segment "Bewertung" füllen Sie das [Bewertungsformular](#assessment_form) aus oder ändern die Bewertung.
   2. **Per Box Bewertung**: Die Schaltfläche öffnet eine Liste aller Teilnehmenden, sortiert nach Checkbox. Über eine Dropdown-Liste wählen Sie die gewünschte Checkbox aus. Das senkt die Fehleranfälligkeit gerade bei grossen Checklisten mit vielen Checkboxen.
 
-      Nach Gruppen filtern Sie vorher in der Tabelle der Checklistenverwaltung. Sie können die Tabelle nach Vornamen oder Nachnamen sortieren, um Teilnehmerliste und Checkliste einfacher abzugleichen.
+      Nach Gruppen filtern Sie vorher in der Tabelle des Segments "Teilnehmer:innen". Sie können die Tabelle nach Vornamen oder Nachnamen sortieren, um Teilnehmerliste und Checkliste einfacher abzugleichen.
 
-  3. **Editieren**: Die Schaltfläche öffnet die Übersichtstabelle im Bearbeitungsmodus, in dem Sie alle Checkboxen aller Teilnehmenden bearbeiten.
+  3. **Bearbeiten über der Tabelle**: Die Schaltfläche öffnet die Übersichtstabelle im Bearbeitungsmodus, in dem Sie alle Checkboxen aller Teilnehmenden bearbeiten.
   4. **Bewertungswerkzeug**: Zu guter Letzt wählen Sie Checkboxen einzelner Teilnehmender auch im [Bewertungswerkzeug](../learningresources/Assessment_of_course_modules.de.md) aus oder ab.
 
 ## Mehrere Checklisten auf einmal anlegen {: #multi}

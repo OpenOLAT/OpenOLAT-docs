@@ -72,17 +72,17 @@ Under "Confirmation e-mail" you choose who receives a confirmation by e-mail aft
 
 ## View: Owners and Coaches
 
-Outside the course editor, owners and coaches see an overview of the participants with their status in the course element, for example "Not started". With the filters you show a specific group, for example all persons who have not yet started the form. A click on a person shows their completed form.
+Outside the course editor, owners and coaches see an overview of the participants with their status in the course element, for example "Not started". With the filters you narrow down the overview, for example to all persons who have not yet started the form. A click on a person shows their completed form.
 
-With the button "Export data" at the top right you export the completed forms. The export creates an archive containing an Excel file with all form data as well as one PDF file per submitted form. If a person has completed the form more than once, each submission appears as a separate entry with its own PDF file. If you select individual persons in the table, an additional button "Export data" appears that only exports the forms of the selected persons. For an individual person, the action "Form as PDF" is available in the three-dot menu at the end of the row. [:octicons-tag-16:{ title="from Release 20.2.1 (OO-9048)" }](https://track.frentix.com/issue/OO-9048){:target="_blank"}
+With the button "Export data" at the top right you export the completed forms. The export creates an archive: an Excel file with all form data and one PDF file per submitted form. If a person has completed the form more than once, each submission appears as a separate entry with its own PDF file. If you select individual persons in the table, an additional button "Export data" appears that only exports the forms of the selected persons. For an individual person, the action "Form as PDF" is available in the three-dot menu at the end of the row. [:octicons-tag-16:{ title="from Release 20.2.1 (OO-9048)" }](https://track.frentix.com/issue/OO-9048){:target="_blank"}
 
-In the three-dot menu at the end of a row, you reopen a submitted form for editing with "Reopen" or delete the form data of this person with "Reset data". With "Reset all data" in the three-dot menu at the top right, owners delete all form entries at once.
+You reopen a submitted form for editing with "Reopen" in the three-dot menu of the row. "Reset data" in the same menu deletes the form data of this person. With "Reset all data" in the three-dot menu at the top right, owners delete all form entries at once.
 
-![Marked are the button Export data at the top right, the button Export data for the selected persons and the three-dot menu of a row with Form as PDF, Reopen and Reset data](assets/course_element_form_participant_list_v1_en.png){ class="shadow lightbox" title="Participant list of the course element Form · 2026.11.03" }
+![Marked are the button Export data and the three-dot menu at the top right, the button Export data for the selected persons and the three-dot menu of a row with Form as PDF, Reopen and Reset data](assets/course_element_form_participant_list_v1_en.png){ class="shadow lightbox" title="Participant list of the course element Form · 2026.11.03" }
 
-"Reset data" only deletes the person's form data. The person remains a member of the course and still appears in the overview, with the status "Not started". To take a person off the list, remove them as a participant in the [member management](../learningresources/Members_management.md) of the course.
+After "Reset data", the person appears in the overview with the status "Not started". To take a person off the list, remove them as a participant in the [member management](../learningresources/Members_management.md) of the course.
 
-If the form submission has a deadline, owners additionally have the tab "Reminders". There they create new reminders and see which [reminders](../learningresources/Course_Reminders.md) have already been sent.
+If the form submission has a [deadline](#completion_deadline), two buttons appear side by side above the view for owners, the segments "Participants" and "Reminders". The active segment is highlighted, and a click on the other one switches the view below. In the segment "Reminders", owners create new [reminders](../learningresources/Course_Reminders.md) and see which ones have already been sent.
 
 ## View: Participants
 

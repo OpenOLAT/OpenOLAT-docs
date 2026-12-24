@@ -35,13 +35,18 @@ For the group task, each group selects _one_ task. As soon as a group member has
 If the option "Confirmation e-mail" is enabled, all participants of the group receive a confirmation by e-mail, regardless of who created, uploaded or submitted the files.
 
 ## Tab Grading {: #tab_assessment}
+
+In the tab "Grading" of the course editor, you define whether the groups receive points, a level or grade and the status "Passed" or "Not passed".
+
 If assessments already exist for the group task, OpenOlat displays the settings under "Grading configuration" in the tab "Grading" as read-only. The area "Assessment form" remains editable. With "Enable edit mode" you make the settings editable again, see [Read-only assessment configuration](Course_Elements/index.md#assessment_config_read_only). [:octicons-tag-16:{ title="from Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647)
+
+## Perform assessment in the course view {: #assess_course_view}
 
 Points and feedback apply to the whole group and can be adjusted for individual group members.
 
-When the editor is closed, the course element shows the assigned _groups_ under "Participants", which you select and assess. When assessing, you use the option "For the whole group" to define whether the assessment applies to all group members or only to a single member.
+You assess the groups in the course with the editor closed. If you open the course element there, several buttons appear side by side above its view, always including the segments "Overview" and "Participants". The active segment is highlighted, and a click on another one switches the view below. The segment "Participants" shows the assigned _groups_, which you select and assess. When assessing, you use the option "For the whole group" to define whether the assessment applies to all group members or only to a single member.
 
-The list in the tab "Participants" shows the columns "Step" and "Submission date" per group, with the task assignment switched on also "Task". As soon as a deadline applies to the task, you extend the deadlines of a single group with "Extend" in the column "Deadlines". After row selection, "Extend" for several groups at once, "Export results" and "E-Mail" are available depending on the configuration. What the columns show and how you check assignment and submission is described on the page [Supervise a task](Course_Element_Task/Task_Coaching.md#coach_overview). With the editor closed, only the course element "Task" shows a tab "Workflow" next to "Participants".
+The list in the segment "Participants" shows the columns "Step" and "Submission date" per group, with the task assignment switched on also "Task". As soon as a deadline applies to the task, you extend the deadlines of a single group with "Extend" in the column "Deadlines". Select groups in the table to process them together with "Extend", "Export results" or "E-Mail". Which of these buttons appear depends on the configuration. What the columns show and how you check assignment and submission is described on the page [Supervise a task](Course_Element_Task/Task_Coaching.md#coach_overview).
 
 ### Column "Group" in the result export [:octicons-tag-16:{ title="from Release 21.0.2 (OO-9601)" }](https://track.frentix.com/issue/OO-9601) {: #results_export}
 

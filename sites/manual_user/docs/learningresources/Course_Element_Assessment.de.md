@@ -92,17 +92,19 @@ Haben Besitzer:innen des Kurses unter [`Kurs > Administration > Einstellungen > 
 
 Besitzer:innen und Betreuer:innen bewerten die Teilnehmenden entweder im Kurs bei geschlossenem Kurseditor oder im [Bewertungswerkzeug](Assessment_tool_overview/index.de.md).
 
-Der Tab "Übersicht" zeigt eine Gesamtübersicht zum Kursbaustein.
+Öffnen Sie den Kursbaustein im Kurs, stehen über seiner Ansicht mehrere Schaltflächen nebeneinander, die Segmente. Besitzer:innen und Betreuer:innen sehen immer "Übersicht" und "Teilnehmer:innen". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter. Besitzer:innen sehen zusätzlich "Erinnerungen", wenn im Kurseditor "Punkte vergeben" oder "Bestanden/Nicht bestanden ausgeben" eingeschaltet ist. Ist im Kurs die Vergabe von Badges (digitalen Auszeichnungen) eingeschaltet, kommt das Segment "Badges" dazu, bei Betreuer:innen nur, wenn sie Badges vergeben dürfen.
 
-![Teilnehmerzahl, Bestehensquote im Kreisdiagramm, Punkteverteilung im Histogramm und darunter die Aufschlüsselung nach Element im Course Planner](assets/course_element_assessment_tab_overview_v1_de.png){ class="shadow lightbox" title="Tab Übersicht im Kursbaustein Bewertung · 2026.11.02" }
+Das Segment "Übersicht" zeigt, wie die Teilnehmenden beim Kursbaustein insgesamt stehen. Ist der Kurs mit Elementen im Course Planner verknüpft, führt eine Tabelle die Ergebnisse zusätzlich je Element auf.
 
-Der Tab "Teilnehmer:innen" listet alle Teilnehmenden. Je nach gewählten Spalten zeigt die Tabelle weitere Angaben zu jeder Person, zum Beispiel die erreichte Punktzahl und den Status. Im Tab bewerten Sie auch mehrere Personen auf einmal (Massenbewertung) oder setzen die Daten aller Teilnehmenden zurück.
+![Teilnehmerzahl, Bestehensquote im Kreisdiagramm, Punkteverteilung im Histogramm und darunter die Aufschlüsselung nach Element im Course Planner](assets/course_element_assessment_tab_overview_v1_de.png){ class="shadow lightbox" title="Segment Übersicht im Kursbaustein Bewertung · 2026.11.02" }
 
-Um eine Person zu bewerten, wählen Sie sie aus und füllen die angezeigten Felder aus, bei einer Rubrik-Bewertung die Felder der Rubrik. Sie können die Bewertung zwischenspeichern oder direkt abschliessen und freigeben.
+Das Segment "Teilnehmer:innen" listet die Teilnehmenden, die Sie bewerten dürfen. Je nach gewählten Spalten zeigt die Tabelle weitere Angaben zu jeder Person, zum Beispiel die erreichte Punktzahl und den Status. Mit "Neue Massenbewertung starten" bewerten Sie mehrere Personen auf einmal, siehe [Wie und wo kann ich eine Massenbewertung vornehmen?](../../manual_how-to/bulk_assessment/bulk_assessment.de.md) Besitzer:innen setzen mit "Daten zurücksetzen" ausserdem die Daten der Personen zurück, die sie in der Tabelle markiert haben, siehe [Daten zurücksetzen](Assessment_tool_reset_data.de.md#members).
 
-Die Teilnehmenden sehen ihre Bewertung erst nach der Freigabe. Die Freigabe gilt immer für die ganze Bewertung: Mit dem Ergebnis sehen die Teilnehmenden auch Ihren Kommentar und die Bewertungsdokumente, sofern Sie sie erfasst haben, und bei einer Rubrik-Bewertung das ausgefüllte "Beurteilungsformular".
+Um eine Person zu bewerten, wählen Sie sie aus und füllen die angezeigten Felder aus, bei einer [Rubrik-Bewertung](#rubrik-bewertung) die Felder der Rubrik. Sie können die Bewertung zwischenspeichern oder direkt abschliessen und freigeben.
 
-Der Tab "Erinnerungen" zeigt die [Erinnerungen](../learningresources/Course_Reminders.de.md), die für den Kursbaustein im Kurseditor angelegt sind. Hier erstellen Sie auch neue Erinnerungen oder bearbeiten und löschen bestehende.
+Die Freigabe gilt immer für die ganze Bewertung: Ab dann sehen die Teilnehmenden das Ergebnis, Ihren Kommentar und die Bewertungsdokumente. Bei einer Rubrik-Bewertung sehen sie auch das ausgefüllte "Beurteilungsformular".
+
+Das Segment "Erinnerungen" zeigt Besitzer:innen die [Erinnerungen](../learningresources/Course_Reminders.de.md) zu diesem Kursbaustein. Hier erstellen Sie auch neue Erinnerungen oder bearbeiten und löschen bestehende.
 
 ## Weiterführende Informationen {: #further_information}
 
@@ -114,6 +116,8 @@ Der Tab "Erinnerungen" zeigt die [Erinnerungen](../learningresources/Course_Remi
 [Einstufung/Noten >](../learningresources/Assessment_translate_points_in_grades.de.md)<br>
 [Kurseinstellungen - Tab Bewertung >](Course_Settings_Assessment/index.de.md)<br>
 [Bewertungswerkzeug - Übersicht >](Assessment_tool_overview/index.de.md)<br>
+[Wie und wo kann ich eine Massenbewertung vornehmen? >](../../manual_how-to/bulk_assessment/bulk_assessment.de.md)<br>
+[Bewertungswerkzeug - Daten zurücksetzen >](Assessment_tool_reset_data.de.md)<br>
 [Erinnerungen >](../learningresources/Course_Reminders.de.md)
 
 **Weiterführend**<br>

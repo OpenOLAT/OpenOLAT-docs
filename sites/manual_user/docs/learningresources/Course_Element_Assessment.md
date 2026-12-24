@@ -93,17 +93,19 @@ If the owners of the course have switched on the awarding of badges under [`Cour
 
 Owners and coaches assess the participants either in the course with the course editor closed or in the [assessment tool](Assessment_tool_overview/index.md).
 
-The tab "Overview" shows a complete overview of the course element.
+If you open the course element in the course, several buttons appear side by side above its view, the segments. Owners and coaches always see "Overview" and "Participants". The active segment is highlighted, and a click on another one switches the view below. Owners also see "Reminders" if "Score granted" or "Display passed / not passed" is switched on in the course editor. If the awarding of badges (digital awards) is switched on in the course, the segment "Badges" is added, for coaches only if they are allowed to award badges.
 
-![Number of participants, pass rate as a pie chart, score distribution as a histogram and below it the breakdown by element of the Course Planner](assets/course_element_assessment_tab_overview_v1_en.png){ class="shadow lightbox" title="Tab Overview in the course element Assessment · 2026.11.02" }
+The segment "Overview" shows how the participants are doing overall in the course element. If the course is linked to elements in the Course Planner, a table also lists the results per element.
 
-The tab "Participants" lists all participants. Depending on the selected columns, the table shows further information on each person, for example the score achieved and the status. In the tab you also assess several persons at once (bulk assessment) or reset the data of all participants.
+![Number of participants, pass rate as a pie chart, score distribution as a histogram and below it the breakdown by element of the Course Planner](assets/course_element_assessment_tab_overview_v1_en.png){ class="shadow lightbox" title="Segment Overview in the course element Assessment · 2026.11.02" }
 
-To assess a person, select them and fill in the displayed fields, for a rubric assessment the fields of the rubric. You can save the assessment temporarily or complete and release it directly.
+The segment "Participants" lists the participants you are allowed to assess. Depending on the selected columns, the table shows further information on each person, for example the score achieved and the status. With "Start new bulk assessment" you assess several persons at once, see [How and where can I do a bulk assessment?](../../manual_how-to/bulk_assessment/bulk_assessment.md) With "Reset data", owners also reset the data of the persons they have selected in the table, see [Reset data](Assessment_tool_reset_data.md#members).
 
-The participants see their assessment only after release. The release always applies to the whole assessment: together with the result, the participants also see your comment and the assessment documents, if you have provided them, and with a rubric assessment the completed "Assessment form".
+To assess a person, select them and fill in the displayed fields, for a [rubric assessment](#rubric-assessment) the fields of the rubric. You can save the assessment temporarily or complete and release it directly.
 
-The tab "Reminders" shows the [reminders](../learningresources/Course_Reminders.md) created for the course element in the course editor. Here you also create new reminders or edit and delete existing ones.
+The release always applies to the whole assessment: from then on, the participants see the result, your comment and the assessment documents. With a rubric assessment, they also see the completed "Assessment form".
+
+The segment "Reminders" shows owners the [reminders](../learningresources/Course_Reminders.md) for this course element. Here you also create new reminders or edit and delete existing ones.
 
 ## Further information {: #further_information}
 
@@ -115,6 +117,8 @@ The tab "Reminders" shows the [reminders](../learningresources/Course_Reminders.
 [Levels/Grading >](../learningresources/Assessment_translate_points_in_grades.md)<br>
 [Course Settings - Tab Assessment >](Course_Settings_Assessment/index.md)<br>
 [Assessment tool - overview >](Assessment_tool_overview/index.md)<br>
+[How and where can I do a bulk assessment? >](../../manual_how-to/bulk_assessment/bulk_assessment.md)<br>
+[Assessment tool - reset data >](Assessment_tool_reset_data.md)<br>
 [Course Reminders >](../learningresources/Course_Reminders.md)
 
 **Further reading**<br>

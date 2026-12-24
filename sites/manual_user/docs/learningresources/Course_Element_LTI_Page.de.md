@@ -59,7 +59,7 @@ Die beiden Felder erscheinen nur bei "LTI 1.0 / 1.1". Im Feld "Schlüssel" trage
 
 #### Inhalt auswählen {: #select_content}
 
-Mit dem Button "Inhalt auswählen" wählen Sie einen bestimmten Inhalt des Tools aus, statt nur dessen Startadresse einzutragen (Deep Linking). Bei "LTI 1.3" erscheint der Button immer. Bei einem vorkonfigurierten Tool erscheint er nur, wenn Systemadministrator:innen beim Tool "Deep-Linking aktivieren" eingeschaltet haben, in der System-Administration im Tab "Externe Tools". Nutzbar ist der Button, sobald Sie die Konfiguration gespeichert haben. Die gewählten Inhalte listet der Tab danach im Feld "Ressourcen" über dem Button: [LTI - Deep Linking](../../manual_admin/administration/LTI_Deeplinking.de.md) [:octicons-tag-16:{ title="ab Release 18.1 (OO-7173)" }](https://track.frentix.com/issue/OO-7173)
+Mit dem Button "Inhalt auswählen" wählen Sie einen bestimmten Inhalt des Tools aus, statt nur dessen Startadresse einzutragen (Deep Linking). Bei der [LTI-Version](#lti_version) "LTI 1.3" erscheint der Button immer. Bei einem vorkonfigurierten Tool schalten Systemadministrator:innen ihn mit "Deep-Linking aktivieren" frei: `Administration > Externe Werkzeuge > LTI > Segment "Externe Tools"`. Nutzbar ist der Button, sobald Sie die Konfiguration gespeichert haben. Die gewählten Inhalte stehen danach im Kurseditor im Feld "Ressourcen" über dem Button: [LTI - Deep Linking](../../manual_admin/administration/LTI_Deeplinking.de.md) [:octicons-tag-16:{ title="ab Release 18.1 (OO-7173)" }](https://track.frentix.com/issue/OO-7173)
 
 #### Inhalt automatisch starten {: #skip_launch_page}
 
@@ -89,7 +89,7 @@ Hier geben Sie weitere Parameter ein, die OpenOlat an die Lernapplikation überm
 #### OpenOlat Rollen {: #openolat_roles}
 
 In diesem Bereich legen Sie fest, welche LTI-Rolle eine Person erhält, wenn sie die Lernapplikation startet. Für jede der drei OpenOlat-Rollen "Besitzer:innen", "Betreuer:innen" und "Teilnehmer:in" wählen Sie die passenden LTI-Rollen: "Lerner", "Instruktor", "Administrator:in", "Assistent Lehrperson", "Inhaltsersteller" und "Mentor".<br>
-Welche dieser LTI-Rollen Sie als Kursbesitzer:in zuweisen dürfen, legen Systemadministrator:innen in der System-Administration fest: `Administration > Externe Werkzeuge > LTI`, Tab "Rollen-Mapping", siehe [LTI - Rollen-Mapping](../../manual_admin/administration/LTI_Role_Mapping.de.md#administration). Nicht freigegebene LTI-Rollen sind ausgegraut. Administrator:innen und Lernressourcenverwalter:innen der Organisation, der der Kurs zugeordnet ist, können immer alle LTI-Rollen zuweisen [:octicons-tag-16:{ title="ab Release 20.2 (OO-9003)" }](https://track.frentix.com/issue/OO-9003){:target="_blank"}.
+Welche dieser LTI-Rollen Sie als Kursbesitzer:in zuweisen dürfen, legen Systemadministrator:innen in der System-Administration fest: `Administration > Externe Werkzeuge > LTI > Segment "Rollen-Mapping"`, siehe [LTI - Rollen-Mapping](../../manual_admin/administration/LTI_Role_Mapping.de.md#administration). Freigegebene LTI-Rollen sind wählbar, die übrigen ausgegraut. Wer in der Organisation des Kurses Administrator:in oder Lernressourcenverwalter:in ist, kann immer alle LTI-Rollen zuweisen [:octicons-tag-16:{ title="ab Release 20.2 (OO-9003)" }](https://track.frentix.com/issue/OO-9003){:target="_blank"}.
 
 #### Anzeige {: #display}
 

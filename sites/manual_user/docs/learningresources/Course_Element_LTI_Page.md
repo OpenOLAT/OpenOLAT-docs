@@ -59,7 +59,7 @@ The two fields only appear with "LTI 1.0 / 1.1". In the field "Key", enter the k
 
 #### Select content {: #select_content}
 
-With the button "Select content" you choose a specific content of the tool instead of only entering its start address (Deep Linking). With "LTI 1.3" the button always appears. With a preconfigured tool it only appears if system administrators have switched on "Activate Deep-Linking" for the tool, in the system administration in the tab "External tools". The button can be used as soon as you have saved the configuration. The tab then lists the selected contents in the field "Resources" above the button: [LTI - Deep Linking](../../manual_admin/administration/LTI_Deeplinking.md) [:octicons-tag-16:{ title="from Release 18.1 (OO-7173)" }](https://track.frentix.com/issue/OO-7173)
+With the button "Select content" you choose a specific content of the tool instead of only entering its start address (Deep Linking). With the [LTI version](#lti_version) "LTI 1.3" the button always appears. For a preconfigured tool, system administrators enable it with "Activate Deep-Linking": `Administration > External tools > LTI > Segment "External tools"`. The button can be used as soon as you have saved the configuration. The selected contents then appear in the course editor in the field "Resources" above the button: [LTI - Deep Linking](../../manual_admin/administration/LTI_Deeplinking.md) [:octicons-tag-16:{ title="from Release 18.1 (OO-7173)" }](https://track.frentix.com/issue/OO-7173)
 
 #### Skip launch page {: #skip_launch_page}
 
@@ -89,7 +89,7 @@ Here you enter further parameters that OpenOlat transfers to the learning applic
 #### OpenOlat roles {: #openolat_roles}
 
 In this area you define which LTI role a person receives when they launch the learning application. For each of the three OpenOlat roles "Owners", "Coach" and "Participant" you select the matching LTI roles: "Learner", "Instructor", "Administrator", "Teaching assistant", "Content developer" and "Mentor".<br>
-Which of these LTI roles you may assign as a course owner is defined by system administrators in the system administration: `Administration > External tools > LTI`, tab "Role mapping", see [LTI - Role mapping](../../manual_admin/administration/LTI_Role_Mapping.md#administration). LTI roles that are not released are greyed out. Administrators and learning resource managers of the organisation the course belongs to can always assign all LTI roles [:octicons-tag-16:{ title="from Release 20.2 (OO-9003)" }](https://track.frentix.com/issue/OO-9003){:target="_blank"}.
+Which of these LTI roles you may assign as a course owner is defined by system administrators in the system administration: `Administration > External tools > LTI > Segment "Role mapping"`, see [LTI - Role mapping](../../manual_admin/administration/LTI_Role_Mapping.md#administration). Released LTI roles can be selected, the others are greyed out. Anyone who is an administrator or learning resource manager in the organisation of the course can always assign all LTI roles [:octicons-tag-16:{ title="from Release 20.2 (OO-9003)" }](https://track.frentix.com/issue/OO-9003){:target="_blank"}.
 
 #### Display {: #display}
 
