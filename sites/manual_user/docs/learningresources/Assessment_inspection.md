@@ -15,14 +15,14 @@ That's why OpenOlat has a special tool for assessment. You define
 
 ## Configuration of a flowchart for an inspection [:octicons-tag-16:{ title="from Release 18.2 (OO-7425)" }](https://track.frentix.com/issue/OO-7425){:target="_blank"}
 
-As **Course owner** you create a flowchart in which you define how exam inspections work. <br>
-The **coaches** then schedule the inspections for the exam participants and select one of the predefined flowcharts (configurations).
+As the course owner, you define in a flowchart how assessment inspections work, for example how long they may last at most. The coaches then schedule the inspections of the exam participants and select one of your flowcharts, called "Configuration" in the wizard.
 
-As the course owner, you define an assessment (flowchart) under <br>
-`Course administration > Assessment management > Tab "Configuration assessment inspection"`<br>
-There you can click on the **button "Add assessment inspection"** to add a new configuration (flowchart) to the assessment management. Already defined flowcharts will be listed.
+You create a flowchart under:<br>
+`Course > Administration > Assessment management > Segment "Configuration assessment inspection"`
 
-![Button "Add assessment inspection" marked](assets/assessment_management_tab_inspection_v1_en.png){ class="shadow lightbox" title="Tab Configuration assessment inspection in the assessment management" }
+Click "Add assessment inspection" there. Flowcharts that have already been created appear in the list below.
+
+![Button "Add assessment inspection" marked](assets/assessment_management_tab_inspection_v1_en.png){ class="shadow lightbox" title="Segment Configuration assessment inspection in the assessment management" }
 
 ### Tab "General"
 
@@ -68,7 +68,7 @@ Under this legend, the detailed settings taken from the selected template are di
 ![Detailed SEB settings taken from the template, such as browser view mode, task bar and config key, read-only](assets/assessment_management_create_exam_setting_tab_seb_config_v1_en.png){ class="shadow lightbox" title="Legend Configuration from the template" }
 
 !!! tip "Prerequisite"
-    The template selection is only available if at least one active template has been created in the System Administration under `Administration > e-Assessment > Assessment management > Tab "Safe Exam Browser Configuration"`.
+    The template selection is only available if at least one active template has been created in the System Administration under `Administration > e-Assessment > Assessment management > Segment "Safe Exam Browser configuration"`.
 
 
 ## Planning of inspections by coaches
@@ -119,8 +119,8 @@ You can find everything per person in the **activity log** under the 3 points at
 | Defined **results view for all** course participants | The assessment is particularly suitable for **inspection by individuals** (e.g. if there are doubts in individual cases). |
 | repeatable               | one-time                    |
 | at any time, as long as the course is accessible       | only on fixed dates         |
-| Access for owners:<br>`Course administration > Course editor > Select course element "Test" > Tab "Test configuration" > Section "Report"`| Access for owners:<br>`Course administration > Assessment management > Tab "Configuration assessment inspection"` |
-| Access for coaches:<br> `Assessment tool`  | Access for coaches:<br> `Assessment tool > Assessment inspections` |
+| Access for owners:<br>`Course > Administration > Course editor > Select course element "Test" > Tab "Test configuration" > Section "Report"`| Access for owners:<br>`Course > Administration > Assessment management > Segment "Configuration assessment inspection"` |
+| Access for coaches:<br> `Assessment tool`  | Access for coaches:<br> `Assessment tool > Assessment inspection` |
 
 ## Further information {: #further_information}
 

@@ -7,14 +7,16 @@ If you hold exams in a course, you define in the assessment management how parti
 You open the assessment management under:<br>
 `Course > Administration > Assessment management`
 
-The entry "Assessment management" is visible to course owners, persons with the right ["Course editor"](../Members_management.md#right_course_editor) or ["Assessment mode"](../Members_management.md#right_assessment_mode), [principals and master coaches](../../basic_concepts/Authorisation_Concept.md). Principals and master coaches see the assessment modes of the course but do not edit, start or end them.
+The entry "Assessment management" is visible to course owners, learning resource managers and administrators, persons with the right ["Course editor"](../Members_management.md#right_course_editor) or ["Assessment mode"](../Members_management.md#right_assessment_mode), as well as [principals and master coaches](../../basic_concepts/Authorisation_Concept.md). Principals and master coaches can only view the assessment modes here. They start and finish an exam with manual start in the assessment tool, see [Who can start and finish an exam manually](../Assessment_mode.md#start_stop_rights).
 
-![Menu Administration with the entry Assessment management, next to it the tabs Configuration assessment mode and Configuration assessment inspection, which lead to both configurations](../assets/assessment_management_overview_v2_en.png){ class="shadow lightbox" title="Assessment management tool of a course · 2026.11.10" }
+If assessment mode and assessment inspection are enabled, two buttons appear side by side at the top of the assessment management: the segments "Configuration assessment mode" and "Configuration assessment inspection". The active segment is highlighted, and a click on the other one switches the view below.
 
-Which tabs the assessment management shows is set by system administrators in the [system administration](../../../manual_admin/administration/e-Assessment_AssessmentMgmt.md), with the switches "Enable assessment mode" and "Enable assessment inspection":<br>
-`Administration > e-Assessment > Assessment management > Tab "Assessment management configuration"`
+![Menu Administration with the entry Assessment management, next to it the segments Configuration assessment mode and Configuration assessment inspection, which lead to both configurations](../assets/assessment_management_overview_v2_en.png){ class="shadow lightbox" title="Assessment management tool of a course · 2026.11.10" }
 
-The tab "Configuration assessment mode" appears when the assessment mode is enabled, the tab "Configuration assessment inspection" when the assessment inspection is enabled. If only one of the two switches is enabled, the assessment management opens its configuration directly, without tabs. The assessment inspection is therefore also available without the assessment mode. The entry "Assessment management" appears in the "Administration" menu as soon as one of the two switches is enabled.
+Which segments the assessment management shows is set by system administrators in the [system administration](../../../manual_admin/administration/e-Assessment_AssessmentMgmt.md), with the switches "Enable assessment mode" and "Enable assessment inspection":<br>
+`Administration > e-Assessment > Assessment management > Segment "Assessment management configuration"`
+
+If only one of the two switches is enabled, the assessment management opens its configuration directly, without segments. The entry "Assessment management" appears in the "Administration" menu as soon as one of the two switches is enabled.
 
 ## Further information {: #further_information}
 

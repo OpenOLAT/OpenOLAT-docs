@@ -84,7 +84,7 @@ Suchen Sie einen Menüpunkt, sagt Ihnen die Übersicht in einem Satz, wozu er di
 |---|---|
 | [Kursstatistiken](../Statistics_Course.de.md) | Die Zugriffe auf den Kurs auswerten. Betreuer:innen und weitere Mitglieder brauchen dafür das Recht "Statistiken". |
 | [Teststatistiken](../Statistics_Test.de.md) | Die Tests des Kurses anonymisiert auswerten. Der Menüpunkt erscheint, sobald der Kurs einen Kursbaustein "Test" enthält. Betreuer:innen sehen ihn ohne zusätzliches Recht. |
-| [Fragebogen Statistiken](../Statistics_Survey.de.md) | Die Umfragen des Kurses anonymisiert auswerten. Der Menüpunkt erscheint, sobald der Kurs einen Kursbaustein "Umfrage" enthält. Betreuer:innen sehen ihn ohne zusätzliches Recht. |
+| [Fragebogen Statistiken](../Statistics_Survey.de.md) | Die Umfragen des Kurses auswerten. Der Menüpunkt erscheint, sobald der Kurs einen Kursbaustein "Umfrage" enthält. Betreuer:innen sehen ihn ohne zusätzliches Recht. |
 | [Archivierung & Reports](../Course_Archiving/index.de.md) | Die Daten des Kurses als Gesamtarchiv oder Teilarchiv sichern und Reports herunterladen, etwa die Kursresultate und die Mitgliedschaften. |
 | [Angebotsarten](../Offer_Types.de.md) | Die Buchungsaufträge einsehen, also wer den Kurs über welches Angebot gebucht hat. Ein Angebot legt fest, wie Personen den Kurs im Katalog buchen, etwa "Frei verfügbar" oder mit "Zugangscode". Angebote erstellen Sie in den Kurseinstellungen im [Tab "Freigabe"](../Course_Settings_Share/index.de.md). |
 | [Kopieren](../Course_Copy.de.md) | Den Kurs mit Struktur, Ordnerinhalten, HTML-Seiten und Gruppennamen kopieren. Benutzerdaten wie Forenbeiträge und Gruppenmitglieder bleiben im Original. |

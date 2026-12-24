@@ -15,15 +15,14 @@ Deshalb gibt es in OpenOlat ein spezielles Werkzeug zur Prüfungseinsicht. Sie d
 
 ## Konfiguration eines Ablaufschemas für eine Einsichtnahme [:octicons-tag-16:{ title="ab Release 18.2 (OO-7425)" }](https://track.frentix.com/issue/OO-7425){:target="_blank"}
 
-Als **Kursbesitzer:in** erstellen Sie Ablaufschemata, in denen Sie bestimmen, wie Prüfungseinsichten ablaufen. <br>
-Die **Betreuer:innen** terminieren dann für die Prüfungsteilnehmer:innen die Einsichtnahmen und wählen dazu eines der vorderfinierten Ablaufschemata (Konfigurationen).
+Als Kursbesitzer:in legen Sie in einem Ablaufschema fest, wie Prüfungseinsichten ablaufen, zum Beispiel wie lange sie höchstens dauern. Die Betreuer:innen terminieren danach die Einsichtnahmen der Prüfungsteilnehmer:innen und wählen dazu eines Ihrer Ablaufschemata, im Assistenten "Konfiguration" genannt.
 
-Sie definieren als Kursbesitzer:in eine Prüfungseinsicht (Ablaufschema) unter<br>
-`Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungseinsicht"`<br>
-Dort fügen Sie durch Klick auf den **Button "Prüfungseinsicht hinzufügen"** eine neue Konfiguration (Ablaufschema) zur Prüfungseinsicht hinzu. Bereits definierte Ablaufschemata werden aufgelistet.
+Sie erstellen ein Ablaufschema unter:<br>
+`Kurs > Administration > Prüfungsverwaltung > Segment "Konfiguration Prüfungseinsicht"`
 
+Klicken Sie dort auf "Prüfungseinsicht hinzufügen". Bereits erstellte Ablaufschemata stehen in der Liste darunter.
 
-![Button "Prüfungseinsicht hinzufügen" markiert](assets/assessment_management_tab_inspection_v1_de.png){ class="shadow lightbox" title="Tab Konfiguration Prüfungseinsicht in der Prüfungsverwaltung" }
+![Button "Prüfungseinsicht hinzufügen" markiert](assets/assessment_management_tab_inspection_v1_de.png){ class="shadow lightbox" title="Segment Konfiguration Prüfungseinsicht in der Prüfungsverwaltung" }
 
 
 ### Tab "Allgemein"
@@ -71,7 +70,7 @@ Unter dieser Legende werden die aus der gewählten Vorlage übernommenen Detaile
 ![Aus der Vorlage übernommene SEB-Detaileinstellungen wie Browser-Ansichtsmodus, Taskleiste und Konfigurationsschlüssel, schreibgeschützt](assets/assessment_management_create_exam_setting_tab_seb_config_v1_de.png){ class="shadow lightbox" title="Legende Konfiguration anhand der Vorlage" }
 
 !!! tip "Voraussetzung"
-    Die Vorlagenauswahl steht nur zur Verfügung, wenn in der System-Administration unter `Administration > e-Assessment > Prüfungsverwaltung > Tab "Safe-Exam-Browser-Konfiguration"` mindestens eine aktive Vorlage angelegt wurde.
+    Die Vorlagenauswahl steht nur zur Verfügung, wenn in der System-Administration unter `Administration > e-Assessment > Prüfungsverwaltung > Segment "Safe-Exam-Browser-Konfiguration"` mindestens eine aktive Vorlage angelegt wurde.
 
 
 
@@ -126,8 +125,8 @@ Pro Person finden Sie alles im **Aktivitätslog** unter den 3 Punkten am Ende ei
 | Definierte **Resultatansicht für alle** Kursteilnehmer:innen | Die Prüfungseinsicht ist insbesondere für die **Einsichtnahme durch Einzelpersonen** geeignet (z.B. wenn im Einzelfall Zweifel bestehen). |
 | wiederholbar               | einmalig                    |
 | jederzeit, solange Zugriff auf den Kurs besteht       | nur zu fixen Terminen         |
-| Zugriff für Besitzer:innen:<br>`Kurs > Administration > Kurseditor > Test-Kursbaustein wählen > Tab "Testkonfiguration" > Abschnitt "Report"`| Zugriff für Besitzer:innen:<br>`Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungseinsicht"` |
-| Zugriff für Betreuer:innen:<br> `Bewertungswerkzeug`  | Zugriff für Betreuer:innen:<br> `Bewertungswerkzeug > Tab Prüfungseinsicht` |
+| Zugriff für Besitzer:innen:<br>`Kurs > Administration > Kurseditor > Test-Kursbaustein wählen > Tab "Testkonfiguration" > Abschnitt "Report"`| Zugriff für Besitzer:innen:<br>`Kurs > Administration > Prüfungsverwaltung > Segment "Konfiguration Prüfungseinsicht"` |
+| Zugriff für Betreuer:innen:<br> `Bewertungswerkzeug`  | Zugriff für Betreuer:innen:<br> `Bewertungswerkzeug > Prüfungseinsicht` |
 
 ## Weiterführende Informationen {: #further_information}
 

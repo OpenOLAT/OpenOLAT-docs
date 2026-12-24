@@ -28,18 +28,21 @@ If you delete a course, OpenOlat automatically saves all course data (not the co
 
 ## Where can I find course archive files?
 
-In the top button line of the author area, you will find an icon with 3 dots on the far right. Below this you will find the course archive, in which all existing course archive files are listed and can be downloaded.
+In the top button line of the authoring area, you will find an icon with 3 dots on the far right. A click on it opens a menu with the entry "Course archive". The page "Course archive" lists the archives of your courses, and you download them there. Each archive is only available for a certain period of time (default setting 10 days), after which OpenOlat deletes it.
 
 ![Finding the course archive: in the authoring area the open 3-dot menu on the far right of the top button row with the entry Course archive highlighted](../assets/course_archiving_open_v1_en.png){ class="shadow lightbox" title="Top button row in the authoring area · 2026.10.22" }
 
 
 !!! info "Important"
 
-    All the archives you have created are listed in the course archive. <br>Administrators and learning resource managers only see the archives they have created themselves or courses they own in the "Course archives" tab. <br>In the "Course archive management" tab, on the other hand, OpenOlat lists the archives of all authors for administrators and learning resource managers.
+    Which archives the page "Course archive" shows depends on your role:
 
-In the "Course archives" tab, you filter the list with "All archives", "Complete archives" and "Partial archives". Each archive created offers the buttons "Info", "Copy to", "Delete" and "Download". "Info" shows the metadata of the archive. With "Copy to", you place a copy of the ZIP file in a folder in the [File Hub](../../personal_menu/File_Hub.md).
+    * **Authors** see the archives of the courses they own, even if another person created the archive. Archives that are only intended for administrative roles are missing from their list.
+    * **Administrators and learning resource managers** see two buttons side by side above the list: the segments "Course archives" and "Course archive management". The active segment is highlighted, and a click on the other one switches the view below. "Course archives" shows the archives they have created themselves and the archives of the courses they own. ["Course archive management"](#course-archive-management) shows the archives of all courses.
 
-![All your course archives at a glance: highlighted tabs Course archives and Course archive management above the list of ZIP files with Info, Copy to, Delete and Download](../assets/course_archiving_all_v1_en.png){ class="shadow lightbox" title="Course archive page in the authoring area · 2026.10.23" }
+You filter the list of course archives with "All archives", "Complete archives" and "Partial archives". Each archive created offers the buttons "Info", "Copy to", "Delete" and "Download". "Info" shows the metadata of the archive. With "Copy to", you place a copy of the ZIP file in a folder in the [File Hub](../../personal_menu/File_Hub.md).
+
+![All your course archives at a glance: highlighted segments Course archives and Course archive management above the list of ZIP files with Info, Copy to, Delete and Download](../assets/course_archiving_all_v1_en.png){ class="shadow lightbox" title="Course archive page in the authoring area · 2026.10.23" }
 
 
 ## Create course archive
@@ -88,16 +91,12 @@ As in the course, each of these complete archives also contains the file "Member
 
 ## Course archive management
 
-!!! info "Important"
+Administrators and learning resource managers manage the archives of all courses on the page "Course archive" in the segment "Course archive management".
 
-    This tab is only available for administrators and learning resource managers, not for authors.
+* You filter the list with the tabs "All", "Complete archives", "Partial archives", "Ongoing archiving" and "Only for administrative roles".
+* Under the icon with the 3 dots at the end of a line, you find "Show metadata", "Download" and "Delete".
 
-All course archives are listed in the "Course archive management" tab.
-
-* They can be preselected by further tabs: "All", "Complete archives", "Partial archives", "Ongoing archiving" and "Only for administrative roles".
-* Under the icon with the 3 dots at the end of a line, you find "Show metadata", "Download" and "Delete". The course archives can be downloaded here for a certain period of time (default setting 10 days).
-
-![Managing the archives of all authors: highlighted are the tab Course archive management, the filter tabs and the open 3-dot menu of a row with Show metadata, Download and Delete](../assets/course_archiving_management_v1_en.png){ class="shadow lightbox" title="Course archive management tab on the Course archive page · 2026.10.23" }
+![Managing the archives of all authors: highlighted are the segment Course archive management, the filter tabs and the open 3-dot menu of a row with Show metadata, Download and Delete](../assets/course_archiving_management_v1_en.png){ class="shadow lightbox" title="Course archive management segment on the Course archive page · 2026.10.23" }
 
 
 ## What is archived from the individual elements?
@@ -114,7 +113,7 @@ Archived tests are saved on a personalized basis and contain all test results. E
 
 The archive contains test results as PDF files if, when [creating the archive](#partial_archive), you select "Customised" for "Course elements" in the wizard step "Settings" and "Advanced – with PDF" for the course element Test. The selection only appears if the [PDF service](../../../manual_admin/administration/External_Tools_PDF_Generator.md) is switched on in the system administration under `Administration > External tools > PDF generator`. The option "All PDF files in one folder" is only offered by the export in the course element Test via the button "Export results". More on this under [Archiving test results](../Course_Element_Test/Test_Results.md#archive) and [Export tests](../Test_export.md#pdf_files). [:octicons-tag-16:{ title="from Release 21.1 (OO-9600)" }](https://track.frentix.com/issue/OO-9600)
 
-![Finding the export of test results: course element Test in the course menu, tab Participants and button Export results marked](../assets/test_export_results1_v2_en.png){ class="shadow lightbox" title="Participants tab in the course element Test · 2026.10.22" }
+![Finding the export of test results: course element Test in the course menu, segment Participants and button Export results marked](../assets/test_export_results1_v2_en.png){ class="shadow lightbox" title="Participants segment in the course element Test · 2026.10.22" }
 
 
 ### Course results

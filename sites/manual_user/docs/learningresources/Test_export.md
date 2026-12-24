@@ -113,11 +113,11 @@ You receive the results of a test in two ways: The test statistics show the eval
 
 ### Test Statistics
 
-Whoever wants to know how a test turned out sees the key figures of the whole test and of each individual question in the test statistics. For a single test, use the button "Test Statistics" in the course element "Test". The button is available to coaches and owners. You find it under:<br>`Course > Course element "Test" > Tab "Participants" > Button "Test Statistics"`
+Whoever wants to know how a test turned out sees the key figures of the whole test and of each individual question in the test statistics. For a single test, use the button "Test Statistics" in the course element "Test". The button is available to coaches and owners. You find it under:<br>`Course > Course element "Test" > Segment "Participants" > Button "Test Statistics"`
 
 You find the evaluation of all tests of the course under `Course > Administration > Test statistics`, see [Test statistics](Statistics_Test.md).
 
-![Finding the Test Statistics button: course element Test in the course menu, tab Participants and button Test Statistics marked](assets/test_export_statistics1_v1_en.png){ class="shadow lightbox" title="Tab Participants of the Test course element · 2026.10.01" }
+![Finding the Test Statistics button: course element Test in the course menu, segment Participants and button Test Statistics marked](assets/test_export_statistics1_v1_en.png){ class="shadow lightbox" title="Segment Participants of the Test course element · 2026.10.01" }
 
 With "Print" you print out the statistics or save them as a PDF file via the print dialog. With "Download raw data" you receive the raw data as an Excel file. If you expand the sections of the test on the left, you see the detailed statistics of each individual question.
 
@@ -126,9 +126,9 @@ With "Print" you print out the statistics or save them as a PDF file via the pri
 
 ### Test results of participants [:octicons-tag-16:{ title="from Release 16.2 (OO-5974)" }](https://track.frentix.com/issue/OO-5974)
 
-Whoever wants to evaluate, print or archive the results of a test receives a zip file with all test results of all participants in the selected course element via the button "Export results". The button is available to coaches and owners. You find it under:<br>`Course > Course element "Test" > Tab "Participants" > Button "Export results"`
+Whoever wants to evaluate, print or archive the results of a test receives a zip file with all test results of all participants in the selected course element via the button "Export results". The button is available to coaches and owners. You find it under:<br>`Course > Course element "Test" > Segment "Participants" > Button "Export results"`
 
-![Finding the export of test results: course element Test in the course menu, tab Participants and button Export results marked](assets/test_export_results1_v2_en.png){ class="shadow lightbox" title="Tab Participants of the Test course element · 2026.10.22" }
+![Finding the export of test results: course element Test in the course menu, segment Participants and button Export results marked](assets/test_export_results1_v2_en.png){ class="shadow lightbox" title="Segment Participants of the Test course element · 2026.10.22" }
 
 If you have selected individual participants in the list, the export only covers their results.
 

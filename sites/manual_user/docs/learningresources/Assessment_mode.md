@@ -2,7 +2,7 @@
 
 !!! note "Note"
 
-    You find the configuration of the assessment mode in the assessment management of the course: `Course > Administration > Assessment management > Tab "Configuration assessment mode"`.
+    You find the configuration of the assessment mode in the assessment management of the course: `Course > Administration > Assessment management > Segment "Configuration assessment mode"`.
 
 ## What is meant by "Assessment mode"? [:octicons-tag-16:{ title="from Release 10.2 (OO-1349)" }](https://track.frentix.com/issue/OO-1349)
 
@@ -20,19 +20,19 @@ The assessment mode only acts within OpenOlat. The computer itself is locked by 
 You create and configure an assessment mode in the assessment management of the course:
 
 1. Open the course in which the exam takes place.
-2. Select `Course > Administration > Assessment management > Tab "Configuration assessment mode"`.
+2. Select `Course > Administration > Assessment management > Segment "Configuration assessment mode"`.
 3. Click on "Add assessment mode".
 4. In the dialog "Create assessment mode", fill in title, start, end, prep time, follow-up and start / end mode, and click on "Create". What the fields mean is described in the section [Tab "General"](#tab_general). OpenOlat then opens the settings of the exam in tabs that the following sections describe.
 
 If the course runs events, you can also turn an event directly into an exam: [Assessment mode from an event](#exam_from_event)
 
-![Tab "Configuration assessment mode" and button "Add assessment mode" marked](assets/assessment_management_create_exam_setting_v3_en.png){ class="shadow lightbox" title="Assessment management page of a course · 2026.10.22" }
+![Segment "Configuration assessment mode" and button "Add assessment mode" marked](assets/assessment_management_create_exam_setting_v3_en.png){ class="shadow lightbox" title="Assessment management page of a course · 2026.10.22" }
 
-In the tab "Configuration assessment mode", you can see all exams that have already been held, are in progress or are planned for a course. For each exam, the list shows title, start, end, status, "Start / End mode", prep time and follow-up, and in the column "For" the participants.
+In the segment "Configuration assessment mode", you can see all exams that have already been held, are in progress or are planned for a course. For each exam, the list shows title, start, end, status, "Start / End mode", prep time and follow-up, and in the column "For" the participants. At first, the filter "Relevant" is active, which hides ended exams. You find these with the filters "End" or "All".
 
 You change the settings of an exam until the exam has ended. OpenOlat locks some fields in the tab "General" earlier: "Start" and "Prep time" as soon as the exam is running, "Title" and "Description" from the follow-up on. Whether and with which configuration the exam requires the Safe Exam Browser, you define in the [tab "Safe Exam Browser"](#tab-safe-exam-browser) as long as the exam has the status "Scheduled".
 
-![List of the assessment modes with filters by status, showing a scheduled exam with the button "Start" and an exam in the follow-up, each with prep time, follow-up and target group](assets/assessment_management_exam_settings_overview_v2_en.png){ class="shadow lightbox" title="Tab Configuration assessment mode · 2026.10.22" }
+![List of the assessment modes with filters by status, showing a scheduled exam with the button "Start" and an exam in the follow-up, each with prep time, follow-up and target group](assets/assessment_management_exam_settings_overview_v2_en.png){ class="shadow lightbox" title="Segment Configuration assessment mode · 2026.10.22" }
 
 You create an assessment mode before the exam. It contains
 
@@ -147,7 +147,7 @@ The choice only applies to this exam. The setting "Safe Exam Browser - Type of u
 - **Custom**: Upload your own SEB-File with "Upload". You create a SEB-File with the Safe Exam Browser itself: on Windows with its configuration tool, on macOS in its settings. OpenOlat reads the settings from the file, calculates the config key and displays the settings read-only. The file must not be encrypted. If it is encrypted or password-protected, OpenOlat reports on upload: "The configuration file cannot be read. Please ensure that the file is not encrypted or password-protected."
 
 !!! tip "Prerequisite"
-    The template selection "System" is only available if at least one active template exists in the System Administration under `Administration > e-Assessment > Assessment management > Tab "Safe Exam Browser configuration"`.
+    The template selection "System" is only available if at least one active template exists in the System Administration under `Administration > e-Assessment > Assessment management > Segment "Safe Exam Browser configuration"`.
 
 **Template type**: Shows whether the template is a "Form" or a "SEB-File". System administrators fill in a form field by field in OpenOlat; a SEB-File they upload. For a form, the button "Create a copy and customise it" appears next to it: it takes the values of the template into a "Customised" configuration that you can change for this exam.
 
@@ -162,7 +162,7 @@ Under the heading "Assessment mode-specific configuration" you find the settings
 
 What the participants see in the window and what they do in each case is described in the section [Messages about the Safe Exam Browser](#seb_dialogs).
 
-Persons with access to the assessment management download the configuration file of the exam in the list of exams in the column "SEB": `Course > Administration > Assessment management > Tab "Configuration assessment mode"`. You send the file to the participants, or the supervision uses it to start the Safe Exam Browser on the exam computers.
+Persons with access to the assessment management download the configuration file of the exam in the list of exams in the column "SEB": `Course > Administration > Assessment management > Segment "Configuration assessment mode"`. You send the file to the participants, or the supervision uses it to start the Safe Exam Browser on the exam computers.
 
 **Information for participants**: A text that the participants see in the window "Current exam", above the button "Go to exam" and below each of the [messages about the Safe Exam Browser](#seb_dialogs). Use it, for example, to tell the participants how to reach the supervision.
 
@@ -285,7 +285,7 @@ If both numbers match, all persons the exam applies to are counted. Before the p
 
 If the option "Apply exam setting for coach" is switched on in the tab "Access", both numbers also count the coaches, although the line says "participants". Owners are not counted. The numbers are the same for everyone who sees the line: coaches who only see the participants of their groups in the assessment tool also see all persons the exam applies to in the line.
 
-After the start, the line reads, for example, "18 of at most 20 participants are currently taking the exam." The first number still contains everyone counted so far: also those who have not yet opened the exam with "Go to exam", those who have already submitted it and those who have logged out again. So the line says who was there, not who is currently writing. How far the individual participants are with the test is shown by the assessment tool at the course element "Test" in the tab "Participants", in the column "Status", for example "Started": [View and assess tests](Course_Element_Test/Test_Results.md#assess)
+After the start, the line reads, for example, "18 of at most 20 participants are currently taking the exam." The first number still contains everyone counted so far: also those who have not yet opened the exam with "Go to exam", those who have already submitted it and those who have logged out again. So the line says who was there, not who is currently writing. How far the individual participants are with the test is shown by the assessment tool at the course element "Test" in the segment "Participants", in the column "Status", for example "Started": [View and assess tests](Course_Element_Test/Test_Results.md#assess)
 
 When the line appears depends on whether you may start the exam ([Who can start and finish an exam manually](#start_stop_rights)):
 
@@ -294,8 +294,10 @@ When the line appears depends on whether you may start the exam ([Who can start 
 
 The same line is also shown in:
 
-* the tab "Assessment mode" of the [course element "Test"](Course_Element_Test/Test_Results.md#assess), if you open the course element in the course itself, for owners and all coaches of the course
-* the info icon in the banner of the exam: persons with access to the assessment tool (owners, coaches and members with the right "Assessment tool") see this banner at the top of the course while the exam is running or in the prep or follow-up time. It shows the status and the title of the exam, the info icon is next to the title. A click on the info icon opens a window with the time period, the prep time and follow-up, and the line. If only one exam is active in the course, the banner also shows persons with the right to start the button "Start exam" and, after the start, "Finish exam".
+* the segment "Assessment mode" of the [course element "Test"](Course_Element_Test/Test_Results.md#assess), if you open the course element in the course itself, for owners and all coaches of the course
+* the banner of the exam, if you click the info icon next to the title of the exam: a window opens with the time period, the prep time and follow-up, and the line.
+
+The banner is at the top of the course while the exam is running or in the prep or follow-up time. Persons with access to the assessment tool see it, i.e. owners, coaches and members with the right "Assessment tool". If only one exam is active in the course, the banner also shows persons with the right to start the button "Start exam" and, after the start, "Finish exam".
 
 
 ### Who can start and finish an exam manually {: #start_stop_rights}
@@ -308,10 +310,10 @@ The buttons "Start exam" and then "Finish exam" in the assessment tool are shown
 * members with the right "Assessment tool"
 * coaches who are selected under "Teacher" in the event of the exam (see [Assessment mode from an event](#exam_from_event))
 
-Members with the right "Assessment tool" and teachers of the event also find the same button in the [course element "Test"](Course_Element_Test/Test_Results.md#assess) in the tab "Assessment mode".
+Members with the right "Assessment tool" and teachers of the event also find the same button in the [course element "Test"](Course_Element_Test/Test_Results.md#assess) in the segment "Assessment mode".
 
 In the assessment management, persons with owner rights and members with the right "Assessment mode" or "Course editor" start and finish the exam with the buttons "Start" and "Finish" in the list of exams:<br>
-`Course > Administration > Assessment management > Tab "Configuration assessment mode"`
+`Course > Administration > Assessment management > Segment "Configuration assessment mode"`
 
 Owners assign the rights in the members management, for all course coaches or specifically for the coaches of a group, for example a group "Supervision":<br>
 `Course > Administration > Members management > Rights`<br>
@@ -342,7 +344,7 @@ If the exam ends manually, the persons who may also start the exam end it ([Who 
 
 - **"Finish exam" in the assessment tool**: in the area "Assessment mode" of the overview, `Course > Administration > Assessment tool`
 - **"Finish exam" in the banner**: in the banner of the running exam at the top of the course
-- **"Finish" in the assessment management**: in the list of exams, `Course > Administration > Assessment management > Tab "Configuration assessment mode"`
+- **"Finish" in the assessment management**: in the list of exams, `Course > Administration > Assessment management > Segment "Configuration assessment mode"`
 
 All three open the same dialog "End the exam", described in the next section.
 

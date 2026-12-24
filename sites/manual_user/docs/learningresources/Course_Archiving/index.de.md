@@ -28,17 +28,20 @@ Löschen Sie einen Kurs, speichert OpenOlat automatisch alle Kursdaten (nicht di
 
 ## Wo finde ich Kursarchiv-Dateien?
 
-In der obersten Button-Zeile des Autorenbereichs finden Sie ganz rechts ein Icon mit 3 Punkten. Darunter finden Sie das Kursarchiv, in dem alle vorhandenen Kursarchiv-Dateien aufgelistet sind und heruntergeladen werden können.
+In der obersten Button-Zeile des Autorenbereichs finden Sie ganz rechts ein Icon mit 3 Punkten. Ein Klick darauf öffnet ein Menü mit dem Eintrag "Kursarchiv". Die Seite "Kursarchiv" listet die Archive Ihrer Kurse auf, und Sie laden sie dort herunter. Jedes Archiv steht nur eine bestimmte Zeit lang bereit (Voreinstellung 10 Tage), danach löscht OpenOlat es.
 
 ![Geöffnetes 3-Punkte-Menü ganz rechts in der obersten Buttonzeile mit dem Eintrag Kursarchiv](../assets/course_archiving_open_v1_de.png){ class="shadow lightbox" title="Oberste Buttonzeile im Autorenbereich" }
 
 !!! info "Wichtig"
 
-    Im Kursarchiv werden alle von Ihnen erstellten Archive aufgelistet. <br>Administrator:innen und Lernressourcenverwalter:innen sehen im Tab "Kursarchive" auch nur die von ihnen selbst erstellten Archive oder Kurse, in denen sie Besitzer:in sind. <br>Im Tab "Kursarchivmanagement" listet OpenOlat Administrator:innen und Lernressourcenverwalter:innen dagegen die Archive aller Autor:innen auf.
+    Welche Archive die Seite "Kursarchiv" zeigt, hängt von Ihrer Rolle ab:
 
-Im Tab "Kursarchive" filtern Sie die Liste mit "Alle Archive", "Gesamtarchive" und "Teilarchive". Zu jedem erstellten Archiv stehen die Buttons "Info", "Kopieren nach", "Löschen" und "Herunterladen" bereit. "Info" zeigt die Metadaten des Archivs. Mit "Kopieren nach" legen Sie eine Kopie der ZIP-Datei in einem Ordner im [File Hub](../../personal_menu/File_Hub.de.md) ab.
+    * **Autor:innen** sehen die Archive der Kurse, in denen sie Besitzer:in sind, auch wenn eine andere Person das Archiv erstellt hat. Archive, die nur für administrative Rollen bestimmt sind, fehlen in ihrer Liste.
+    * **Administrator:innen und Lernressourcenverwalter:innen** sehen über der Liste zwei Schaltflächen nebeneinander, die Segmente "Kursarchive" und "Kursarchivmanagement". Das aktive Segment ist hervorgehoben, ein Klick auf das andere wechselt die Ansicht darunter. "Kursarchive" zeigt die Archive, die sie selbst erstellt haben, und die Archive der Kurse, in denen sie Besitzer:in sind. ["Kursarchivmanagement"](#kursarchivmanagement) zeigt die Archive aller Kurse.
 
-![Alle eigenen Kursarchive auf einen Blick: markierte Tabs Kursarchive und Kursarchivmanagement über der Liste der ZIP-Dateien mit Info, Kopieren nach, Löschen und Herunterladen](../assets/course_archiving_all_v2_de.png){ class="shadow lightbox" title="Seite Kursarchiv im Autorenbereich · 2026.10.23" }
+Die Liste der Kursarchive filtern Sie mit "Alle Archive", "Gesamtarchive" und "Teilarchive". Zu jedem erstellten Archiv stehen die Buttons "Info", "Kopieren nach", "Löschen" und "Herunterladen" bereit. "Info" zeigt die Metadaten des Archivs. Mit "Kopieren nach" legen Sie eine Kopie der ZIP-Datei in einem Ordner im [File Hub](../../personal_menu/File_Hub.de.md) ab.
+
+![Alle eigenen Kursarchive auf einen Blick: markierte Segmente Kursarchive und Kursarchivmanagement über der Liste der ZIP-Dateien mit Info, Kopieren nach, Löschen und Herunterladen](../assets/course_archiving_all_v2_de.png){ class="shadow lightbox" title="Seite Kursarchiv im Autorenbereich · 2026.10.23" }
 
 
 
@@ -89,16 +92,12 @@ Jedes dieser Gesamtarchive enthält wie im Kurs auch die Datei "Mitgliedschaften
 
 ## Kursarchivmanagement
 
-!!! info "Wichtig"
+Administrator:innen und Lernressourcenverwalter:innen verwalten die Archive aller Kurse auf der Seite "Kursarchiv" im Segment "Kursarchivmanagement".
 
-    Dieser Tab ist nur für Administrator:innen und Lernressourcenverwalter:innen verfügbar, nicht für Autor:innen.
+* Die Liste filtern Sie mit den Tabs "Alle", "Gesamtarchive", "Teilarchive", "Laufende Archivierungen" und "Nur für administrative Rollen".
+* Unter dem Icon mit den 3 Punkten am Ende einer Zeile finden Sie "Metadaten anzeigen", "Herunterladen" und "Löschen".
 
-Im Tab "Kursarchivmanagement" sind alle Kursarchive aufgelistet.
-
-* Sie können durch weitere Tabs vorselektiert werden: "Alle", "Gesamtarchive", "Teilarchive", "Laufende Archivierungen" und "Nur für administrative Rollen".
-* Unter dem Icon mit den 3 Punkten am Ende einer Zeile finden Sie "Metadaten anzeigen", "Herunterladen" und "Löschen". Die Kursarchive können hier eine bestimmte Zeit lang heruntergeladen werden (Voreinstellung 10 Tage).
-
-![Archive aller Autor:innen verwalten: markiert sind der Tab Kursarchivmanagement, die Filtertabs und das geöffnete 3-Punkte-Menü einer Zeile mit Metadaten anzeigen, Herunterladen und Löschen](../assets/course_archiving_management_v2_de.png){ class="shadow lightbox" title="Tab Kursarchivmanagement auf der Seite Kursarchiv · 2026.10.23" }
+![Archive aller Autor:innen verwalten: markiert sind das Segment Kursarchivmanagement, die Filtertabs und das geöffnete 3-Punkte-Menü einer Zeile mit Metadaten anzeigen, Herunterladen und Löschen](../assets/course_archiving_management_v2_de.png){ class="shadow lightbox" title="Segment Kursarchivmanagement auf der Seite Kursarchiv · 2026.10.23" }
 
 
 ## Was wird von den einzelnen Elementen archiviert?
@@ -115,7 +114,7 @@ Archivierte Tests werden personalisiert gespeichert und enthalten alle Testergeb
 
 Testergebnisse als PDF-Dateien enthält das Archiv, wenn Sie beim [Erstellen des Archivs](#partial_archive) im Schritt "Einstellungen" des Assistenten bei "Kursbausteine" die Option "Benutzerspezifisch" und beim Kursbaustein Test die Option "Erweitert – mit PDF" wählen. Die Auswahl erscheint nur, wenn in der System-Administration unter `Administration > Externe Werkzeuge > PDF Generator` der [PDF-Dienst](../../../manual_admin/administration/External_Tools_PDF_Generator.de.md) eingeschaltet ist. Die Option "Alle PDF-Dateien in einem Ordner" bietet nur der Export im Kursbaustein Test über den Button "Resultate exportieren". Mehr dazu unter [Testergebnisse archivieren](../Course_Element_Test/Test_Results.de.md#archive) und [Tests exportieren](../Test_export.de.md#pdf_files). [:octicons-tag-16:{ title="ab Release 21.1 (OO-9600)" }](https://track.frentix.com/issue/OO-9600)
 
-![Den Export der Testresultate finden: Kursbaustein Test im Kursmenü, Tab Teilnehmer:innen und Button Resultate exportieren markiert](../assets/test_export_results1_v2_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen im Kursbaustein Test · 2026.10.22" }
+![Den Export der Testresultate finden: Kursbaustein Test im Kursmenü, Segment Teilnehmer:innen und Button Resultate exportieren markiert](../assets/test_export_results1_v2_de.png){ class="shadow lightbox" title="Segment Teilnehmer:innen im Kursbaustein Test · 2026.10.22" }
 
 ### Kursresultate
 

@@ -1,22 +1,48 @@
 # Fragebogen Statistiken {: #survey_statistics}
 
+Wer in einem Kurs Umfragen durchführt, sieht in den Fragebogen Statistiken, wie die Befragten geantwortet haben. Sie werten dort alle Umfragen des Kurses an einem Ort aus, drucken die Ergebnisse oder laden sie herunter.
 
-![Menüeintrag "Fragebogen Statistiken" in der Kurs-Administration mit den Tabs Übersicht, Tabellen, Diagramme und Einzelne Formulare](assets/statistics_survey_v1_de.png){ class="shadow lightbox" }
+Sie öffnen die Fragebogen Statistiken in der Kurs-Administration unter:<br>`Kurs > Administration > Fragebogen Statistiken`
 
+![Menüpunkt Fragebogen Statistiken im geöffneten Menü Administration eines Kurses markiert](assets/statistics_survey_v1_de.png){ class="shadow lightbox" title="Menü Administration eines Kurses" }
 
-Die Fragebogen Statistiken erlauben Ihnen die generelle kursbezogene, anonymisierte statistische Auswertung Ihrer Umfragen. Für jede Umfrage gibt es eine Übersicht, Tabellen, Diagramme, sowie Zugriff auf die einzelnen Fragebogen-Formulare. Ferner ist ein Export der Daten als PDF oder Excel Tabelle sowie ein Ausdruck möglich.
+Der Menüpunkt erscheint, sobald der Kurs einen Kursbaustein "Umfrage" enthält. Enthält der Kurs mehrere Umfragen, wählen Sie links die gewünschte. Die Auswertung einer einzelnen Umfrage öffnen Sie auch direkt im [Kursbaustein "Umfrage"](Course_Element_Survey.de.md#view_survey_results).
 
-In der "Übersicht" geht es um Kennzahlen wie die Anzahl der ausgefüllten Fragebogen-Formulare, Abgabezeitraum und Bearbeitungsdauer. 
+## Eine Umfrage auswerten {: #evaluate_survey}
 
-Im Tab "Tabellen" liegen Auswertungen zu einzelnen Fragen vor. 
+Über der Auswertung stehen vier Schaltflächen nebeneinander, die Segmente "Übersicht", "Tabellen", "Diagramme" und "Einzelne Formulare". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter:
 
-Im Tab "Diagramme" werden die Ergebnisse in Form von Balkendiagrammen visualisiert und die zugehörigen statistischen Daten wie Median, Varianz und Standardabweichung angezeigt. 
+* **Übersicht**: wie viele Personen den Fragebogen ausgefüllt haben, in welchem Zeitraum sie ihn abgegeben haben und wie lange sie dafür brauchten.
+* **Tabellen**: die Antworten zu jeder Frage als Tabelle. Bei Rubriken, also Fragen mit einer Bewertungsskala, kommen Median, Varianz und Standardabweichung dazu.
+* **Diagramme**: die Antworten zu jeder Frage als Diagramm, bei Rubriken mit denselben Kennwerten.
+* **Einzelne Formulare**: jeder ausgefüllte Fragebogen für sich.
 
-Im Tab "Einzelne Formulare" haben Sie Zugriff auf jedes einzelne Fragebogen-Formular. Alle Zugriffe sind anonymisiert.
+Mit "Drucken", "Export PDF" und "Export Excel" über den Segmenten drucken Sie die Auswertung oder laden sie herunter. "Export PDF" erscheint nur, wenn in der System-Administration der [PDF-Dienst](../../manual_admin/administration/External_Tools_PDF_Generator.de.md) eingeschaltet ist.
 
-Zugang zu den Fragebogen Statistiken haben neben den Kursbesitzer:innen auch alle Betreuer:innen des Kurses.
+Ob die Auswertung anonym ist, hängt vom Formular ab. Ohne Angaben zur Person steht statt eines Namens zum Beispiel "Teilnehmer:in 1". Enthält das Formular das Element ["Angaben zur befragten Person"](Form_Elements/index.de.md#form_element_info), zeigt die Auswertung die Angaben, die es erfasst, etwa Vorname, Nachname oder E-Mail.
 
+## Wer die Ergebnisse sieht {: #access}
+
+Den Menüpunkt sehen Besitzer:innen und Betreuer:innen des Kurses, Lernressourcenverwalter:innen, Administrator:innen, Principals, Kursplaner:innen und Klassenlehrer:innen. Weitere Mitglieder sehen ihn, wenn ihnen das Recht "Statistiken" erteilt wurde, siehe [Vergabe zusätzlicher Rechte](Members_management.de.md#additional_rights).
+
+Ob jemand die Ergebnisse einer Umfrage sieht, legen Sie als Besitzer:in je Umfrage mit "Resultate sichtbar für" fest:<br>`Kurs > Administration > Kurseditor > Kursbaustein "Umfrage" > Tab "Umfrage"`
+
+Wer selbst an der Umfrage teilnehmen darf, sieht die Ergebnisse erst, nachdem er oder sie den Fragebogen ausgefüllt hat.
+
+Zeigt OpenOlat statt der Ergebnisse die Meldung, dass Sie keinen Zugang zu den Statistiken dieser Umfrage haben, füllen Sie zuerst den Fragebogen aus oder bitten Sie die Besitzer:innen des Kurses um die Freigabe.
 
 [Zum Seitenanfang ^](#survey_statistics)
 
+---
 
+## Weiterführende Informationen {: #further_information}
+
+[Kursbaustein "Umfrage" >](Course_Element_Survey.de.md)<br>
+[Externe Werkzeuge: PDF Generator >](../../manual_admin/administration/External_Tools_PDF_Generator.de.md)<br>
+[Formular-Elemente >](Form_Elements/index.de.md)<br>
+[Mitgliederverwaltung >](Members_management.de.md)<br>
+[Teststatistiken >](Statistics_Test.de.md)<br>
+[Kursstatistiken >](Statistics_Course.de.md)<br>
+[Kurs-Administration: Archivierung & Reports >](Course_Archiving/index.de.md)
+
+[Zum Seitenanfang ^](#survey_statistics)

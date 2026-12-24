@@ -114,11 +114,11 @@ Die Ergebnisse eines Tests erhalten Sie auf zwei Wegen: Die Teststatistiken zeig
 
 ### Teststatistiken
 
-Wer wissen will, wie ein Test ausgefallen ist, sieht in den Teststatistiken die Kennzahlen des ganzen Tests und jeder einzelnen Frage. Für einen einzelnen Test verwenden Sie den Button "Teststatistiken" im Kursbaustein "Test". Der Button steht Betreuer:innen und Besitzer:innen zur Verfügung. Sie finden ihn unter:<br>`Kurs > Kursbaustein "Test" > Tab "Teilnehmer:innen" > Button "Teststatistiken"`
+Wer wissen will, wie ein Test ausgefallen ist, sieht in den Teststatistiken die Kennzahlen des ganzen Tests und jeder einzelnen Frage. Für einen einzelnen Test verwenden Sie den Button "Teststatistiken" im Kursbaustein "Test". Der Button steht Betreuer:innen und Besitzer:innen zur Verfügung. Sie finden ihn unter:<br>`Kurs > Kursbaustein "Test" > Segment "Teilnehmer:innen" > Button "Teststatistiken"`
 
 Die Auswertung aller Tests des Kurses finden Sie unter `Kurs > Administration > Teststatistiken`, siehe [Teststatistiken](Statistics_Test.de.md).
 
-![Den Button Teststatistiken finden: Kursbaustein Test im Kursmenü, Tab Teilnehmer:innen und Button Teststatistiken markiert](assets/test_export_statistics1_v2_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen des Kursbausteins Test · 2026.10.07" }
+![Den Button Teststatistiken finden: Kursbaustein Test im Kursmenü, Segment Teilnehmer:innen und Button Teststatistiken markiert](assets/test_export_statistics1_v2_de.png){ class="shadow lightbox" title="Segment Teilnehmer:innen des Kursbausteins Test · 2026.10.07" }
 
 Mit "Drucken" drucken Sie die Statistiken aus oder speichern sie über den Druckdialog als PDF-Datei. Mit "Rohdaten herunterladen" erhalten Sie die Rohdaten als Excel-Datei. Klappen Sie links die Sektionen des Tests auf, sehen Sie die detaillierte Statistik jeder einzelnen Frage.
 
@@ -127,9 +127,9 @@ Mit "Drucken" drucken Sie die Statistiken aus oder speichern sie über den Druck
 
 ### Testresultate der Teilnehmenden [:octicons-tag-16:{ title="ab Release 16.2 (OO-5974)" }](https://track.frentix.com/issue/OO-5974)
 
-Wer die Resultate eines Tests auswerten, ausdrucken oder archivieren will, erhält mit dem Button "Resultate exportieren" eine zip-Datei mit sämtlichen Testresultaten aller Teilnehmenden im ausgewählten Kursbaustein. Der Button steht Betreuer:innen und Besitzer:innen zur Verfügung. Sie finden ihn unter:<br>`Kurs > Kursbaustein "Test" > Tab "Teilnehmer:innen" > Button "Resultate exportieren"`
+Wer die Resultate eines Tests auswerten, ausdrucken oder archivieren will, erhält mit dem Button "Resultate exportieren" eine zip-Datei mit sämtlichen Testresultaten aller Teilnehmenden im ausgewählten Kursbaustein. Der Button steht Betreuer:innen und Besitzer:innen zur Verfügung. Sie finden ihn unter:<br>`Kurs > Kursbaustein "Test" > Segment "Teilnehmer:innen" > Button "Resultate exportieren"`
 
-![Den Export der Testresultate finden: Kursbaustein Test im Kursmenü, Tab Teilnehmer:innen und Button Resultate exportieren markiert](assets/test_export_results1_v2_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen des Kursbausteins Test · 2026.10.22" }
+![Den Export der Testresultate finden: Kursbaustein Test im Kursmenü, Segment Teilnehmer:innen und Button Resultate exportieren markiert](assets/test_export_results1_v2_de.png){ class="shadow lightbox" title="Segment Teilnehmer:innen des Kursbausteins Test · 2026.10.22" }
 
 Haben Sie in der Liste einzelne Teilnehmende ausgewählt, umfasst der Export nur deren Resultate.
 

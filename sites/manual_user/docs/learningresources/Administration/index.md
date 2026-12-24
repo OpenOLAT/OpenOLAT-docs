@@ -84,7 +84,7 @@ If you are looking for a menu item, the overview tells you in one sentence what 
 |---|---|
 | [Course statistics](../Statistics_Course.md) | Evaluate the access to the course. Coaches and other members need the right "Statistics" for this. |
 | [Test statistics](../Statistics_Test.md) | Evaluate the tests of the course anonymously. The menu item appears as soon as the course contains a "Test" course element. Coaches see it without an additional right. |
-| [Survey statistics](../Statistics_Survey.md) | Evaluate the surveys of the course anonymously. The menu item appears as soon as the course contains a "Survey" course element. Coaches see it without an additional right. |
+| [Survey statistics](../Statistics_Survey.md) | Evaluate the surveys of the course. The menu item appears as soon as the course contains a "Survey" course element. Coaches see it without an additional right. |
 | [Archiving & Reporting](../Course_Archiving/index.md) | Secure the data of the course as a complete archive or a partial archive and download reports, for example the course results and the memberships. |
 | [Offer types](../Offer_Types.md) | View the booking orders, that is who booked the course via which offer. An offer defines how persons book the course in the catalog, for example "Freely available" or with "Access code". You create offers in the course settings in the [tab "Share"](../Course_Settings_Share/index.md). |
 | [Copy](../Course_Copy.md) | Copy the course with structure, folder contents, HTML pages and group names. User data such as forum posts and group members stay in the original. |

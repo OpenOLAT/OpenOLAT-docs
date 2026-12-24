@@ -2,7 +2,7 @@
 
 !!! note "Hinweis"
 
-    Die Konfiguration des Prüfungsmodus finden Sie in der Prüfungsverwaltung des Kurses: `Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungsmodus"`.
+    Die Konfiguration des Prüfungsmodus finden Sie in der Prüfungsverwaltung des Kurses: `Kurs > Administration > Prüfungsverwaltung > Segment "Konfiguration Prüfungsmodus"`.
 
 
 ## Was versteht man unter "Prüfungsmodus"? [:octicons-tag-16:{ title="ab Release 10.2 (OO-1349)" }](https://track.frentix.com/issue/OO-1349)
@@ -21,19 +21,19 @@ Der Prüfungsmodus wirkt nur in OpenOlat. Den Computer selbst sperrt der Safe Ex
 Einen Prüfungsmodus erstellen und konfigurieren Sie in der Prüfungsverwaltung des Kurses:
 
 1. Öffnen Sie den Kurs, in dem die Prüfung stattfindet.
-2. Wählen Sie `Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungsmodus"`.
+2. Wählen Sie `Kurs > Administration > Prüfungsverwaltung > Segment "Konfiguration Prüfungsmodus"`.
 3. Klicken Sie auf "Prüfungsmodus hinzufügen".
 4. Füllen Sie im Dialog "Prüfungsmodus erstellen" Titel, Beginn, Ende, Vorlaufzeit, Nachlaufzeit und Art des Beginns/Endes aus und klicken Sie auf "Erstellen". Was die Felder bedeuten, beschreibt der Abschnitt [Tab "Allgemein"](#tab_general). OpenOlat öffnet danach die Einstellungen der Prüfung in Tabs, die die folgenden Abschnitte beschreiben.
 
 Führt der Kurs Termine, machen Sie einen Termin auch direkt zur Prüfung: [Prüfungsmodus aus einem Termin](#exam_from_event)
 
-![Tab "Konfiguration Prüfungsmodus" und Button "Prüfungsmodus hinzufügen" markiert](assets/assessment_management_create_exam_setting_v3_de.png){ class="shadow lightbox" title="Seite Prüfungsverwaltung im Kurs · 2026.10.22" }
+![Segment "Konfiguration Prüfungsmodus" und Button "Prüfungsmodus hinzufügen" markiert](assets/assessment_management_create_exam_setting_v3_de.png){ class="shadow lightbox" title="Seite Prüfungsverwaltung im Kurs · 2026.10.22" }
 
-Im Tab "Konfiguration Prüfungsmodus" sehen Sie alle für einen Kurs bereits abgehaltenen, laufenden oder geplanten Prüfungen. Die Liste zeigt je Prüfung Titel, Beginn, Ende, Status, "Art des Beginns/Endes", Vorlauf und Nachlauf, in der Spalte "Für" die Teilnehmenden.
+Im Segment "Konfiguration Prüfungsmodus" sehen Sie alle für einen Kurs bereits abgehaltenen, laufenden oder geplanten Prüfungen. Die Liste zeigt je Prüfung Titel, Beginn, Ende, Status, "Art des Beginns/Endes", Vorlauf und Nachlauf, in der Spalte "Für" die Teilnehmenden. Zuerst ist der Filter "Relevant" aktiv, der beendete Prüfungen ausblendet. Diese finden Sie mit den Filtern "Beendet" oder "Alle".
 
 Die Einstellungen einer Prüfung ändern Sie, bis die Prüfung beendet ist. Einzelne Felder im Tab "Allgemein" sperrt OpenOlat früher: "Beginn" und "Vorlaufzeit", sobald die Prüfung läuft, "Titel" und "Beschreibung" ab der Nachlaufzeit. Ob und mit welcher Konfiguration die Prüfung den Safe Exam Browser verlangt, legen Sie im [Tab "Safe Exam Browser"](#tab-safe-exam-browser) fest, solange die Prüfung den Status "Geplant" hat.
 
-![Liste der Prüfungsmodi mit Filtern nach Status, darin eine geplante Prüfung mit dem Button "Starten" und eine Prüfung in der Nachlaufzeit, je mit Vorlauf, Nachlauf und Zielgruppe](assets/assessment_management_exam_settings_overview_v3_de.png){ class="shadow lightbox" title="Tab Konfiguration Prüfungsmodus · 2026.10.22" }
+![Liste der Prüfungsmodi mit Filtern nach Status, darin eine geplante Prüfung mit dem Button "Starten" und eine Prüfung in der Nachlaufzeit, je mit Vorlauf, Nachlauf und Zielgruppe](assets/assessment_management_exam_settings_overview_v3_de.png){ class="shadow lightbox" title="Segment Konfiguration Prüfungsmodus · 2026.10.22" }
 
 Sie erstellen einen Prüfungsmodus vor der Prüfung. Er enthält
 
@@ -148,7 +148,7 @@ Die Wahl gilt nur für diese Prüfung. Die Einstellung "Safe Exam Browser - Art 
 - **Eigenes**: Laden Sie mit "Hochladen" eine eigene SEB-Datei hoch. Eine SEB-Datei erstellen Sie mit dem Safe Exam Browser selbst: unter Windows mit seinem Konfigurationswerkzeug, unter macOS in seinen Einstellungen. OpenOlat liest die Einstellungen aus der Datei, berechnet den Konfigurationsschlüssel und zeigt die Einstellungen schreibgeschützt an. Die Datei darf nicht verschlüsselt sein. Ist sie verschlüsselt oder mit einem Passwort geschützt, meldet OpenOlat beim Hochladen: "Die Konfigurationsdatei kann nicht gelesen werden. Bitte stellen Sie sicher, dass die Datei nicht verschlüsselt oder passwortgeschützt ist."
 
 !!! tip "Voraussetzung"
-    Die Vorlagenauswahl "System" steht nur zur Verfügung, wenn in der System-Administration unter `Administration > e-Assessment > Prüfungsverwaltung > Tab "Safe-Exam-Browser-Konfiguration"` mindestens eine aktive Vorlage angelegt ist.
+    Die Vorlagenauswahl "System" steht nur zur Verfügung, wenn in der System-Administration unter `Administration > e-Assessment > Prüfungsverwaltung > Segment "Safe-Exam-Browser-Konfiguration"` mindestens eine aktive Vorlage angelegt ist.
 
 **Vorlage Typ**: Zeigt, ob die Vorlage ein "Formular" oder eine "SEB-Datei" ist. Ein Formular haben Systemadministrator:innen in OpenOlat Feld für Feld ausgefüllt, eine SEB-Datei haben sie hochgeladen. Bei einem Formular steht daneben der Button "Kopie erstellen und anpassen": Er übernimmt die Werte der Vorlage in eine Konfiguration "Benutzerdefiniert", die Sie für diese Prüfung ändern können.
 
@@ -163,7 +163,7 @@ Unter der Überschrift "Prüfungsmodus-spezifische Konfiguration" stehen die Ein
 
 Was die Teilnehmenden im Fenster sehen und jeweils tun, beschreibt der Abschnitt [Hinweise zum Safe Exam Browser](#seb_dialogs).
 
-Die Konfigurationsdatei der Prüfung laden Personen mit Zugriff auf die Prüfungsverwaltung in der Liste der Prüfungen in der Spalte "SEB" herunter: `Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungsmodus"`. Sie schicken die Datei den Teilnehmenden, oder die Aufsicht startet damit den Safe Exam Browser auf den Prüfungsrechnern.
+Die Konfigurationsdatei der Prüfung laden Personen mit Zugriff auf die Prüfungsverwaltung in der Liste der Prüfungen in der Spalte "SEB" herunter: `Kurs > Administration > Prüfungsverwaltung > Segment "Konfiguration Prüfungsmodus"`. Sie schicken die Datei den Teilnehmenden, oder die Aufsicht startet damit den Safe Exam Browser auf den Prüfungsrechnern.
 
 **Hinweis für Teilnehmende**: Ein Text, den die Teilnehmenden im Fenster "Aktuelle Prüfung" sehen, über dem Button "Zur Prüfung" und unter jedem der [Hinweise zum Safe Exam Browser](#seb_dialogs). Schreiben Sie hier zum Beispiel, wie die Teilnehmenden die Aufsicht erreichen.
 
@@ -286,7 +286,7 @@ Stimmen beide Zahlen überein, sind alle Personen gezählt, für die die Prüfun
 
 Ist im Tab "Zugang" die Option "Prüfungskonfiguration auch bei Betreuenden anwenden" eingeschaltet, zählen beide Zahlen auch die Betreuer:innen mit, obwohl die Zeile "Teilnehmer:innen" sagt. Besitzer:innen zählen nicht mit. Die Zahlen sind für alle gleich, die die Zeile sehen: Auch Betreuer:innen, die im Bewertungswerkzeug nur die Teilnehmenden ihrer Gruppen sehen, sehen in der Zeile alle Personen, für die die Prüfung gilt.
 
-Nach dem Start lautet die Zeile zum Beispiel "18 von maximal 20 Teilnehmer:innen nehmen aktuell an der Prüfung teil." Die erste Zahl enthält weiterhin alle, die bisher gezählt wurden: auch wer die Prüfung noch nicht mit "Zur Prüfung" geöffnet hat, wer sie schon abgegeben hat und wer sich wieder abgemeldet hat. Die Zeile sagt also, wer da war, nicht wer gerade schreibt. Wie weit die einzelnen Teilnehmenden mit dem Test sind, zeigt das Bewertungswerkzeug beim Kursbaustein "Test" im Tab "Teilnehmer:innen", in der Spalte "Status", zum Beispiel "Gestartet": [Tests einsehen und bewerten](Course_Element_Test/Test_Results.de.md#assess)
+Nach dem Start lautet die Zeile zum Beispiel "18 von maximal 20 Teilnehmer:innen nehmen aktuell an der Prüfung teil." Die erste Zahl enthält weiterhin alle, die bisher gezählt wurden: auch wer die Prüfung noch nicht mit "Zur Prüfung" geöffnet hat, wer sie schon abgegeben hat und wer sich wieder abgemeldet hat. Die Zeile sagt also, wer da war, nicht wer gerade schreibt. Wie weit die einzelnen Teilnehmenden mit dem Test sind, zeigt das Bewertungswerkzeug beim Kursbaustein "Test" im Segment "Teilnehmer:innen", in der Spalte "Status", zum Beispiel "Gestartet": [Tests einsehen und bewerten](Course_Element_Test/Test_Results.de.md#assess)
 
 Wann die Zeile erscheint, hängt davon ab, ob Sie die Prüfung starten dürfen ([Wer eine Prüfung manuell starten und beenden kann](#start_stop_rights)):
 
@@ -295,8 +295,10 @@ Wann die Zeile erscheint, hängt davon ab, ob Sie die Prüfung starten dürfen (
 
 Dieselbe Zeile zeigen auch:
 
-* der Tab "Prüfungsmodus" im [Kursbaustein "Test"](Course_Element_Test/Test_Results.de.md#assess), wenn Sie den Kursbaustein im Kurs selbst öffnen, für Besitzer:innen und alle Betreuer:innen des Kurses
-* das Info-Symbol im Banner der Prüfung: Personen mit Zugriff auf das Bewertungswerkzeug (Besitzer:innen, Betreuer:innen und Mitglieder mit dem Recht "Bewertungs-Werkzeug") sehen dieses Banner oben im Kurs, solange die Prüfung läuft oder in der Vor- oder Nachlaufzeit ist. Es nennt den Status und den Titel der Prüfung, das Info-Symbol steht neben dem Titel. Ein Klick auf das Info-Symbol öffnet ein Fenster mit Zeitraum, Vor- und Nachlaufzeit und der Zeile. Ist im Kurs nur eine Prüfung aktiv, zeigt das Banner Personen mit dem Recht zum Starten auch den Button "Prüfung starten" und nach dem Start "Prüfung beenden".
+* das Segment "Prüfungsmodus" im [Kursbaustein "Test"](Course_Element_Test/Test_Results.de.md#assess), wenn Sie den Kursbaustein im Kurs selbst öffnen, für Besitzer:innen und alle Betreuer:innen des Kurses
+* das Banner der Prüfung, wenn Sie auf das Info-Symbol neben dem Titel der Prüfung klicken: Es öffnet sich ein Fenster mit Zeitraum, Vor- und Nachlaufzeit und der Zeile.
+
+Das Banner steht oben im Kurs, solange die Prüfung läuft oder in der Vor- oder Nachlaufzeit ist. Personen mit Zugriff auf das Bewertungswerkzeug sehen es, also Besitzer:innen, Betreuer:innen und Mitglieder mit dem Recht "Bewertungs-Werkzeug". Ist im Kurs nur eine Prüfung aktiv, zeigt das Banner Personen mit dem Recht zum Starten auch den Button "Prüfung starten" und nach dem Start "Prüfung beenden".
 
 
 ### Wer eine Prüfung manuell starten und beenden kann {: #start_stop_rights}
@@ -309,10 +311,10 @@ Den Button "Prüfung starten" und danach "Prüfung beenden" sehen im Bewertungsw
 * Mitglieder mit dem Recht "Bewertungs-Werkzeug"
 * Betreuer:innen, die im Termin der Prüfung unter "Dozent:innen" ausgewählt sind (siehe [Prüfungsmodus aus einem Termin](#exam_from_event))
 
-Mitglieder mit dem Recht "Bewertungs-Werkzeug" und Dozent:innen des Termins finden denselben Button auch im [Kursbaustein "Test"](Course_Element_Test/Test_Results.de.md#assess) im Tab "Prüfungsmodus".
+Mitglieder mit dem Recht "Bewertungs-Werkzeug" und Dozent:innen des Termins finden denselben Button auch im [Kursbaustein "Test"](Course_Element_Test/Test_Results.de.md#assess) im Segment "Prüfungsmodus".
 
 In der Prüfungsverwaltung starten und beenden Personen mit Besitzerrechten und Mitglieder mit dem Recht "Prüfungsmodus" oder "Kurseditor" die Prüfung, mit den Buttons "Starten" und "Beenden" in der Liste der Prüfungen:<br>
-`Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungsmodus"`
+`Kurs > Administration > Prüfungsverwaltung > Segment "Konfiguration Prüfungsmodus"`
 
 Die Rechte vergeben Besitzer:innen in der Mitgliederverwaltung, für alle Kursbetreuer:innen oder gezielt für die Betreuer:innen einer Gruppe, zum Beispiel einer Gruppe "Aufsicht":<br>
 `Kurs > Administration > Mitgliederverwaltung > Rechte`<br>
@@ -342,7 +344,7 @@ Endet die Prüfung manuell, beenden sie die Personen, die die Prüfung auch star
 
 - **"Prüfung beenden" im Bewertungswerkzeug**: im Bereich "Prüfungsmodus" der Übersicht, `Kurs > Administration > Bewertungswerkzeug`
 - **"Prüfung beenden" im Banner**: im Banner der laufenden Prüfung oben im Kurs
-- **"Beenden" in der Prüfungsverwaltung**: in der Liste der Prüfungen, `Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungsmodus"`
+- **"Beenden" in der Prüfungsverwaltung**: in der Liste der Prüfungen, `Kurs > Administration > Prüfungsverwaltung > Segment "Konfiguration Prüfungsmodus"`
 
 Alle drei öffnen denselben Dialog "Prüfung beenden", den der nächste Abschnitt beschreibt.
 
