@@ -26,16 +26,18 @@ The tab then shows the details of the test, for example question types, achievab
 
 ![The embedded test with question types, score and cut value; with Replace you select a different test](assets/course_element_self_test_config_v1_en.png){ class="shadow lightbox" title="Course editor, self-test, tab Self-test configuration · 2026.12.24" }
 
+If points should count towards the [course assessment](Course_Settings_Assessment/index.md), use the course element ["Test"](Course_Element_Test/index.md). The points of the self-test serve self-assessment only, even if the toggle "Include in course assessment" is switched on in learning path courses.
+
 Further down in the tab, under "Report", you define what participants see after submission:
 
 * **Directly after submission**: By default, OpenOlat shows the results, controlled with "Show results after test has been submitted".
-* **Later on the start page of the self-test**: "Show assessment on test homepage" displays the results there, "Show performance summary on test homepage" a summary with score and status.
+* **Later on the start page of the self-test**, when participants open the course element again: "Show assessment on test homepage" displays the results there, "Show performance summary on test homepage" a summary with score and status.
 
 If the test has a cut value, results and performance summary show the success status "Passed" or "Not passed".
 
-The results serve the participants for self-assessment. Coaches and course owners see them only anonymised: you export the data via the [archiving](Course_Archiving/index.md) of the course.
+Coaches and course owners receive the results anonymised when they export the data via the [archiving](Course_Archiving/index.md) of the course.
 
-The other tabs correspond to those of the course element ["Test"](Course_Element_Test/index.md) and are described under [Set up a test](Course_Element_Test/Test_Setup.md). How you limit the attempts is described there for the tab "Options". The tabs "HighScore", "Reminders" and "Badges" belong only to the course element "Test".
+The other tabs correspond to those of the course element "Test". The page [Set up a test](Course_Element_Test/Test_Setup.md) describes them and shows for the tab "Options" how you limit the attempts. You find the tabs "HighScore", "Reminders" and "Badges" in the course element "Test".
 
 ## Create and use tests {: #create_and_use_tests}
 
@@ -49,9 +51,10 @@ A more extensive alternative to the self-test is the [course element "Practice"]
 
 **Mentioned on this page**<br>
 [Assessment >](Course_Elements/Assessment/index.md)<br>
+[Course Settings - Tab Assessment >](Course_Settings_Assessment/index.md)<br>
 [Course Element "Test" >](Course_Element_Test/index.md)<br>
-[Set up a test >](Course_Element_Test/Test_Setup.md)<br>
 [Course Administration: Archiving & Reporting >](Course_Archiving/index.md)<br>
+[Set up a test >](Course_Element_Test/Test_Setup.md)<br>
 [How do I proceed when I create a test? >](../../manual_how-to/test_creation_procedure/test_creation_procedure.md)<br>
 [Configure tests >](../learningresources/Configure_tests.md)<br>
 [Tests at course level >](../learningresources/Tests_at_course_level.md)<br>

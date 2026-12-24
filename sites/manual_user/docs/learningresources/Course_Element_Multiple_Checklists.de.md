@@ -53,17 +53,24 @@ In herkömmlichen Kursen legen Sie hier zusätzlich fest, ob der Kursbaustein "S
 
 ## Was der Assistent anlegt {: #result}
 
-Der Assistent hängt einen Kursbaustein "Struktur" ans Ende des Kurses und legt die Checklisten darunter an. [Verschieben](Deleting_Moving_and_Copying_Course_Elements.de.md) Sie den Kursbaustein "Struktur" danach an die gewünschte Stelle im Kursmenü; die Checklisten wandern mit. Jede Checkliste können Sie anschliessend einzeln bearbeiten, etwa den Titel oder das Abgabedatum. Was die Einstellungen bewirken und wie Sie Checklisten bewerten, steht unter [Kursbaustein "Checkliste"](Course_Element_Checklist.de.md). Teilnehmende sehen die neuen Kursbausteine, sobald Sie den Kurs [publizieren](Using_additional_Course_Editor_Tools.de.md#publish).
+Der Assistent hängt einen Kursbaustein "Struktur" ans Ende des Kurses und legt die Checklisten darunter an. [Verschieben](Deleting_Moving_and_Copying_Course_Elements.de.md) Sie den Kursbaustein "Struktur" danach an die gewünschte Stelle im Kursmenü; die Checklisten wandern mit. Jede Checkliste können Sie anschliessend einzeln bearbeiten, etwa den Titel oder das Abgabedatum. Was die Einstellungen bewirken und wie Sie Checklisten bewerten, steht unter [Kursbaustein "Checkliste"](Course_Element_Checklist.de.md).
+
+In Lernpfadkursen legt das [Erledigungskriterium](Learning_path_course_Course_editor.de.md#completion_criterion) fest, wann eine Checkliste als erledigt gilt. Bei jeder neuen Checkliste ist "Bestanden" gewählt. Dieses Kriterium setzt voraus, dass die Checkliste "Bestanden / Nicht bestanden" ausgibt.
+
+Haben Sie "Bestanden / Nicht bestanden ausgeben" im Assistenten ausgeschaltet, passen Sie jede Checkliste vor dem Publizieren an: Wählen Sie die Checkliste im Kurseditor und im Tab "Lernpfad" ein anderes Erledigungskriterium, zum Beispiel "Alle Checkboxen als erledigt markiert". Erst mit einem passenden Kriterium lässt OpenOlat die Checkliste publizieren.
+
+Teilnehmende sehen die neuen Kursbausteine, sobald Sie den Kurs [publizieren](Using_additional_Course_Editor_Tools.de.md#publish).
 
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
 [Wissensüberprüfung >](Course_Elements/Assessment/index.de.md)<br>
 [Kursbaustein "Checkliste" >](Course_Element_Checklist.de.md)<br>
+[Kursbaustein "Struktur" >](Course_Element_Structure.de.md)<br>
 [Mitgliederverwaltung >](../learningresources/Members_management.de.md)<br>
 [Kursbausteine im Kurseditor >](General_Configuration_of_Course_Elements.de.md)<br>
-[Kursbaustein "Struktur" >](Course_Element_Structure.de.md)<br>
 [Löschen, Verschieben und Kopieren von Kursbausteinen >](Deleting_Moving_and_Copying_Course_Elements.de.md)<br>
+[Lernpfadkurs - Kurseditor >](Learning_path_course_Course_editor.de.md)<br>
 [Kurseditorwerkzeuge >](Using_additional_Course_Editor_Tools.de.md)
 
 **Weiterführend**<br>

@@ -30,6 +30,10 @@ Brauchen Sie dieselbe Checkliste mehrmals, etwa für verschiedene Termine, legen
 
 Mit dem Kursbaustein "Checkliste" fügen Sie eine Checkliste in Ihren Kurs ein. Pro Kursbaustein erstellen Sie eine Checkliste mit so vielen Checkboxen wie Sie benötigen. Erstellen Sie die einzelnen Checkboxen der Liste im Kurseditor im Tab "Checkboxen" über die Schaltfläche "Checkbox hinzufügen". Den Checkboxen können auch Punkte zugeordnet und Dateien zum Download hinzugefügt werden. Ob ein Abgabedatum gilt und wie Sie bewerten, legen Sie im [Tab "Konfiguration"](#tab_configuration) fest.
 
+In Lernpfadkursen legt das [Erledigungskriterium](Learning_path_course_Course_editor.de.md#completion_criterion) fest, wann die Checkliste als erledigt gilt. Bei einer neuen Checkliste ist "Bestanden" gewählt. Dieses Kriterium setzt voraus, dass die Checkliste "Bestanden / Nicht bestanden" ausgibt.
+
+Ist ["Bestanden / Nicht bestanden ausgeben"](#display_passed) ausgeschaltet, wählen Sie im Tab "Lernpfad" ein anderes Erledigungskriterium, zum Beispiel "Alle Checkboxen als erledigt markiert". Erst mit einem passenden Kriterium lässt OpenOlat die Checkliste publizieren.
+
 ## Tab Konfiguration [:octicons-tag-16:{ title="ab Release 17.0 (OO-6458)" }](https://track.frentix.com/issue/OO-6458){:target="_blank"} {: #tab_configuration}
 
 In diesem Tab bestimmen Sie, ob ein Abgabedatum für die Checkliste wirksam sein soll und ob und wie die Teilnehmenden bewertet werden. Je nach gewählten Einstellungen stehen Ihnen unterschiedliche Bewertungsoptionen zur Verfügung. Später bewerten Sie entweder im Kurs bei geschlossenem Kurseditor oder im [Bewertungswerkzeug](../learningresources/Assessment_of_course_modules.de.md) des Kurses.
@@ -174,6 +178,7 @@ Wie Sie ihn nutzen und was er anlegt, steht unter [Assistent "Mehrere Checkliste
 **Auf dieser Seite erwähnt**<br>
 [Wissensüberprüfung >](Course_Elements/Assessment/index.de.md)<br>
 [Assistent "Mehrere Checklisten" >](Course_Element_Multiple_Checklists.de.md)<br>
+[Lernpfadkurs - Kurseditor >](Learning_path_course_Course_editor.de.md)<br>
 [Bewertung von Kursbausteinen >](../learningresources/Assessment_of_course_modules.de.md)<br>
 [Kursbausteine im Überblick >](Course_Elements/index.de.md)<br>
 [Einstufung/Noten >](../learningresources/Assessment_translate_points_in_grades.de.md)<br>

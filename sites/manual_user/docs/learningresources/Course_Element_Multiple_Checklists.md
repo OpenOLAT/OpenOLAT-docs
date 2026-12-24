@@ -53,17 +53,24 @@ In conventional courses, you also define here whether the course element "Struct
 
 ## What the wizard creates {: #result}
 
-The wizard appends a course element "Structure" to the end of the course and creates the checklists below it. Then [move](Deleting_Moving_and_Copying_Course_Elements.md) the course element "Structure" to the desired place in the course menu; the checklists move with it. You can then edit each checklist individually, for example its title or deadline. What the settings do and how you assess checklists is described under [Course element "Check list"](Course_Element_Checklist.md). Participants see the new course elements as soon as you [publish](Using_additional_Course_Editor_Tools.md#publish) the course.
+The wizard appends a course element "Structure" to the end of the course and creates the checklists below it. Then [move](Deleting_Moving_and_Copying_Course_Elements.md) the course element "Structure" to the desired place in the course menu; the checklists move with it. You can then edit each checklist individually, for example its title or deadline. What the settings do and how you assess checklists is described under [Course element "Check list"](Course_Element_Checklist.md).
+
+In learning path courses, the [completion criterion](Learning_path_course_Course_editor.md#completion_criterion) defines when a checklist counts as done. For each new checklist, "Passed" is selected. This criterion requires that the checklist displays "Passed / Not passed".
+
+If you have switched off "Display passed / not passed" in the wizard, adjust each checklist before publishing: select the checklist in the course editor and a different completion criterion in the tab "Learning path", for example "All checkboxes marked as completed". OpenOlat publishes the checklist only with a suitable criterion.
+
+Participants see the new course elements as soon as you [publish](Using_additional_Course_Editor_Tools.md#publish) the course.
 
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
 [Assessment >](Course_Elements/Assessment/index.md)<br>
 [Course Element "Check list" >](Course_Element_Checklist.md)<br>
+[Course Element "Structure" >](Course_Element_Structure.md)<br>
 [Members management >](../learningresources/Members_management.md)<br>
 [Course elements in the Course editor >](General_Configuration_of_Course_Elements.md)<br>
-[Course Element "Structure" >](Course_Element_Structure.md)<br>
 [Deleting, Moving and Copying Course Elements >](Deleting_Moving_and_Copying_Course_Elements.md)<br>
+[Learning path course - Course editor >](Learning_path_course_Course_editor.md)<br>
 [Course editor tools >](Using_additional_Course_Editor_Tools.md)
 
 **Further reading**<br>

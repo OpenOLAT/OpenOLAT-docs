@@ -30,6 +30,10 @@ If you need the same checklist several times, for example for different dates, c
 
 By means of the course element "Check list" you add a checklist to your course. For each course element, create a checklist with as many checkboxes as needed. Create individual checkboxes in the course editor in the tab "Checkboxes" via the button "Add checkbox". You can also assign points to the checkboxes and add files for download. Whether a deadline applies and how you assess, you define in the [tab "Configuration"](#tab_configuration).
 
+In learning path courses, the [completion criterion](Learning_path_course_Course_editor.md#completion_criterion) defines when the checklist counts as done. For a new checklist, "Passed" is selected. This criterion requires that the checklist displays "Passed / Not passed".
+
+If ["Display passed / not passed"](#display_passed) is switched off, select a different completion criterion in the tab "Learning path", for example "All checkboxes marked as completed". OpenOlat publishes the checklist only with a suitable criterion.
+
 ## Tab Configuration [:octicons-tag-16:{ title="from Release 17.0 (OO-6458)" }](https://track.frentix.com/issue/OO-6458){:target="_blank"} {: #tab_configuration}
 
 In this tab, you determine whether a deadline should be effective for the checklist and if and how participants are assessed. Depending on the selected settings, you have different assessment options at your disposal. Later, you assess either in the course with the course editor closed or in the [Assessment tool](../learningresources/Assessment_of_course_modules.md) of the course.
@@ -175,6 +179,7 @@ How to use it and what it creates is described under [Wizard "Multiple checklist
 **Mentioned on this page**<br>
 [Assessment >](Course_Elements/Assessment/index.md)<br>
 [Wizard "Multiple checklists" >](Course_Element_Multiple_Checklists.md)<br>
+[Learning path course - Course editor >](Learning_path_course_Course_editor.md)<br>
 [Assessment of course modules >](../learningresources/Assessment_of_course_modules.md)<br>
 [Course elements at a glance >](Course_Elements/index.md)<br>
 [Levels/Grading >](../learningresources/Assessment_translate_points_in_grades.md)<br>

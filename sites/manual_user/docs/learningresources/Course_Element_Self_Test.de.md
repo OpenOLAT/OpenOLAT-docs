@@ -26,16 +26,18 @@ Danach zeigt der Tab die Angaben zum Test, zum Beispiel Fragetypen, erreichbare 
 
 ![Der eingebundene Test mit Fragetypen, Punkten und Punkteschwelle; über Ersetzen wählen Sie einen anderen Test](assets/course_element_self_test_config_v1_de.png){ class="shadow lightbox" title="Kurseditor, Selbsttest, Tab Selbsttest-Konfiguration · 2026.12.24" }
 
+Sollen Punkte für die [Kurs-Bewertung](Course_Settings_Assessment/index.de.md) zählen, verwenden Sie den Kursbaustein ["Test"](Course_Element_Test/index.de.md). Die Punkte des Selbsttests dienen allein der Selbstkontrolle, auch wenn in Lernpfadkursen der Schalter "Bei Kurs-Bewertung berücksichtigen" eingeschaltet ist.
+
 Weiter unten im Tab legen Sie unter "Report" fest, was Teilnehmende nach der Abgabe sehen:
 
 * **Direkt nach der Abgabe**: OpenOlat zeigt standardmässig die Resultate an, gesteuert mit "Resultate nach Abgabe des Tests anzeigen".
-* **Später auf der Startseite des Selbsttests**: "Resultate auf Test-Startseite anzeigen" blendet dort die Resultate ein, "Leistungsübersicht auf Test-Startseite anzeigen" eine Zusammenfassung mit Punkten und Status.
+* **Später auf der Startseite des Selbsttests**, wenn Teilnehmende den Kursbaustein erneut öffnen: "Resultate auf Test-Startseite anzeigen" blendet dort die Resultate ein, "Leistungsübersicht auf Test-Startseite anzeigen" eine Zusammenfassung mit Punkten und Status.
 
 Hat der Test eine Punkteschwelle, zeigen Resultate und Leistungsübersicht den Erfolgsstatus "Bestanden" oder "Nicht bestanden".
 
-Die Resultate dienen den Teilnehmenden zur Selbstkontrolle. Betreuer:innen und Kursbesitzer:innen sehen sie nur anonymisiert: Über die [Archivierung](Course_Archiving/index.de.md) des Kurses exportieren Sie die Daten.
+Betreuer:innen und Kursbesitzer:innen erhalten die Resultate anonymisiert, wenn sie die Daten über die [Archivierung](Course_Archiving/index.de.md) des Kurses exportieren.
 
-Die übrigen Tabs entsprechen denen des Kursbausteins ["Test"](Course_Element_Test/index.de.md) und sind unter [Test einrichten](Course_Element_Test/Test_Setup.de.md) beschrieben. Wie Sie die Lösungsversuche begrenzen, steht dort beim Tab "Optionen". Die Tabs "HighScore", "Erinnerungen" und "Badges" gehören nur zum Kursbaustein "Test".
+Die übrigen Tabs entsprechen denen des Kursbausteins "Test". Die Seite [Test einrichten](Course_Element_Test/Test_Setup.de.md) beschreibt sie und zeigt beim Tab "Optionen", wie Sie die Lösungsversuche begrenzen. Die Tabs "HighScore", "Erinnerungen" und "Badges" finden Sie beim Kursbaustein "Test".
 
 ## Tests erstellen und einsetzen {: #create_and_use_tests}
 
@@ -49,9 +51,10 @@ Eine umfangreichere Alternative zum Selbsttest ist der [Kursbaustein "Übung"](C
 
 **Auf dieser Seite erwähnt**<br>
 [Wissensüberprüfung >](Course_Elements/Assessment/index.de.md)<br>
+[Kurseinstellungen - Tab Bewertung >](Course_Settings_Assessment/index.de.md)<br>
 [Kursbaustein "Test" >](Course_Element_Test/index.de.md)<br>
-[Test einrichten >](Course_Element_Test/Test_Setup.de.md)<br>
 [Kurs-Administration: Archivierung & Reports >](Course_Archiving/index.de.md)<br>
+[Test einrichten >](Course_Element_Test/Test_Setup.de.md)<br>
 [Wie gehe ich vor, wenn ich einen Test erstelle? >](../../manual_how-to/test_creation_procedure/test_creation_procedure.de.md)<br>
 [Test konfigurieren >](../learningresources/Configure_tests.de.md)<br>
 [Tests auf Kursebene >](../learningresources/Tests_at_course_level.de.md)<br>

@@ -238,13 +238,18 @@ In the timeline of the video, correct answers appear as green lines, wrong answe
 
 ### "Delete all data"
 
-Course owners find the entry "Delete all data" in the segment "Participants", in the menu with three dots next to the buttons. Coaches see it if they have the right "Assessment tool" in the course.
+Course owners find the entry "Delete all data" in the segment "Participants", in the menu with three dots next to the buttons. Coaches see it if they have the [right "Assessment tool"](Members_management.md#right_assessment_tool) in the course.
 
-![Menu with three dots next to the Play all attempts button opened, entry Delete all data marked](assets/course_element_video_task_delete_all_menu_v2_en.png){ class="shadow lightbox" title="Segment Participants of the coach view of a video task · 2026.12.24" }
+![Menu with three dots next to the Play all attempts button opened, entry Delete all data marked](assets/course_element_video_task_delete_all_menu_v2_en.png){ class="shadow lightbox" title="Segment Participants of a video task · 2026.12.24" }
 
-After clicking on the entry, the dialog "Delete data of video task" appears. It names the number of persons whose results are permanently deleted. You confirm the checkbox "I understand that the data will be definitely deleted." and click "Delete all data". Before deleting, OpenOlat creates an archive file with the previous data.
+After clicking on the entry, the dialog "Delete data of video task" appears. It names the number of persons whose results are permanently deleted. You confirm the checkbox "I understand that the data will be definitely deleted." and click "Delete all data". Before deleting, OpenOlat stores the previous data as a ZIP file in your [personal files](../personal_menu/File_Hub.md#personal_files).
 
 ![Dialog Delete data of video task with the number of affected users, the confirmation checkbox and the Delete all data button](assets/course_element_video_task_delete_all_dialog_v2_en.png){ class="shadow lightbox" title="Confirmation prompt before deleting all data of a video task · 2026.12.24" }
+
+If you still need the results later, open the ZIP file in the folder of your course. It has the course title as its name, with underscores instead of spaces:<br>
+`File Hub > Personal files > private > archive > "Course title"`
+
+If the folder "archive" or the ZIP file is missing, open the folder "private" and select the entry "Update metadata" in the [menu with three dots on the right above the file list](../basic_concepts/Folder_Concept/Folder_Files.md#more_menu). OpenOlat then compares the display with the stored files and shows the folder and the ZIP file.
 
 
 ### Results for coaches in tests {: #results-for-test-coaches}
@@ -272,7 +277,11 @@ In the segment "Participants", owners and coaches of the course see the results 
 [Assessment >](Course_Elements/Assessment/index.md)<br>
 [Learning resource: Video >](Learning_resource_Video.md)<br>
 [Course elements in the Course editor >](General_Configuration_of_Course_Elements.md)<br>
-[Course elements at a glance >](Course_Elements/index.md)
+[Course elements at a glance >](Course_Elements/index.md)<br>
+[Members management >](Members_management.md)<br>
+[User tools: File Hub >](../personal_menu/File_Hub.md)<br>
+[Files in folders >](../basic_concepts/Folder_Concept/Folder_Files.md)<br>
+[Course Reminders >](Course_Reminders.md)
 
 **Further reading**<br>
 [Course Element "Video" >](Course_Element_Video.md)<br>

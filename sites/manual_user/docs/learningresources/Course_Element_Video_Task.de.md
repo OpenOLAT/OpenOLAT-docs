@@ -238,13 +238,18 @@ In der Timeline des Videos erscheinen richtige Antworten als grüne Striche, fal
 
 ### "Alle Daten löschen"
 
-Den Eintrag "Alle Daten löschen" finden Kursbesitzer:innen im Segment "Teilnehmer:innen", im Menü mit drei Punkten neben den Buttons. Betreuer:innen sehen ihn, wenn sie im Kurs das Recht "Bewertungs-Werkzeug" haben.
+Den Eintrag "Alle Daten löschen" finden Kursbesitzer:innen im Segment "Teilnehmer:innen", im Menü mit drei Punkten neben den Buttons. Betreuer:innen sehen ihn, wenn sie im Kurs das [Recht "Bewertungs-Werkzeug"](Members_management.de.md#right_assessment_tool) haben.
 
-![Menü mit drei Punkten neben dem Button Alle Versuche abspielen geöffnet, Eintrag Alle Daten löschen markiert](assets/course_element_video_task_delete_all_menu_v2_de.png){ class="shadow lightbox" title="Segment Teilnehmer:innen der Betreuer:innen-Ansicht einer Videoaufgabe · 2026.12.24" }
+![Menü mit drei Punkten neben dem Button Alle Versuche abspielen geöffnet, Eintrag Alle Daten löschen markiert](assets/course_element_video_task_delete_all_menu_v2_de.png){ class="shadow lightbox" title="Segment Teilnehmer:innen einer Videoaufgabe · 2026.12.24" }
 
-Nach Klick auf den Eintrag erscheint der Dialog "Daten von Videoaufgabe löschen". Er nennt die Anzahl Personen, deren Resultate endgültig gelöscht werden. Sie bestätigen das Kontrollkästchen "Ich verstehe, dass die Daten endgültig gelöscht werden." und klicken auf "Alle Daten löschen". Vor dem Löschen erstellt OpenOlat eine Archivdatei mit den bisherigen Daten.
+Nach Klick auf den Eintrag erscheint der Dialog "Daten von Videoaufgabe löschen". Er nennt die Anzahl Personen, deren Resultate endgültig gelöscht werden. Sie bestätigen das Kontrollkästchen "Ich verstehe, dass die Daten endgültig gelöscht werden." und klicken auf "Alle Daten löschen". Vor dem Löschen legt OpenOlat die bisherigen Daten als ZIP-Datei in Ihren [persönlichen Dateien](../personal_menu/File_Hub.de.md#personal_files) ab.
 
 ![Dialog Daten von Videoaufgabe löschen mit der Anzahl betroffener Personen, dem Kontrollkästchen zur Bestätigung und dem Button Alle Daten löschen](assets/course_element_video_task_delete_all_dialog_v2_de.png){ class="shadow lightbox" title="Sicherheitsabfrage vor dem Löschen aller Daten einer Videoaufgabe · 2026.12.24" }
+
+Brauchen Sie die Resultate später noch, öffnen Sie die ZIP-Datei im Ordner Ihres Kurses. Er trägt den Kurstitel, mit Unterstrichen statt Leerzeichen:<br>
+`File Hub > Persönliche Dateien > private > archive > "Kurstitel"`
+
+Fehlt der Ordner "archive" oder die ZIP-Datei, öffnen Sie den Ordner "private" und wählen im [Menü mit drei Punkten rechts über der Dateiliste](../basic_concepts/Folder_Concept/Folder_Files.de.md#more_menu) den Eintrag "Metadaten aktualisieren". OpenOlat gleicht die Anzeige dann mit den gespeicherten Dateien ab und zeigt Ordner und ZIP-Datei an.
 
 
 ### Ergebnisse für Betreuer:innen in Tests {: #ergebnisse-fur-betreuerinnen-in-tests}
@@ -271,7 +276,11 @@ Im Segment "Teilnehmer:innen" sehen Besitzer:innen und Betreuer:innen des Kurses
 [Wissensüberprüfung >](Course_Elements/Assessment/index.de.md)<br>
 [Lernressource: Video >](Learning_resource_Video.de.md)<br>
 [Kursbausteine im Kurseditor >](General_Configuration_of_Course_Elements.de.md)<br>
-[Kursbausteine im Überblick >](Course_Elements/index.de.md)
+[Kursbausteine im Überblick >](Course_Elements/index.de.md)<br>
+[Mitgliederverwaltung >](Members_management.de.md)<br>
+[Persönliche Werkzeuge: File Hub >](../personal_menu/File_Hub.de.md)<br>
+[Dateien in Ordner >](../basic_concepts/Folder_Concept/Folder_Files.de.md)<br>
+[Erinnerungen >](Course_Reminders.de.md)
 
 **Weiterführend**<br>
 [Kursbaustein "Video" >](Course_Element_Video.de.md)<br>
