@@ -37,7 +37,7 @@ In the editor you find the button "Add/edit video" in the toolbar. The button is
 
 ![Button Add/edit video as the first icon in the second row of the toolbar: here you insert a video into the HTML page](assets/video_in_html_pages_button_v1_en.png){ class="shadow lightbox" title="HTML editor in the course element HTML page · 2026.12.23" }
 
-The button opens the dialog "Add/edit video". In the tab "General", select the kind of integration under "Type". Under "Address", enter the link to the video or upload a file with the icon to the right of the field. Under "Size", define the width and height of the player in pixels. With "Save" you insert the video into the page. Then save the HTML page in the editor with "Save" or "Save and close". The section [YouTube](#youtube) shows a completed dialog.
+The button opens the dialog "Add/edit video" (up to 21.2.1: "Movies"). In the tab "General", select the kind of integration under "Type". Under "Address", enter the link to the video or upload a file with the icon to the right of the field. Under "Size", define the width and height of the player in pixels. With "Save" you insert the video into the page. Then save the HTML page in the editor with "Save" or "Save and close". The section [YouTube](#youtube) shows a completed dialog.
 
 To change an inserted video, click it in the editor and then click the button "Add/edit video". The dialog opens with the details of this video.
 

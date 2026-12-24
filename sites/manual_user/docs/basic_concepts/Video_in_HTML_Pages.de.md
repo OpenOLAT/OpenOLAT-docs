@@ -37,7 +37,7 @@ Im Editor finden Sie in der Werkzeugleiste den Button "Video hinzufügen / editi
 
 ![Button Video hinzufügen / editieren als erstes Symbol der zweiten Zeile in der Werkzeugleiste: Hier fügen Sie ein Video in die HTML-Seite ein](assets/video_in_html_pages_button_v1_de.png){ class="shadow lightbox" title="HTML-Editor im Kursbaustein HTML-Seite · 2026.12.23" }
 
-Der Button öffnet den Dialog "Video hinzufügen / editieren". Im Tab "Allgemein" wählen Sie unter "Typ" die Art der Einbindung. Unter "Adresse" geben Sie den Link zum Video ein oder laden über das Symbol rechts vom Feld eine Datei hoch. Unter "Grösse" legen Sie Breite und Höhe des Players in Pixeln fest. Mit "Speichern" fügen Sie das Video in die Seite ein. Danach speichern Sie die HTML-Seite im Editor mit "Speichern" oder "Speichern und schliessen". Einen ausgefüllten Dialog zeigt der Abschnitt [YouTube](#youtube).
+Der Button öffnet den Dialog "Video hinzufügen / editieren" (bis 21.2.1: "Movies"). Im Tab "Allgemein" wählen Sie unter "Typ" die Art der Einbindung. Unter "Adresse" geben Sie den Link zum Video ein oder laden über das Symbol rechts vom Feld eine Datei hoch. Unter "Grösse" legen Sie Breite und Höhe des Players in Pixeln fest. Mit "Speichern" fügen Sie das Video in die Seite ein. Danach speichern Sie die HTML-Seite im Editor mit "Speichern" oder "Speichern und schliessen". Einen ausgefüllten Dialog zeigt der Abschnitt [YouTube](#youtube).
 
 Um ein eingefügtes Video zu ändern, klicken Sie es im Editor an und danach den Button "Video hinzufügen / editieren". Der Dialog öffnet sich mit den Angaben dieses Videos.
 
