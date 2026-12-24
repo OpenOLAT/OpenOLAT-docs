@@ -14,13 +14,22 @@ Spezialität / Hinweis |
 
 
 
-Mit dem Kursbaustein "edu-sharing" binden Sie Lerninhalte aus der Bildungscloud edu-sharing in Ihren Kurs ein. edu-sharing vernetzt Lernplattformen: Lerninhalte, Metadaten und Werkzeuge sind darüber auffindbar und in allen angeschlossenen Systemen nutzbar.
+Mit dem Kursbaustein "edu-sharing" binden Sie Lerninhalte aus der Bildungscloud edu-sharing in Ihren Kurs ein. edu-sharing sammelt Lerninhalte an einem Ort und stellt sie allen angeschlossenen Lernplattformen bereit.
 
-Als Autor:in wählen Sie im Kurseditor im Tab "edu-sharing" mit "Auswählen" den Inhalt aus. Unter "Version" legen Sie fest, ob der Kurs die Version zum Zeitpunkt der Einbindung zeigt ("Gewählte") oder immer die aktuellste Version ("Aktuellste").
+Systemadministrator:innen schalten edu-sharing und den Kursbaustein in der System-Administration ein: `Administration > Externe Werkzeuge > edu-sharing`. Mehr über die Bildungscloud erfahren Sie auf der Website von [edu-sharing](https://edu-sharing.com/).
 
-In der System-Administration kann das Modul generell aktiviert und die Nutzung von edu-sharing als Kursbaustein freigeschaltet werden, unter: `Administration > Externe Werkzeuge > edu-sharing`.
+## Tab "edu-sharing" {: #tab_edusharing}
 
-Weitere Informationen finden Sie auf der Webseite von [edu-sharing](https://edu-sharing.com/).
+Welchen Inhalt der Kurs zeigt, bestimmen Sie als Autor:in im Kurseditor:<br>
+`Kurs > Administration > Kurseditor > Kursbaustein wählen > Tab "edu-sharing"`
+
+Klicken Sie auf "Auswählen". Im Dialog öffnet sich die Suche von edu-sharing, dort übernehmen Sie den Inhalt. Danach erscheinen diese Einstellungen, OpenOlat speichert jede Änderung sofort:
+
+* **Vorschau:** Ein Klick auf den Titel zeigt den gewählten Inhalt. Mit "Ändern" tauschen Sie ihn aus.
+* **Version:** Bei "Gewählte" zeigt der Kurs immer die Version vom Zeitpunkt der Einbindung, bei "Aktuellste" die jeweils neueste.
+* **Lizenz** und **Detailinformationen:** Mit "Anzeigen" sehen Teilnehmende beim Inhalt die Lizenz und die Angaben, die edu-sharing zum Inhalt führt. Beide sind standardmässig eingeschaltet.
+
+![Mit Ändern tauschen Sie den gewählten Inhalt aus, unter Version bestimmen Sie, ob der Kurs die gewählte oder immer die aktuellste Version zeigt](assets/course_element_edu_sharing_config_v1_de.png){ class="shadow lightbox" title="Kurseditor, edu-sharing, Tab edu-sharing · 2026.12.24" }
 
 ## Weiterführende Informationen {: #further_information}
 

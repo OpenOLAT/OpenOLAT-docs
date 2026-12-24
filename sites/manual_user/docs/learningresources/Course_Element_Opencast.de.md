@@ -1,4 +1,4 @@
-# Kursbaustein "Opencast"  {: #opencast}
+# Kursbaustein "Opencast" {: #opencast}
 
 ## Steckbrief
 
@@ -12,12 +12,23 @@ Bewertbar | nein
 Spezialität / Hinweis |
 
 
-Mit dem Kursbaustein Opencast können Aufzeichnungen von Meetings und Lehrveranstaltungen, die auf einem Opencast-Server abgelegt sind, in OpenOlat-Kurse eingebunden werden. 
+Mit dem Kursbaustein "Opencast" zeigen Sie Aufzeichnungen von Meetings und Lehrveranstaltungen direkt im Kurs. Die Aufzeichnungen liegen auf einem Opencast-Server, einer Videoplattform ausserhalb von OpenOlat. Teilnehmende sehen ein einzelnes Video oder alle Videos einer Serie, etwa die Aufzeichnungen einer Vorlesungsreihe.
 
-Die **Konfiguration und Anbindung des Opencast-Servers** erfolgt in der System-Administration unter: `Administration > Externe Werkzeuge > Opencast`.
+Systemadministrator:innen verbinden OpenOlat in der System-Administration mit dem Opencast-Server: `Administration > Externe Werkzeuge > Opencast`.
 
-Ist ein Opencast-Server eingerichtet, können **im Kursbaustein** im Tab "Konfiguration" entweder einzelne Videos oder ganze Serien eingebunden werden.<br> 
-Es kann direkt im Suchfeld mit Namenseingabe nach einem vorhandenen Video bzw. einer Serie gesucht werden, oder über den Button "Video suchen"/"Serie suchen" in einem separaten Popup. Dort können die verfügbaren Videos/Serien vorsortiert unter den Tabs "Meine Videos" bzw. "Meine Serien" und "Öffentliche" aufgelistet werden.
+## Tab "Konfiguration" {: #tab_config}
+
+Welche Aufzeichnung der Kursbaustein zeigt, wählen Sie als Autor:in im Kurseditor:<br>
+`Kurs > Administration > Kurseditor > Kursbaustein wählen > Tab "Konfiguration"`
+
+1. Wählen Sie unter "Anzeige", ob der Kursbaustein eine "Serie" oder ein einzelnes "Video" zeigt.
+2. Tippen Sie im Feld darunter den Titel ein und wählen Sie einen Treffer aus der Liste. Mit `*` listet das Feld Ihre eigenen Serien oder Videos auf.
+3. Kennen Sie den Titel nicht, klicken Sie auf "Serie suchen" oder "Video suchen". Im Dialog finden Sie Ihre eigenen Aufzeichnungen im Tab "Meine Serien" oder "Meine Videos" und öffentliche im Tab "Öffentlich". Übernehmen Sie die passende mit "Auswählen".
+4. Klicken Sie auf "Speichern".
+
+Das Bild zeigt den Tab vor der Auswahl. Die rote Meldung oben verschwindet, sobald Sie eine Serie oder ein Video gewählt und gespeichert haben.
+
+![Zuerst wählen Sie unter Anzeige Serie oder Video, dann suchen Sie im Feld darunter nach dem Namen oder öffnen mit Serie suchen die Auswahl](assets/course_element_opencast_config_v1_de.png){ class="shadow lightbox" title="Kurseditor, Opencast, Tab Konfiguration vor der Auswahl · 2026.12.24" }
 
 ## Weiterführende Informationen {: #further_information}
 

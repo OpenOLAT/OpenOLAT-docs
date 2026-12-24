@@ -14,13 +14,22 @@ Specialty / Note |
 
 
 
-With the course element "edu-sharing", you embed learning content from the education cloud edu-sharing in your course. edu-sharing connects learning platforms: learning content, metadata and tools become findable there and usable in all connected systems.
+With the course element "edu-sharing", you embed learning content from the education cloud edu-sharing in your course. edu-sharing collects learning content in one place and makes it available to all connected learning platforms.
 
-As an author, you select the content in the course editor in the tab "edu-sharing" with "Select". Under "Version", you define whether the course shows the version at the time of embedding ("Selected") or always the latest version ("Latest").
+System administrators switch on edu-sharing and the course element in the system administration: `Administration > External tools > edu-sharing`. You can find out more about the education cloud on the website of [edu-sharing](https://edu-sharing.com/).
 
-In the system administration, the module can generally be activated and the use of edu-sharing as a course element can be enabled, under: `Administration > External tools > edu-sharing`.
+## Tab "edu-sharing" {: #tab_edusharing}
 
-You can find further information on the website of [edu-sharing](https://edu-sharing.com/).
+As an author, you define in the course editor which content the course shows:<br>
+`Course > Administration > Course editor > Select course element > Tab "edu-sharing"`
+
+Click "Select". The search of edu-sharing opens in the dialog, where you take over the content. These settings then appear, OpenOlat saves each change immediately:
+
+* **Preview:** A click on the title shows the selected content. With "Replace" you exchange it.
+* **Version:** With "Selected", the course always shows the version from the time of embedding, with "Latest" the newest one at any time.
+* **License** and **Details:** With "Show", participants see the license and the information that edu-sharing holds about the content. Both are switched on by default.
+
+![With Replace you exchange the selected content, under Version you define whether the course shows the selected or always the latest version](assets/course_element_edu_sharing_config_v1_en.png){ class="shadow lightbox" title="Course editor, edu-sharing, tab edu-sharing · 2026.12.24" }
 
 ## Further information {: #further_information}
 

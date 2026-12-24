@@ -1,6 +1,6 @@
 # Assistent "Mehrere HTML-Seiten" {: #multiple_html_pages}
 
-Haben Sie ein Skript mit mehreren Kapiteln als HTML-Dateien erstellt, etwa ausserhalb von OpenOlat, machen Sie daraus mit dem Assistenten "Mehrere HTML-Seiten" in einem Schritt einen gegliederten Kurs. Sie laden die Ordner mit den Dateien in den Ablageordner, und der Assistent übernimmt sie samt Gliederung: Jeder Ordner wird ein Kapitel im Kursmenü, ein Kursbaustein ["Struktur"](Course_Element_Structure.de.md), und jede Datei darin eine Seite, ein Kursbaustein "HTML-Seite". Sie fügen also keine Seite einzeln ein und verknüpfen sie mit ihrer Datei.
+Mit dem Assistenten "Mehrere HTML-Seiten" machen Sie aus einem Skript, das als HTML-Dateien vorliegt, in einem Schritt einen gegliederten Kurs. Sie laden die Ordner mit den Dateien in den [Ablageordner](../learningresources/Storage_folder.de.md), und der Assistent übernimmt sie samt Gliederung. Jeder Ordner wird ein Kapitel im Kursmenü (Kursbaustein ["Struktur"](Course_Element_Structure.de.md)). Jede Datei darin wird eine eigene Seite (Kursbaustein "HTML-Seite").
 
 ## Steckbrief
 
@@ -11,6 +11,10 @@ Verfügbar seit | Release 8.0 (2011)
 Funktionsgruppe | [Andere](Course_Elements/Other/index.de.md)
 Verwendungszweck | Assistent, der aus Dateien des Ablageordners in einem Schritt mehrere Kursbausteine "HTML-Seite" anlegt
 Legt an | je ausgewählte Datei: Kursbaustein ["HTML-Seite"](Course_Element_HTML_Page.de.md)<br>je ausgewählten Ordner: Kursbaustein ["Struktur"](Course_Element_Structure.de.md)
+
+Teilnehmende öffnen jede übernommene Datei als eigene Seite über das Kursmenü. Der Assistent benennt die Seiten nach den Dateien. Im Bild sind es die drei Lesetexte unter "Weitere Bausteine". Sie tragen schon die verständlichen Titel, die Sie danach [selbst vergeben](#result).
+
+![Jede übernommene Datei steht als eigene Seite im Kursmenü, hier drei Lesetexte; ein Klick zeigt den Inhalt der Datei](assets/course_element_multiple_html_pages_view_v1_de.png){ class="shadow lightbox" title="Mit dem Assistenten angelegte HTML-Seiten aus Sicht der Teilnehmenden · 2026.12.24" }
 
 ## Ganze Ordner als Kursstruktur übernehmen {: #folders}
 
@@ -52,11 +56,11 @@ Wie Sie Inhalt und Anzeige der angelegten Seiten ändern, steht unter [Kursbaust
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Ablageordner >](../learningresources/Storage_folder.de.md)<br>
 [Kursbaustein "Struktur" >](Course_Element_Structure.de.md)<br>
 [Andere >](Course_Elements/Other/index.de.md)<br>
 [Kursbaustein "HTML-Seite" >](Course_Element_HTML_Page.de.md)<br>
 [Mitgliederverwaltung >](../learningresources/Members_management.de.md)<br>
-[Ablageordner >](../learningresources/Storage_folder.de.md)<br>
 [Ressourcenordner >](Resource_Folder.de.md)<br>
 [Kurseditorwerkzeuge >](Using_additional_Course_Editor_Tools.de.md)
 

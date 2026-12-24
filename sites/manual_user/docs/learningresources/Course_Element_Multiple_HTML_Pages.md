@@ -1,6 +1,6 @@
 # Wizard "Multiple HTML pages" {: #multiple_html_pages}
 
-If you have created a script with several chapters as HTML files, for example outside of OpenOlat, the wizard "Multiple HTML pages" turns it into a structured course in one step. You upload the folders with the files to the storage folder, and the wizard takes them over including their structure: each folder becomes a chapter in the course menu, a course element ["Structure"](Course_Element_Structure.md), and each file in it a page, a course element "HTML page". So you do not insert any page individually and link it to its file.
+With the wizard "Multiple HTML pages" you turn a script that is available as HTML files into a structured course in one step. You upload the folders with the files to the [storage folder](../learningresources/Storage_folder.md), and the wizard takes them over including their structure. Each folder becomes a chapter in the course menu (course element ["Structure"](Course_Element_Structure.md)). Each file in it becomes a page of its own (course element "HTML page").
 
 ## Profile
 
@@ -11,6 +11,10 @@ Available since | Release 8.0 (2011)
 Functional group | [Other](Course_Elements/Other/index.md)
 Purpose | Wizard that creates several course elements "HTML page" in one step from files of the storage folder
 Creates | per selected file: course element ["HTML page"](Course_Element_HTML_Page.md)<br>per selected folder: course element ["Structure"](Course_Element_Structure.md)
+
+Participants open each file taken over as a separate page via the course menu. The wizard names the pages after the files. In the image, these are the three readings below "Further elements". They already bear the understandable titles that you [assign yourself](#result) afterwards.
+
+![Each file taken over appears as a separate page in the course menu, here three readings; a click shows the content of the file](assets/course_element_multiple_html_pages_view_v1_en.png){ class="shadow lightbox" title="HTML pages created with the wizard as seen by participants · 2026.12.24" }
 
 ## Taking over whole folders as course structure {: #folders}
 
@@ -52,11 +56,11 @@ How to change the content and display of the created pages is described under [C
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Storage folder >](../learningresources/Storage_folder.md)<br>
 [Course Element "Structure" >](Course_Element_Structure.md)<br>
 [Other >](Course_Elements/Other/index.md)<br>
 [Course Element "HTML page" >](Course_Element_HTML_Page.md)<br>
 [Members management >](../learningresources/Members_management.md)<br>
-[Storage folder >](../learningresources/Storage_folder.md)<br>
 [Resource folder >](Resource_Folder.md)<br>
 [Course editor tools >](Using_additional_Course_Editor_Tools.md)
 

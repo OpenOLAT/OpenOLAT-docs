@@ -19,7 +19,9 @@ With the course element "External page" you show a web page in your course and a
 
 "Source" means the internet address of the external page. With "source hidden", OpenOlat calls up the page and shows it in the course without participants seeing its address. With "source visible", the participants' browser loads the page directly, embedded in the course or in a new window. The section [Configure display](#display) describes the differences in detail.
 
-For pages that require authentication and whose source is hidden, you can activate "Page password controlled" and enter the required access data, see [Page password controlled](#password_protected).
+![The embedded web page appears directly in the course below title and description, the course menu stays visible next to it](assets/course_element_external_page_view_v1_en.png){ class="shadow lightbox" title="Course element External page as seen by participants · 2026.12.24" }
+
+If the external page requires a login, you store the access data in the configuration, see [Page password controlled](#password_protected). This option is available with the display "Embedded (source hidden)".
 
 Typical use cases are pages containing database queries, for example a literature research tool or online exercises from the web. The course element embeds external pages via the protocols HTTP and HTTPS.
 
@@ -44,7 +46,10 @@ Instead, refer to the page with the [Link list](Course_Element_Link_List.md). Sy
 
 ## Tab "Page content" configuration
 
-In the tab "Page content" you define which page the course element shows and how it presents the page to your participants.
+You define in the course editor which page the course element shows and how it presents it:<br>
+`Course > Administration > Course editor > Select course element > Tab "Page content"`
+
+![In the tab Page content the field URL defines which page appears, and the selection below it whether it opens embedded or in a new window](assets/course_element_external_page_config_v1_en.png){ class="shadow lightbox" title="Course editor, external page, tab Page content · 2026.12.24" }
 
 #### URL {: #url}
 
@@ -55,7 +60,7 @@ In the mandatory field "URL" you indicate the web page on which the desired exte
 In the tab "Page content", you choose one of three options under "Configure display". The first two show the external page in an iFrame. This is a frame that displays a web page within another page.<br>
 An iFrame is also suitable for complex web pages: for pages that themselves embed further pages in frames, or for pages with mathematical formulas in the MathML format. If the external page is larger than the frame, it gets its own scroll bars.
 
-**Embedded (source hidden):** OpenOlat calls up the external page and displays it in an iFrame in the course window. The internet address of the external page is not visible to participants. How the images, videos and links of the page behave depends on their path in the HTML code:
+**Embedded (source hidden):** OpenOlat calls up the external page and displays it in an iFrame in the course window. How the images, videos and links of the page behave depends on their path in the HTML code:
 
 - **Relative path**, for example "images/photo.png": The content appears, the address of the external page remains hidden.
 - **Path with "https://"**: The participants' browser loads the content directly from this address. The address becomes visible as a result.
@@ -64,8 +69,8 @@ An iFrame is also suitable for complex web pages: for pages that themselves embe
 If you maintain the external page yourself, use relative paths in its HTML code. "https://www.server.com/images/photo.png" or "/images/photo.png" becomes "images/photo.png" if the folder "images" is located next to the HTML file. If content of a page you do not maintain is missing, choose one of the two options with "source visible".
 
 **Embedded (source visible):** The participants' browser calls up the external page directly and also displays it in an iFrame. Anyone who views the source code of the OpenOlat page finds the internet address of the external page in it.<br>
-**New browser window (source visible):** The course element shows a button that opens the external page in a new browser window.<br>
-With "source visible", check the address yourself: after saving, open the course element and check whether the page appears.
+**New browser window (source visible):** The course element shows the button "Show learning content", which opens the external page in a new browser window.<br>
+With "source visible", check the address yourself: click "Save", then "Show preview", and check whether the page appears. Some websites forbid being embedded in other pages. With "Embedded (source visible)", the area then stays empty or shows an error message of the browser. In this case, choose "New browser window (source visible)".
 
 !!! tip "Choose the variant by display and risk"
 

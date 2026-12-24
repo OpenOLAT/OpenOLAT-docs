@@ -12,13 +12,17 @@ Bewertbar | nein
 Spezialität / Hinweis |
 
 
-Mit dem Kursbaustein "Video-Livestream" zeigen Sie Ihren Teilnehmenden Livestreams direkt im Kurs, zum Beispiel einen Livestream von YouTube. Während eines festgelegten Zeitfensters zeigt der Kursbaustein bis zu zwei Livestreams gleichzeitig, einzeln oder nebeneinander.
+Mit dem Kursbaustein "Video-Livestream" übertragen Sie eine Veranstaltung live in Ihren Kurs, etwa eine Vorlesung aus dem Hörsaal. Der Player erscheint zur geplanten Zeit von selbst. Mit der Vorlaufzeit steht er schon einige Minuten vor dem Beginn bereit, mit der Nachlaufzeit bleibt er nach dem Ende noch sichtbar. Unter dem Player stehen Titel, Datum und Uhrzeit des Termins und die Liste "Anstehende Livestreams".
+
+![Während der Sendezeit steht der Player bereit, darunter Titel, Datum und Uhrzeit des Termins sowie die nächsten Livestreams](assets/course_element_video_livestream_view_v1_de.png){ class="shadow lightbox" title="Kursbaustein Video-Livestream aus Sicht der Teilnehmenden · 2026.12.24" }
+
+Wann der Player erscheint, bestimmen die Termine im Kurskalender, siehe [Livestreams als Termine im Kalender](#events).
 
 **Anwendungsbeispiele:**
 
-* Übertragung einer Vorlesung mit zwei Live-Kameras (erste Kamera auf die vortragende Person, zweite Kamera auf die Präsentation)
 * Regelmässige Beobachtung von Wetter-Webcams mit einem Auswertungsauftrag im folgenden Kursbaustein (zum Beispiel im Kursbaustein "Checkliste")
 * Regelmässige Tierbeobachtung per Webcam mit einem Protokollauftrag (zum Beispiel im Kursbaustein "Dokument")
+* Übertragung einer Vorlesung mit zwei Live-Kameras (erste Kamera auf die vortragende Person, zweite Kamera auf die Präsentation)
 
 ## Vorbereitung durch Systemadministrator:innen
 
@@ -30,18 +34,20 @@ Dort aktivieren sie den Kursbaustein. Für zwei gleichzeitige Livestreams schalt
 Über den Einstellungen stehen drei Schaltflächen nebeneinander, die Segmente "Einstellungen", "URL Vorlagen" und "Paella player". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter. Die Segmente "URL Vorlagen" und "Paella player" beschreibt das Administrationshandbuch unter [Modul Livestream](../../manual_admin/administration/Modules_Livestream.de.md#livestream).
 
 
-## Tab Konfiguration
+## Tab "Konfiguration"
 
 Wie lange vor und nach einem Termin der Livestream sichtbar ist und wer die Termine pflegt, legen Sie als Autor:in im Kurseditor fest. Nach dem Einfügen des Kursbausteins öffnen Sie dafür den Tab "Konfiguration":<br>
 `Kurs > Administration > Kurseditor > Kursbaustein wählen > Tab "Konfiguration"`
 
-Dort stellen Sie "Vorlaufzeit (in Minuten)" und "Nachlaufzeit (in Minuten)" ein und legen mit "Betreuer:in darf Termine bearbeiten" fest, ob Betreuer:innen die Termine bearbeiten dürfen. Ist Multistream eingeschaltet, wählen Sie unter "Stream", ob beide Livestreams oder nur einer angezeigt wird.
+Füllen Sie "Vorlaufzeit (in Minuten)" und "Nachlaufzeit (in Minuten)" aus, beide sind Pflichtfelder. Mit "Betreuer:in darf Termine bearbeiten" erlauben Sie Betreuer:innen, die Termine zu bearbeiten. Mit Multistream überträgt ein Termin zwei Streams, etwa die vortragende Person und die Präsentation. Haben Systemadministrator:innen Multistream eingeschaltet, wählen Sie unter "Stream", ob der Player beide nebeneinander zeigt oder nur einen. Klicken Sie zum Schluss auf "Speichern".
+
+![Vorlaufzeit und Nachlaufzeit bestimmen, wie lange vor und nach dem Termin der Livestream sichtbar ist; darunter das Recht für Betreuer:innen und die Auswahl des Streams](assets/course_element_video_livestream_config_v1_de.png){ class="shadow lightbox" title="Kurseditor, Video-Livestream, Tab Konfiguration · 2026.12.24" }
 
 ## Livestreams als Termine im Kalender {: #events}
 
-Einen Livestream planen Sie wie einen Termin: mit Beginn, Ende und der Adresse des Streams. Zur geplanten Zeit zeigt der Kursbaustein den Stream von selbst, ohne dass Sie den Kurs ändern. Der Kursbaustein liest die Termine aus dem Kurskalender und aus den Kalendern der Gruppen, die mit dem Kurs verbunden sind. Er berücksichtigt nur Termine, bei denen das Feld "URL Live Stream" ausgefüllt ist. Welche Termine eine Person sieht, richtet sich nach der [Sichtbarkeit](../personal_menu/Calendar.de.md#visibility) des Termins.
+Einen Livestream planen Sie wie einen Termin: mit Beginn, Ende und der Adresse des Streams. Zur geplanten Zeit zeigt der Kursbaustein den Stream von selbst. Der Kursbaustein liest die Termine aus dem Kurskalender und aus den Kalendern der Gruppen, die mit dem Kurs verbunden sind. Er berücksichtigt nur Termine, bei denen das Feld "URL Live Stream" ausgefüllt ist. Welche Termine eine Person sieht, richtet sich nach der [Sichtbarkeit](../personal_menu/Calendar.de.md#visibility) des Termins.
 
-Die Termine erfassen Sie im Kursbaustein selbst, im Segment "Termine bearbeiten". Es zeigt den Kalender mit allen Terminen. Im Termin tragen Sie Titel, Beginn und Ende ein und im Feld "URL Live Stream" die Adresse des Streams. Dieses Feld erscheint nur hier im Kursbaustein, nicht im Kurskalender. Ist Multistream eingeschaltet, tragen Sie zwei Adressen ein, getrennt durch das "URL Trennzeichen". Vorgegeben ist ein Komma, Systemadministrator:innen können ein anderes Zeichen festlegen.
+Die Termine erfassen Sie im Kursbaustein selbst. Öffnen Sie ihn dafür im Kurs, nicht im Kurseditor, und klicken Sie oben auf das Segment "Termine bearbeiten", eine der Schaltflächen über dem Inhalt. Es zeigt den Kalender mit allen Terminen. Im Termin tragen Sie Titel, Beginn und Ende ein und im Feld "URL Live Stream" die Adresse des Streams. Die Adresse führt direkt zum Videostream und endet auf ".m3u8" oder ".mp4". Die Adresse einer Webseite, auf der ein Livestream läuft, etwa bei YouTube, spielt der Player nicht ab. Das Feld "URL Live Stream" erscheint nur hier im Kursbaustein, nicht im Kurskalender. Ist Multistream eingeschaltet, tragen Sie zwei Adressen ein, getrennt durch das "URL Trennzeichen". Vorgegeben ist ein Komma, Systemadministrator:innen können ein anderes Zeichen festlegen.
 
 Wer das Segment "Termine bearbeiten" sieht, hängt von der Rolle ab:
 

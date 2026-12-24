@@ -19,7 +19,9 @@ Mit dem Kursbaustein "Externe Seite" zeigen Sie eine Internetseite in Ihrem Kurs
 
 "Quelle" meint die Internetadresse der externen Seite. Bei "Quelle verborgen" ruft OpenOlat die Seite ab und zeigt sie im Kurs, ohne dass Teilnehmende ihre Adresse sehen. Bei "Quelle sichtbar" lädt der Browser der Teilnehmenden die Seite direkt, eingebettet im Kurs oder in einem neuen Fenster. Die Unterschiede im Einzelnen beschreibt der Abschnitt [Darstellung konfigurieren](#display).
 
-Für Seiten, die eine Authentifizierung erfordern und deren Quelle verborgen ist, können Sie "Seite passwortgeschützt" aktivieren und die notwendigen Zugangsdaten eintragen, siehe [Seite passwortgeschützt](#password_protected).
+![Die eingebettete Webseite erscheint direkt im Kurs unter Titel und Beschreibung, das Kursmenü bleibt daneben sichtbar](assets/course_element_external_page_view_v1_de.png){ class="shadow lightbox" title="Kursbaustein Externe Seite aus Sicht der Teilnehmenden · 2026.12.24" }
+
+Verlangt die externe Seite eine Anmeldung, hinterlegen Sie die Zugangsdaten in der Konfiguration, siehe [Seite passwortgeschützt](#password_protected). Diese Option steht bei der Darstellung "Eingebettet (Quelle verborgen)" zur Verfügung.
 
 Typische Anwendungsfälle sind Seiten mit Datenbankabfragen, zum Beispiel ein Literaturrecherche-Tool oder Online-Übungen aus dem Web. Der Kursbaustein bindet externe Seiten über die Protokolle HTTP und HTTPS ein.
 
@@ -44,7 +46,10 @@ Verweisen Sie stattdessen mit der [Linkliste](Course_Element_Link_List.de.md) au
 
 ## Tab "Seiteninhalt" konfigurieren
 
-Im Tab "Seiteninhalt" legen Sie fest, welche Seite der Kursbaustein zeigt und wie er sie Ihren Teilnehmenden darstellt.
+Welche Seite der Kursbaustein zeigt und wie er sie darstellt, legen Sie im Kurseditor fest:<br>
+`Kurs > Administration > Kurseditor > Kursbaustein wählen > Tab "Seiteninhalt"`
+
+![Im Tab Seiteninhalt bestimmt das Feld URL, welche Seite erscheint, und die Auswahl darunter, ob sie eingebettet oder in einem neuen Fenster öffnet](assets/course_element_external_page_config_v1_de.png){ class="shadow lightbox" title="Kurseditor, Externe Seite, Tab Seiteninhalt · 2026.12.24" }
 
 #### URL {: #url}
 
@@ -55,7 +60,7 @@ Im Pflichtfeld "URL" geben Sie die Webseite an, auf der die gewünschten externe
 Im Tab "Seiteninhalt" wählen Sie unter "Darstellung konfigurieren" eine von drei Optionen. Die ersten beiden zeigen die externe Seite in einem iFrame. Das ist ein Rahmen, der eine Webseite innerhalb einer anderen Seite anzeigt.<br>
 Ein iFrame eignet sich auch für aufwendige Webseiten: für Seiten, die selbst weitere Seiten in Rahmen einbetten, oder für Seiten mit mathematischen Formeln im Format MathML. Ist die externe Seite grösser als der Rahmen, erhält sie eigene Scrollbalken.
 
-**Eingebettet (Quelle verborgen):** OpenOlat ruft die externe Seite ab und zeigt sie in einem iFrame im Kursfenster an. Die Internetadresse der externen Seite ist für Teilnehmende nicht sichtbar. Wie sich die Bilder, Videos und Links der Seite verhalten, hängt von ihrem Pfad im HTML-Code ab:
+**Eingebettet (Quelle verborgen):** OpenOlat ruft die externe Seite ab und zeigt sie in einem iFrame im Kursfenster an. Wie sich die Bilder, Videos und Links der Seite verhalten, hängt von ihrem Pfad im HTML-Code ab:
 
 - **Relativer Pfad**, zum Beispiel "bilder/foto.png": Der Inhalt erscheint, die Adresse der externen Seite bleibt verborgen.
 - **Pfad mit "https://"**: Der Browser der Teilnehmenden lädt den Inhalt direkt unter dieser Adresse. Sie wird dadurch sichtbar.
@@ -64,8 +69,8 @@ Ein iFrame eignet sich auch für aufwendige Webseiten: für Seiten, die selbst w
 Pflegen Sie die externe Seite selbst, verwenden Sie in ihrem HTML-Code relative Pfade. Aus "https://www.server.com/bilder/foto.png" oder "/bilder/foto.png" wird "bilder/foto.png", wenn der Ordner "bilder" neben der HTML-Datei liegt. Fehlen Inhalte einer fremden Seite, wählen Sie eine der beiden Darstellungen mit "Quelle sichtbar".
 
 **Eingebettet (Quelle sichtbar):** Der Browser der Teilnehmenden ruft die externe Seite direkt ab und zeigt sie ebenfalls in einem iFrame an. Wer den Quellcode der OpenOlat-Seite ansieht, findet darin die Internetadresse der externen Seite.<br>
-**Neues Browser-Fenster (Quelle sichtbar):** Der Kursbaustein zeigt eine Schaltfläche, die die externe Seite in einem neuen Browser-Fenster öffnet.<br>
-Bei "Quelle sichtbar" prüfen Sie die Adresse selbst: Öffnen Sie nach dem Speichern den Kursbaustein und kontrollieren Sie, ob die Seite erscheint.
+**Neues Browser-Fenster (Quelle sichtbar):** Der Kursbaustein zeigt die Schaltfläche "Lerninhalt anzeigen", die die externe Seite in einem neuen Browser-Fenster öffnet.<br>
+Bei "Quelle sichtbar" prüfen Sie die Adresse selbst: Klicken Sie auf "Speichern", danach auf "Vorschau anzeigen" und kontrollieren Sie, ob die Seite erscheint. Manche Websites verbieten es, sie in fremde Seiten einzubetten. Bei "Eingebettet (Quelle sichtbar)" bleibt der Bereich dann leer oder zeigt eine Fehlermeldung des Browsers. Wählen Sie in diesem Fall "Neues Browser-Fenster (Quelle sichtbar)".
 
 !!! tip "Wählen Sie die Variante nach Anzeige und Risiko"
 

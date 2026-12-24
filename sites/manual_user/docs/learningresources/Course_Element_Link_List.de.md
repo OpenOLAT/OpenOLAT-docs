@@ -14,13 +14,18 @@ Spezialität / Hinweis | Verlinkt auch Dateien aus dem Ablageordner des Kurses
 
 
 
-Mit dem Kursbaustein "Linkliste" stellen Sie den Teilnehmenden eine Sammlung von Links direkt im Kursmenü bereit, zum Beispiel auf Fachartikel, Websites oder Dateien. Sie erfassen die Links im Kurseditor im Tab "Konfiguration" in einem Formular.
+Mit dem Kursbaustein "Linkliste" stellen Sie den Teilnehmenden eine Sammlung von Links direkt im Kursmenü bereit, zum Beispiel auf Fachartikel, Websites oder Dateien. Teilnehmende klicken auf den Titel eines Links. Daneben steht die Adresse, darunter Ihre Beschreibung. Ein Icon hinter der Adresse zeigt an, dass der Link in einem neuen Fenster öffnet.
 
-Je Link füllen Sie eine Zeile aus. Die Namen der Felder stehen als Hinweis in den leeren Feldern:
+![Teilnehmende sehen je Link den anklickbaren Titel, die Adresse und darunter die Beschreibung](assets/course_element_link_list_view_v1_de.png){ class="shadow lightbox" title="Kursbaustein Linkliste aus Sicht der Teilnehmenden · 2026.12.24" }
 
-* Ins Feld "URL angeben oder Ziel wählen" tragen Sie die URL der Zielseite ein. Für eine Datei aus dem Kurs klicken Sie auf das Lupensymbol daneben. Es öffnet sich der Dialog "Verlinkung auswählen" mit den Dateien im [Ablageordner](Storage_folder.de.md) des Kurses, dem Dateibereich, in dem die Dateien des Kurses liegen. Wählen Sie dort eine Datei aus oder laden Sie mit "Datei hochladen" eine neue hoch.
+Sie erfassen die Links im Kurseditor:<br>
+`Kurs > Administration > Kurseditor > Kursbaustein wählen > Tab "Konfiguration"`
+
+Je Link füllen Sie eine Zeile aus, URL und Titel sind Pflichtangaben. Die Namen der Felder sehen Sie, solange die Felder leer sind:
+
+* Ins Feld "URL angeben oder Ziel wählen" tragen Sie die URL der Zielseite ein. Für eine Datei aus dem Kurs klicken Sie auf das Lupensymbol daneben. Es öffnet sich der Dialog "Verlinkung auswählen" mit den Dateien aus dem [Ablageordner](Storage_folder.de.md) des Kurses. Wählen Sie dort eine Datei aus oder laden Sie mit "Datei hochladen" eine neue hoch.
 * In der Auswahlliste daneben legen Sie mit "Neues Fenster" oder "Gleiches Fenster" fest, wo der Link öffnet.
-* Ins Feld "Titel angeben" tragen Sie den Titel ein, den die Teilnehmenden als Link sehen. Das Feld ist ein Pflichtfeld.
+* Ins Feld "Titel angeben" tragen Sie den Titel ein, den die Teilnehmenden als Link sehen.
 * Ins Feld "Geben Sie eine optionale Beschreibung für diesen Link an" tragen Sie bei Bedarf ein, was die Teilnehmenden hinter dem Link erwartet.
 
 Mit dem Plus-Symbol fügen Sie einen weiteren Link hinzu, mit dem Papierkorb-Symbol entfernen Sie einen Link. Klicken Sie zum Schluss auf "Speichern".
